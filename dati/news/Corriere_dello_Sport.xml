@@ -5,7 +5,26 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 28 Nov 2026 22:41:06 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 28 Nov 2026 23:37:01 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Chivu applaude l&#39;Inter ritrovata: &quot;Contro il Genoa non era facile, importante rialzare la testa&quot;]]></title>
+            <description><![CDATA[Le parole del tecnico dopo il successo contro i rossobl&ugrave; a San Siro, con cui i nerazzurri hanno riscattato il pareggio in casa dell&#39;Atalanta: cos&#39;ha detto]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/inter/2026/11/28-152911772/chivu_applaude_l_inter_ritrovata_contro_il_genoa_non_era_facile_importante_rialzare_la_testa/</link>
+            <guid isPermaLink="false">sn:cds:152911772</guid>
+            <category><![CDATA[Inter]]></category>
+            <category><![CDATA[Chivu]]></category>
+            <category><![CDATA[Genoa]]></category>
+            <category><![CDATA[Serie A]]></category>
+            <pubDate>Sat, 28 Nov 2026 22:50:14 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/28/215040362-a0952981-1233-4999-8dc9-a4fee5a41762.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/28/215040362-a0952981-1233-4999-8dc9-a4fee5a41762.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>APS</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/28/215040362-a0952981-1233-4999-8dc9-a4fee5a41762.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Le parole del tecnico dopo il successo contro i rossobl&ugrave; a San Siro, con cui i nerazzurri hanno riscattato il pareggio in casa dell&#39;Atalanta: cos&#39;ha detto]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[De Rossi non fa drammi: &quot;L&#39;Inter ha meritato, ma in Coppa Italia possiamo rimanere in partita&quot;]]></title>
             <description><![CDATA[Il tecnico del Genoa incassa la sconfitta e guarda avanti: &quot;&Egrave; la mia prima imbarcata da allenatore, faccio i complimenti a Provedel&quot;]]></description>
@@ -102,7 +121,7 @@
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
         <item>
-            <title><![CDATA[<p>La Lazio non si ferma pi&ugrave;: Provstgaard e Isaksen, Gattuso batte anche il Torino e vola a +5!</p>
+            <title><![CDATA[<p>La Lazio non si ferma pi&ugrave;: Provstgaard e Isaksen, Gattuso batte anche il Torino</p>
 ]]></title>
             <description><![CDATA[La squadra di Gattuso conferma il primato e sale a 35 punti in classifica, per i granata non basta la rete di Adams]]></description>
             <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/11/28-152909559/la_lazio_non_si_ferma_pi_provstgaard_e_isaksen_gattuso_batte_anche_il_torino_e_vola_a_5_/</link>
@@ -530,26 +549,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Scopri tutto ci&ograve; che c&#39;&egrave; da sapere sulla sfida che apre la 13esima giornata di Serie A: le scelte ufficiali di Nicola e Palladino]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[La vera Inter &egrave; in Europa: in coppa corre, in campionato &egrave; meno concentrata]]></title>
-            <description><![CDATA[In Champions le 3 vittorie di fila con altrettanti clean sheet mostrano l&rsquo;altra anima della squadra di Chivu, che in Serie A rincorre Lazio e Roma]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/inter/2026/11/27-152875553/la_vera_inter_in_europa_in_coppa_corre_in_campionato_meno_concentrata/</link>
-            <guid isPermaLink="false">sn:cds:152875553</guid>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[Inter]]></category>
-            <category><![CDATA[Champions League]]></category>
-            <category><![CDATA[Serie A]]></category>
-            <category><![CDATA[Chivu]]></category>
-            <pubDate>Fri, 27 Nov 2026 09:45:11 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/25/221923216-251327b9-c6ec-4e2a-97ec-6ad57872599c.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/25/221923216-251327b9-c6ec-4e2a-97ec-6ad57872599c.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>LAPRESSE</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/25/221923216-251327b9-c6ec-4e2a-97ec-6ad57872599c.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[In Champions le 3 vittorie di fila con altrettanti clean sheet mostrano l&rsquo;altra anima della squadra di Chivu, che in Serie A rincorre Lazio e Roma]]></dcterms:alternative>
-            <dc:creator><![CDATA[Pietro Guadagno]]></dc:creator>
         </item>
     </channel>
 </rss>

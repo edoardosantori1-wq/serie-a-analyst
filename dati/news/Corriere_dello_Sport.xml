@@ -5,7 +5,44 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 28 Nov 2026 21:40:04 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 28 Nov 2026 22:41:06 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[De Rossi non fa drammi: &quot;L&#39;Inter ha meritato, ma in Coppa Italia possiamo rimanere in partita&quot;]]></title>
+            <description><![CDATA[Il tecnico del Genoa incassa la sconfitta e guarda avanti: &quot;&Egrave; la mia prima imbarcata da allenatore, faccio i complimenti a Provedel&quot;]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/genoa/2026/11/28-152914751/de_rossi_non_fa_drammi_l_inter_ha_meritato_ma_in_coppa_italia_possiamo_rimanere_in_partita/</link>
+            <guid isPermaLink="false">sn:cds:152914751</guid>
+            <category><![CDATA[Genoa]]></category>
+            <category><![CDATA[De Rossi]]></category>
+            <category><![CDATA[Inter]]></category>
+            <category><![CDATA[Serie A]]></category>
+            <pubDate>Sat, 28 Nov 2026 22:31:58 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/28/211048203-b7dac621-d63b-4f30-ae64-2bb9ae2c2359.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/28/211048203-b7dac621-d63b-4f30-ae64-2bb9ae2c2359.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>Getty Images</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/28/211048203-b7dac621-d63b-4f30-ae64-2bb9ae2c2359.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Il tecnico del Genoa incassa la sconfitta e guarda avanti: &quot;&Egrave; la mia prima imbarcata da allenatore, faccio i complimenti a Provedel&quot;]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Inter show contro il Genoa: Lautaro la sblocca, Thuram fa il resto. De Rossi ko]]></title>
+            <description><![CDATA[Chivu ritrova la vittoria anche in Serie A e tiene il passo della Lazio di Gennaro Gattuso, riportandosi a -3 dalla vetta]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/11/28-152912244/inter_show_contro_il_genoa_lautaro_la_sblocca_thuram_fa_il_resto_de_rossi_ko/</link>
+            <guid isPermaLink="false">sn:cds:152912244</guid>
+            <category><![CDATA[Serie A]]></category>
+            <category><![CDATA[Inter]]></category>
+            <category><![CDATA[Genoa]]></category>
+            <pubDate>Sat, 28 Nov 2026 21:41:33 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/28/214037373-9c6c8a16-3a07-4d4c-aad5-0e901e0c75e8.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/28/214037373-9c6c8a16-3a07-4d4c-aad5-0e901e0c75e8.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>Inter via Getty Images</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/28/214037373-9c6c8a16-3a07-4d4c-aad5-0e901e0c75e8.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Chivu ritrova la vittoria anche in Serie A e tiene il passo della Lazio di Gennaro Gattuso, riportandosi a -3 dalla vetta]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Lazio da sogno: Gattuso eguaglia Maestrelli e mette nel mirino la Juve di Allegri e quella di Capello]]></title>
             <description><![CDATA[La vittoria in casa del Torino nella 13&ordf; giornata di Serie A consente ai biancocelesti di restare soli in vetta e di bissare un primato stabilito nella stagione 1972/73]]></description>
@@ -513,40 +550,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[In Champions le 3 vittorie di fila con altrettanti clean sheet mostrano l&rsquo;altra anima della squadra di Chivu, che in Serie A rincorre Lazio e Roma]]></dcterms:alternative>
             <dc:creator><![CDATA[Pietro Guadagno]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Cresce l&rsquo;attesa per il derby Lazio-Roma: le info biglietti per gli abbonati e non solo&nbsp;]]></title>
-            <description><![CDATA[Si prevede un Olimpico tutto esaurito per la stracittadina: i dettagli]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/11/27-152875361/cresce_lattesa_per_il_derby_lazio-roma_le_info_biglietti_per_gli_abbonati_e_non_solo/</link>
-            <guid isPermaLink="false">sn:cds:152875361</guid>
-            <pubDate>Fri, 27 Nov 2026 09:24:30 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2021/09/26/185510428-041d9d12-69d9-42f8-8e13-e0d68bfe83c7.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2021/09/26/185510428-041d9d12-69d9-42f8-8e13-e0d68bfe83c7.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>LAPRESSE</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2021/09/26/185510428-041d9d12-69d9-42f8-8e13-e0d68bfe83c7.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Si prevede un Olimpico tutto esaurito per la stracittadina: i dettagli]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Che giri fanno due vite]]></title>
-            <description><![CDATA[Leggi il commento sulla vittoria del Milan in Europa League e sul momento della squadra di Ruben Amorim]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/milan/2026/11/27-152874311/che_giri_fanno_due_vite/</link>
-            <guid isPermaLink="false">sn:cds:152874311</guid>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[Milan]]></category>
-            <category><![CDATA[Amorim]]></category>
-            <category><![CDATA[Europa League]]></category>
-            <pubDate>Fri, 27 Nov 2026 09:04:34 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/27/090416942-c01c5f85-767e-4bd6-a6cd-37f2bc04642f.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/27/090416942-c01c5f85-767e-4bd6-a6cd-37f2bc04642f.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>LAPRESSE</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/27/090416942-c01c5f85-767e-4bd6-a6cd-37f2bc04642f.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Leggi il commento sulla vittoria del Milan in Europa League e sul momento della squadra di Ruben Amorim]]></dcterms:alternative>
-            <dc:creator><![CDATA[Franco Ordine]]></dc:creator>
         </item>
     </channel>
 </rss>

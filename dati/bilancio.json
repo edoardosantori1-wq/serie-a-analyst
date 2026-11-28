@@ -1,25 +1,25 @@
 {
- "aggiornato": "2026-11-28T20:50:45+00:00",
+ "aggiornato": "2026-11-28T21:48:42+00:00",
  "totale": {
-  "giocate": 32,
-  "vinte": 12,
+  "giocate": 33,
+  "vinte": 13,
   "perse": 20,
-  "aperte": 15,
-  "hit": 0.375,
-  "unita": 2.21,
-  "roi": 0.0691
+  "aperte": 14,
+  "hit": 0.3939,
+  "unita": 2.71,
+  "roi": 0.0822
  },
  "categorie": [
   {
    "cat": "pronostico",
    "nome": "Pronostici partita",
-   "giocate": 13,
-   "vinte": 6,
+   "giocate": 14,
+   "vinte": 7,
    "perse": 7,
-   "aperte": 7,
-   "hit": 0.4615,
-   "unita": -3.95,
-   "roi": -0.3038
+   "aperte": 6,
+   "hit": 0.5,
+   "unita": -3.45,
+   "roi": -0.2464
   },
   {
    "cat": "tripla_semplice",
@@ -146,13 +146,13 @@
  "giornate": [
   {
    "giornata": 13,
-   "giocate": 7,
-   "vinte": 1,
+   "giocate": 8,
+   "vinte": 2,
    "perse": 6,
-   "aperte": 15,
-   "hit": 0.1429,
-   "unita": -5.17,
-   "roi": -0.7386
+   "aperte": 14,
+   "hit": 0.25,
+   "unita": -4.67,
+   "roi": -0.5837
   },
   {
    "giornata": 12,
@@ -386,10 +386,10 @@
    "mercato": "O2.5",
    "quota": 1.5,
    "p": 0.673,
-   "esito": null,
-   "profitto": null,
+   "esito": 1,
+   "profitto": 0.5,
    "inizio": "2026-11-28T19:45:00+00:00",
-   "risultato": null
+   "risultato": "4-0"
   },
   {
    "cat": "marcatore",
@@ -401,7 +401,7 @@
    "esito": null,
    "profitto": null,
    "inizio": "2026-11-28T19:45:00+00:00",
-   "risultato": null
+   "risultato": "4-0"
   },
   {
    "cat": "tripla_semplice",
@@ -429,8 +429,8 @@
     {
      "partita": "Inter-Genoa",
      "mercato": "O1.5",
-     "esito": null,
-     "risultato": null
+     "esito": 1,
+     "risultato": "4-0"
     }
    ]
   },
@@ -460,8 +460,8 @@
     {
      "partita": "Inter-Genoa",
      "mercato": "O2.5",
-     "esito": null,
-     "risultato": null
+     "esito": 1,
+     "risultato": "4-0"
     }
    ]
   },

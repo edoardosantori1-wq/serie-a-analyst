@@ -5,7 +5,25 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 29 Nov 2026 19:53:24 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 29 Nov 2026 20:48:48 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Follia Kolo Muani, espulso dopo 5 minuti! Spalletti lo consola, ma lui...]]></title>
+            <description><![CDATA[Juve subito in inferiorit&agrave; numerica al Sinigaglia contro il Como per la reazione dell&#39;attaccante francese su Valle]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/11/29-152938277/follia_kolo_muani_espulso_dopo_5_minuti_spalletti_lo_consola_ma_lui_/</link>
+            <guid isPermaLink="false">sn:cds:152938277</guid>
+            <category><![CDATA[Espulsione Kolo Muani]]></category>
+            <category><![CDATA[Como-Juve]]></category>
+            <category><![CDATA[Serie A]]></category>
+            <pubDate>Sun, 29 Nov 2026 20:00:47 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/29/195752448-c33e57cf-4d97-48cf-8b85-ce1c5736467f.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/29/195752448-c33e57cf-4d97-48cf-8b85-ce1c5736467f.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/29/195752448-c33e57cf-4d97-48cf-8b85-ce1c5736467f.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Juve subito in inferiorit&agrave; numerica al Sinigaglia contro il Como per la reazione dell&#39;attaccante francese su Valle]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Gasperini: &quot;Malen? Questione di pochi giorni. Soul&eacute; straordinario, felice per i Friedkin allo stadio&quot;]]></title>
             <description><![CDATA[Il tecnico della Roma soddisfatto dopo la vittoria sul Monza: &quot;Questo &egrave; un gruppo concentrato a cui piace giocare a calcio&quot;]]></description>
@@ -531,24 +549,6 @@
             <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/28/193801837-37ff7d5c-af44-4d13-b595-ae4367391fb6.jpg">
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Il siparietto in diretta tv che ha visto protagonista il centrocampista della Lazio, protagonista di un&#39;altra buona prestazione con la squadra di Gattuso]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Gattuso: &quot;Orgoglioso della mia Lazio. Derby? A Roma sono due mesi che mi dicono le stesse cose...&quot;]]></title>
-            <description><![CDATA[Le dichiarazioni rilasciate dal tecnico biancoceleste al termine dei 90 minuti dello stadio Olimpico &quot;Grande Torino&quot;]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/11/28-152909188/gattuso_orgoglioso_della_mia_lazio_derby_a_roma_sono_due_mesi_che_mi_dicono_le_stesse_cose_/</link>
-            <guid isPermaLink="false">sn:cds:152909188</guid>
-            <category><![CDATA[Gattuso]]></category>
-            <category><![CDATA[Lazio]]></category>
-            <category><![CDATA[Torino]]></category>
-            <pubDate>Sat, 28 Nov 2026 19:35:18 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/28/193513805-2fc40649-777d-44b0-9f46-7c151301e80e.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/28/193513805-2fc40649-777d-44b0-9f46-7c151301e80e.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/28/193513805-2fc40649-777d-44b0-9f46-7c151301e80e.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Le dichiarazioni rilasciate dal tecnico biancoceleste al termine dei 90 minuti dello stadio Olimpico &quot;Grande Torino&quot;]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
     </channel>

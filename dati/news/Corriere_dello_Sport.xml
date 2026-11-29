@@ -5,7 +5,43 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 29 Nov 2026 16:45:27 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 29 Nov 2026 17:43:16 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[<p>D&#39;Amico e il rinnovo di Hermoso: &quot;Ci auguriamo di chiuderlo a breve&quot;</p>
+]]></title>
+            <description><![CDATA[Le dichiarazioni del direttore sportivo della Roma prima del Monza: Mercato di gennaio? Daremo il massimo per migliorare la squadra&quot;]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/11/29-152932326/d_amico_e_il_rinnovo_di_hermoso_ci_auguriamo_di_chiuderlo_a_breve/</link>
+            <guid isPermaLink="false">sn:cds:152932326</guid>
+            <pubDate>Sun, 29 Nov 2026 17:10:51 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/29/064744570-a77faeb4-a4fb-42d9-825c-af94d1726079.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/29/064744570-a77faeb4-a4fb-42d9-825c-af94d1726079.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>Getty Images</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/29/064744570-a77faeb4-a4fb-42d9-825c-af94d1726079.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Le dichiarazioni del direttore sportivo della Roma prima del Monza: Mercato di gennaio? Daremo il massimo per migliorare la squadra&quot;]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Allegri non fa sconti al Napoli: &quot;Manca la cattiveria&quot;. E sull&#39;arbitro Guida &egrave; netto...]]></title>
+            <description><![CDATA[Deluso dal pari con il Sassuolo, il tecnico non recrimina sul direttore di gara: &quot;Se ha deciso cos&igrave;, bisogna accettarlo&quot;]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/11/29-152931606/allegri_non_fa_sconti_al_napoli_manca_la_cattiveria_e_sull_arbitro_guida_netto_/</link>
+            <guid isPermaLink="false">sn:cds:152931606</guid>
+            <category><![CDATA[Serie A]]></category>
+            <category><![CDATA[napoli]]></category>
+            <category><![CDATA[Sassuolo]]></category>
+            <category><![CDATA[Allegri]]></category>
+            <category><![CDATA[guida]]></category>
+            <pubDate>Sun, 29 Nov 2026 16:56:11 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/29/163119804-87cdaf4d-b121-4020-8ee8-f7af179a5b1f.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/29/163119804-87cdaf4d-b121-4020-8ee8-f7af179a5b1f.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>ANSA</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/29/163119804-87cdaf4d-b121-4020-8ee8-f7af179a5b1f.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Deluso dal pari con il Sassuolo, il tecnico non recrimina sul direttore di gara: &quot;Se ha deciso cos&igrave;, bisogna accettarlo&quot;]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Il Napoli sbatte contro il Sassuolo: finisce 0-0 al Mapei e Allegri resta all&#39;ottavo posto]]></title>
             <description><![CDATA[La gara si accende solo nel finale ma non arrivano i gol. Proteste campane per un rigore a tempo scaduto]]></description>
@@ -512,44 +548,6 @@
             <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/28/142434781-c30b42fa-d44e-4e6b-9d2b-ab4c84fc77e5.jpg">
             </media:thumbnail>
             <dcterms:alternative/>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Gemitaiz pazzo di Totti: &quot;Cosa gli darei? Tutto perch&eacute;...&quot;. Poi l&#39;ammissione su Frattesi che ruberebbe alla Lazio]]></title>
-            <description><![CDATA[Il rapper &egrave; stato protagonista nella nuova puntata di &quot;Se fossi tu&quot;, il podcast condotto da Giusy Meloni: &quot;Scudetto? Sono scaramantico, ma...&quot;]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/11/28-152896624/gemitaiz_pazzo_di_totti_cosa_gli_darei_tutto_perch_poi_l_ammissione_su_frattesi_che_ruberebbe_alla_lazio/</link>
-            <guid isPermaLink="false">sn:cds:152896624</guid>
-            <category><![CDATA[Serie A]]></category>
-            <category><![CDATA[Gemitaiz]]></category>
-            <category><![CDATA[Roma]]></category>
-            <category><![CDATA[Totti]]></category>
-            <pubDate>Sat, 28 Nov 2026 11:53:46 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/28/114916169-e31be678-66e9-445c-a469-e8b34b636e0e.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/28/114916169-e31be678-66e9-445c-a469-e8b34b636e0e.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/28/114916169-e31be678-66e9-445c-a469-e8b34b636e0e.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il rapper &egrave; stato protagonista nella nuova puntata di &quot;Se fossi tu&quot;, il podcast condotto da Giusy Meloni: &quot;Scudetto? Sono scaramantico, ma...&quot;]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[<p>EMC Auto &egrave; il nuovo Back Jersey Sponsor del Genoa</p>
-]]></title>
-            <description><![CDATA[Il brand comparir&agrave; su tutte le maglie in dotazione alla Prima Squadra maschile &ndash; home, away e third &ndash; nelle partite di campionato, Coppa Italia e nelle amichevoli]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/genoa/2026/11/28-152896035/emc_auto_il_nuovo_back_jersey_sponsor_del_genoa/</link>
-            <guid isPermaLink="false">sn:cds:152896035</guid>
-            <category><![CDATA[Genoa]]></category>
-            <category><![CDATA[EMC Auto]]></category>
-            <category><![CDATA[Partnership Genoa-EMC Auto]]></category>
-            <pubDate>Sat, 28 Nov 2026 10:53:11 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/28/104922989-dcd46229-3f63-49c2-a5f5-6299f3721690.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/28/104922989-dcd46229-3f63-49c2-a5f5-6299f3721690.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/28/104922989-dcd46229-3f63-49c2-a5f5-6299f3721690.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il brand comparir&agrave; su tutte le maglie in dotazione alla Prima Squadra maschile &ndash; home, away e third &ndash; nelle partite di campionato, Coppa Italia e nelle amichevoli]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
     </channel>

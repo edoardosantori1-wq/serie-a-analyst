@@ -5,7 +5,24 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 29 Nov 2026 11:45:02 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 29 Nov 2026 12:54:32 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Piove sul bagnato per la Fiorentina, De Gea si fa male: Vanoli costretto al cambio, cosa &egrave; successo]]></title>
+            <description><![CDATA[Il portiere spagnolo si ferma nel finale del primo tempo: problema al polpaccio destro, al suo posto entra Christensen]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/fiorentina/2026/11/29-152922906/piove_sul_bagnato_per_la_fiorentina_de_gea_si_fa_male_vanoli_costretto_al_cambio_cosa_successo/</link>
+            <guid isPermaLink="false">sn:cds:152922906</guid>
+            <category><![CDATA[Fiorentina]]></category>
+            <category><![CDATA[De Gea]]></category>
+            <pubDate>Sun, 29 Nov 2026 12:31:40 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/29/122615464-323718cd-a9a1-4c89-9bc0-ddccc8aeffc1.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/29/122615464-323718cd-a9a1-4c89-9bc0-ddccc8aeffc1.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/29/122615464-323718cd-a9a1-4c89-9bc0-ddccc8aeffc1.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Il portiere spagnolo si ferma nel finale del primo tempo: problema al polpaccio destro, al suo posto entra Christensen]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Non &egrave; vero ma ci credo]]></title>
             <description><![CDATA[Leggi il commento sul ritorno di Allegri a Reggio Emilia per sfidare il Sassuolo con il suo Napoli]]></description>
@@ -539,24 +556,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Attesa per l&rsquo;arrivo nei prossimi giorni del tenutario del club che dovr&agrave; dare il via libera: ecco cosa serve al tecnico giallorosso]]></dcterms:alternative>
             <dc:creator><![CDATA[Jacopo Aliprandi]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Fabregas da grande, Spalletti non pu&ograve; sbagliare: Como-Juve a ruoli invertiti]]></title>
-            <description><![CDATA[La sfida tra lariani e bianconeri &egrave; lo stravolgimento dei ruoli in Europa e in Serie A: chi poteva immaginarlo? I dettagli]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/11/28-152892961/fabregas_da_grande_spalletti_non_pu_sbagliare_como-juve_a_ruoli_invertiti/</link>
-            <guid isPermaLink="false">sn:cds:152892961</guid>
-            <category><![CDATA[Como-Juve]]></category>
-            <category><![CDATA[Fabregas]]></category>
-            <category><![CDATA[Spalletti]]></category>
-            <pubDate>Sat, 28 Nov 2026 07:11:05 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/28/071522743-61e06c9c-7b8d-4d84-b8f5-7d62021c0722.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/28/071522743-61e06c9c-7b8d-4d84-b8f5-7d62021c0722.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/28/071522743-61e06c9c-7b8d-4d84-b8f5-7d62021c0722.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[La sfida tra lariani e bianconeri &egrave; lo stravolgimento dei ruoli in Europa e in Serie A: chi poteva immaginarlo? I dettagli]]></dcterms:alternative>
-            <dc:creator><![CDATA[Fabrizio Patania]]></dc:creator>
         </item>
     </channel>
 </rss>

@@ -5,7 +5,44 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 29 Nov 2026 20:48:48 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 29 Nov 2026 21:47:55 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Kolo Muani perde la testa, il Como ringrazia e vola: Nico Paz e una doppietta di Douvikas stendono la Juve]]></title>
+            <description><![CDATA[Al Sinigaglia rosso diretto al 5&#39; per l&#39;attaccante francese, che complica i piani di Spalletti: Fabregas cala il tris e torna a -6 dalla Lazio]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/11/29-152936977/kolo_muani_perde_la_testa_il_como_ringrazia_e_vola_nico_paz_e_una_doppietta_di_douvikas_stendono_la_juve/</link>
+            <guid isPermaLink="false">sn:cds:152936977</guid>
+            <category><![CDATA[Como]]></category>
+            <category><![CDATA[juve]]></category>
+            <category><![CDATA[Serie A]]></category>
+            <category><![CDATA[Como-Juve]]></category>
+            <pubDate>Sun, 29 Nov 2026 21:46:25 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/29/213742883-88c4a881-5a7d-446a-a817-fe7aff16b6ae.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/29/213742883-88c4a881-5a7d-446a-a817-fe7aff16b6ae.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>Getty Images</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/29/213742883-88c4a881-5a7d-446a-a817-fe7aff16b6ae.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Al Sinigaglia rosso diretto al 5&#39; per l&#39;attaccante francese, che complica i piani di Spalletti: Fabregas cala il tris e torna a -6 dalla Lazio]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Le bellissime parole di Juric sulla Roma: &quot;Mi ha impressionato, &egrave; nettamente superiore a Lazio e Inter&quot;]]></title>
+            <description><![CDATA[L&#39;ex tecnico dei giallorossi, al ritorno da ex all&#39;Olimpico con il suo Monza, non ha lesinato parole d&#39;elogio per Gasperini e i suoi uomini]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/monza/2026/11/29-152941309/le_bellissime_parole_di_juric_sulla_roma_mi_ha_impressionato_nettamente_superiore_a_lazio_e_inter/</link>
+            <guid isPermaLink="false">sn:cds:152941309</guid>
+            <category><![CDATA[Juric]]></category>
+            <category><![CDATA[Roma-Monza]]></category>
+            <category><![CDATA[Serie A]]></category>
+            <pubDate>Sun, 29 Nov 2026 21:09:43 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/29/210937078-1a9f0e0f-420f-4794-a7f4-312781540a77.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/29/210937078-1a9f0e0f-420f-4794-a7f4-312781540a77.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/29/210937078-1a9f0e0f-420f-4794-a7f4-312781540a77.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[L&#39;ex tecnico dei giallorossi, al ritorno da ex all&#39;Olimpico con il suo Monza, non ha lesinato parole d&#39;elogio per Gasperini e i suoi uomini]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Follia Kolo Muani, espulso dopo 5 minuti! Spalletti lo consola, ma lui...]]></title>
             <description><![CDATA[Juve subito in inferiorit&agrave; numerica al Sinigaglia contro il Como per la reazione dell&#39;attaccante francese su Valle]]></description>
@@ -509,46 +546,6 @@
             <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/28/214037373-9c6c8a16-3a07-4d4c-aad5-0e901e0c75e8.jpg">
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Chivu ritrova la vittoria anche in Serie A e tiene il passo della Lazio di Gennaro Gattuso, riportandosi a -3 dalla vetta]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Lazio da sogno: Gattuso eguaglia Maestrelli e mette nel mirino la Juve di Allegri e quella di Capello]]></title>
-            <description><![CDATA[La vittoria in casa del Torino nella 13&ordf; giornata di Serie A consente ai biancocelesti di restare soli in vetta e di bissare un primato stabilito nella stagione 1972/73]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/11/28-152910481/lazio_da_sogno_gattuso_eguaglia_maestrelli_e_mette_nel_mirino_la_juve_di_allegri_e_quella_di_capello/</link>
-            <guid isPermaLink="false">sn:cds:152910481</guid>
-            <category><![CDATA[Lazio]]></category>
-            <category><![CDATA[Gattuso]]></category>
-            <category><![CDATA[Maestrelli]]></category>
-            <category><![CDATA[juve]]></category>
-            <category><![CDATA[Capello]]></category>
-            <category><![CDATA[Serie A]]></category>
-            <category><![CDATA[record]]></category>
-            <pubDate>Sat, 28 Nov 2026 19:47:53 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/28/194609487-1983123d-e744-429e-8197-782f2e57b24b.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/28/194609487-1983123d-e744-429e-8197-782f2e57b24b.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/28/194609487-1983123d-e744-429e-8197-782f2e57b24b.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[La vittoria in casa del Torino nella 13&ordf; giornata di Serie A consente ai biancocelesti di restare soli in vetta e di bissare un primato stabilito nella stagione 1972/73]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Frattesi posta il &quot;cane salvezza&quot; in diretta: &quot;Senn&ograve; mi scrivono tutti...&quot;]]></title>
-            <description><![CDATA[Il siparietto in diretta tv che ha visto protagonista il centrocampista della Lazio, protagonista di un&#39;altra buona prestazione con la squadra di Gattuso]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/11/28-152910480/frattesi_posta_il_cane_salvezza_in_diretta_senn_mi_scrivono_tutti_/</link>
-            <guid isPermaLink="false">sn:cds:152910480</guid>
-            <category><![CDATA[frattesi]]></category>
-            <category><![CDATA[Lazio]]></category>
-            <category><![CDATA[Torino]]></category>
-            <pubDate>Sat, 28 Nov 2026 19:45:26 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/28/193801837-37ff7d5c-af44-4d13-b595-ae4367391fb6.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/28/193801837-37ff7d5c-af44-4d13-b595-ae4367391fb6.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/28/193801837-37ff7d5c-af44-4d13-b595-ae4367391fb6.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il siparietto in diretta tv che ha visto protagonista il centrocampista della Lazio, protagonista di un&#39;altra buona prestazione con la squadra di Gattuso]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
     </channel>

@@ -1,25 +1,25 @@
 {
- "aggiornato": "2026-11-29T20:53:22+00:00",
+ "aggiornato": "2026-11-29T21:50:43+00:00",
  "totale": {
-  "giocate": 39,
+  "giocate": 40,
   "vinte": 14,
-  "perse": 25,
-  "aperte": 8,
-  "hit": 0.359,
-  "unita": -1.99,
-  "roi": -0.051
+  "perse": 26,
+  "aperte": 7,
+  "hit": 0.35,
+  "unita": -2.99,
+  "roi": -0.0747
  },
  "categorie": [
   {
    "cat": "pronostico",
    "nome": "Pronostici partita",
-   "giocate": 17,
+   "giocate": 18,
    "vinte": 8,
-   "perse": 9,
-   "aperte": 3,
-   "hit": 0.4706,
-   "unita": -5.15,
-   "roi": -0.3029
+   "perse": 10,
+   "aperte": 2,
+   "hit": 0.4444,
+   "unita": -6.15,
+   "roi": -0.3417
   },
   {
    "cat": "tripla_semplice",
@@ -146,13 +146,13 @@
  "giornate": [
   {
    "giornata": 13,
-   "giocate": 14,
+   "giocate": 15,
    "vinte": 3,
-   "perse": 11,
-   "aperte": 8,
-   "hit": 0.2143,
-   "unita": -9.37,
-   "roi": -0.6693
+   "perse": 12,
+   "aperte": 7,
+   "hit": 0.2,
+   "unita": -10.37,
+   "roi": -0.6913
   },
   {
    "giornata": 12,
@@ -233,10 +233,10 @@
    "mercato": "X2",
    "quota": 1.72,
    "p": 0.5819,
-   "esito": null,
-   "profitto": null,
+   "esito": 0,
+   "profitto": -1.0,
    "inizio": "2026-11-29T19:45:00+00:00",
-   "risultato": null
+   "risultato": "3-0"
   },
   {
    "cat": "tripla_media",
@@ -264,8 +264,8 @@
     {
      "partita": "Como-Juventus",
      "mercato": "DNB2",
-     "esito": null,
-     "risultato": null
+     "esito": 0,
+     "risultato": "3-0"
     }
    ]
   },
@@ -295,8 +295,8 @@
     {
      "partita": "Como-Juventus",
      "mercato": "C:X2 + Under 3.5",
-     "esito": null,
-     "risultato": null
+     "esito": 0,
+     "risultato": "3-0"
     }
    ]
   },

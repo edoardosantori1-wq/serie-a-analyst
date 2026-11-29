@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-29T09:55:27+00:00",
+ "aggiornato": "2026-11-29T10:55:04+00:00",
  "totale": {
   "giocate": 33,
   "vinte": 13,
@@ -941,11 +941,11 @@
   }
  ],
  "clv": {
-  "n": 33,
+  "n": 35,
   "battute": 0,
-  "pari": 32,
+  "pari": 34,
   "peggiori": 1,
-  "medio": -0.0061
+  "medio": -0.0057
  },
  "clv_giornate": {
   "12": {
@@ -956,11 +956,11 @@
    "medio": 0.0
   },
   "13": {
-   "n": 9,
+   "n": 11,
    "battute": 0,
-   "pari": 8,
+   "pari": 10,
    "peggiori": 1,
-   "medio": -0.0222
+   "medio": -0.0182
   }
  }
 }

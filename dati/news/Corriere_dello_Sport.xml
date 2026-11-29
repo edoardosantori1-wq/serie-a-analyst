@@ -5,7 +5,25 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 29 Nov 2026 10:45:04 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 29 Nov 2026 11:45:02 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Non &egrave; vero ma ci credo]]></title>
+            <description><![CDATA[Leggi il commento sul ritorno di Allegri a Reggio Emilia per sfidare il Sassuolo con il suo Napoli]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/11/29-152920404/non_vero_ma_ci_credo/</link>
+            <guid isPermaLink="false">sn:cds:152920404</guid>
+            <category><![CDATA[oggi]]></category>
+            <category><![CDATA[napoli]]></category>
+            <category><![CDATA[Allegri]]></category>
+            <pubDate>Sun, 29 Nov 2026 10:59:48 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/29/105934711-76aa40fb-8dea-47fd-95ce-c517f0f461ab.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/29/105934711-76aa40fb-8dea-47fd-95ce-c517f0f461ab.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>FOTO GIANLUCA MOSCA</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/29/105934711-76aa40fb-8dea-47fd-95ce-c517f0f461ab.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Leggi il commento sul ritorno di Allegri a Reggio Emilia per sfidare il Sassuolo con il suo Napoli]]></dcterms:alternative>
+            <dc:creator><![CDATA[Cristiano Gatti]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Se il migliore &egrave; Odgaard&hellip;]]></title>
             <description><![CDATA[Leggi il commento sull&#39;attacco del Bologna dopo il pari a reti involate al Penzo contro il Venezia]]></description>
@@ -539,24 +557,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[La sfida tra lariani e bianconeri &egrave; lo stravolgimento dei ruoli in Europa e in Serie A: chi poteva immaginarlo? I dettagli]]></dcterms:alternative>
             <dc:creator><![CDATA[Fabrizio Patania]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Gattuso tentato dal tridente, ma c&#39;&egrave; un&#39;altra opzione: Lazio, ipotesi e dubbi sulla formazione]]></title>
-            <description><![CDATA[Tutte le possibili soluzioni tattiche dell&#39;allenatore biancoceleste in vista della trasferta di Torino contro i granata di Abate]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/11/28-152891781/gattuso_tentato_dal_tridente_ma_c_un_altra_opzione_lazio_ipotesi_e_dubbi_sulla_formazione/</link>
-            <guid isPermaLink="false">sn:cds:152891781</guid>
-            <category><![CDATA[Gattuso]]></category>
-            <category><![CDATA[Lazio]]></category>
-            <category><![CDATA[oggi]]></category>
-            <pubDate>Sat, 28 Nov 2026 06:58:36 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/28/063134236-9eb38b0e-1743-4cd3-8863-aa59d992130f.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/28/063134236-9eb38b0e-1743-4cd3-8863-aa59d992130f.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/28/063134236-9eb38b0e-1743-4cd3-8863-aa59d992130f.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Tutte le possibili soluzioni tattiche dell&#39;allenatore biancoceleste in vista della trasferta di Torino contro i granata di Abate]]></dcterms:alternative>
-            <dc:creator><![CDATA[Daniele Rindone]]></dc:creator>
         </item>
     </channel>
 </rss>

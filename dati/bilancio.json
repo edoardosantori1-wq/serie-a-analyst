@@ -1,25 +1,25 @@
 {
- "aggiornato": "2026-11-29T18:54:13+00:00",
+ "aggiornato": "2026-11-29T19:57:19+00:00",
  "totale": {
-  "giocate": 38,
-  "vinte": 13,
+  "giocate": 39,
+  "vinte": 14,
   "perse": 25,
-  "aperte": 9,
-  "hit": 0.3421,
-  "unita": -2.29,
-  "roi": -0.0602
+  "aperte": 8,
+  "hit": 0.359,
+  "unita": -1.99,
+  "roi": -0.051
  },
  "categorie": [
   {
    "cat": "pronostico",
    "nome": "Pronostici partita",
-   "giocate": 16,
-   "vinte": 7,
+   "giocate": 17,
+   "vinte": 8,
    "perse": 9,
-   "aperte": 4,
-   "hit": 0.4375,
-   "unita": -5.45,
-   "roi": -0.3406
+   "aperte": 3,
+   "hit": 0.4706,
+   "unita": -5.15,
+   "roi": -0.3029
   },
   {
    "cat": "tripla_semplice",
@@ -146,13 +146,13 @@
  "giornate": [
   {
    "giornata": 13,
-   "giocate": 13,
-   "vinte": 2,
+   "giocate": 14,
+   "vinte": 3,
    "perse": 11,
-   "aperte": 9,
-   "hit": 0.1538,
-   "unita": -9.67,
-   "roi": -0.7438
+   "aperte": 8,
+   "hit": 0.2143,
+   "unita": -9.37,
+   "roi": -0.6693
   },
   {
    "giornata": 12,
@@ -307,10 +307,10 @@
    "mercato": "O2.5",
    "quota": 1.3,
    "p": 0.7173,
-   "esito": null,
-   "profitto": null,
+   "esito": 1,
+   "profitto": 0.3,
    "inizio": "2026-11-29T17:00:00+00:00",
-   "risultato": null
+   "risultato": "4-0"
   },
   {
    "cat": "marcatore",
@@ -322,7 +322,7 @@
    "esito": null,
    "profitto": null,
    "inizio": "2026-11-29T17:00:00+00:00",
-   "risultato": null
+   "risultato": "4-0"
   },
   {
    "cat": "tripla_semplice",
@@ -350,8 +350,8 @@
     {
      "partita": "Roma-Monza",
      "mercato": "1",
-     "esito": null,
-     "risultato": null
+     "esito": 1,
+     "risultato": "4-0"
     }
    ]
   },

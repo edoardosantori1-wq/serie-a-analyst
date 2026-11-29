@@ -5,7 +5,43 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 29 Nov 2026 18:50:04 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 29 Nov 2026 19:53:24 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Gasperini: &quot;Malen? Questione di pochi giorni. Soul&eacute; straordinario, felice per i Friedkin allo stadio&quot;]]></title>
+            <description><![CDATA[Il tecnico della Roma soddisfatto dopo la vittoria sul Monza: &quot;Questo &egrave; un gruppo concentrato a cui piace giocare a calcio&quot;]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/11/29-152931423/gasperini_malen_questione_di_pochi_giorni_soul_straordinario_felice_per_i_friedkin_allo_stadio/</link>
+            <guid isPermaLink="false">sn:cds:152931423</guid>
+            <category><![CDATA[Gasperini]]></category>
+            <category><![CDATA[Roma]]></category>
+            <pubDate>Sun, 29 Nov 2026 19:41:00 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/29/194006158-7709a922-bb08-41e3-8408-f6b26e43f22d.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/29/194006158-7709a922-bb08-41e3-8408-f6b26e43f22d.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/29/194006158-7709a922-bb08-41e3-8408-f6b26e43f22d.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Il tecnico della Roma soddisfatto dopo la vittoria sul Monza: &quot;Questo &egrave; un gruppo concentrato a cui piace giocare a calcio&quot;]]></dcterms:alternative>
+            <dc:creator><![CDATA[Daniele Liberati]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[<p>La Roma risponde a Lazio e Inter: poker al Monza, i Friedkin sorridono e applaudono</p>
+]]></title>
+            <description><![CDATA[<p>Davanti al presidente Dan e ai suoi figli, la squadra di Gasperini vince senza soffrire. In gol Malen, Soul&eacute; (doppietta) e Castro</p>
+]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/11/29-152935940/roma/</link>
+            <guid isPermaLink="false">sn:cds:152935940</guid>
+            <category><![CDATA[romamonza]]></category>
+            <pubDate>Sun, 29 Nov 2026 19:06:51 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/29/184028228-7c7b0f68-735d-403d-b203-a40c3026fc28.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/29/184028228-7c7b0f68-735d-403d-b203-a40c3026fc28.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>BARTOLETTI</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/29/184028228-7c7b0f68-735d-403d-b203-a40c3026fc28.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[<p>Davanti al presidente Dan e ai suoi figli, la squadra di Gasperini vince senza soffrire. In gol Malen, Soul&eacute; (doppietta) e Castro</p>
+]]></dcterms:alternative>
+            <dc:creator><![CDATA[Chiara Zucchelli]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Il gol, il record, il sangue sul piede: perch&eacute; Malen &egrave; uscito dopo 45&#39; contro il Monza]]></title>
             <description><![CDATA[Donny segna e fa segnare, &egrave; in stato di grazia. Poi un pestone gli rovina la serata]]></description>
@@ -291,20 +327,20 @@
         </item>
         <item>
             <title><![CDATA[Dove vedere Como-Juve in tv? Dazn o Sky, orario]]></title>
-            <description><![CDATA[Scopri tutto ci&ograve; che c&#39;&egrave; da sapere sulla sfida valida per la 13esima giornata di Serie A: le possibili scelte di Fabregas e Spalletti]]></description>
+            <description><![CDATA[Scopri tutto ci&ograve; che c&#39;&egrave; da sapere sulla sfida valida per la 13esima giornata di Serie A: le scelte ufficiali di Fabregas e Spalletti]]></description>
             <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/11/29-152918275/dove_vedere_como-juve_in_tv_dazn_o_sky_orario/</link>
             <guid isPermaLink="false">sn:cds:152918275</guid>
             <category><![CDATA[Serie A]]></category>
             <category><![CDATA[Como]]></category>
             <category><![CDATA[juve]]></category>
             <pubDate>Sun, 29 Nov 2026 08:36:25 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/29/083613495-90e43107-3d0d-4d70-97a1-ef6c0bc35d89.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/29/083613495-90e43107-3d0d-4d70-97a1-ef6c0bc35d89.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/29/185523240-00835c6f-ea7c-4e3f-816a-0e7475e2e138.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/29/185523240-00835c6f-ea7c-4e3f-816a-0e7475e2e138.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
                 <media:credit></media:credit>
             </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/29/083613495-90e43107-3d0d-4d70-97a1-ef6c0bc35d89.jpg">
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/29/185523240-00835c6f-ea7c-4e3f-816a-0e7475e2e138.jpg">
             </media:thumbnail>
-            <dcterms:alternative><![CDATA[Scopri tutto ci&ograve; che c&#39;&egrave; da sapere sulla sfida valida per la 13esima giornata di Serie A: le possibili scelte di Fabregas e Spalletti]]></dcterms:alternative>
+            <dcterms:alternative><![CDATA[Scopri tutto ci&ograve; che c&#39;&egrave; da sapere sulla sfida valida per la 13esima giornata di Serie A: le scelte ufficiali di Fabregas e Spalletti]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
         <item>
@@ -513,41 +549,6 @@
             <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/28/193513805-2fc40649-777d-44b0-9f46-7c151301e80e.jpg">
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Le dichiarazioni rilasciate dal tecnico biancoceleste al termine dei 90 minuti dello stadio Olimpico &quot;Grande Torino&quot;]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[<p>La Lazio non si ferma pi&ugrave;: Provstgaard e Isaksen, Gattuso batte anche il Torino</p>
-]]></title>
-            <description><![CDATA[La squadra di Gattuso conferma il primato e sale a 35 punti in classifica, per i granata non basta la rete di Adams]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/11/28-152909559/la_lazio_non_si_ferma_pi_provstgaard_e_isaksen_gattuso_batte_anche_il_torino_e_vola_a_5_/</link>
-            <guid isPermaLink="false">sn:cds:152909559</guid>
-            <pubDate>Sat, 28 Nov 2026 19:05:22 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/28/185922108-c80f1cee-2df7-4770-ae9a-ae174eb1f2ca.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/28/185922108-c80f1cee-2df7-4770-ae9a-ae174eb1f2ca.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>ANSA</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/28/185922108-c80f1cee-2df7-4770-ae9a-ae174eb1f2ca.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[La squadra di Gattuso conferma il primato e sale a 35 punti in classifica, per i granata non basta la rete di Adams]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Bobcek show, tripletta contro il Parma: il Frosinone torna a vincere]]></title>
-            <description><![CDATA[Alla prima da titolare, lo slovacco si prende la scena (e la standing ovation) allo Stirpe e riporta i ciociari ai tre punti dopo due sconfitte consecutive]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/11/28-152901644/bobcek_show_tripletta_contro_il_parma_il_frosinone_torna_a_vincere/</link>
-            <guid isPermaLink="false">sn:cds:152901644</guid>
-            <category><![CDATA[Bobcek]]></category>
-            <category><![CDATA[Frosinone]]></category>
-            <category><![CDATA[parma]]></category>
-            <category><![CDATA[Serie A]]></category>
-            <pubDate>Sat, 28 Nov 2026 15:53:09 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/28/154228070-44a96bf4-2a61-468d-aeee-1a62509bdb01.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/28/154228070-44a96bf4-2a61-468d-aeee-1a62509bdb01.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>LAPRESSE</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/28/154228070-44a96bf4-2a61-468d-aeee-1a62509bdb01.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Alla prima da titolare, lo slovacco si prende la scena (e la standing ovation) allo Stirpe e riporta i ciociari ai tre punti dopo due sconfitte consecutive]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
     </channel>

@@ -5,7 +5,81 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 29 Nov 2026 08:47:43 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 29 Nov 2026 09:49:29 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Se il migliore &egrave; Odgaard&hellip;]]></title>
+            <description><![CDATA[Leggi il commento sull&#39;attacco del Bologna dopo il pari a reti involate al Penzo contro il Venezia]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/bologna/2026/11/29-152918851/se_il_migliore_odgaard/</link>
+            <guid isPermaLink="false">sn:cds:152918851</guid>
+            <category><![CDATA[oggi]]></category>
+            <category><![CDATA[Bologna]]></category>
+            <category><![CDATA[odgaard]]></category>
+            <pubDate>Sun, 29 Nov 2026 09:07:05 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/29/090646820-b6a1c1fd-7085-4f05-96b7-0aaabcb55791.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/29/090646820-b6a1c1fd-7085-4f05-96b7-0aaabcb55791.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/29/090646820-b6a1c1fd-7085-4f05-96b7-0aaabcb55791.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Leggi il commento sull&#39;attacco del Bologna dopo il pari a reti involate al Penzo contro il Venezia]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[I numeri di Cristian]]></title>
+            <description><![CDATA[Chivu ancora una volta ha mostrato la capacit&agrave; di ricaricare le pile dell&#39;Inter: &egrave; l&#39;allenatore con la media punti pi&ugrave; alta della storia del club]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/inter/2026/11/29-152918849/i_numeri_di_cristian/</link>
+            <guid isPermaLink="false">sn:cds:152918849</guid>
+            <category><![CDATA[Serie A]]></category>
+            <category><![CDATA[Inter]]></category>
+            <category><![CDATA[oggi]]></category>
+            <pubDate>Sun, 29 Nov 2026 09:06:27 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/29/090618408-88eacab9-b96c-40df-a9d4-210d53cc3ed0.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/29/090618408-88eacab9-b96c-40df-a9d4-210d53cc3ed0.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>Inter via Getty Images</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/29/090618408-88eacab9-b96c-40df-a9d4-210d53cc3ed0.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Chivu ancora una volta ha mostrato la capacit&agrave; di ricaricare le pile dell&#39;Inter: &egrave; l&#39;allenatore con la media punti pi&ugrave; alta della storia del club]]></dcterms:alternative>
+            <dc:creator><![CDATA[Xavier Jacobelli]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Roma-Monza &egrave; una sfida tra bomber: Malen contro Varela, tutti i numeri del confronto]]></title>
+            <description><![CDATA[L&rsquo;olandese &egrave; arrivato a 26 reti in Serie A nel 2026, come Manfredini nel 1960. Il portoghese imita Montella e Milito: gol a raffica al debutto in campionato]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/11/29-152918070/roma-monza_una_sfida_tra_bomber_malen_contro_varela_tutti_i_numeri_del_confronto/</link>
+            <guid isPermaLink="false">sn:cds:152918070</guid>
+            <category><![CDATA[Roma]]></category>
+            <category><![CDATA[Monza]]></category>
+            <category><![CDATA[Varela]]></category>
+            <category><![CDATA[malen]]></category>
+            <category><![CDATA[oggi]]></category>
+            <pubDate>Sun, 29 Nov 2026 08:52:03 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/29/082808651-bc1de150-9c90-4d35-ac50-1ac85f1713a8.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/29/082808651-bc1de150-9c90-4d35-ac50-1ac85f1713a8.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/29/082808651-bc1de150-9c90-4d35-ac50-1ac85f1713a8.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[L&rsquo;olandese &egrave; arrivato a 26 reti in Serie A nel 2026, come Manfredini nel 1960. Il portoghese imita Montella e Milito: gol a raffica al debutto in campionato]]></dcterms:alternative>
+            <dc:creator><![CDATA[Giorgio Marota]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Lazio, il suono dell&rsquo;orchestra]]></title>
+            <description><![CDATA[La squadra di Gattuso &egrave; pi&ugrave; forte della scaramanzia e della cabala: vince col piglio da grande]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/11/29-152918379/lazio_il_suono_dellorchestra/</link>
+            <guid isPermaLink="false">sn:cds:152918379</guid>
+            <category><![CDATA[Lazio]]></category>
+            <category><![CDATA[Serie A]]></category>
+            <category><![CDATA[oggi]]></category>
+            <pubDate>Sun, 29 Nov 2026 08:49:34 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/29/084356841-d1c8eb14-233b-440a-9afa-dfa509177640.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/29/084356841-d1c8eb14-233b-440a-9afa-dfa509177640.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>ANSA</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/29/084356841-d1c8eb14-233b-440a-9afa-dfa509177640.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[La squadra di Gattuso &egrave; pi&ugrave; forte della scaramanzia e della cabala: vince col piglio da grande]]></dcterms:alternative>
+            <dc:creator><![CDATA[Massimiliano Gallo]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Dove vedere Sassuolo-Napoli in tv? Dazn o Sky, orario]]></title>
             <description><![CDATA[Scopri tutto ci&ograve; che c&#39;&egrave; da sapere sulla sfida allo stadio Stirpe, valida per la tredicesima giornata di Serie A: le probabili formazioni di D&#39;Aversa e Allegri]]></description>
@@ -483,79 +557,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Tutte le possibili soluzioni tattiche dell&#39;allenatore biancoceleste in vista della trasferta di Torino contro i granata di Abate]]></dcterms:alternative>
             <dc:creator><![CDATA[Daniele Rindone]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Il Venezia frena il Bologna di Palladino: 0-0 al &#39;Penzo&#39;, primo pari per Nicola]]></title>
-            <description><![CDATA[Finisce senza reti l&#39;anticipo della 13&ordf; giornata di Serie A: i lagunari muovono la classifica, rossobl&ugrave; costretti ad accontentarsi del sesto risultato utile di fila]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/11/27-152885902/il_venezia_frena_il_bologna_di_palladino_0-0_al_penzo_primo_pari_per_nicola/</link>
-            <guid isPermaLink="false">sn:cds:152885902</guid>
-            <category><![CDATA[Serie A]]></category>
-            <category><![CDATA[Venezia]]></category>
-            <category><![CDATA[Bologna]]></category>
-            <pubDate>Fri, 27 Nov 2026 21:53:11 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/27/215243455-8741d44b-51a9-4d0b-882a-cb5e7eb6ffc3.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/27/215243455-8741d44b-51a9-4d0b-882a-cb5e7eb6ffc3.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/27/215243455-8741d44b-51a9-4d0b-882a-cb5e7eb6ffc3.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Finisce senza reti l&#39;anticipo della 13&ordf; giornata di Serie A: i lagunari muovono la classifica, rossobl&ugrave; costretti ad accontentarsi del sesto risultato utile di fila]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Raimondo rientra dopo l&#39;infortunio: &egrave; nella lista convocati per Frosinone-Parma]]></title>
-            <description><![CDATA[Sono 26 i giocatori a disposizione di Alvini per la gara valida per la tredicesima giornata di Serie A]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/frosinone/2026/11/27-152885899/raimondo_rientra_dopo_l_infortunio_nella_lista_convocati_per_frosinone-parma/</link>
-            <guid isPermaLink="false">sn:cds:152885899</guid>
-            <category><![CDATA[Frosinone]]></category>
-            <category><![CDATA[Raimondo]]></category>
-            <category><![CDATA[Grillitsch]]></category>
-            <category><![CDATA[Frosinone-Parma]]></category>
-            <pubDate>Fri, 27 Nov 2026 18:29:02 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/27/182810920-4c2de6bf-4cc5-4ad6-b652-45b7ff457769.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/27/182810920-4c2de6bf-4cc5-4ad6-b652-45b7ff457769.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>LAPRESSE</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/27/182810920-4c2de6bf-4cc5-4ad6-b652-45b7ff457769.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Sono 26 i giocatori a disposizione di Alvini per la gara valida per la tredicesima giornata di Serie A]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Adzic operato al ginocchio destro dopo l&#39;infortunio in Montenegro-Cipro: il comunicato della Juve]]></title>
-            <description><![CDATA[Il trequartista, girato in prestito al Sassuolo la scorsa estate, &egrave; stato sottoposto a intervento chirurgico a Lione: quando rientra]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/11/27-152884839/adzic_operato_al_ginocchio_destro_dopo_l_infortunio_in_montenegro-cipro_il_comunicato_della_juve/</link>
-            <guid isPermaLink="false">sn:cds:152884839</guid>
-            <category><![CDATA[Adzic]]></category>
-            <category><![CDATA[juve]]></category>
-            <category><![CDATA[Sassuolo]]></category>
-            <pubDate>Fri, 27 Nov 2026 17:20:16 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/27/171359289-8d1f6b94-34f1-44e1-9f0e-42af8bdd045a.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/27/171359289-8d1f6b94-34f1-44e1-9f0e-42af8bdd045a.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>LAPRESSE</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/27/171359289-8d1f6b94-34f1-44e1-9f0e-42af8bdd045a.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il trequartista, girato in prestito al Sassuolo la scorsa estate, &egrave; stato sottoposto a intervento chirurgico a Lione: quando rientra]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Juric stuzzica la Roma: &quot;&Egrave; da scudetto, ma ho un modo per metterla in difficolt&agrave;&quot;]]></title>
-            <description><![CDATA[Il tecnico del Monza ha presentato la sfida contro il suo passato all&#39;Olimpico, valida per la tredicesima giornata di Serie A]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/monza/2026/11/27-152882786/juric_roma_da_scudetto_ma_c_un_modo_per_metterla_in_difficolt/</link>
-            <guid isPermaLink="false">sn:cds:152882786</guid>
-            <category><![CDATA[Juric]]></category>
-            <category><![CDATA[Monza]]></category>
-            <category><![CDATA[Roma]]></category>
-            <pubDate>Fri, 27 Nov 2026 16:58:14 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/27/165147669-fcb721c8-c885-47aa-ad5b-3604e2718cf3.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/27/165147669-fcb721c8-c885-47aa-ad5b-3604e2718cf3.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/27/165147669-fcb721c8-c885-47aa-ad5b-3604e2718cf3.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il tecnico del Monza ha presentato la sfida contro il suo passato all&#39;Olimpico, valida per la tredicesima giornata di Serie A]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
     </channel>
 </rss>

@@ -1,58 +1,58 @@
 {
- "aggiornato": "2026-11-29T13:00:04+00:00",
+ "aggiornato": "2026-11-29T14:07:52+00:00",
  "totale": {
-  "giocate": 33,
+  "giocate": 37,
   "vinte": 13,
-  "perse": 20,
-  "aperte": 14,
-  "hit": 0.3939,
-  "unita": 2.71,
-  "roi": 0.0822
+  "perse": 24,
+  "aperte": 10,
+  "hit": 0.3514,
+  "unita": -1.29,
+  "roi": -0.0348
  },
  "categorie": [
   {
    "cat": "pronostico",
    "nome": "Pronostici partita",
-   "giocate": 14,
+   "giocate": 15,
    "vinte": 7,
-   "perse": 7,
-   "aperte": 6,
-   "hit": 0.5,
-   "unita": -3.45,
-   "roi": -0.2464
+   "perse": 8,
+   "aperte": 5,
+   "hit": 0.4667,
+   "unita": -4.45,
+   "roi": -0.2967
   },
   {
    "cat": "tripla_semplice",
    "nome": "Triple semplici",
-   "giocate": 3,
+   "giocate": 4,
    "vinte": 1,
-   "perse": 2,
-   "aperte": 1,
-   "hit": 0.3333,
-   "unita": -1.11,
-   "roi": -0.369
+   "perse": 3,
+   "aperte": 0,
+   "hit": 0.25,
+   "unita": -2.11,
+   "roi": -0.5268
   },
   {
    "cat": "tripla_media",
    "nome": "Triple medie",
-   "giocate": 3,
+   "giocate": 4,
    "vinte": 0,
-   "perse": 3,
-   "aperte": 1,
+   "perse": 4,
+   "aperte": 0,
    "hit": 0.0,
-   "unita": -3.0,
+   "unita": -4.0,
    "roi": -1.0
   },
   {
    "cat": "tripla_aggressiva",
    "nome": "Triple aggressive",
-   "giocate": 2,
+   "giocate": 3,
    "vinte": 1,
-   "perse": 1,
-   "aperte": 1,
-   "hit": 0.5,
-   "unita": 12.57,
-   "roi": 6.2845
+   "perse": 2,
+   "aperte": 0,
+   "hit": 0.3333,
+   "unita": 11.57,
+   "roi": 3.8563
   },
   {
    "cat": "marcatore",
@@ -146,13 +146,13 @@
  "giornate": [
   {
    "giornata": 13,
-   "giocate": 8,
+   "giocate": 12,
    "vinte": 2,
-   "perse": 6,
-   "aperte": 14,
-   "hit": 0.25,
-   "unita": -4.67,
-   "roi": -0.5837
+   "perse": 10,
+   "aperte": 10,
+   "hit": 0.1667,
+   "unita": -8.67,
+   "roi": -0.7225
   },
   {
    "giornata": 12,
@@ -245,15 +245,15 @@
    "mercato": "Udinese-Fiorentina: O2.5 · Sassuolo-Napoli: O1.5 · Como-Juventus: DNB2",
    "quota": 4.78,
    "p": null,
-   "esito": null,
-   "profitto": null,
+   "esito": 0,
+   "profitto": -1.0,
    "inizio": "2026-11-29T19:45:00+00:00",
    "dettaglio": [
     {
      "partita": "Udinese-Fiorentina",
      "mercato": "O2.5",
-     "esito": null,
-     "risultato": null
+     "esito": 0,
+     "risultato": "1-0"
     },
     {
      "partita": "Sassuolo-Napoli",
@@ -276,15 +276,15 @@
    "mercato": "Udinese-Fiorentina: C:1X + Over 1.5 · Sassuolo-Napoli: C:2 + Over 2.5 · Como-Juventus: C:X2 + Under 3.5",
    "quota": 11.11,
    "p": null,
-   "esito": null,
-   "profitto": null,
+   "esito": 0,
+   "profitto": -1.0,
    "inizio": "2026-11-29T19:45:00+00:00",
    "dettaglio": [
     {
      "partita": "Udinese-Fiorentina",
      "mercato": "C:1X + Over 1.5",
-     "esito": null,
-     "risultato": null
+     "esito": 0,
+     "risultato": "1-0"
     },
     {
      "partita": "Sassuolo-Napoli",
@@ -331,15 +331,15 @@
    "mercato": "Udinese-Fiorentina: O1.5 · Sassuolo-Napoli: DNB2 · Roma-Monza: 1",
    "quota": 1.81,
    "p": null,
-   "esito": null,
-   "profitto": null,
+   "esito": 0,
+   "profitto": -1.0,
    "inizio": "2026-11-29T17:00:00+00:00",
    "dettaglio": [
     {
      "partita": "Udinese-Fiorentina",
      "mercato": "O1.5",
-     "esito": null,
-     "risultato": null
+     "esito": 0,
+     "risultato": "1-0"
     },
     {
      "partita": "Sassuolo-Napoli",
@@ -374,10 +374,10 @@
    "mercato": "O2.5",
    "quota": 1.65,
    "p": 0.621,
-   "esito": null,
-   "profitto": null,
+   "esito": 0,
+   "profitto": -1.0,
    "inizio": "2026-11-29T11:30:00+00:00",
-   "risultato": null
+   "risultato": "1-0"
   },
   {
    "cat": "pronostico",

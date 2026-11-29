@@ -5,7 +5,25 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 29 Nov 2026 12:54:32 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 29 Nov 2026 14:00:13 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Lovric condanna la Fiorentina, l&#39;Udinese torna a vincere: secondo ko di fila per Vanoli]]></title>
+            <description><![CDATA[Dopo la batosta di Monza, i viola perdono ancora e in classifica si fanno raggiungere proprio dai friulani]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/11/29-152924475/lovric_condanna_la_fiorentina_l_udinese_torna_a_vincere_secondo_ko_di_fila_per_vanoli/</link>
+            <guid isPermaLink="false">sn:cds:152924475</guid>
+            <category><![CDATA[Fiorentina]]></category>
+            <category><![CDATA[Udinese]]></category>
+            <category><![CDATA[Serie A]]></category>
+            <pubDate>Sun, 29 Nov 2026 13:31:31 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/29/132047045-aafc8dff-4394-4984-991b-3d55af19bcbf.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/29/132047045-aafc8dff-4394-4984-991b-3d55af19bcbf.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/29/132047045-aafc8dff-4394-4984-991b-3d55af19bcbf.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Dopo la batosta di Monza, i viola perdono ancora e in classifica si fanno raggiungere proprio dai friulani]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Piove sul bagnato per la Fiorentina, De Gea si fa male: Vanoli costretto al cambio, cosa &egrave; successo]]></title>
             <description><![CDATA[Il portiere spagnolo si ferma nel finale del primo tempo: problema al polpaccio destro, al suo posto entra Christensen]]></description>
@@ -538,24 +556,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Alphadjo ha gi&agrave; eguagliato le reti di Leao in tutta la scorsa stagione: tra i giovani europei solo Yamal ha segnato di pi&ugrave;]]></dcterms:alternative>
             <dc:creator><![CDATA[Antonello Gioia]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[La Roma aspetta Ryan Friedkin: le priorit&agrave; di Gasperini e il budget per la sessione invernale]]></title>
-            <description><![CDATA[Attesa per l&rsquo;arrivo nei prossimi giorni del tenutario del club che dovr&agrave; dare il via libera: ecco cosa serve al tecnico giallorosso]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/11/28-152892473/la_roma_aspetta_ryan_friedkin_le_priorit_di_gasperini_e_il_budget_per_la_sessione_invernale/</link>
-            <guid isPermaLink="false">sn:cds:152892473</guid>
-            <category><![CDATA[Friedkin]]></category>
-            <category><![CDATA[Roma]]></category>
-            <category><![CDATA[oggi]]></category>
-            <pubDate>Sat, 28 Nov 2026 07:13:20 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/28/070147267-103fcf3c-6e33-4d5d-8010-7912d080cf5a.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/28/070147267-103fcf3c-6e33-4d5d-8010-7912d080cf5a.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/28/070147267-103fcf3c-6e33-4d5d-8010-7912d080cf5a.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Attesa per l&rsquo;arrivo nei prossimi giorni del tenutario del club che dovr&agrave; dare il via libera: ecco cosa serve al tecnico giallorosso]]></dcterms:alternative>
-            <dc:creator><![CDATA[Jacopo Aliprandi]]></dc:creator>
         </item>
     </channel>
 </rss>

@@ -14,6 +14,15 @@
     </image>
     <atom:link href="https://www.tuttomercatoweb.com/rss/" rel="self" type="application/rss+xml"/>
     <item>
+      <guid isPermaLink="false">https://www.tuttomercatoweb.com/altre-notizie/i-le-partite-oggi-i-programma-domenica-29-novembre-2298471</guid>
+      <pubDate>Sun, 29 Nov 2026 04:30:39 +0100</pubDate>
+      <title>Le partite di oggi: il programma di domenica 29 novembre</title>
+      <link>https://www.tuttomercatoweb.com/altre-notizie/i-le-partite-oggi-i-programma-domenica-29-novembre-2298471</link>
+      <description>Il programma calcistico di domenica 29 novembre propone una giornata particolarmente intensa, con incontri importanti nei principali campionati europei.</description>
+      <category>Altre Notizie</category>
+      <enclosure url="https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/3f/3fffcd6f5044bf49179e7c20a56f772a-21079-oooz0000.jpeg" length="58947" type="image/jpeg"/>
+    </item>
+    <item>
       <guid isPermaLink="false">https://www.tuttomercatoweb.com/a-tu-per-tu/bepi-pillon-genoa-dimentica-inter-serie-b-palermo-vincera-campionato-modena-2298651</guid>
       <pubDate>Sun, 29 Nov 2026 01:00:08 +0100</pubDate>
       <title>Bepi Pillon: "Genoa, dimentica l'Inter. Serie B, il Palermo vincerà il campionato. Poi il Modena"</title>
@@ -182,15 +191,6 @@
       <description>E ora guai se il presidente Lotito nel mercato di gennaio tocca qualche gioiellino della Lazio.</description>
       <category>Editoriale</category>
       <enclosure url="https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/43/43b9291e1eb1e7a5f2f255ada7976a5f-64059-oooz0000.jpeg" length="99458" type="image/jpeg"/>
-    </item>
-    <item>
-      <guid isPermaLink="false">https://www.tuttomercatoweb.com/serie-a/inter-provedel-l-importante-vincere-subiamo-gol-contento-2298638</guid>
-      <pubDate>Sat, 28 Nov 2026 23:59:00 +0100</pubDate>
-      <title>Inter, Provedel: "L'importante era vincere. Se non subiamo gol sono ancora più contento"</title>
-      <link>https://www.tuttomercatoweb.com/serie-a/inter-provedel-l-importante-vincere-subiamo-gol-contento-2298638</link>
-      <description>Il portiere dell'Inter, Ivan Provedel, protagonista in positivo a inizio partita contro il Genoa con due interventi decisivi, ha parlato a Sky Sport dopo la vittoria dei nerazzurri contro il Genoa a San Siro.</description>
-      <category>Serie A</category>
-      <enclosure url="https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/64/6405ea1ec30aa179cc08b9bed649ff02-48617-oooz0000.jpeg" length="62026" type="image/jpeg"/>
     </item>
   </channel>
 </rss>

@@ -1,25 +1,25 @@
 {
- "aggiornato": "2026-11-29T15:47:43+00:00",
+ "aggiornato": "2026-11-29T16:50:30+00:00",
  "totale": {
-  "giocate": 37,
+  "giocate": 38,
   "vinte": 13,
-  "perse": 24,
-  "aperte": 10,
-  "hit": 0.3514,
-  "unita": -1.29,
-  "roi": -0.0348
+  "perse": 25,
+  "aperte": 9,
+  "hit": 0.3421,
+  "unita": -2.29,
+  "roi": -0.0602
  },
  "categorie": [
   {
    "cat": "pronostico",
    "nome": "Pronostici partita",
-   "giocate": 15,
+   "giocate": 16,
    "vinte": 7,
-   "perse": 8,
-   "aperte": 5,
-   "hit": 0.4667,
-   "unita": -4.45,
-   "roi": -0.2967
+   "perse": 9,
+   "aperte": 4,
+   "hit": 0.4375,
+   "unita": -5.45,
+   "roi": -0.3406
   },
   {
    "cat": "tripla_semplice",
@@ -146,13 +146,13 @@
  "giornate": [
   {
    "giornata": 13,
-   "giocate": 12,
+   "giocate": 13,
    "vinte": 2,
-   "perse": 10,
-   "aperte": 10,
-   "hit": 0.1667,
-   "unita": -8.67,
-   "roi": -0.7225
+   "perse": 11,
+   "aperte": 9,
+   "hit": 0.1538,
+   "unita": -9.67,
+   "roi": -0.7438
   },
   {
    "giornata": 12,
@@ -253,13 +253,13 @@
      "partita": "Udinese-Fiorentina",
      "mercato": "O2.5",
      "esito": 0,
-     "risultato": null
+     "risultato": "1-0"
     },
     {
      "partita": "Sassuolo-Napoli",
      "mercato": "O1.5",
-     "esito": null,
-     "risultato": null
+     "esito": 0,
+     "risultato": "0-0"
     },
     {
      "partita": "Como-Juventus",
@@ -284,13 +284,13 @@
      "partita": "Udinese-Fiorentina",
      "mercato": "C:1X + Over 1.5",
      "esito": 0,
-     "risultato": null
+     "risultato": "1-0"
     },
     {
      "partita": "Sassuolo-Napoli",
      "mercato": "C:2 + Over 2.5",
-     "esito": null,
-     "risultato": null
+     "esito": 0,
+     "risultato": "0-0"
     },
     {
      "partita": "Como-Juventus",
@@ -339,13 +339,13 @@
      "partita": "Udinese-Fiorentina",
      "mercato": "O1.5",
      "esito": 0,
-     "risultato": null
+     "risultato": "1-0"
     },
     {
      "partita": "Sassuolo-Napoli",
      "mercato": "DNB2",
-     "esito": null,
-     "risultato": null
+     "esito": 2,
+     "risultato": "0-0"
     },
     {
      "partita": "Roma-Monza",
@@ -362,10 +362,10 @@
    "mercato": "2",
    "quota": 1.65,
    "p": 0.6062,
-   "esito": null,
-   "profitto": null,
+   "esito": 0,
+   "profitto": -1.0,
    "inizio": "2026-11-29T14:00:00+00:00",
-   "risultato": null
+   "risultato": "0-0"
   },
   {
    "cat": "pronostico",
@@ -377,7 +377,7 @@
    "esito": 0,
    "profitto": -1.0,
    "inizio": "2026-11-29T11:30:00+00:00",
-   "risultato": null
+   "risultato": "1-0"
   },
   {
    "cat": "pronostico",

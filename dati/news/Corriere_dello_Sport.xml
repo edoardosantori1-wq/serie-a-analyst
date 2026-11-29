@@ -5,7 +5,22 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 29 Nov 2026 15:46:53 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 29 Nov 2026 16:45:27 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Il Napoli sbatte contro il Sassuolo: finisce 0-0 al Mapei e Allegri resta all&#39;ottavo posto]]></title>
+            <description><![CDATA[La gara si accende solo nel finale ma non arrivano i gol. Proteste campane per un rigore a tempo scaduto]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/11/29-152931429/il_napoli_sbatte_contro_il_sassuolo_finisce_0-0_al_mapei_e_allegri_resta_all_ottavo_posto/</link>
+            <guid isPermaLink="false">sn:cds:152931429</guid>
+            <pubDate>Sun, 29 Nov 2026 16:25:21 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/29/162454611-8022dd32-577d-4753-bd82-60faacdf459d.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/29/162454611-8022dd32-577d-4753-bd82-60faacdf459d.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>Getty Images</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/29/162454611-8022dd32-577d-4753-bd82-60faacdf459d.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[La gara si accende solo nel finale ma non arrivano i gol. Proteste campane per un rigore a tempo scaduto]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[I Friedkin arrivano a Roma: dal mercato allo stadio fino al centenario, tutte le riunioni in programma]]></title>
             <description><![CDATA[Il presidente e i suoi figli da oggi in citt&agrave;: tutto quello che pu&ograve; succedere nei prossimi giorni]]></description>
@@ -280,7 +295,7 @@
         </item>
         <item>
             <title><![CDATA[Dove vedere Roma-Monza in tv? Dazn o Sky, orario]]></title>
-            <description><![CDATA[Scopri tutto ci&ograve; che c&#39;&egrave; da sapere sulla sfida valida per la 13esima giornata di Serie A: le possibili scelte di Gasperini e Juric]]></description>
+            <description><![CDATA[Scopri tutto ci&ograve; che c&#39;&egrave; da sapere sulla sfida valida per la 13esima giornata di Serie A: le scelte ufficiali di Gasperini e Juric]]></description>
             <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/11/29-152918067/dove_vedere_roma-monza_in_tv_dazn_o_sky_orario/</link>
             <guid isPermaLink="false">sn:cds:152918067</guid>
             <category><![CDATA[Serie A]]></category>
@@ -293,7 +308,7 @@
             </media:content>
             <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/29/081636587-84eec462-2f72-40d1-b07f-757fbd3ccf44.jpg">
             </media:thumbnail>
-            <dcterms:alternative><![CDATA[Scopri tutto ci&ograve; che c&#39;&egrave; da sapere sulla sfida valida per la 13esima giornata di Serie A: le possibili scelte di Gasperini e Juric]]></dcterms:alternative>
+            <dcterms:alternative><![CDATA[Scopri tutto ci&ograve; che c&#39;&egrave; da sapere sulla sfida valida per la 13esima giornata di Serie A: le scelte ufficiali di Gasperini e Juric]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
         <item>
@@ -536,24 +551,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Il brand comparir&agrave; su tutte le maglie in dotazione alla Prima Squadra maschile &ndash; home, away e third &ndash; nelle partite di campionato, Coppa Italia e nelle amichevoli]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Roma straripante, il lunapark di Gasperini: un attacco show a caccia di record]]></title>
-            <description><![CDATA[I giallorossi straripanti: hanno gi&agrave; segnato pi&ugrave; di una rete per dieci partite consecutive, gi&agrave; 26 gol in pi&ugrave; di un anno fa con 14 marcatori diversi &nbsp;]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/11/28-152895006/roma_straripante_il_lunapark_di_gasperini_un_attacco_show_a_caccia_di_record/</link>
-            <guid isPermaLink="false">sn:cds:152895006</guid>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[Roma]]></category>
-            <category><![CDATA[Gasperini]]></category>
-            <pubDate>Sat, 28 Nov 2026 09:56:18 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/28/095601204-4750be4a-3538-4f73-8b92-6a9fd4af22d2.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/28/095601204-4750be4a-3538-4f73-8b92-6a9fd4af22d2.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/28/095601204-4750be4a-3538-4f73-8b92-6a9fd4af22d2.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[I giallorossi straripanti: hanno gi&agrave; segnato pi&ugrave; di una rete per dieci partite consecutive, gi&agrave; 26 gol in pi&ugrave; di un anno fa con 14 marcatori diversi &nbsp;]]></dcterms:alternative>
-            <dc:creator><![CDATA[Jacopo Aliprandi]]></dc:creator>
         </item>
     </channel>
 </rss>

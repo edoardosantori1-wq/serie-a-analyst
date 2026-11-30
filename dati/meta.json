@@ -1,10 +1,10 @@
 {
- "fdorg_prossime.json": "2026-11-30T20:51:50+00:00",
- "news/ANSA.xml": "2026-11-30T20:51:50+00:00",
- "news/Gazzetta.xml": "2026-11-30T20:51:50+00:00",
- "news/Corriere_dello_Sport.xml": "2026-11-30T20:51:50+00:00",
- "news/TuttoMercatoWeb.xml": "2026-11-30T20:51:50+00:00",
- "fdorg_giocate.json": "2026-11-30T20:51:50+00:00",
+ "fdorg_prossime.json": "2026-11-30T21:59:22+00:00",
+ "news/ANSA.xml": "2026-11-30T21:59:22+00:00",
+ "news/Gazzetta.xml": "2026-11-30T21:59:22+00:00",
+ "news/Corriere_dello_Sport.xml": "2026-11-30T21:59:22+00:00",
+ "news/TuttoMercatoWeb.xml": "2026-11-30T21:59:22+00:00",
+ "fdorg_giocate.json": "2026-11-30T21:59:22+00:00",
  "fdcouk_corrente.csv": "2026-11-27T09:08:26+00:00",
  "storico_2526.csv": "2026-11-17T10:09:46+00:00",
  "fdorg_squadre.json": "2026-11-27T09:08:26+00:00",
@@ -65,5 +65,6 @@
  "partite/558512.json": "2026-11-29T22:50:13+00:00",
  "lineups/ufficiale_401875095.json": "2026-11-30T17:07:44+00:00",
  "lineups/ufficiale_401875019.json": "2026-11-30T19:09:55+00:00",
- "partite/558516.json": "2026-11-30T20:51:50+00:00"
+ "partite/558516.json": "2026-11-30T21:59:22+00:00",
+ "partite/558510.json": "2026-11-30T21:59:22+00:00"
 }

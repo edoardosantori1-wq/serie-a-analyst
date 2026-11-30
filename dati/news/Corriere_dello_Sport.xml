@@ -5,7 +5,42 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Mon, 30 Nov 2026 19:02:22 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 30 Nov 2026 20:51:34 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Lotito: &quot;Tifosi Lazio allo stadio? Squadra non abituata, vediamo come regisce&quot;]]></title>
+            <description><![CDATA[Il presidente biancoceleste dice la sua sul ritorno dei supporters sugli spalti per le sfide con Atalanta e Roma]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/11/30-152960093/lotito_tifosi_lazio_allo_stadio_squadra_non_abituata_vediamo_come_regisce/</link>
+            <guid isPermaLink="false">sn:cds:152960093</guid>
+            <category><![CDATA[Lotito]]></category>
+            <category><![CDATA[Lazio]]></category>
+            <category><![CDATA[tifosi]]></category>
+            <pubDate>Mon, 30 Nov 2026 20:38:08 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/30/203015898-519f22eb-0f78-4613-bc01-53c968da73ca.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/30/203015898-519f22eb-0f78-4613-bc01-53c968da73ca.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>ANSA</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/30/203015898-519f22eb-0f78-4613-bc01-53c968da73ca.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Il presidente biancoceleste dice la sua sul ritorno dei supporters sugli spalti per le sfide con Atalanta e Roma]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Atalanta corsara a Lecce: Krstovic decisivo, segna e poi si scusa&nbsp;]]></title>
+            <description><![CDATA[Sarri batte Di Francesco 2-1 al Via del Mare: in gol, nei primi minuti, Elmas, l&#39;ex attaccante giallorosso e il rientrante Berisha. Kessie fallisce un rigore]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/11/30-152953637/atalanta_corsara_a_lecce_krstovic_decisivo_segna_e_poi_si_scusa/</link>
+            <guid isPermaLink="false">sn:cds:152953637</guid>
+            <category><![CDATA[Lecce]]></category>
+            <category><![CDATA[atalanta]]></category>
+            <pubDate>Mon, 30 Nov 2026 19:36:27 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/30/193718510-4b59c189-67db-4e3f-8f94-234fd8e38546.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/30/193718510-4b59c189-67db-4e3f-8f94-234fd8e38546.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>Getty Images</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/30/193718510-4b59c189-67db-4e3f-8f94-234fd8e38546.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Sarri batte Di Francesco 2-1 al Via del Mare: in gol, nei primi minuti, Elmas, l&#39;ex attaccante giallorosso e il rientrante Berisha. Kessie fallisce un rigore]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Vertice a Trigoria tra Gasperini, D&#39;Amico e i Friedkin: tutto quello che sappiamo per la Roma che verr&agrave;]]></title>
             <description><![CDATA[Presente anche il Ceo Galantic, delineate le strategie per il futuro a partire dal mercato di gennaio]]></description>
@@ -511,41 +546,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[L&#39;ex tecnico dei giallorossi, al ritorno da ex all&#39;Olimpico con il suo Monza, non ha lesinato parole d&#39;elogio per Gasperini e i suoi uomini]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Follia Kolo Muani, espulso dopo 5 minuti! Spalletti lo consola, ma lui...]]></title>
-            <description><![CDATA[Juve subito in inferiorit&agrave; numerica al Sinigaglia contro il Como per la reazione dell&#39;attaccante francese su Valle]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/11/29-152938277/follia_kolo_muani_espulso_dopo_5_minuti_spalletti_lo_consola_ma_lui_/</link>
-            <guid isPermaLink="false">sn:cds:152938277</guid>
-            <category><![CDATA[Espulsione Kolo Muani]]></category>
-            <category><![CDATA[Como-Juve]]></category>
-            <category><![CDATA[Serie A]]></category>
-            <pubDate>Sun, 29 Nov 2026 20:00:47 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/29/195752448-c33e57cf-4d97-48cf-8b85-ce1c5736467f.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/29/195752448-c33e57cf-4d97-48cf-8b85-ce1c5736467f.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/29/195752448-c33e57cf-4d97-48cf-8b85-ce1c5736467f.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Juve subito in inferiorit&agrave; numerica al Sinigaglia contro il Como per la reazione dell&#39;attaccante francese su Valle]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Gasperini: &quot;Malen? Questione di pochi giorni. Soul&eacute; straordinario, felice per i Friedkin allo stadio&quot;]]></title>
-            <description><![CDATA[Il tecnico della Roma soddisfatto dopo la vittoria sul Monza: &quot;Questo &egrave; un gruppo concentrato a cui piace giocare a calcio&quot;]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/11/29-152931423/gasperini_malen_questione_di_pochi_giorni_soul_straordinario_felice_per_i_friedkin_allo_stadio/</link>
-            <guid isPermaLink="false">sn:cds:152931423</guid>
-            <category><![CDATA[Gasperini]]></category>
-            <category><![CDATA[Roma]]></category>
-            <pubDate>Sun, 29 Nov 2026 19:41:00 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/29/194006158-7709a922-bb08-41e3-8408-f6b26e43f22d.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/29/194006158-7709a922-bb08-41e3-8408-f6b26e43f22d.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>LAPRESSE</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/29/194006158-7709a922-bb08-41e3-8408-f6b26e43f22d.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il tecnico della Roma soddisfatto dopo la vittoria sul Monza: &quot;Questo &egrave; un gruppo concentrato a cui piace giocare a calcio&quot;]]></dcterms:alternative>
-            <dc:creator><![CDATA[Daniele Liberati]]></dc:creator>
         </item>
     </channel>
 </rss>

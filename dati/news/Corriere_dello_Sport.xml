@@ -5,7 +5,22 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Mon, 30 Nov 2026 12:03:01 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 30 Nov 2026 13:18:09 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Salvatore Esposito da De Bruyne ad Allegri: &quot;Io avrei tenuto Conte ma come si pu&ograve; contestare De Laurentiis?&quot;]]></title>
+            <description><![CDATA[L&#39;attore torna su Sky con la seconda stagione di &quot;Piedone - Uno sbirro a Napoli&quot;. Con lui abbiamo chiacchierato della serie e anche di calcio: &quot;Aurelio dovrebbe organizzare una festa a piazza del Plebiscito per annunciare il rinnovo di McTominay&quot;]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/11/30-152951612/salvatore_esposito_da_de_bruyne_ad_allegri_io_avrei_tenuto_conte_ma_come_si_pu_contestare_de_laurentiis_/</link>
+            <guid isPermaLink="false">sn:cds:152951612</guid>
+            <pubDate>Mon, 30 Nov 2026 13:07:34 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/30/130557190-0e5551c5-6576-4a5f-a711-f50dfb48fe39.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/30/130557190-0e5551c5-6576-4a5f-a711-f50dfb48fe39.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/30/130557190-0e5551c5-6576-4a5f-a711-f50dfb48fe39.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[L&#39;attore torna su Sky con la seconda stagione di &quot;Piedone - Uno sbirro a Napoli&quot;. Con lui abbiamo chiacchierato della serie e anche di calcio: &quot;Aurelio dovrebbe organizzare una festa a piazza del Plebiscito per annunciare il rinnovo di McTominay&quot;]]></dcterms:alternative>
+            <dc:creator><![CDATA[Simone Zizzari]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Fiorentina, avanti con Vanoli ma ritiro finito: 48 ore di libert&agrave; per ricaricarsi]]></title>
             <description><![CDATA[Tudor, Motta o Andreazzoli in caso di nuovi stop. Il ds Paratici: &quot;Trasparenza con Vanoli, ha valori&quot;]]></description>
@@ -532,23 +547,6 @@
             <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/29/144018997-84cf9453-cea2-4df6-9e45-ad9515c8111c.jpg">
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Il presidente e i suoi figli da oggi in citt&agrave;: tutto quello che pu&ograve; succedere nei prossimi giorni]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Incubo Fiorentina, l&#39;ex Rigan&ograve; &egrave; durissimo: &quot;Siamo nella merd... bisogna darsi una svegliata!&quot;]]></title>
-            <description><![CDATA[Dopo il ko di Udine, l&#39;ex giocatore viola non fa sconti: &quot;Non mi interessano gli 11 chilometri corsi, voglio gente che sappia giocare a calcio&quot;]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/fiorentina/2026/11/29-152927585/incubo_fiorentina_l_ex_rigan_durissimo_siamo_nella_merd_bisogna_darsi_una_svegliata_/</link>
-            <guid isPermaLink="false">sn:cds:152927585</guid>
-            <category><![CDATA[Riganò]]></category>
-            <category><![CDATA[Fiorentina]]></category>
-            <pubDate>Sun, 29 Nov 2026 14:38:07 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/29/143632199-46c61bc1-8a7e-43ac-8a5a-e0a10608a070.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/29/143632199-46c61bc1-8a7e-43ac-8a5a-e0a10608a070.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/29/143632199-46c61bc1-8a7e-43ac-8a5a-e0a10608a070.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Dopo il ko di Udine, l&#39;ex giocatore viola non fa sconti: &quot;Non mi interessano gli 11 chilometri corsi, voglio gente che sappia giocare a calcio&quot;]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
     </channel>

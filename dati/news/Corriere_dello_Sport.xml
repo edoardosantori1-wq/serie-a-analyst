@@ -5,7 +5,59 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Mon, 30 Nov 2026 15:06:20 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 30 Nov 2026 17:03:43 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Cardinale: &quot;In settimana il Milan far&agrave; un annuncio importante&quot;]]></title>
+            <description><![CDATA[Le dichiarazioni rilasciate dal proprietario del club rossonero a poche ore dalla sfida con il Cagliari di Pisacane]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/milan/2026/11/30-152953043/cardinale_in_settimana_il_milan_far_un_annuncio_importante/</link>
+            <guid isPermaLink="false">sn:cds:152953043</guid>
+            <category><![CDATA[cardinale]]></category>
+            <category><![CDATA[Milan]]></category>
+            <pubDate>Mon, 30 Nov 2026 17:02:19 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/30/165107191-d668ef1b-3bee-4999-b84d-63cdf27edde4.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/30/165107191-d668ef1b-3bee-4999-b84d-63cdf27edde4.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>AC Milan via Getty Images</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/30/165107191-d668ef1b-3bee-4999-b84d-63cdf27edde4.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Le dichiarazioni rilasciate dal proprietario del club rossonero a poche ore dalla sfida con il Cagliari di Pisacane]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Bologna, ufficiale il rinnovo di Bernardeschi: tutti i dettagli del contratto]]></title>
+            <description><![CDATA[L&#39;annuncio della societ&agrave; emiliana a margine della firma del fantasista ex Juve e Fiorentina sul nuovo contratto]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/bologna/2026/11/30-152953029/bologna_ufficiale_il_rinnovo_di_bernardeschi_tutti_i_dettagli_del_contratto/</link>
+            <guid isPermaLink="false">sn:cds:152953029</guid>
+            <category><![CDATA[Bologna]]></category>
+            <category><![CDATA[Bernardeschi]]></category>
+            <pubDate>Mon, 30 Nov 2026 16:38:49 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/30/162831202-aa3322b0-0753-4ceb-9ffb-22dc4af688d4.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/30/162831202-aa3322b0-0753-4ceb-9ffb-22dc4af688d4.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>Bologna FC</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/30/162831202-aa3322b0-0753-4ceb-9ffb-22dc4af688d4.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[L&#39;annuncio della societ&agrave; emiliana a margine della firma del fantasista ex Juve e Fiorentina sul nuovo contratto]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Pisilli al fianco di UNICEF: il centrocampista della Roma incontra i bambini ricoverati al Gemelli&nbsp;]]></title>
+            <description><![CDATA[A Natale torna il regalo sospeso disegnato da Merioone, lo street artist romano che anche quest&rsquo;anno ha illustrato gli speciali cofanetti&nbsp;]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/11/30-152953015/pisilli_al_fianco_di_unicef_il_centrocampista_della_roma_incontra_i_bambini_ricoverati_al_gemelli/</link>
+            <guid isPermaLink="false">sn:cds:152953015</guid>
+            <category><![CDATA[Pisilli]]></category>
+            <category><![CDATA[Unicef]]></category>
+            <category><![CDATA[Gemelli]]></category>
+            <pubDate>Mon, 30 Nov 2026 16:19:34 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/30/161356964-979469c9-7f33-4997-8d31-05348b6d04df.jpeg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/30/161356964-979469c9-7f33-4997-8d31-05348b6d04df.jpeg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/30/161356964-979469c9-7f33-4997-8d31-05348b6d04df.jpeg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[A Natale torna il regalo sospeso disegnato da Merioone, lo street artist romano che anche quest&rsquo;anno ha illustrato gli speciali cofanetti&nbsp;]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Retroscena Malen, svela per la prima volta il metodo Gasperini: &quot;Mi chiama in ufficio e non sempre &egrave; piacevole. Ma una volta dopo il Milan...&quot;]]></title>
             <description><![CDATA[&quot;Nos&quot; a Trigoria per intervistare l&#39;attaccante olandese e il suo rinascimento romano: ecco tutto quello che ha raccontato]]></description>
@@ -225,7 +277,7 @@
         </item>
         <item>
             <title><![CDATA[Dove vedere Lecce-Atalanta in tv? Dazn o Sky, orario]]></title>
-            <description><![CDATA[Scopri tutto ci&ograve; che c&#39;&egrave; da sapere sulla sfida della 13esima giornata di Serie A: le possibili scelte di Di Francesco e Sarri]]></description>
+            <description><![CDATA[Scopri tutto ci&ograve; che c&#39;&egrave; da sapere sulla sfida della 13esima giornata di Serie A: le scelte ufficiali di Di Francesco e Sarri]]></description>
             <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/11/30-152949029/dove_vedere_lecce-atalanta_in_tv_dazn_o_sky_orario/</link>
             <guid isPermaLink="false">sn:cds:152949029</guid>
             <category><![CDATA[Serie A]]></category>
@@ -238,7 +290,7 @@
             </media:content>
             <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/30/091031854-a1dedeee-7971-4240-8160-2a01d420953e.jpg">
             </media:thumbnail>
-            <dcterms:alternative><![CDATA[Scopri tutto ci&ograve; che c&#39;&egrave; da sapere sulla sfida della 13esima giornata di Serie A: le possibili scelte di Di Francesco e Sarri]]></dcterms:alternative>
+            <dcterms:alternative><![CDATA[Scopri tutto ci&ograve; che c&#39;&egrave; da sapere sulla sfida della 13esima giornata di Serie A: le scelte ufficiali di Di Francesco e Sarri]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
         <item>
@@ -497,57 +549,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Donny segna e fa segnare, &egrave; in stato di grazia. Poi un pestone gli rovina la serata]]></dcterms:alternative>
             <dc:creator><![CDATA[Chiara Zucchelli]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[<p>D&#39;Amico e il rinnovo di Hermoso: &quot;Ci auguriamo di chiuderlo a breve&quot;</p>
-]]></title>
-            <description><![CDATA[Le dichiarazioni del direttore sportivo della Roma prima del Monza: Mercato di gennaio? Daremo il massimo per migliorare la squadra&quot;]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/11/29-152932326/d_amico_e_il_rinnovo_di_hermoso_ci_auguriamo_di_chiuderlo_a_breve/</link>
-            <guid isPermaLink="false">sn:cds:152932326</guid>
-            <pubDate>Sun, 29 Nov 2026 17:10:51 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/29/064744570-a77faeb4-a4fb-42d9-825c-af94d1726079.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/29/064744570-a77faeb4-a4fb-42d9-825c-af94d1726079.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/29/064744570-a77faeb4-a4fb-42d9-825c-af94d1726079.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Le dichiarazioni del direttore sportivo della Roma prima del Monza: Mercato di gennaio? Daremo il massimo per migliorare la squadra&quot;]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Allegri non fa sconti al Napoli: &quot;Manca la cattiveria&quot;. E sull&#39;arbitro Guida &egrave; netto...]]></title>
-            <description><![CDATA[Deluso dal pari con il Sassuolo, il tecnico non recrimina sul direttore di gara: &quot;Se ha deciso cos&igrave;, bisogna accettarlo&quot;]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/11/29-152931606/allegri_non_fa_sconti_al_napoli_manca_la_cattiveria_e_sull_arbitro_guida_netto_/</link>
-            <guid isPermaLink="false">sn:cds:152931606</guid>
-            <category><![CDATA[Serie A]]></category>
-            <category><![CDATA[napoli]]></category>
-            <category><![CDATA[Sassuolo]]></category>
-            <category><![CDATA[Allegri]]></category>
-            <category><![CDATA[guida]]></category>
-            <pubDate>Sun, 29 Nov 2026 16:56:11 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/29/163119804-87cdaf4d-b121-4020-8ee8-f7af179a5b1f.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/29/163119804-87cdaf4d-b121-4020-8ee8-f7af179a5b1f.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>ANSA</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/29/163119804-87cdaf4d-b121-4020-8ee8-f7af179a5b1f.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Deluso dal pari con il Sassuolo, il tecnico non recrimina sul direttore di gara: &quot;Se ha deciso cos&igrave;, bisogna accettarlo&quot;]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Il Napoli sbatte contro il Sassuolo: finisce 0-0 al Mapei e Allegri resta all&#39;ottavo posto]]></title>
-            <description><![CDATA[La gara si accende solo nel finale ma non arrivano i gol. Proteste campane per un rigore a tempo scaduto]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/11/29-152931429/il_napoli_sbatte_contro_il_sassuolo_finisce_0-0_al_mapei_e_allegri_resta_all_ottavo_posto/</link>
-            <guid isPermaLink="false">sn:cds:152931429</guid>
-            <pubDate>Sun, 29 Nov 2026 16:25:21 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/29/162454611-8022dd32-577d-4753-bd82-60faacdf459d.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/29/162454611-8022dd32-577d-4753-bd82-60faacdf459d.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/29/162454611-8022dd32-577d-4753-bd82-60faacdf459d.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[La gara si accende solo nel finale ma non arrivano i gol. Proteste campane per un rigore a tempo scaduto]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
     </channel>
 </rss>

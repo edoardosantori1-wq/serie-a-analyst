@@ -1,10 +1,10 @@
 {
- "aggiornato": "2026-11-30T15:09:23+00:00",
+ "aggiornato": "2026-11-30T17:07:55+00:00",
  "totale": {
   "giocate": 40,
   "vinte": 14,
   "perse": 26,
-  "aperte": 7,
+  "aperte": 8,
   "hit": 0.35,
   "unita": -2.99,
   "roi": -0.0747
@@ -82,7 +82,7 @@
    "giocate": 0,
    "vinte": 0,
    "perse": 0,
-   "aperte": 0,
+   "aperte": 1,
    "hit": null,
    "unita": 0,
    "roi": null
@@ -149,7 +149,7 @@
    "giocate": 15,
    "vinte": 3,
    "perse": 12,
-   "aperte": 7,
+   "aperte": 8,
    "hit": 0.2,
    "unita": -10.37,
    "roi": -0.6913
@@ -188,6 +188,18 @@
    "esito": null,
    "profitto": null,
    "inizio": "2026-11-30T19:45:00+00:00",
+   "risultato": null
+  },
+  {
+   "cat": "value",
+   "giornata": 13,
+   "desc": "Lecce-Atalanta",
+   "mercato": "2",
+   "quota": 1.9,
+   "p": 0.5444,
+   "esito": null,
+   "profitto": null,
+   "inizio": "2026-11-30T17:30:00Z",
    "risultato": null
   },
   {
@@ -941,11 +953,11 @@
   }
  ],
  "clv": {
-  "n": 43,
+  "n": 45,
   "battute": 0,
-  "pari": 41,
-  "peggiori": 2,
-  "medio": -0.0079
+  "pari": 42,
+  "peggiori": 3,
+  "medio": -0.0128
  },
  "clv_giornate": {
   "12": {
@@ -956,11 +968,11 @@
    "medio": 0.0
   },
   "13": {
-   "n": 19,
+   "n": 21,
    "battute": 0,
-   "pari": 17,
-   "peggiori": 2,
-   "medio": -0.0178
+   "pari": 18,
+   "peggiori": 3,
+   "medio": -0.0273
   }
  }
 }

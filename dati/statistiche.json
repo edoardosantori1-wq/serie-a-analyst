@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-30T15:09:23+00:00",
+ "aggiornato": "2026-11-30T17:07:55+00:00",
  "giornata": 13,
  "partite": [
   {
@@ -31,18 +31,18 @@
        "p_over": 0.5186,
        "giusta_over": 1.93,
        "giusta_under": 2.08,
-       "pin_over": 1.74,
-       "pin_under": 2.1,
-       "p_pin": 0.5469
+       "pin_over": 1.68,
+       "pin_under": 2.2,
+       "p_pin": 0.567
       },
       {
        "linea": 10.5,
        "p_over": 0.4307,
        "giusta_over": 2.32,
        "giusta_under": 1.76,
-       "pin_over": 2.18,
-       "pin_under": 1.689,
-       "p_pin": 0.4365
+       "pin_over": 2.14,
+       "pin_under": 1.714,
+       "p_pin": 0.4447
       },
       {
        "linea": 11.5,
@@ -154,8 +154,8 @@
        "giusta_over": 2.09,
        "giusta_under": 1.92,
        "pin_over": 1.729,
-       "pin_under": 2.1,
-       "p_pin": 0.5484
+       "pin_under": 2.12,
+       "p_pin": 0.5508
       },
       {
        "linea": 9.5,
@@ -163,8 +163,8 @@
        "giusta_over": 2.61,
        "giusta_under": 1.62,
        "pin_over": 2.16,
-       "pin_under": 1.689,
-       "p_pin": 0.4388
+       "pin_under": 1.704,
+       "p_pin": 0.441
       },
       {
        "linea": 10.5,

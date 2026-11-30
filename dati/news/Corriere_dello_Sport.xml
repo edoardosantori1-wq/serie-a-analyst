@@ -5,7 +5,24 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Mon, 30 Nov 2026 13:18:09 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 30 Nov 2026 15:06:20 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Retroscena Malen, svela per la prima volta il metodo Gasperini: &quot;Mi chiama in ufficio e non sempre &egrave; piacevole. Ma una volta dopo il Milan...&quot;]]></title>
+            <description><![CDATA[&quot;Nos&quot; a Trigoria per intervistare l&#39;attaccante olandese e il suo rinascimento romano: ecco tutto quello che ha raccontato]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/11/30-152951632/retroscena_malen_svela_per_la_prima_volta_il_metodo_gasperini_mi_chiama_in_ufficio_e_non_sempre_piacevole_ma_una_volta_d/</link>
+            <guid isPermaLink="false">sn:cds:152951632</guid>
+            <category><![CDATA[asRoma]]></category>
+            <category><![CDATA[malen]]></category>
+            <pubDate>Mon, 30 Nov 2026 13:44:43 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/30/133340002-ea40c4b1-70c1-4e18-bbf9-b7e7a73de331.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/30/133340002-ea40c4b1-70c1-4e18-bbf9-b7e7a73de331.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>ANSA</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/30/133340002-ea40c4b1-70c1-4e18-bbf9-b7e7a73de331.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[&quot;Nos&quot; a Trigoria per intervistare l&#39;attaccante olandese e il suo rinascimento romano: ecco tutto quello che ha raccontato]]></dcterms:alternative>
+            <dc:creator><![CDATA[Chiara Zucchelli]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Salvatore Esposito da De Bruyne ad Allegri: &quot;Io avrei tenuto Conte ma come si pu&ograve; contestare De Laurentiis?&quot;]]></title>
             <description><![CDATA[L&#39;attore torna su Sky con la seconda stagione di &quot;Piedone - Uno sbirro a Napoli&quot;. Con lui abbiamo chiacchierato della serie e anche di calcio: &quot;Aurelio dovrebbe organizzare una festa a piazza del Plebiscito per annunciare il rinnovo di McTominay&quot;]]></description>
@@ -530,23 +547,6 @@
             <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/29/162454611-8022dd32-577d-4753-bd82-60faacdf459d.jpg">
             </media:thumbnail>
             <dcterms:alternative><![CDATA[La gara si accende solo nel finale ma non arrivano i gol. Proteste campane per un rigore a tempo scaduto]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[I Friedkin arrivano a Roma: dal mercato allo stadio fino al centenario, tutte le riunioni in programma]]></title>
-            <description><![CDATA[Il presidente e i suoi figli da oggi in citt&agrave;: tutto quello che pu&ograve; succedere nei prossimi giorni]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/11/29-152927589/i_friedkin_arrivano_a_roma_dal_mercato_allo_stadio_fino_al_centenario_tutte_le_riunioni_in_programma/</link>
-            <guid isPermaLink="false">sn:cds:152927589</guid>
-            <category><![CDATA[asRoma]]></category>
-            <category><![CDATA[Friedkin]]></category>
-            <pubDate>Sun, 29 Nov 2026 14:45:12 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/29/144018997-84cf9453-cea2-4df6-9e45-ad9515c8111c.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/29/144018997-84cf9453-cea2-4df6-9e45-ad9515c8111c.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>ANSA</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/29/144018997-84cf9453-cea2-4df6-9e45-ad9515c8111c.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il presidente e i suoi figli da oggi in citt&agrave;: tutto quello che pu&ograve; succedere nei prossimi giorni]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
     </channel>

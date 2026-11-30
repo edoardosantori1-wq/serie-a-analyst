@@ -5,7 +5,24 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Mon, 30 Nov 2026 21:58:55 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 30 Nov 2026 23:07:17 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[<meta charset="UTF-8" />Amorim punta in alto con il Milan: &quot;Preferisco essere in vetta&quot;. Poi l&#39;elogio a Gattuso: &quot;&Egrave; stato bravissimo&quot;]]></title>
+            <description><![CDATA[Il tecnico rossonero fa i complimenti ai suoi dopo la vittoria di misura sul Cagliari. E avvisa tutti: &quot;Siamo in un buon momento&quot;]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/milan/2026/11/30-152961962/amorim_punta_in_alto_con_il_milan_preferisco_essere_in_vetta_poi_l_elogio_a_gattuso_stato_bravissimo/</link>
+            <guid isPermaLink="false">sn:cds:152961962</guid>
+            <category><![CDATA[Amorim]]></category>
+            <category><![CDATA[Cagliari]]></category>
+            <pubDate>Mon, 30 Nov 2026 22:26:32 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/30/213208130-550e5f63-4099-435b-91f0-026605e9825c.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/30/213208130-550e5f63-4099-435b-91f0-026605e9825c.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/30/213208130-550e5f63-4099-435b-91f0-026605e9825c.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Il tecnico rossonero fa i complimenti ai suoi dopo la vittoria di misura sul Cagliari. E avvisa tutti: &quot;Siamo in un buon momento&quot;]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Papera di Caprile, perla di Rabiot: il Milan passa a Cagliari e tiene il ritmo delle &quot;aliene&quot;]]></title>
             <description><![CDATA[Un passaggio sbagliato del portiere facilita il francese, che poi segna con un pallonetto. Amorim mantiene il passo indiavolato delle prime in classifica e supera il Como]]></description>
@@ -523,24 +540,6 @@
             <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/29/212732224-119e2899-5158-48b9-8c4f-e81413e746b7.jpg">
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Le parole del tecnico spagnolo al termine della sfida con la Juventus: &quot;Temevo di ripetere la prova con la Roma, quando in superiorit&agrave; non riuscivamo a colpire&quot;]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Spalletti durissimo sull&#39;espulsione di Kolo Muani: &quot;Vuol dire c&#39;hai qualche filo staccato, non puoi farlo, punto e basta&quot;]]></title>
-            <description><![CDATA[L&#39;allenatore della Juve non concede alibi all&#39;attaccante, che ha lasciato i bianconeri in dieci dal 5&#39; al Sinigaglia contro il Como]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/11/29-152936978/spalletti_durissimo_sull_espulsione_di_kolo_muani_vuol_dire_c_hai_qualche_filo_staccato_non_puoi_farlo_punto_e_basta/</link>
-            <guid isPermaLink="false">sn:cds:152936978</guid>
-            <category><![CDATA[Spalletti]]></category>
-            <category><![CDATA[Como-Juve]]></category>
-            <category><![CDATA[Serie A]]></category>
-            <pubDate>Sun, 29 Nov 2026 22:28:57 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/29/222430189-6ca4b6b7-cebc-409d-96a4-6b8aad768eb5.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/29/222430189-6ca4b6b7-cebc-409d-96a4-6b8aad768eb5.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/29/222430189-6ca4b6b7-cebc-409d-96a4-6b8aad768eb5.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[L&#39;allenatore della Juve non concede alibi all&#39;attaccante, che ha lasciato i bianconeri in dieci dal 5&#39; al Sinigaglia contro il Como]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
     </channel>

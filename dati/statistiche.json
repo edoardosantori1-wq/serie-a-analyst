@@ -1,135 +1,7 @@
 {
- "aggiornato": "2026-11-30T17:07:55+00:00",
+ "aggiornato": "2026-11-30T19:10:08+00:00",
  "giornata": 13,
  "partite": [
-  {
-   "id": 558516,
-   "inizio": "2026-11-30T17:30:00Z",
-   "casa": "Lecce",
-   "ospite": "Atalanta",
-   "stat": {
-    "corner": {
-     "etichetta": "Calci d'angolo",
-     "casa": 4.92,
-     "ospite": 5.3,
-     "totale": 10.21,
-     "linee": [
-      {
-       "linea": 7.5,
-       "p_over": 0.701,
-       "giusta_over": 1.43,
-       "giusta_under": 3.34
-      },
-      {
-       "linea": 8.5,
-       "p_over": 0.6103,
-       "giusta_over": 1.64,
-       "giusta_under": 2.57
-      },
-      {
-       "linea": 9.5,
-       "p_over": 0.5186,
-       "giusta_over": 1.93,
-       "giusta_under": 2.08,
-       "pin_over": 1.68,
-       "pin_under": 2.2,
-       "p_pin": 0.567
-      },
-      {
-       "linea": 10.5,
-       "p_over": 0.4307,
-       "giusta_over": 2.32,
-       "giusta_under": 1.76,
-       "pin_over": 2.14,
-       "pin_under": 1.714,
-       "p_pin": 0.4447
-      },
-      {
-       "linea": 11.5,
-       "p_over": 0.3499,
-       "giusta_over": 2.86,
-       "giusta_under": 1.54
-      }
-     ]
-    },
-    "tiri_porta": {
-     "etichetta": "Tiri in porta",
-     "casa": 4.97,
-     "ospite": 5.67,
-     "totale": 10.64,
-     "linee": [
-      {
-       "linea": 6.5,
-       "p_over": 0.8083,
-       "giusta_over": 1.24,
-       "giusta_under": 5.22
-      },
-      {
-       "linea": 7.5,
-       "p_over": 0.7294,
-       "giusta_over": 1.37,
-       "giusta_under": 3.69
-      },
-      {
-       "linea": 8.5,
-       "p_over": 0.6429,
-       "giusta_over": 1.56,
-       "giusta_under": 2.8
-      },
-      {
-       "linea": 9.5,
-       "p_over": 0.5539,
-       "giusta_over": 1.81,
-       "giusta_under": 2.24
-      },
-      {
-       "linea": 10.5,
-       "p_over": 0.4667,
-       "giusta_over": 2.14,
-       "giusta_under": 1.88
-      }
-     ]
-    },
-    "cartellini": {
-     "etichetta": "Cartellini",
-     "casa": 1.24,
-     "ospite": 1.24,
-     "totale": 2.48,
-     "linee": [
-      {
-       "linea": 2.5,
-       "p_over": 0.4418,
-       "giusta_over": 2.26,
-       "giusta_under": 1.79
-      },
-      {
-       "linea": 3.5,
-       "p_over": 0.2452,
-       "giusta_over": 4.08,
-       "giusta_under": 1.32
-      },
-      {
-       "linea": 4.5,
-       "p_over": 0.1199,
-       "giusta_over": 8.34,
-       "giusta_under": 1.14
-      },
-      {
-       "linea": 5.5,
-       "p_over": 0.0527,
-       "giusta_over": 18.97,
-       "giusta_under": 1.06
-      },
-      {
-       "linea": 6.5,
-       "p_over": 0.0212,
-       "giusta_over": 47.25,
-       "giusta_under": 1.02
-      }
-     ]
-    }
-   }
-  },
   {
    "id": 558510,
    "inizio": "2026-11-30T19:45:00Z",
@@ -146,25 +18,28 @@
        "linea": 7.5,
        "p_over": 0.5799,
        "giusta_over": 1.72,
-       "giusta_under": 2.38
+       "giusta_under": 2.38,
+       "pin_over": 1.492,
+       "pin_under": 2.57,
+       "p_pin": 0.6327
       },
       {
        "linea": 8.5,
        "p_over": 0.478,
        "giusta_over": 2.09,
        "giusta_under": 1.92,
-       "pin_over": 1.729,
-       "pin_under": 2.12,
-       "p_pin": 0.5508
+       "pin_over": 1.884,
+       "pin_under": 1.961,
+       "p_pin": 0.51
       },
       {
        "linea": 9.5,
        "p_over": 0.383,
        "giusta_over": 2.61,
        "giusta_under": 1.62,
-       "pin_over": 2.16,
-       "pin_under": 1.704,
-       "p_pin": 0.441
+       "pin_over": 2.35,
+       "pin_under": 1.581,
+       "p_pin": 0.4022
       },
       {
        "linea": 10.5,

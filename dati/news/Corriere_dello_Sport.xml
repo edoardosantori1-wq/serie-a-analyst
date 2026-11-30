@@ -5,7 +5,40 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Mon, 30 Nov 2026 17:03:43 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 30 Nov 2026 19:02:22 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Vertice a Trigoria tra Gasperini, D&#39;Amico e i Friedkin: tutto quello che sappiamo per la Roma che verr&agrave;]]></title>
+            <description><![CDATA[Presente anche il Ceo Galantic, delineate le strategie per il futuro a partire dal mercato di gennaio]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/11/30-152953638/vertice_a_trigoria_tra_gasperini_d_amico_e_i_friedkin_tutto_quello_che_sappiamo_per_la_roma_che_verr/</link>
+            <guid isPermaLink="false">sn:cds:152953638</guid>
+            <category><![CDATA[Roma]]></category>
+            <category><![CDATA[Friedkin]]></category>
+            <category><![CDATA[Gasperini]]></category>
+            <pubDate>Mon, 30 Nov 2026 17:38:31 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/30/175402828-a8bc07c8-b81c-42a7-b562-6dd2f3a849c4.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/30/175402828-a8bc07c8-b81c-42a7-b562-6dd2f3a849c4.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>BARTOLETTI</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/30/175402828-a8bc07c8-b81c-42a7-b562-6dd2f3a849c4.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Presente anche il Ceo Galantic, delineate le strategie per il futuro a partire dal mercato di gennaio]]></dcterms:alternative>
+            <dc:creator><![CDATA[Marota - Zucchelli]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Chi &egrave; Bobcek, l&#39;attaccante scoperto da Calzona che giocava a hockey e segna sempre all&#39;esordio]]></title>
+            <description><![CDATA[Prima della tripletta di sabato col Frosinone, lo slovacco l&#39;aveva gi&agrave; fatto tre volte: e in nazionale gli era bastato un solo pallone per diventare un eroe]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/frosinone/2026/11/30-152953652/chi_bobcek_l_attaccante_scoperto_da_calzona_che_giocava_a_hockey_e_segna_sempre_all_esordio/</link>
+            <guid isPermaLink="false">sn:cds:152953652</guid>
+            <pubDate>Mon, 30 Nov 2026 17:27:30 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/30/172241702-f0b036ee-d662-457f-a878-93c422bd2fda.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/30/172241702-f0b036ee-d662-457f-a878-93c422bd2fda.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/30/172241702-f0b036ee-d662-457f-a878-93c422bd2fda.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Prima della tripletta di sabato col Frosinone, lo slovacco l&#39;aveva gi&agrave; fatto tre volte: e in nazionale gli era bastato un solo pallone per diventare un eroe]]></dcterms:alternative>
+            <dc:creator><![CDATA[Giulia Mazzi]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Cardinale: &quot;In settimana il Milan far&agrave; un annuncio importante&quot;]]></title>
             <description><![CDATA[Le dichiarazioni rilasciate dal proprietario del club rossonero a poche ore dalla sfida con il Cagliari di Pisacane]]></description>
@@ -295,7 +328,7 @@
         </item>
         <item>
             <title><![CDATA[Dove vedere Cagliari-Milan in tv? Dazn o Sky, orario]]></title>
-            <description><![CDATA[Scopri tutto ci&ograve; che c&#39;&egrave; da sapere sul posticipo della 13esima giornata di Serie A: le possibili scelte di Pisacane e Amorim]]></description>
+            <description><![CDATA[Scopri tutto ci&ograve; che c&#39;&egrave; da sapere sul posticipo della 13esima giornata di Serie A: le scelte ufficiali di Pisacane e Amorim]]></description>
             <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/11/30-152948824/dove_vedere_cagliari-milan_in_tv_dazn_o_sky_orario/</link>
             <guid isPermaLink="false">sn:cds:152948824</guid>
             <category><![CDATA[Serie A]]></category>
@@ -309,7 +342,7 @@
             </media:content>
             <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/30/082756801-49ea7b5e-97c4-4ef0-a83a-76754880e3b2.jpg">
             </media:thumbnail>
-            <dcterms:alternative><![CDATA[Scopri tutto ci&ograve; che c&#39;&egrave; da sapere sul posticipo della 13esima giornata di Serie A: le possibili scelte di Pisacane e Amorim]]></dcterms:alternative>
+            <dcterms:alternative><![CDATA[Scopri tutto ci&ograve; che c&#39;&egrave; da sapere sul posticipo della 13esima giornata di Serie A: le scelte ufficiali di Pisacane e Amorim]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
         <item>
@@ -513,42 +546,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Il tecnico della Roma soddisfatto dopo la vittoria sul Monza: &quot;Questo &egrave; un gruppo concentrato a cui piace giocare a calcio&quot;]]></dcterms:alternative>
             <dc:creator><![CDATA[Daniele Liberati]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[<p>La Roma risponde a Lazio e Inter: poker al Monza, i Friedkin sorridono e applaudono</p>
-]]></title>
-            <description><![CDATA[<p>Davanti al presidente Dan e ai suoi figli, la squadra di Gasperini vince senza soffrire. In gol Malen, Soul&eacute; (doppietta) e Castro</p>
-]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/11/29-152935940/roma/</link>
-            <guid isPermaLink="false">sn:cds:152935940</guid>
-            <category><![CDATA[romamonza]]></category>
-            <pubDate>Sun, 29 Nov 2026 19:06:51 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/29/184028228-7c7b0f68-735d-403d-b203-a40c3026fc28.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/29/184028228-7c7b0f68-735d-403d-b203-a40c3026fc28.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>BARTOLETTI</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/29/184028228-7c7b0f68-735d-403d-b203-a40c3026fc28.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[<p>Davanti al presidente Dan e ai suoi figli, la squadra di Gasperini vince senza soffrire. In gol Malen, Soul&eacute; (doppietta) e Castro</p>
-]]></dcterms:alternative>
-            <dc:creator><![CDATA[Chiara Zucchelli]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Il gol, il record, il sangue sul piede: perch&eacute; Malen &egrave; uscito dopo 45&#39; contro il Monza]]></title>
-            <description><![CDATA[Donny segna e fa segnare, &egrave; in stato di grazia. Poi un pestone gli rovina la serata]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/11/29-152934187/il_gol_il_record_il_sangue_sul_piede_perch_malen_uscito_dopo_45_contro_il_monza/</link>
-            <guid isPermaLink="false">sn:cds:152934187</guid>
-            <category><![CDATA[malen]]></category>
-            <category><![CDATA[asRoma]]></category>
-            <pubDate>Sun, 29 Nov 2026 18:17:32 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/29/180822127-91582c70-7261-46ef-9c71-f218c8818da2.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/29/180822127-91582c70-7261-46ef-9c71-f218c8818da2.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/29/180822127-91582c70-7261-46ef-9c71-f218c8818da2.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Donny segna e fa segnare, &egrave; in stato di grazia. Poi un pestone gli rovina la serata]]></dcterms:alternative>
-            <dc:creator><![CDATA[Chiara Zucchelli]]></dc:creator>
         </item>
     </channel>
 </rss>

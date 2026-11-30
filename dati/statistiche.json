@@ -1,373 +1,7 @@
 {
- "aggiornato": "2026-11-29T23:49:32+00:00",
+ "aggiornato": "2026-11-30T01:16:41+00:00",
  "giornata": 13,
  "partite": [
-  {
-   "id": 558513,
-   "inizio": "2026-11-28T14:00:00Z",
-   "casa": "Frosinone",
-   "ospite": "Parma",
-   "stat": {
-    "corner": {
-     "etichetta": "Calci d'angolo",
-     "casa": 9.73,
-     "ospite": 4.41,
-     "totale": 14.14,
-     "linee": [
-      {
-       "linea": 7.5,
-       "p_over": 0.8768,
-       "giusta_over": 1.14,
-       "giusta_under": 8.12
-      },
-      {
-       "linea": 8.5,
-       "p_over": 0.8253,
-       "giusta_over": 1.21,
-       "giusta_under": 5.72
-      },
-      {
-       "linea": 9.5,
-       "p_over": 0.766,
-       "giusta_over": 1.31,
-       "giusta_under": 4.27
-      },
-      {
-       "linea": 10.5,
-       "p_over": 0.7009,
-       "giusta_over": 1.43,
-       "giusta_under": 3.34
-      },
-      {
-       "linea": 11.5,
-       "p_over": 0.6323,
-       "giusta_over": 1.58,
-       "giusta_under": 2.72
-      }
-     ]
-    },
-    "tiri_porta": {
-     "etichetta": "Tiri in porta",
-     "casa": 8.23,
-     "ospite": 4.35,
-     "totale": 12.58,
-     "linee": [
-      {
-       "linea": 6.5,
-       "p_over": 0.8816,
-       "giusta_over": 1.13,
-       "giusta_under": 8.45
-      },
-      {
-       "linea": 7.5,
-       "p_over": 0.8253,
-       "giusta_over": 1.21,
-       "giusta_under": 5.72
-      },
-      {
-       "linea": 8.5,
-       "p_over": 0.7594,
-       "giusta_over": 1.32,
-       "giusta_under": 4.16
-      },
-      {
-       "linea": 9.5,
-       "p_over": 0.6867,
-       "giusta_over": 1.46,
-       "giusta_under": 3.19
-      },
-      {
-       "linea": 10.5,
-       "p_over": 0.6104,
-       "giusta_over": 1.64,
-       "giusta_under": 2.57
-      }
-     ]
-    },
-    "cartellini": {
-     "etichetta": "Cartellini",
-     "casa": 1.37,
-     "ospite": 1.73,
-     "totale": 3.1,
-     "linee": [
-      {
-       "linea": 2.5,
-       "p_over": 0.5782,
-       "giusta_over": 1.73,
-       "giusta_under": 2.37
-      },
-      {
-       "linea": 3.5,
-       "p_over": 0.3733,
-       "giusta_over": 2.68,
-       "giusta_under": 1.6
-      },
-      {
-       "linea": 4.5,
-       "p_over": 0.2152,
-       "giusta_over": 4.65,
-       "giusta_under": 1.27
-      },
-      {
-       "linea": 5.5,
-       "p_over": 0.1124,
-       "giusta_over": 8.89,
-       "giusta_under": 1.13
-      },
-      {
-       "linea": 6.5,
-       "p_over": 0.054,
-       "giusta_over": 18.53,
-       "giusta_under": 1.06
-      }
-     ]
-    }
-   }
-  },
-  {
-   "id": 558514,
-   "inizio": "2026-11-28T17:00:00Z",
-   "casa": "Torino",
-   "ospite": "Lazio",
-   "stat": {
-    "corner": {
-     "etichetta": "Calci d'angolo",
-     "casa": 4.33,
-     "ospite": 4.53,
-     "totale": 8.86,
-     "linee": [
-      {
-       "linea": 7.5,
-       "p_over": 0.591,
-       "giusta_over": 1.69,
-       "giusta_under": 2.45
-      },
-      {
-       "linea": 8.5,
-       "p_over": 0.4897,
-       "giusta_over": 2.04,
-       "giusta_under": 1.96
-      },
-      {
-       "linea": 9.5,
-       "p_over": 0.3946,
-       "giusta_over": 2.53,
-       "giusta_under": 1.65
-      },
-      {
-       "linea": 10.5,
-       "p_over": 0.3097,
-       "giusta_over": 3.23,
-       "giusta_under": 1.45
-      },
-      {
-       "linea": 11.5,
-       "p_over": 0.2371,
-       "giusta_over": 4.22,
-       "giusta_under": 1.31
-      }
-     ]
-    },
-    "tiri_porta": {
-     "etichetta": "Tiri in porta",
-     "casa": 3.58,
-     "ospite": 4.7,
-     "totale": 8.28,
-     "linee": [
-      {
-       "linea": 6.5,
-       "p_over": 0.6416,
-       "giusta_over": 1.56,
-       "giusta_under": 2.79
-      },
-      {
-       "linea": 7.5,
-       "p_over": 0.5345,
-       "giusta_over": 1.87,
-       "giusta_under": 2.15
-      },
-      {
-       "linea": 8.5,
-       "p_over": 0.4314,
-       "giusta_over": 2.32,
-       "giusta_under": 1.76
-      },
-      {
-       "linea": 9.5,
-       "p_over": 0.3382,
-       "giusta_over": 2.96,
-       "giusta_under": 1.51
-      },
-      {
-       "linea": 10.5,
-       "p_over": 0.2579,
-       "giusta_over": 3.88,
-       "giusta_under": 1.35
-      }
-     ]
-    },
-    "cartellini": {
-     "etichetta": "Cartellini",
-     "casa": 2.01,
-     "ospite": 1.59,
-     "totale": 3.6,
-     "linee": [
-      {
-       "linea": 2.5,
-       "p_over": 0.668,
-       "giusta_over": 1.5,
-       "giusta_under": 3.01
-      },
-      {
-       "linea": 3.5,
-       "p_over": 0.4715,
-       "giusta_over": 2.12,
-       "giusta_under": 1.89
-      },
-      {
-       "linea": 4.5,
-       "p_over": 0.3002,
-       "giusta_over": 3.33,
-       "giusta_under": 1.43
-      },
-      {
-       "linea": 5.5,
-       "p_over": 0.1743,
-       "giusta_over": 5.74,
-       "giusta_under": 1.21
-      },
-      {
-       "linea": 6.5,
-       "p_over": 0.0934,
-       "giusta_over": 10.71,
-       "giusta_under": 1.1
-      }
-     ]
-    }
-   }
-  },
-  {
-   "id": 558518,
-   "inizio": "2026-11-28T19:45:00Z",
-   "casa": "Inter",
-   "ospite": "Genoa",
-   "stat": {
-    "corner": {
-     "etichetta": "Calci d'angolo",
-     "casa": 7.46,
-     "ospite": 2.66,
-     "totale": 10.12,
-     "linee": [
-      {
-       "linea": 7.5,
-       "p_over": 0.6793,
-       "giusta_over": 1.47,
-       "giusta_under": 3.12
-      },
-      {
-       "linea": 8.5,
-       "p_over": 0.5901,
-       "giusta_over": 1.69,
-       "giusta_under": 2.44
-      },
-      {
-       "linea": 9.5,
-       "p_over": 0.5017,
-       "giusta_over": 1.99,
-       "giusta_under": 2.01
-      },
-      {
-       "linea": 10.5,
-       "p_over": 0.418,
-       "giusta_over": 2.39,
-       "giusta_under": 1.72
-      },
-      {
-       "linea": 11.5,
-       "p_over": 0.3418,
-       "giusta_over": 2.93,
-       "giusta_under": 1.52
-      }
-     ]
-    },
-    "tiri_porta": {
-     "etichetta": "Tiri in porta",
-     "casa": 6.85,
-     "ospite": 2.81,
-     "totale": 9.66,
-     "linee": [
-      {
-       "linea": 6.5,
-       "p_over": 0.739,
-       "giusta_over": 1.35,
-       "giusta_under": 3.83
-      },
-      {
-       "linea": 7.5,
-       "p_over": 0.6483,
-       "giusta_over": 1.54,
-       "giusta_under": 2.84
-      },
-      {
-       "linea": 8.5,
-       "p_over": 0.5549,
-       "giusta_over": 1.8,
-       "giusta_under": 2.25
-      },
-      {
-       "linea": 9.5,
-       "p_over": 0.464,
-       "giusta_over": 2.16,
-       "giusta_under": 1.87
-      },
-      {
-       "linea": 10.5,
-       "p_over": 0.3797,
-       "giusta_over": 2.63,
-       "giusta_under": 1.61
-      }
-     ]
-    },
-    "cartellini": {
-     "etichetta": "Cartellini",
-     "casa": 1.5,
-     "ospite": 1.51,
-     "totale": 3.01,
-     "linee": [
-      {
-       "linea": 2.5,
-       "p_over": 0.5595,
-       "giusta_over": 1.79,
-       "giusta_under": 2.27
-      },
-      {
-       "linea": 3.5,
-       "p_over": 0.354,
-       "giusta_over": 2.82,
-       "giusta_under": 1.55
-      },
-      {
-       "linea": 4.5,
-       "p_over": 0.1996,
-       "giusta_over": 5.01,
-       "giusta_under": 1.25
-      },
-      {
-       "linea": 5.5,
-       "p_over": 0.1018,
-       "giusta_over": 9.82,
-       "giusta_under": 1.11
-      },
-      {
-       "linea": 6.5,
-       "p_over": 0.0476,
-       "giusta_over": 21.0,
-       "giusta_under": 1.05
-      }
-     ]
-    }
-   }
-  },
   {
    "id": 558516,
    "inizio": "2026-11-30T17:30:00Z",
@@ -412,7 +46,7 @@
       },
       {
        "linea": 11.5,
-       "p_over": 0.3498,
+       "p_over": 0.3499,
        "giusta_over": 2.86,
        "giusta_under": 1.54
       }
@@ -434,7 +68,7 @@
        "linea": 7.5,
        "p_over": 0.7294,
        "giusta_over": 1.37,
-       "giusta_under": 3.7
+       "giusta_under": 3.69
       },
       {
        "linea": 8.5,
@@ -464,7 +98,7 @@
      "linee": [
       {
        "linea": 2.5,
-       "p_over": 0.4417,
+       "p_over": 0.4418,
        "giusta_over": 2.26,
        "giusta_under": 1.79
       },
@@ -489,7 +123,7 @@
       {
        "linea": 6.5,
        "p_over": 0.0212,
-       "giusta_over": 47.27,
+       "giusta_over": 47.25,
        "giusta_under": 1.02
       }
      ]
@@ -554,31 +188,31 @@
      "linee": [
       {
        "linea": 6.5,
-       "p_over": 0.6902,
+       "p_over": 0.6903,
        "giusta_over": 1.45,
        "giusta_under": 3.23
       },
       {
        "linea": 7.5,
-       "p_over": 0.5886,
+       "p_over": 0.5888,
        "giusta_over": 1.7,
        "giusta_under": 2.43
       },
       {
        "linea": 8.5,
-       "p_over": 0.4874,
+       "p_over": 0.4875,
        "giusta_over": 2.05,
        "giusta_under": 1.95
       },
       {
        "linea": 9.5,
-       "p_over": 0.3925,
+       "p_over": 0.3926,
        "giusta_over": 2.55,
        "giusta_under": 1.65
       },
       {
        "linea": 10.5,
-       "p_over": 0.3078,
+       "p_over": 0.308,
        "giusta_over": 3.25,
        "giusta_under": 1.44
       }
@@ -599,7 +233,7 @@
       {
        "linea": 3.5,
        "p_over": 0.3339,
-       "giusta_over": 3.0,
+       "giusta_over": 2.99,
        "giusta_under": 1.5
       },
       {
@@ -617,7 +251,7 @@
       {
        "linea": 6.5,
        "p_over": 0.0418,
-       "giusta_over": 23.93,
+       "giusta_over": 23.92,
        "giusta_under": 1.04
       }
      ]

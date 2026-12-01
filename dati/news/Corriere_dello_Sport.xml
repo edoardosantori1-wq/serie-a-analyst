@@ -5,7 +5,43 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Tue, 01 Dec 2026 19:56:15 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 01 Dec 2026 21:54:06 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Lotito: &quot;Gattuso &egrave; entrato nel mio cuore. Lazio in testa? Non &egrave; la mia rivincita&quot;]]></title>
+            <description><![CDATA[Il presidente biancoceleste si coccola l&#39;allenatore e mantiene il profilo basso nonostante il primo posto in campionato]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/01-152979409/lotito_gattuso_entrato_nel_mio_cuore_lazio_in_testa_non_la_mia_rivincita/</link>
+            <guid isPermaLink="false">sn:cds:152979409</guid>
+            <category><![CDATA[Lotito]]></category>
+            <category><![CDATA[Lazio]]></category>
+            <category><![CDATA[Gattuso]]></category>
+            <pubDate>Tue, 01 Dec 2026 21:00:37 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/01/205606991-3523bfaa-5bbf-4dd6-9ec1-9b20b497f59b.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/01/205606991-3523bfaa-5bbf-4dd6-9ec1-9b20b497f59b.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>Getty Images</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/01/205606991-3523bfaa-5bbf-4dd6-9ec1-9b20b497f59b.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Il presidente biancoceleste si coccola l&#39;allenatore e mantiene il profilo basso nonostante il primo posto in campionato]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Bologna-Roma, ancora stallo per la trasferta a 72 ore dal match: la decisione dell&rsquo;Osservatorio]]></title>
+            <description><![CDATA[Da giorni si parla della possibilit&agrave; che la trasferta venga vietata alla luce di alcuni disordini verificatisi in occasione della sfida del 21 novembre]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/01-152977967/bologna-roma_ancora_stallo_per_la_trasferta_a_72_ore_dal_match_la_decisione_dellosservatorio/</link>
+            <guid isPermaLink="false">sn:cds:152977967</guid>
+            <category><![CDATA[Roma]]></category>
+            <category><![CDATA[tifosi]]></category>
+            <category><![CDATA[Trasferta]]></category>
+            <pubDate>Tue, 01 Dec 2026 20:04:19 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/01/200347208-dd9c2d5b-7c3e-413f-8240-1229afed9138.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/01/200347208-dd9c2d5b-7c3e-413f-8240-1229afed9138.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>BARTOLETTI</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/01/200347208-dd9c2d5b-7c3e-413f-8240-1229afed9138.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Da giorni si parla della possibilit&agrave; che la trasferta venga vietata alla luce di alcuni disordini verificatisi in occasione della sfida del 21 novembre]]></dcterms:alternative>
+            <dc:creator><![CDATA[Giorgio Marota]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Il Torino perde Cacciamani: le condizioni e i tempi di recupero]]></title>
             <description><![CDATA[Il centrocampista dei granata dovr&agrave; rimanere fuori dopo l&#39;infortunio accusato nella scorsa partita di campionato contro la Lazio]]></description>
@@ -490,39 +526,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Sarri batte Di Francesco 2-1 al Via del Mare: in gol, nei primi minuti, Elmas, l&#39;ex attaccante giallorosso e il rientrante Berisha. Kessie fallisce un rigore]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Vertice a Trigoria tra Gasperini, D&#39;Amico e i Friedkin: tutto quello che sappiamo per la Roma che verr&agrave;]]></title>
-            <description><![CDATA[Presente anche il Ceo Galantic, delineate le strategie per il futuro a partire dal mercato di gennaio]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/11/30-152953638/vertice_a_trigoria_tra_gasperini_d_amico_e_i_friedkin_tutto_quello_che_sappiamo_per_la_roma_che_verr/</link>
-            <guid isPermaLink="false">sn:cds:152953638</guid>
-            <category><![CDATA[Roma]]></category>
-            <category><![CDATA[Friedkin]]></category>
-            <category><![CDATA[Gasperini]]></category>
-            <pubDate>Mon, 30 Nov 2026 17:38:31 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/30/175402828-a8bc07c8-b81c-42a7-b562-6dd2f3a849c4.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/30/175402828-a8bc07c8-b81c-42a7-b562-6dd2f3a849c4.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>BARTOLETTI</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/30/175402828-a8bc07c8-b81c-42a7-b562-6dd2f3a849c4.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Presente anche il Ceo Galantic, delineate le strategie per il futuro a partire dal mercato di gennaio]]></dcterms:alternative>
-            <dc:creator><![CDATA[Marota - Zucchelli]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Chi &egrave; Bobcek, l&#39;attaccante scoperto da Calzona che giocava a hockey e segna sempre all&#39;esordio]]></title>
-            <description><![CDATA[Prima della tripletta di sabato col Frosinone, lo slovacco l&#39;aveva gi&agrave; fatto tre volte: e in nazionale gli era bastato un solo pallone per diventare un eroe]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/frosinone/2026/11/30-152953652/chi_bobcek_l_attaccante_scoperto_da_calzona_che_giocava_a_hockey_e_segna_sempre_all_esordio/</link>
-            <guid isPermaLink="false">sn:cds:152953652</guid>
-            <pubDate>Mon, 30 Nov 2026 17:27:30 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/30/172241702-f0b036ee-d662-457f-a878-93c422bd2fda.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/30/172241702-f0b036ee-d662-457f-a878-93c422bd2fda.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>LAPRESSE</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/30/172241702-f0b036ee-d662-457f-a878-93c422bd2fda.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Prima della tripletta di sabato col Frosinone, lo slovacco l&#39;aveva gi&agrave; fatto tre volte: e in nazionale gli era bastato un solo pallone per diventare un eroe]]></dcterms:alternative>
-            <dc:creator><![CDATA[Giulia Mazzi]]></dc:creator>
         </item>
     </channel>
 </rss>

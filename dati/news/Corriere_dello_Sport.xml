@@ -5,7 +5,81 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Tue, 01 Dec 2026 09:38:40 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 01 Dec 2026 12:07:27 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Il Bologna cerca gol: Palladino rilancia Piccoli da titolare]]></title>
+            <description><![CDATA[L&#39;ex attaccante dell&#39;Atalanta, superato l&rsquo;infortunio, vuole ristabilire le gerarchie rossobl&ugrave;: idee e soluzioni in vista della Roma]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/bologna/2026/12/01-152968347/il_bologna_cerca_gol_palladino_rilancia_piccoli_da_titolare/</link>
+            <guid isPermaLink="false">sn:cds:152968347</guid>
+            <category><![CDATA[oggi]]></category>
+            <category><![CDATA[piccoli]]></category>
+            <category><![CDATA[Bologna]]></category>
+            <category><![CDATA[palladino]]></category>
+            <pubDate>Tue, 01 Dec 2026 10:23:21 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/01/101901011-b1490871-366d-4c1c-9074-503dfee07980.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/01/101901011-b1490871-366d-4c1c-9074-503dfee07980.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/01/101901011-b1490871-366d-4c1c-9074-503dfee07980.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[L&#39;ex attaccante dell&#39;Atalanta, superato l&rsquo;infortunio, vuole ristabilire le gerarchie rossobl&ugrave;: idee e soluzioni in vista della Roma]]></dcterms:alternative>
+            <dc:creator><![CDATA[Stefano Brunetti]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Firenze ha perso la pazienza: dopo un anno &egrave; ancora corsa salvezza]]></title>
+            <description><![CDATA[Ieri Pongracic e Viery al lavoro, ma sar&agrave; difficile rivederli con il Cagliari: oggi gli esami per De Gea dopo il guaio al polpaccio destro]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/fiorentina/2026/12/01-152968066/firenze_ha_perso_la_pazienza_dopo_un_anno_ancora_corsa_salvezza/</link>
+            <guid isPermaLink="false">sn:cds:152968066</guid>
+            <category><![CDATA[oggi]]></category>
+            <category><![CDATA[Fiorentina]]></category>
+            <category><![CDATA[vanoli]]></category>
+            <category><![CDATA[De Gea]]></category>
+            <pubDate>Tue, 01 Dec 2026 10:15:30 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/29/143632199-46c61bc1-8a7e-43ac-8a5a-e0a10608a070.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/29/143632199-46c61bc1-8a7e-43ac-8a5a-e0a10608a070.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>Getty Images</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/29/143632199-46c61bc1-8a7e-43ac-8a5a-e0a10608a070.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Ieri Pongracic e Viery al lavoro, ma sar&agrave; difficile rivederli con il Cagliari: oggi gli esami per De Gea dopo il guaio al polpaccio destro]]></dcterms:alternative>
+            <dc:creator><![CDATA[Alessandro Di Nardo]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Fiorentina, avanti con Vanoli ma il Cagliari sar&agrave; decisivo]]></title>
+            <description><![CDATA[Dopo i due giorni di pausa, il tecnico torner&agrave; domani al Viola Park, dove avr&agrave; un confronto con la squadra: urge una svolta]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/fiorentina/2026/12/01-152967828/fiorentina_avanti_con_vanoli_ma_il_cagliari_sar_decisivo/</link>
+            <guid isPermaLink="false">sn:cds:152967828</guid>
+            <category><![CDATA[oggi]]></category>
+            <category><![CDATA[vanoli]]></category>
+            <category><![CDATA[Fiorentina]]></category>
+            <pubDate>Tue, 01 Dec 2026 09:55:31 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/01/094914229-3eb61657-7ff2-45d5-a025-6e03013ae04e.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/01/094914229-3eb61657-7ff2-45d5-a025-6e03013ae04e.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>Getty Images</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/01/094914229-3eb61657-7ff2-45d5-a025-6e03013ae04e.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Dopo i due giorni di pausa, il tecnico torner&agrave; domani al Viola Park, dove avr&agrave; un confronto con la squadra: urge una svolta]]></dcterms:alternative>
+            <dc:creator><![CDATA[Francesco Gensini]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[La crescita totale]]></title>
+            <description><![CDATA[Leggi il commento sul rendimento difensivo della Roma di Gian Piero Gasperini]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/01-152967723/la_crescita_totale/</link>
+            <guid isPermaLink="false">sn:cds:152967723</guid>
+            <category><![CDATA[oggi]]></category>
+            <category><![CDATA[Roma]]></category>
+            <category><![CDATA[Gasperini]]></category>
+            <pubDate>Tue, 01 Dec 2026 09:46:50 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/01/093944621-07d0f5d3-e256-4511-a064-c450580883fd.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/01/093944621-07d0f5d3-e256-4511-a064-c450580883fd.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>AS Roma via Getty Images</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/01/093944621-07d0f5d3-e256-4511-a064-c450580883fd.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Leggi il commento sul rendimento difensivo della Roma di Gian Piero Gasperini]]></dcterms:alternative>
+            <dc:creator><![CDATA[Mimmo Ferretti]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[A Mergellina chiude lo chalet]]></title>
             <description><![CDATA[Leggi il commento sul momento del Napoli dopo lo scialbo pareggio di Reggio Emilia con il Sassuolo]]></description>
@@ -449,79 +523,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Guardare le partite fanno provare angoscia anche a chi non tifa la squadra toscana: c&#39;&egrave; il niente, il vuoto assoluto]]></dcterms:alternative>
             <dc:creator><![CDATA[Alberto Polverosi]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Mercato Milan, nei radar Van Dijk e Bruno Fernandes]]></title>
-            <description><![CDATA[I rossoneri guardano alla finestra di gennaio. Il Cagliari disposto ad accogliere Camarda]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/milan/2026/11/30-152950780/mercato_milan_nei_radar_van_dijk_e_bruno_fernandes/</link>
-            <guid isPermaLink="false">sn:cds:152950780</guid>
-            <category><![CDATA[Serie A]]></category>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[Milan]]></category>
-            <category><![CDATA[Bruno Fernandes]]></category>
-            <pubDate>Mon, 30 Nov 2026 11:19:35 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/30/111918670-33999bbc-79c9-47ee-b139-d7afff06c5fb.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/30/111918670-33999bbc-79c9-47ee-b139-d7afff06c5fb.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>EPA</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/30/111918670-33999bbc-79c9-47ee-b139-d7afff06c5fb.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[I rossoneri guardano alla finestra di gennaio. Il Cagliari disposto ad accogliere Camarda]]></dcterms:alternative>
-            <dc:creator><![CDATA[Antonio Vitiello]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Kolo Muani si scusa per la follia contro il Como: &quot;Serata disastrosa, meritate di meglio&quot;]]></title>
-            <description><![CDATA[L&#39;attaccante della Juventus si &egrave; rivolto ai tifosi dopo il cartellino rosso: &quot;Lasciare i miei compagni in inferiorit&agrave; numerica &egrave; stato estremamente doloroso&quot;]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/11/30-152950479/kolo_muani_si_scusa_per_la_follia_contro_il_como_serata_disastrosa_meritate_di_meglio/</link>
-            <guid isPermaLink="false">sn:cds:152950479</guid>
-            <category><![CDATA[juve]]></category>
-            <category><![CDATA[Kolo Muani]]></category>
-            <category><![CDATA[Serie A]]></category>
-            <pubDate>Mon, 30 Nov 2026 11:01:17 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/30/110110629-6ec1d4e0-6b46-45bb-b6e8-a8db381b2679.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/30/110110629-6ec1d4e0-6b46-45bb-b6e8-a8db381b2679.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>LAPRESSE</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/30/110110629-6ec1d4e0-6b46-45bb-b6e8-a8db381b2679.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[L&#39;attaccante della Juventus si &egrave; rivolto ai tifosi dopo il cartellino rosso: &quot;Lasciare i miei compagni in inferiorit&agrave; numerica &egrave; stato estremamente doloroso&quot;]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Botta e risposta]]></title>
-            <description><![CDATA[Per la prima volta in stagione il Mian chiude la giornata di Serie A: obiettivo quarto successo di fila]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/milan/2026/11/30-152950269/botta_e_risposta/</link>
-            <guid isPermaLink="false">sn:cds:152950269</guid>
-            <category><![CDATA[Serie A]]></category>
-            <category><![CDATA[Milan]]></category>
-            <category><![CDATA[oggi]]></category>
-            <pubDate>Mon, 30 Nov 2026 10:33:57 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/30/103343525-e90f8475-cc00-4d40-ab7c-fda8e809a7c3.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/30/103343525-e90f8475-cc00-4d40-ab7c-fda8e809a7c3.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>AC Milan via Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/30/103343525-e90f8475-cc00-4d40-ab7c-fda8e809a7c3.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Per la prima volta in stagione il Mian chiude la giornata di Serie A: obiettivo quarto successo di fila]]></dcterms:alternative>
-            <dc:creator><![CDATA[Franco Ordine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Barella ha cambiato marcia tornando protagonista: cos&igrave; l&rsquo;Inter vola]]></title>
-            <description><![CDATA[Di nuovo al massimo, fondamentale in entrambe le fasi di gioco: lo sprint arrivato dopo il derby sta dando i suoi frutti]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/inter/2026/11/30-152949977/barella_ha_cambiato_marcia_tornando_protagonista_cos_linter_vola/</link>
-            <guid isPermaLink="false">sn:cds:152949977</guid>
-            <category><![CDATA[Inter]]></category>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[barella]]></category>
-            <pubDate>Mon, 30 Nov 2026 10:18:48 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/30/101429735-6f29ee8d-731d-4c58-a51b-205c2a6e7d72.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/30/101429735-6f29ee8d-731d-4c58-a51b-205c2a6e7d72.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Inter via Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/30/101429735-6f29ee8d-731d-4c58-a51b-205c2a6e7d72.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Di nuovo al massimo, fondamentale in entrambe le fasi di gioco: lo sprint arrivato dopo il derby sta dando i suoi frutti]]></dcterms:alternative>
-            <dc:creator><![CDATA[Pietro Guadagnano]]></dc:creator>
         </item>
     </channel>
 </rss>

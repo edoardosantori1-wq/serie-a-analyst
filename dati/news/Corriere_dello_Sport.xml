@@ -5,7 +5,24 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Tue, 01 Dec 2026 15:14:03 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 01 Dec 2026 17:58:20 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Il Torino perde Cacciamani: le condizioni e i tempi di recupero]]></title>
+            <description><![CDATA[Il centrocampista dei granata dovr&agrave; rimanere fuori dopo l&#39;infortunio accusato nella scorsa partita di campionato contro la Lazio]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/torino/2026/12/01-152974749/il_torino_perde_cacciamani_le_condizioni_e_i_tempi_di_recupero/</link>
+            <guid isPermaLink="false">sn:cds:152974749</guid>
+            <category><![CDATA[cacciamani]]></category>
+            <category><![CDATA[Torino]]></category>
+            <pubDate>Tue, 01 Dec 2026 16:16:39 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/01/161319227-47daba5c-7db8-4426-a769-dd3ab31cab68.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/01/161319227-47daba5c-7db8-4426-a769-dd3ab31cab68.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/01/161319227-47daba5c-7db8-4426-a769-dd3ab31cab68.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Il centrocampista dei granata dovr&agrave; rimanere fuori dopo l&#39;infortunio accusato nella scorsa partita di campionato contro la Lazio]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Juve, miraggio Champions: resta il 7%, a Spalletti servono 75 punti]]></title>
             <description><![CDATA[Un terzo di campionato e il ritardo dei bianconeri &egrave; gi&agrave; arrivato ai limiti. La soglia si sta alzando rispetto all&rsquo;anno scorso&nbsp;]]></description>
@@ -506,23 +523,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Prima della tripletta di sabato col Frosinone, lo slovacco l&#39;aveva gi&agrave; fatto tre volte: e in nazionale gli era bastato un solo pallone per diventare un eroe]]></dcterms:alternative>
             <dc:creator><![CDATA[Giulia Mazzi]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Cardinale: &quot;In settimana il Milan far&agrave; un annuncio importante&quot;]]></title>
-            <description><![CDATA[Le dichiarazioni rilasciate dal proprietario del club rossonero a poche ore dalla sfida con il Cagliari di Pisacane]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/milan/2026/11/30-152953043/cardinale_in_settimana_il_milan_far_un_annuncio_importante/</link>
-            <guid isPermaLink="false">sn:cds:152953043</guid>
-            <category><![CDATA[cardinale]]></category>
-            <category><![CDATA[Milan]]></category>
-            <pubDate>Mon, 30 Nov 2026 17:02:19 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/30/165107191-d668ef1b-3bee-4999-b84d-63cdf27edde4.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/30/165107191-d668ef1b-3bee-4999-b84d-63cdf27edde4.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>AC Milan via Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/30/165107191-d668ef1b-3bee-4999-b84d-63cdf27edde4.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Le dichiarazioni rilasciate dal proprietario del club rossonero a poche ore dalla sfida con il Cagliari di Pisacane]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
     </channel>
 </rss>

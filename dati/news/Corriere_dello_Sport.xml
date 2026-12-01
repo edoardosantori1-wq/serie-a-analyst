@@ -5,7 +5,111 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Tue, 01 Dec 2026 12:07:27 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 01 Dec 2026 15:14:03 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Juve, miraggio Champions: resta il 7%, a Spalletti servono 75 punti]]></title>
+            <description><![CDATA[Un terzo di campionato e il ritardo dei bianconeri &egrave; gi&agrave; arrivato ai limiti. La soglia si sta alzando rispetto all&rsquo;anno scorso&nbsp;]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/12/01-152965137/juve_miraggio_champions_resta_il_7_a_spalletti_servono_75_punti/</link>
+            <guid isPermaLink="false">sn:cds:152965137</guid>
+            <category><![CDATA[oggi]]></category>
+            <category><![CDATA[juve]]></category>
+            <category><![CDATA[Champions]]></category>
+            <pubDate>Tue, 01 Dec 2026 15:10:51 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/01/072604578-988bb04b-3130-43f9-8f3b-574944d952cd.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/01/072604578-988bb04b-3130-43f9-8f3b-574944d952cd.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/01/072604578-988bb04b-3130-43f9-8f3b-574944d952cd.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Un terzo di campionato e il ritardo dei bianconeri &egrave; gi&agrave; arrivato ai limiti. La soglia si sta alzando rispetto all&rsquo;anno scorso&nbsp;]]></dcterms:alternative>
+            <dc:creator><![CDATA[Fabrizio Patania]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[<p>Il mercato invernale della Roma tra vincoli e paletti, Galantic spiega: &quot;Faremo il possibile, ma...&quot;</p>
+]]></title>
+            <description><![CDATA[Le dichiarazioni del CEO del club giallorosso in vista di gennaio]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/01-152973461/il_mercato_invernale_della_roma_tra_vincoli_e_paletti_galantic_spiega_faremo_il_possibile_ma_/</link>
+            <guid isPermaLink="false">sn:cds:152973461</guid>
+            <category><![CDATA[Roma]]></category>
+            <category><![CDATA[Galantic]]></category>
+            <pubDate>Tue, 01 Dec 2026 15:02:05 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/01/150103920-45d42880-5e47-46eb-b7d7-e159ed412d44.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/01/150103920-45d42880-5e47-46eb-b7d7-e159ed412d44.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>AS Roma via Getty Images</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/01/150103920-45d42880-5e47-46eb-b7d7-e159ed412d44.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Le dichiarazioni del CEO del club giallorosso in vista di gennaio]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Ufficiale la relazione tra la tennista Giovanardi e Buongiorno: la dolce dedica sui social]]></title>
+            <description><![CDATA[Il messaggio per il difensore: &quot;Non vedo l&#39;ora di tornare a cercare i tuoi occhi in campo. Sempre dalla tua parte&quot;]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/01-152973346/ufficiale_la_relazione_tra_la_tennista_giovanardi_e_buongiorno_la_dolce_dedica_sui_social/</link>
+            <guid isPermaLink="false">sn:cds:152973346</guid>
+            <category><![CDATA[napoli]]></category>
+            <category><![CDATA[Buongiorno]]></category>
+            <category><![CDATA[Giovanardi]]></category>
+            <pubDate>Tue, 01 Dec 2026 14:40:44 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/01/144038438-8b41678b-86af-4f16-8a88-d3ed1eed7ab1.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/01/144038438-8b41678b-86af-4f16-8a88-d3ed1eed7ab1.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/01/144038438-8b41678b-86af-4f16-8a88-d3ed1eed7ab1.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Il messaggio per il difensore: &quot;Non vedo l&#39;ora di tornare a cercare i tuoi occhi in campo. Sempre dalla tua parte&quot;]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Krstovic, frattura al naso dopo la gomitata di Gandelman: con la Lazio giocher&agrave; con una mascherina]]></title>
+            <description><![CDATA[Il centravanti montenegrino ha riportato una frattura composta delle ossa nasali dopo lo scontro a Lecce: da domani torner&agrave; ad allenarsi]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/atalanta/2026/12/01-152973148/krstovic_frattura_al_naso_dopo_la_gomitata_di_gandelman_con_la_lazio_giocher_con_una_mascherina/</link>
+            <guid isPermaLink="false">sn:cds:152973148</guid>
+            <pubDate>Tue, 01 Dec 2026 14:29:34 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/01/142920968-cf051980-0ba6-4f62-a707-84d2ce11d8a9.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/01/142920968-cf051980-0ba6-4f62-a707-84d2ce11d8a9.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/01/142920968-cf051980-0ba6-4f62-a707-84d2ce11d8a9.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Il centravanti montenegrino ha riportato una frattura composta delle ossa nasali dopo lo scontro a Lecce: da domani torner&agrave; ad allenarsi]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Il discorso di De Laurentiis alla cena: &quot;Il Napoli punter&agrave; in alto anche nel 2027&quot;]]></title>
+            <description><![CDATA[Il presidente del club partenopeo ha svelato gli obiettivi futuri nel corso della cena di Natale]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/01-152971191/il_discorso_di_de_laurentiis_alla_cena_il_napoli_punter_in_alto_anche_nel_2027/</link>
+            <guid isPermaLink="false">sn:cds:152971191</guid>
+            <category><![CDATA[napoli]]></category>
+            <category><![CDATA[De Laurentiis]]></category>
+            <pubDate>Tue, 01 Dec 2026 12:40:47 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/01/124043538-3e11230d-317c-490b-8612-66d5061b07b0.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/01/124043538-3e11230d-317c-490b-8612-66d5061b07b0.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/01/124043538-3e11230d-317c-490b-8612-66d5061b07b0.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Il presidente del club partenopeo ha svelato gli obiettivi futuri nel corso della cena di Natale]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[<p>Kolo Muani, due giornate di squalifica dopo l&#39;espulsione in Como-Juve</p>
+]]></title>
+            <description><![CDATA[Ecco quali partite salter&agrave; l&#39;attaccante francese (che &egrave; stato anche multato) dopo la follia del Sinigaglia]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/12/01-152970242/kolo_muani_due_giornate_di_squalifica_dopo_l_espulsione_in_como-juve/</link>
+            <guid isPermaLink="false">sn:cds:152970242</guid>
+            <category><![CDATA[Kolo Muani]]></category>
+            <category><![CDATA[Juventus]]></category>
+            <pubDate>Tue, 01 Dec 2026 12:13:47 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/01/150941756-3e94fe5b-a540-41f4-8e9a-fb38fcf958da.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/01/150941756-3e94fe5b-a540-41f4-8e9a-fb38fcf958da.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>Getty Images</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/01/150941756-3e94fe5b-a540-41f4-8e9a-fb38fcf958da.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Ecco quali partite salter&agrave; l&#39;attaccante francese (che &egrave; stato anche multato) dopo la follia del Sinigaglia]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Il Bologna cerca gol: Palladino rilancia Piccoli da titolare]]></title>
             <description><![CDATA[L&#39;ex attaccante dell&#39;Atalanta, superato l&rsquo;infortunio, vuole ristabilire le gerarchie rossobl&ugrave;: idee e soluzioni in vista della Roma]]></description>
@@ -419,110 +523,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Le dichiarazioni rilasciate dal proprietario del club rossonero a poche ore dalla sfida con il Cagliari di Pisacane]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Bologna, ufficiale il rinnovo di Bernardeschi: tutti i dettagli del contratto]]></title>
-            <description><![CDATA[L&#39;annuncio della societ&agrave; emiliana a margine della firma del fantasista ex Juve e Fiorentina sul nuovo contratto]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/bologna/2026/11/30-152953029/bologna_ufficiale_il_rinnovo_di_bernardeschi_tutti_i_dettagli_del_contratto/</link>
-            <guid isPermaLink="false">sn:cds:152953029</guid>
-            <category><![CDATA[Bologna]]></category>
-            <category><![CDATA[Bernardeschi]]></category>
-            <pubDate>Mon, 30 Nov 2026 16:38:49 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/30/162831202-aa3322b0-0753-4ceb-9ffb-22dc4af688d4.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/30/162831202-aa3322b0-0753-4ceb-9ffb-22dc4af688d4.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Bologna FC</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/30/162831202-aa3322b0-0753-4ceb-9ffb-22dc4af688d4.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[L&#39;annuncio della societ&agrave; emiliana a margine della firma del fantasista ex Juve e Fiorentina sul nuovo contratto]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Pisilli al fianco di UNICEF: il centrocampista della Roma incontra i bambini ricoverati al Gemelli&nbsp;]]></title>
-            <description><![CDATA[A Natale torna il regalo sospeso disegnato da Merioone, lo street artist romano che anche quest&rsquo;anno ha illustrato gli speciali cofanetti&nbsp;]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/11/30-152953015/pisilli_al_fianco_di_unicef_il_centrocampista_della_roma_incontra_i_bambini_ricoverati_al_gemelli/</link>
-            <guid isPermaLink="false">sn:cds:152953015</guid>
-            <category><![CDATA[Pisilli]]></category>
-            <category><![CDATA[Unicef]]></category>
-            <category><![CDATA[Gemelli]]></category>
-            <pubDate>Mon, 30 Nov 2026 16:19:34 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/30/161356964-979469c9-7f33-4997-8d31-05348b6d04df.jpeg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/30/161356964-979469c9-7f33-4997-8d31-05348b6d04df.jpeg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/30/161356964-979469c9-7f33-4997-8d31-05348b6d04df.jpeg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[A Natale torna il regalo sospeso disegnato da Merioone, lo street artist romano che anche quest&rsquo;anno ha illustrato gli speciali cofanetti&nbsp;]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Retroscena Malen, svela per la prima volta il metodo Gasperini: &quot;Mi chiama in ufficio e non sempre &egrave; piacevole. Ma una volta dopo il Milan...&quot;]]></title>
-            <description><![CDATA[&quot;Nos&quot; a Trigoria per intervistare l&#39;attaccante olandese e il suo rinascimento romano: ecco tutto quello che ha raccontato]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/11/30-152951632/retroscena_malen_svela_per_la_prima_volta_il_metodo_gasperini_mi_chiama_in_ufficio_e_non_sempre_piacevole_ma_una_volta_d/</link>
-            <guid isPermaLink="false">sn:cds:152951632</guid>
-            <category><![CDATA[asRoma]]></category>
-            <category><![CDATA[malen]]></category>
-            <pubDate>Mon, 30 Nov 2026 13:44:43 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/30/133340002-ea40c4b1-70c1-4e18-bbf9-b7e7a73de331.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/30/133340002-ea40c4b1-70c1-4e18-bbf9-b7e7a73de331.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>ANSA</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/30/133340002-ea40c4b1-70c1-4e18-bbf9-b7e7a73de331.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[&quot;Nos&quot; a Trigoria per intervistare l&#39;attaccante olandese e il suo rinascimento romano: ecco tutto quello che ha raccontato]]></dcterms:alternative>
-            <dc:creator><![CDATA[Chiara Zucchelli]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Salvatore Esposito da De Bruyne ad Allegri: &quot;Io avrei tenuto Conte ma come si pu&ograve; contestare De Laurentiis?&quot;]]></title>
-            <description><![CDATA[L&#39;attore torna su Sky con la seconda stagione di &quot;Piedone - Uno sbirro a Napoli&quot;. Con lui abbiamo chiacchierato della serie e anche di calcio: &quot;Aurelio dovrebbe organizzare una festa a piazza del Plebiscito per annunciare il rinnovo di McTominay&quot;]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/11/30-152951612/salvatore_esposito_da_de_bruyne_ad_allegri_io_avrei_tenuto_conte_ma_come_si_pu_contestare_de_laurentiis_/</link>
-            <guid isPermaLink="false">sn:cds:152951612</guid>
-            <pubDate>Mon, 30 Nov 2026 13:07:34 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/30/130557190-0e5551c5-6576-4a5f-a711-f50dfb48fe39.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/30/130557190-0e5551c5-6576-4a5f-a711-f50dfb48fe39.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/30/130557190-0e5551c5-6576-4a5f-a711-f50dfb48fe39.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[L&#39;attore torna su Sky con la seconda stagione di &quot;Piedone - Uno sbirro a Napoli&quot;. Con lui abbiamo chiacchierato della serie e anche di calcio: &quot;Aurelio dovrebbe organizzare una festa a piazza del Plebiscito per annunciare il rinnovo di McTominay&quot;]]></dcterms:alternative>
-            <dc:creator><![CDATA[Simone Zizzari]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Fiorentina, avanti con Vanoli ma ritiro finito: 48 ore di libert&agrave; per ricaricarsi]]></title>
-            <description><![CDATA[Tudor, Motta o Andreazzoli in caso di nuovi stop. Il ds Paratici: &quot;Trasparenza con Vanoli, ha valori&quot;]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/fiorentina/2026/11/30-152951086/fiorentina_avanti_con_vanoli_ma_ritiro_finito_48_ore_di_libert_per_ricaricarsi/</link>
-            <guid isPermaLink="false">sn:cds:152951086</guid>
-            <category><![CDATA[Serie A]]></category>
-            <category><![CDATA[Fiorentina]]></category>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[vanoli]]></category>
-            <pubDate>Mon, 30 Nov 2026 11:56:02 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/30/113630885-3b3a2a32-edcb-498c-87f5-8f980d422734.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/30/113630885-3b3a2a32-edcb-498c-87f5-8f980d422734.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/30/113630885-3b3a2a32-edcb-498c-87f5-8f980d422734.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Tudor, Motta o Andreazzoli in caso di nuovi stop. Il ds Paratici: &quot;Trasparenza con Vanoli, ha valori&quot;]]></dcterms:alternative>
-            <dc:creator><![CDATA[Niccolo Santi]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Fiorentina, la crisi &egrave; biennale]]></title>
-            <description><![CDATA[Guardare le partite fanno provare angoscia anche a chi non tifa la squadra toscana: c&#39;&egrave; il niente, il vuoto assoluto]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/fiorentina/2026/11/30-152951066/fiorentina_la_crisi_biennale/</link>
-            <guid isPermaLink="false">sn:cds:152951066</guid>
-            <category><![CDATA[Serie A]]></category>
-            <category><![CDATA[Fiorentina]]></category>
-            <category><![CDATA[oggi]]></category>
-            <pubDate>Mon, 30 Nov 2026 11:33:29 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/30/112109778-35f93551-e2af-46ac-9c00-15688eea47b7.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/30/112109778-35f93551-e2af-46ac-9c00-15688eea47b7.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/30/112109778-35f93551-e2af-46ac-9c00-15688eea47b7.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Guardare le partite fanno provare angoscia anche a chi non tifa la squadra toscana: c&#39;&egrave; il niente, il vuoto assoluto]]></dcterms:alternative>
-            <dc:creator><![CDATA[Alberto Polverosi]]></dc:creator>
         </item>
     </channel>
 </rss>

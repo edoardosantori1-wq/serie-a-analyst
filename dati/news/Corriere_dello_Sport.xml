@@ -5,7 +5,129 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 02 Dec 2026 07:16:04 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 02 Dec 2026 10:34:49 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[La squadra che non c&rsquo;&egrave;]]></title>
+            <description><![CDATA[La Fiorentina &egrave; il problema: tifosi inferociti e quattro punti interrogativi]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/fiorentina/2026/12/02-152987227/la_squadra_che_non_c/</link>
+            <guid isPermaLink="false">sn:cds:152987227</guid>
+            <category><![CDATA[oggi]]></category>
+            <category><![CDATA[Fiorentina]]></category>
+            <pubDate>Wed, 02 Dec 2026 10:08:30 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/02/100350107-66271e1f-91b4-4b47-81a7-c2389e540be6.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/02/100350107-66271e1f-91b4-4b47-81a7-c2389e540be6.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>ANSA</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/02/100350107-66271e1f-91b4-4b47-81a7-c2389e540be6.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[La Fiorentina &egrave; il problema: tifosi inferociti e quattro punti interrogativi]]></dcterms:alternative>
+            <dc:creator><![CDATA[Alberto Polverosi]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Mix Vanoli, con l&rsquo;Udinese 4 variazioni in 90 minuti]]></title>
+            <description><![CDATA[Il tecnico della Fiorentina cerca un&rsquo;identit&agrave;: servono certezze]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/fiorentina/2026/12/02-152987032/mix_vanoli_con_ludinese_4_variazioni_in_90_minuti/</link>
+            <guid isPermaLink="false">sn:cds:152987032</guid>
+            <category><![CDATA[vanoli]]></category>
+            <category><![CDATA[Fiorentina]]></category>
+            <category><![CDATA[oggi]]></category>
+            <pubDate>Wed, 02 Dec 2026 09:52:39 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/02/094946820-8d6e4b5c-5f5c-4c5b-87c8-58657c3c903d.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/02/094946820-8d6e4b5c-5f5c-4c5b-87c8-58657c3c903d.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>Getty Images</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/02/094946820-8d6e4b5c-5f5c-4c5b-87c8-58657c3c903d.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Il tecnico della Fiorentina cerca un&rsquo;identit&agrave;: servono certezze]]></dcterms:alternative>
+            <dc:creator><![CDATA[Francesco Gensini]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[I padroni al centro del Bologna]]></title>
+            <description><![CDATA[Ferguson-Pobega coppia di ferro inamovibile per Palladino, mentre Moro sembra sceso nelle gerarchie &nbsp;]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/bologna/2026/12/02-152986553/i_padroni_al_centro_del_bologna/</link>
+            <guid isPermaLink="false">sn:cds:152986553</guid>
+            <category><![CDATA[Bologna]]></category>
+            <category><![CDATA[oggi]]></category>
+            <pubDate>Wed, 02 Dec 2026 09:38:15 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/02/093526745-53aa547d-0802-460f-b28c-20dd0fa37234.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/02/093526745-53aa547d-0802-460f-b28c-20dd0fa37234.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/02/093526745-53aa547d-0802-460f-b28c-20dd0fa37234.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Ferguson-Pobega coppia di ferro inamovibile per Palladino, mentre Moro sembra sceso nelle gerarchie &nbsp;]]></dcterms:alternative>
+            <dc:creator><![CDATA[Stefano Brunetti]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[La squadra di Gerry]]></title>
+            <description><![CDATA[I rossoneri stanno trovando solidit&agrave;: l&#39;arrivo di Krosche lo conferma]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/milan/2026/12/02-152986260/la_squadra_di_gerry/</link>
+            <guid isPermaLink="false">sn:cds:152986260</guid>
+            <category><![CDATA[Milan]]></category>
+            <category><![CDATA[oggi]]></category>
+            <pubDate>Wed, 02 Dec 2026 09:23:29 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/14/081245866-6e21f2ea-9b59-4bcd-9030-04dbe75e0b06.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/14/081245866-6e21f2ea-9b59-4bcd-9030-04dbe75e0b06.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>Getty Images</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/14/081245866-6e21f2ea-9b59-4bcd-9030-04dbe75e0b06.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[I rossoneri stanno trovando solidit&agrave;: l&#39;arrivo di Krosche lo conferma]]></dcterms:alternative>
+            <dc:creator><![CDATA[Franco Ordine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Questione di fili]]></title>
+            <description><![CDATA[Kolo Muani e Spalletti in confusione... ma la societ&agrave;?]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/12/02-152986159/questione_di_fili/</link>
+            <guid isPermaLink="false">sn:cds:152986159</guid>
+            <category><![CDATA[oggi]]></category>
+            <category><![CDATA[Juventus]]></category>
+            <pubDate>Wed, 02 Dec 2026 09:16:57 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/02/091621190-10a746f8-cbae-4dec-aecd-1371a18d040f.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/02/091621190-10a746f8-cbae-4dec-aecd-1371a18d040f.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>ANSA</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/02/091621190-10a746f8-cbae-4dec-aecd-1371a18d040f.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Kolo Muani e Spalletti in confusione... ma la societ&agrave;?]]></dcterms:alternative>
+            <dc:creator><![CDATA[Vittorio Oreggia]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Kolo, Pacho, Marmoush: dentro il metodo Krosche]]></title>
+            <description><![CDATA[All&rsquo;Eintracht una missione, al Milan un&rsquo;altra:&nbsp;giocatori presi a poco e rivenduti a tantol Ora serviranno anche i top player]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/milan/2026/12/02-152986056/kolo_pacho_marmoush_dentro_il_metodo_krosche/</link>
+            <guid isPermaLink="false">sn:cds:152986056</guid>
+            <category><![CDATA[Milan]]></category>
+            <category><![CDATA[Krosche]]></category>
+            <category><![CDATA[oggi]]></category>
+            <pubDate>Wed, 02 Dec 2026 09:08:17 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/02/090309358-f6e545e1-38cb-4abc-97d0-b3f9c1fa790a.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/02/090309358-f6e545e1-38cb-4abc-97d0-b3f9c1fa790a.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>AC Milan via Getty Images</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/02/090309358-f6e545e1-38cb-4abc-97d0-b3f9c1fa790a.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[All&rsquo;Eintracht una missione, al Milan un&rsquo;altra:&nbsp;giocatori presi a poco e rivenduti a tantol Ora serviranno anche i top player]]></dcterms:alternative>
+            <dc:creator><![CDATA[Antonello Gioia]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Juve, Spalletti e il nodo tattico: con la difesa a tre ha vinto 6 gare su 10]]></title>
+            <description><![CDATA[Un rigiro di moduli e soluzioni, solo due volte con la stessa formazione in 18 partite. Manca l&rsquo;equilibrio]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/12/02-152983398/juve_spalletti_e_il_nodo_tattico_con_la_difesa_a_tre_ha_vinto_6_gare_su_10/</link>
+            <guid isPermaLink="false">sn:cds:152983398</guid>
+            <category><![CDATA[oggi]]></category>
+            <category><![CDATA[juve]]></category>
+            <category><![CDATA[Spalletti]]></category>
+            <pubDate>Wed, 02 Dec 2026 08:30:59 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/02/062749844-8cd7382c-4e80-4fd1-a28e-fdd6b89cba84.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/02/062749844-8cd7382c-4e80-4fd1-a28e-fdd6b89cba84.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>Juventus FC via Getty Images</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/02/062749844-8cd7382c-4e80-4fd1-a28e-fdd6b89cba84.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Un rigiro di moduli e soluzioni, solo due volte con la stessa formazione in 18 partite. Manca l&rsquo;equilibrio]]></dcterms:alternative>
+            <dc:creator><![CDATA[Fabrizio Patania]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Juve, Yildiz si allena con il gruppo: rientro vicino]]></title>
             <description><![CDATA[Progressi quotidiani sotto gli occhi di Spalletti, cos&igrave; il turco &egrave; pronto a giocare. Ecco la possibile data]]></description>
@@ -410,124 +532,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Leggi il commento sui problemi in zona gol degli attaccanti di Milan e Cagliari dopo la sfida dell&#39;Unipol Domus]]></dcterms:alternative>
             <dc:creator><![CDATA[Franco Ordine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Krosche nuovo Ceo of Football del Milan: &quot;Definir&agrave; le strategie di mercato con Cardinale&quot;&nbsp;]]></title>
-            <description><![CDATA[La nomina rafforza la struttura dirigenziale del club sotto la guida del numero uno di RedBird e sostiene le ambizioni sportive di lungo periodo]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/milan/2026/12/01-152965777/krosche_nuovo_ceo_of_football_del_milan_definir_le_strategie_di_mercato_con_cardinale/</link>
-            <guid isPermaLink="false">sn:cds:152965777</guid>
-            <category><![CDATA[Krosche]]></category>
-            <category><![CDATA[Milan]]></category>
-            <category><![CDATA[cardinale]]></category>
-            <pubDate>Tue, 01 Dec 2026 08:15:11 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/01/081315924-039b1848-e86f-469c-9dad-e07bf27f7fb7.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/01/081315924-039b1848-e86f-469c-9dad-e07bf27f7fb7.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/01/081315924-039b1848-e86f-469c-9dad-e07bf27f7fb7.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[La nomina rafforza la struttura dirigenziale del club sotto la guida del numero uno di RedBird e sostiene le ambizioni sportive di lungo periodo]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Roma, gli Stati Generali per l&rsquo;ala di Gasperini: ci sar&agrave; almeno un colpo a gennaio]]></title>
-            <description><![CDATA[L&rsquo;attaccante e l&rsquo;esterno, l&rsquo;impegno del club. Vertice a Trigoria tra la propriet&agrave;, Galantic, il ds D&rsquo;Amico e il tecnico]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/01-152965519/roma_gli_stati_generali_per_lala_di_gasperini_ci_sar_almeno_un_colpo_a_gennaio/</link>
-            <guid isPermaLink="false">sn:cds:152965519</guid>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[Roma]]></category>
-            <pubDate>Tue, 01 Dec 2026 08:13:52 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/01/073905208-84610134-3cb9-40e4-96c2-9e66c6b04ef4.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/01/073905208-84610134-3cb9-40e4-96c2-9e66c6b04ef4.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/01/073905208-84610134-3cb9-40e4-96c2-9e66c6b04ef4.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[L&rsquo;attaccante e l&rsquo;esterno, l&rsquo;impegno del club. Vertice a Trigoria tra la propriet&agrave;, Galantic, il ds D&rsquo;Amico e il tecnico]]></dcterms:alternative>
-            <dc:creator><![CDATA[Giorgio Marota]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Orsato, no rigore e il VAR sbaglia: il retroscena]]></title>
-            <description><![CDATA[Il designatore analizza il tocco di braccio di Caleta-Car nel corso di Sassuolo-Napoli]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/01-152965030/orsato_no_rigore_e_il_var_sbaglia_il_retroscena/</link>
-            <guid isPermaLink="false">sn:cds:152965030</guid>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[guida]]></category>
-            <category><![CDATA[napoli]]></category>
-            <pubDate>Tue, 01 Dec 2026 08:01:00 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/01/071918720-175dc4ba-e8e2-4333-b45b-ae7b43431e16.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/01/071918720-175dc4ba-e8e2-4333-b45b-ae7b43431e16.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/01/071918720-175dc4ba-e8e2-4333-b45b-ae7b43431e16.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il designatore analizza il tocco di braccio di Caleta-Car nel corso di Sassuolo-Napoli]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Napoli, in 13 giornate di A solo 19 reti: urgono rinforzi sul mercato]]></title>
-            <description><![CDATA[Seri problemi realizzativi per la squadra di Allegri in campionato: ha il nono attacco e le punte incidono per un terzo sul totale&nbsp;]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/01-152965015/napoli_in_13_giornate_di_a_solo_19_reti_urgono_rinforzi_sul_mercato/</link>
-            <guid isPermaLink="false">sn:cds:152965015</guid>
-            <pubDate>Tue, 01 Dec 2026 07:32:30 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/01/070509564-f8aea43b-d881-475c-bf73-a58d4a895b69.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/01/070509564-f8aea43b-d881-475c-bf73-a58d4a895b69.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/01/070509564-f8aea43b-d881-475c-bf73-a58d4a895b69.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Seri problemi realizzativi per la squadra di Allegri in campionato: ha il nono attacco e le punte incidono per un terzo sul totale&nbsp;]]></dcterms:alternative>
-            <dc:creator><![CDATA[Fabio Mandarini]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Festa Napoli, De Laurentiis e istituzioni uniti per lo stadio]]></title>
-            <description><![CDATA[Ieri sera la festa: in 700 al Christmas party. Il piano del presidente per il nuovo impianto]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/01-152963592/festa_napoli_de_laurentiis_e_istituzioni_uniti_per_lo_stadio/</link>
-            <guid isPermaLink="false">sn:cds:152963592</guid>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[napoli]]></category>
-            <category><![CDATA[De Laurentiis]]></category>
-            <pubDate>Tue, 01 Dec 2026 07:32:10 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/01/062922869-c572cb69-1afe-4c88-90a7-4ae937230fd3.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/01/062922869-c572cb69-1afe-4c88-90a7-4ae937230fd3.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/01/062922869-c572cb69-1afe-4c88-90a7-4ae937230fd3.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Ieri sera la festa: in 700 al Christmas party. Il piano del presidente per il nuovo impianto]]></dcterms:alternative>
-            <dc:creator><![CDATA[Fabio Mandarini]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[La Lazio aspetta il via per il mercato di gennaio: tutte le certezze di Lotito]]></title>
-            <description><![CDATA[L&#39;ok servir&agrave; anche per i riscatti di giugno. Conti inviati alla Commissione, il presidente &egrave; sicuro: &quot;Siamo in grado di sbloccare&quot;]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/01-152963404/la_lazio_aspetta_il_via_per_il_mercato_di_gennaio_tutte_le_certezze_di_lotito/</link>
-            <guid isPermaLink="false">sn:cds:152963404</guid>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[Lazio]]></category>
-            <pubDate>Tue, 01 Dec 2026 07:06:03 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/01/061332202-f7b8111a-fa6c-48a3-8797-62b7edc71d13.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/01/061332202-f7b8111a-fa6c-48a3-8797-62b7edc71d13.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/01/061332202-f7b8111a-fa6c-48a3-8797-62b7edc71d13.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[L&#39;ok servir&agrave; anche per i riscatti di giugno. Conti inviati alla Commissione, il presidente &egrave; sicuro: &quot;Siamo in grado di sbloccare&quot;]]></dcterms:alternative>
-            <dc:creator><![CDATA[Daniele Rindone]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[La doppia sfida ai maestri Sarri e Gasperini: Gattuso e la Lazio hanno una strategia]]></title>
-            <description><![CDATA[Rino ha studiato i due tecnici e oggi ripropone un mix delle loro filosofie. L&rsquo;ordine non cambia: &quot;Giocheremo a viso aperto&quot;&nbsp;&nbsp;]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/01-152963403/la_doppia_sfida_ai_maestri_sarri_e_gasperini_gattuso_e_la_lazio_hanno_una_strategia/</link>
-            <guid isPermaLink="false">sn:cds:152963403</guid>
-            <pubDate>Tue, 01 Dec 2026 06:53:55 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/01/060410646-721111c3-ebdb-4795-9061-adb638724af2.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/01/060410646-721111c3-ebdb-4795-9061-adb638724af2.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/01/060410646-721111c3-ebdb-4795-9061-adb638724af2.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Rino ha studiato i due tecnici e oggi ripropone un mix delle loro filosofie. L&rsquo;ordine non cambia: &quot;Giocheremo a viso aperto&quot;&nbsp;&nbsp;]]></dcterms:alternative>
-            <dc:creator><![CDATA[Daniele Rindone]]></dc:creator>
         </item>
     </channel>
 </rss>

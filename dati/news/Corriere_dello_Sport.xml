@@ -5,7 +5,112 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 02 Dec 2026 04:22:09 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 02 Dec 2026 07:16:04 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Juve, Yildiz si allena con il gruppo: rientro vicino]]></title>
+            <description><![CDATA[Progressi quotidiani sotto gli occhi di Spalletti, cos&igrave; il turco &egrave; pronto a giocare. Ecco la possibile data]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/12/02-152984239/juve_yildiz_si_allena_con_il_gruppo_rientro_vicino/</link>
+            <guid isPermaLink="false">sn:cds:152984239</guid>
+            <category><![CDATA[oggi]]></category>
+            <category><![CDATA[juve]]></category>
+            <category><![CDATA[Yildiz]]></category>
+            <pubDate>Wed, 02 Dec 2026 07:08:30 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/02/064556160-b95bb5ba-fea9-435e-b129-bdec6d14cd19.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/02/064556160-b95bb5ba-fea9-435e-b129-bdec6d14cd19.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/02/064556160-b95bb5ba-fea9-435e-b129-bdec6d14cd19.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Progressi quotidiani sotto gli occhi di Spalletti, cos&igrave; il turco &egrave; pronto a giocare. Ecco la possibile data]]></dcterms:alternative>
+            <dc:creator><![CDATA[Filippo Bonsignore]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Napoli, futuro al bivio: &egrave; lo stadio il colpo di De Laurentiis per il 2027&nbsp;]]></title>
+            <description><![CDATA[Il quarto posto &egrave; a 11 punti, la rosa va rigenerata. Ecco le idee del presidente azzurro per il futuro]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/02-152983396/napoli_futuro_al_bivio_lo_stadio_il_colpo_di_de_laurentiis_per_il_2027/</link>
+            <guid isPermaLink="false">sn:cds:152983396</guid>
+            <category><![CDATA[oggi]]></category>
+            <category><![CDATA[napoli]]></category>
+            <category><![CDATA[De Laurentiis]]></category>
+            <pubDate>Wed, 02 Dec 2026 06:59:12 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/02/062525834-bbe4b183-dfdc-47ae-a3e7-a888616eaa7a.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/02/062525834-bbe4b183-dfdc-47ae-a3e7-a888616eaa7a.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>Getty Images</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/02/062525834-bbe4b183-dfdc-47ae-a3e7-a888616eaa7a.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Il quarto posto &egrave; a 11 punti, la rosa va rigenerata. Ecco le idee del presidente azzurro per il futuro]]></dcterms:alternative>
+            <dc:creator><![CDATA[Fabio Mandarini]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Napoli, De Bruyne ancora a parte: &egrave; in dubbio per il Lecce]]></title>
+            <description><![CDATA[Allegri spera che sabato il belga andr&agrave; almeno in panchina dopo l&rsquo;ultimo forfait per affaticamento]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/02-152983395/napoli_de_bruyne_ancora_a_parte_in_dubbio_per_il_lecce/</link>
+            <guid isPermaLink="false">sn:cds:152983395</guid>
+            <category><![CDATA[oggi]]></category>
+            <category><![CDATA[napoli]]></category>
+            <category><![CDATA[De Bruyne]]></category>
+            <pubDate>Wed, 02 Dec 2026 06:57:25 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/02/062108313-57448710-b65a-4bab-97f7-d8599b3e12a1.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/02/062108313-57448710-b65a-4bab-97f7-d8599b3e12a1.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>FOTO GIANLUCA MOSCA</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/02/062108313-57448710-b65a-4bab-97f7-d8599b3e12a1.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Allegri spera che sabato il belga andr&agrave; almeno in panchina dopo l&rsquo;ultimo forfait per affaticamento]]></dcterms:alternative>
+            <dc:creator><![CDATA[Fabio Mandarini]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Lazio, zero rischi sulla strada di Taylor: obiettivo derby]]></title>
+            <description><![CDATA[L&rsquo;olandese migliora ma niente rush per domenica: l&rsquo;obiettivo &egrave; arrivare al derby da titolare&nbsp;]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/02-152983363/lazio_zero_rischi_sulla_strada_di_taylor_obiettivo_derby/</link>
+            <guid isPermaLink="false">sn:cds:152983363</guid>
+            <category><![CDATA[oggi]]></category>
+            <category><![CDATA[Lazio]]></category>
+            <category><![CDATA[Taylor]]></category>
+            <pubDate>Wed, 02 Dec 2026 06:56:24 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/02/054924658-17dca396-e718-4c59-9639-61d76e6d99bc.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/02/054924658-17dca396-e718-4c59-9639-61d76e6d99bc.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>Getty Images</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/02/054924658-17dca396-e718-4c59-9639-61d76e6d99bc.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[L&rsquo;olandese migliora ma niente rush per domenica: l&rsquo;obiettivo &egrave; arrivare al derby da titolare&nbsp;]]></dcterms:alternative>
+            <dc:creator><![CDATA[Carlo Roscito]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Lotito: &quot;Il presidente si contesta altrove. Felice, zero rivincite&quot;]]></title>
+            <description><![CDATA[Il numero uno del club fa i complimenti a Gattuso: &quot;Grandi valori umani, &egrave; uno di famiglia&quot;. Sui tifosi: &quot;Sono un valore se sostengono la squadra...&quot;]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/02-152983361/lotito_il_presidente_si_contesta_altrove_felice_zero_rivincite/</link>
+            <guid isPermaLink="false">sn:cds:152983361</guid>
+            <category><![CDATA[oggi]]></category>
+            <category><![CDATA[Lotito]]></category>
+            <category><![CDATA[Lazio]]></category>
+            <pubDate>Wed, 02 Dec 2026 06:56:05 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/02/054304567-56f2e2b5-aa04-495e-a4f9-8277c81d4b72.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/02/054304567-56f2e2b5-aa04-495e-a4f9-8277c81d4b72.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>ANSA</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/02/054304567-56f2e2b5-aa04-495e-a4f9-8277c81d4b72.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Il numero uno del club fa i complimenti a Gattuso: &quot;Grandi valori umani, &egrave; uno di famiglia&quot;. Sui tifosi: &quot;Sono un valore se sostengono la squadra...&quot;]]></dcterms:alternative>
+            <dc:creator><![CDATA[Marco Ercole]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Roma, sponsor e U23: il club &egrave; al lavoro]]></title>
+            <description><![CDATA[Il piano del club: dal lavoro con Adidas al settore giovanile, fino al nuovo stadio. Tutte le novit&agrave;]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/02-152983359/roma_sponsor_e_u23_il_club_al_lavoro/</link>
+            <guid isPermaLink="false">sn:cds:152983359</guid>
+            <pubDate>Wed, 02 Dec 2026 06:53:56 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/02/054018562-9574eb1d-eb53-415a-9dd9-f4854c5321ce.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/02/054018562-9574eb1d-eb53-415a-9dd9-f4854c5321ce.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>BARTOLETTI</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/02/054018562-9574eb1d-eb53-415a-9dd9-f4854c5321ce.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Il piano del club: dal lavoro con Adidas al settore giovanile, fino al nuovo stadio. Tutte le novit&agrave;]]></dcterms:alternative>
+            <dc:creator><![CDATA[Aliprandi-Marota]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Lotito: &quot;Gattuso &egrave; entrato nel mio cuore. Lazio in testa? Non &egrave; la mia rivincita&quot;]]></title>
             <description><![CDATA[Il presidente biancoceleste si coccola l&#39;allenatore e mantiene il profilo basso nonostante il primo posto in campionato]]></description>
@@ -423,109 +528,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Rino ha studiato i due tecnici e oggi ripropone un mix delle loro filosofie. L&rsquo;ordine non cambia: &quot;Giocheremo a viso aperto&quot;&nbsp;&nbsp;]]></dcterms:alternative>
             <dc:creator><![CDATA[Daniele Rindone]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Record in Serie A: la 13&ordf; giornata nella storia per un evento che non piace al calcio italiano]]></title>
-            <description><![CDATA[L&#39;ultimo turno di novembre si &egrave; chiuso con le vittorie di Atalanta e Milan e un primato che far&agrave; discutere: tutti i dettagli]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/11/30-152963067/record_in_serie_a_la_13_giornata_nella_storia_per_un_evento_che_non_piace_al_calcio_italiano/</link>
-            <guid isPermaLink="false">sn:cds:152963067</guid>
-            <category><![CDATA[Italia]]></category>
-            <category><![CDATA[Serie A]]></category>
-            <category><![CDATA[record]]></category>
-            <pubDate>Mon, 30 Nov 2026 23:02:00 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/30/224602192-6574c8f1-ed78-497d-bb7a-751fb0a9e34b.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/30/224602192-6574c8f1-ed78-497d-bb7a-751fb0a9e34b.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>L.Canu - Ciamillo</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/30/224602192-6574c8f1-ed78-497d-bb7a-751fb0a9e34b.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[L&#39;ultimo turno di novembre si &egrave; chiuso con le vittorie di Atalanta e Milan e un primato che far&agrave; discutere: tutti i dettagli]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[<meta charset="UTF-8" />Amorim punta in alto con il Milan: &quot;Preferisco essere in vetta&quot;. Poi l&#39;elogio a Gattuso: &quot;&Egrave; stato bravissimo&quot;]]></title>
-            <description><![CDATA[Il tecnico rossonero fa i complimenti ai suoi dopo la vittoria di misura sul Cagliari. E avvisa tutti: &quot;Siamo in un buon momento&quot;]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/milan/2026/11/30-152961962/amorim_punta_in_alto_con_il_milan_preferisco_essere_in_vetta_poi_l_elogio_a_gattuso_stato_bravissimo/</link>
-            <guid isPermaLink="false">sn:cds:152961962</guid>
-            <category><![CDATA[Amorim]]></category>
-            <category><![CDATA[Cagliari]]></category>
-            <pubDate>Mon, 30 Nov 2026 22:26:32 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/30/213208130-550e5f63-4099-435b-91f0-026605e9825c.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/30/213208130-550e5f63-4099-435b-91f0-026605e9825c.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>LAPRESSE</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/30/213208130-550e5f63-4099-435b-91f0-026605e9825c.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il tecnico rossonero fa i complimenti ai suoi dopo la vittoria di misura sul Cagliari. E avvisa tutti: &quot;Siamo in un buon momento&quot;]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Papera di Caprile, perla di Rabiot: il Milan passa a Cagliari e tiene il ritmo delle &quot;aliene&quot;]]></title>
-            <description><![CDATA[Un passaggio sbagliato del portiere facilita il francese, che poi segna con un pallonetto. Amorim mantiene il passo indiavolato delle prime in classifica e supera il Como]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/11/30-152960390/papera_di_caprile_perla_di_rabiot_il_milan_passa_a_cagliari_e_tiene_il_ritmo_delle_aliene/</link>
-            <guid isPermaLink="false">sn:cds:152960390</guid>
-            <pubDate>Mon, 30 Nov 2026 21:51:58 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/30/203738623-ca8f35a5-6b6e-45e5-9682-62aa48c316cb.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/30/203738623-ca8f35a5-6b6e-45e5-9682-62aa48c316cb.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>L.Canu - Ciamillo</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/30/203738623-ca8f35a5-6b6e-45e5-9682-62aa48c316cb.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Un passaggio sbagliato del portiere facilita il francese, che poi segna con un pallonetto. Amorim mantiene il passo indiavolato delle prime in classifica e supera il Como]]></dcterms:alternative>
-            <dc:creator><![CDATA[Mattia Rotondi]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Elmas, Krstovic e Sportiello: Lecce ko e l&#39;Atalanta continua a risalire]]></title>
-            <description><![CDATA[<p>Per Sarri, quinto risultato&nbsp;utile consecutivo e seconda vittoria di fila, fra Bosnia e Salento. Il bomber montenegrino segna ancora (gol n.15 fra Dea e Nazionale). Per Di Francesco, invece, un solo punto nelle ultime 6 partite. Toccante l&#39;omaggio a Graziano Fiorita</p>
-]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/atalanta/2026/11/30-152961572/elmas_krstovic_e_sportiello_lecce_koe_l_atalanta_continua_a_risalire/</link>
-            <guid isPermaLink="false">sn:cds:152961572</guid>
-            <category><![CDATA[atalanta]]></category>
-            <pubDate>Mon, 30 Nov 2026 21:03:22 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/30/210156403-713adfe3-4559-4307-aca4-c48983d9bdde.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/30/210156403-713adfe3-4559-4307-aca4-c48983d9bdde.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>ANSA</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/30/210156403-713adfe3-4559-4307-aca4-c48983d9bdde.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[<p>Per Sarri, quinto risultato&nbsp;utile consecutivo e seconda vittoria di fila, fra Bosnia e Salento. Il bomber montenegrino segna ancora (gol n.15 fra Dea e Nazionale). Per Di Francesco, invece, un solo punto nelle ultime 6 partite. Toccante l&#39;omaggio a Graziano Fiorita</p>
-]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Lotito: &quot;Tifosi Lazio allo stadio? Squadra non abituata, vediamo come regisce&quot;]]></title>
-            <description><![CDATA[Il presidente biancoceleste dice la sua sul ritorno dei supporters sugli spalti per le sfide con Atalanta e Roma]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/11/30-152960093/lotito_tifosi_lazio_allo_stadio_squadra_non_abituata_vediamo_come_regisce/</link>
-            <guid isPermaLink="false">sn:cds:152960093</guid>
-            <category><![CDATA[Lotito]]></category>
-            <category><![CDATA[Lazio]]></category>
-            <category><![CDATA[tifosi]]></category>
-            <pubDate>Mon, 30 Nov 2026 20:38:08 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/30/203015898-519f22eb-0f78-4613-bc01-53c968da73ca.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/30/203015898-519f22eb-0f78-4613-bc01-53c968da73ca.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>ANSA</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/30/203015898-519f22eb-0f78-4613-bc01-53c968da73ca.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il presidente biancoceleste dice la sua sul ritorno dei supporters sugli spalti per le sfide con Atalanta e Roma]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Atalanta corsara a Lecce: Krstovic decisivo, segna e poi si scusa&nbsp;]]></title>
-            <description><![CDATA[Sarri batte Di Francesco 2-1 al Via del Mare: in gol, nei primi minuti, Elmas, l&#39;ex attaccante giallorosso e il rientrante Berisha. Kessie fallisce un rigore]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/11/30-152953637/atalanta_corsara_a_lecce_krstovic_decisivo_segna_e_poi_si_scusa/</link>
-            <guid isPermaLink="false">sn:cds:152953637</guid>
-            <category><![CDATA[Lecce]]></category>
-            <category><![CDATA[atalanta]]></category>
-            <pubDate>Mon, 30 Nov 2026 19:36:27 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/30/193718510-4b59c189-67db-4e3f-8f94-234fd8e38546.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/30/193718510-4b59c189-67db-4e3f-8f94-234fd8e38546.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/30/193718510-4b59c189-67db-4e3f-8f94-234fd8e38546.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Sarri batte Di Francesco 2-1 al Via del Mare: in gol, nei primi minuti, Elmas, l&#39;ex attaccante giallorosso e il rientrante Berisha. Kessie fallisce un rigore]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
     </channel>
 </rss>

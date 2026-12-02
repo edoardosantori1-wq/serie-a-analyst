@@ -5,7 +5,78 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 02 Dec 2026 16:16:07 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 02 Dec 2026 18:50:48 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Si ferma ancora Raspadori, problemi alla coscia: &egrave; a rischio per Lazio-Atalanta]]></title>
+            <description><![CDATA[Nuovo infortunio per l&#39;attaccante nerazzurro, che potrebbe saltare la sfida dell&#39;Olimpico contro la formazione di Gattuso]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/atalanta/2026/12/02-152993249/si_ferma_ancora_raspadori_problemi_alla_coscia_a_rischio_per_lazio-atalanta/</link>
+            <guid isPermaLink="false">sn:cds:152993249</guid>
+            <category><![CDATA[raspadori]]></category>
+            <category><![CDATA[Lazio-Atalanta]]></category>
+            <category><![CDATA[Sarri]]></category>
+            <pubDate>Wed, 02 Dec 2026 18:35:52 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/02/182904018-579f7fed-6a55-4886-8340-1ce806028ae8.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/02/182904018-579f7fed-6a55-4886-8340-1ce806028ae8.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>Getty Images</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/02/182904018-579f7fed-6a55-4886-8340-1ce806028ae8.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Nuovo infortunio per l&#39;attaccante nerazzurro, che potrebbe saltare la sfida dell&#39;Olimpico contro la formazione di Gattuso]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Krstovic, il bomber mascherato della Dea &egrave; l&#39;uomo in pi&ugrave; di Sarri con vista Lazio]]></title>
+            <description><![CDATA[Dal colpo in testa contro il Borussia Dortmund In Champions alla frattura del setto nasale rimediata a Lecce che non impedir&agrave; di giocare all&#39;Olimpico al bomber. Nikola, gi&agrave; a quota 15 gol fra Atalanta e Montenegro, &egrave; fondamentale nel rilancio nerazzurro]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/atalanta/2026/12/02-152992327/krstovic_il_bomber_mascherato_della_dea_l_uomo_in_pi_di_sarri_con_vista_lazio/</link>
+            <guid isPermaLink="false">sn:cds:152992327</guid>
+            <category><![CDATA[Krstovic]]></category>
+            <category><![CDATA[atalanta]]></category>
+            <category><![CDATA[Lazio]]></category>
+            <category><![CDATA[Serie A]]></category>
+            <pubDate>Wed, 02 Dec 2026 17:19:50 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/02/171556549-7cf40c0e-7973-4b0d-99a9-508a4e5fbefe.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/02/171556549-7cf40c0e-7973-4b0d-99a9-508a4e5fbefe.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/02/171556549-7cf40c0e-7973-4b0d-99a9-508a4e5fbefe.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Dal colpo in testa contro il Borussia Dortmund In Champions alla frattura del setto nasale rimediata a Lecce che non impedir&agrave; di giocare all&#39;Olimpico al bomber. Nikola, gi&agrave; a quota 15 gol fra Atalanta e Montenegro, &egrave; fondamentale nel rilancio nerazzurro]]></dcterms:alternative>
+            <dc:creator><![CDATA[Xavier Jacobelli]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Venezia, nuovo stadio pronto tra un anno ma le Private Suites sono gi&agrave; in vendita]]></title>
+            <description><![CDATA[Si tratta della prima offerta hospitality a essere commercializzata al Bosco dello Sport: l&#39;impianto sportivo sorger&agrave; tra circa un anno nei pressi dell&#39;aeroporto Marco Polo]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/venezia/2026/12/02-152992094/venezia_nuovo_stadio_pronto_tra_un_anno_ma_le_private_suites_sono_gi_in_vendita/</link>
+            <guid isPermaLink="false">sn:cds:152992094</guid>
+            <category><![CDATA[Venezia]]></category>
+            <category><![CDATA[Bosco dello Sport]]></category>
+            <pubDate>Wed, 02 Dec 2026 16:44:34 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/02/163019316-e8c5b771-9364-4770-b11b-e03281035564.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/02/163019316-e8c5b771-9364-4770-b11b-e03281035564.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>Venezia FC</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/02/163019316-e8c5b771-9364-4770-b11b-e03281035564.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Si tratta della prima offerta hospitality a essere commercializzata al Bosco dello Sport: l&#39;impianto sportivo sorger&agrave; tra circa un anno nei pressi dell&#39;aeroporto Marco Polo]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Fabiani rinnova con la Lazio: il comunicato ufficiale e i dettagli del nuovo accordo]]></title>
+            <description><![CDATA[Il direttore sportivo resta a Formello e firma un nuovo contratto con il club biancoceleste]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/02-152991694/fabiani_rinnova_con_la_lazio_il_comunicato_ufficiale_e_i_dettagli_del_nuovo_accordo/</link>
+            <guid isPermaLink="false">sn:cds:152991694</guid>
+            <category><![CDATA[fabiani]]></category>
+            <category><![CDATA[Lazio]]></category>
+            <pubDate>Wed, 02 Dec 2026 16:20:22 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/02/162033047-a383636a-0144-46ac-b4bd-00cf107fd138.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/02/162033047-a383636a-0144-46ac-b4bd-00cf107fd138.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>BARTOLETTI</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/02/162033047-a383636a-0144-46ac-b4bd-00cf107fd138.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Il direttore sportivo resta a Formello e firma un nuovo contratto con il club biancoceleste]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Stop alle trasferte per i tifosi della Roma fino al 10 marzo. Per&nbsp;Napoli e Fiorentina blocco fino a fine campionato]]></title>
             <description><![CDATA[Tutte le decisioni dal Viminale: stop totale per azzurri e viola&nbsp;dopo gli scontri di domenica scorsa sull&#39;A1 in Toscana, per i giallorossi non varr&agrave; in occasione del derby contro la Lazio]]></description>
@@ -463,74 +534,6 @@
             <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/01/150103920-45d42880-5e47-46eb-b7d7-e159ed412d44.jpg">
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Le dichiarazioni del CEO del club giallorosso in vista di gennaio]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Ufficiale la relazione tra la tennista Giovanardi e Buongiorno: la dolce dedica sui social]]></title>
-            <description><![CDATA[Il messaggio per il difensore: &quot;Non vedo l&#39;ora di tornare a cercare i tuoi occhi in campo. Sempre dalla tua parte&quot;]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/01-152973346/ufficiale_la_relazione_tra_la_tennista_giovanardi_e_buongiorno_la_dolce_dedica_sui_social/</link>
-            <guid isPermaLink="false">sn:cds:152973346</guid>
-            <category><![CDATA[napoli]]></category>
-            <category><![CDATA[Buongiorno]]></category>
-            <category><![CDATA[Giovanardi]]></category>
-            <pubDate>Tue, 01 Dec 2026 14:40:44 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/01/144038438-8b41678b-86af-4f16-8a88-d3ed1eed7ab1.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/01/144038438-8b41678b-86af-4f16-8a88-d3ed1eed7ab1.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/01/144038438-8b41678b-86af-4f16-8a88-d3ed1eed7ab1.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il messaggio per il difensore: &quot;Non vedo l&#39;ora di tornare a cercare i tuoi occhi in campo. Sempre dalla tua parte&quot;]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Krstovic, frattura al naso dopo la gomitata di Gandelman: con la Lazio giocher&agrave; con una mascherina]]></title>
-            <description><![CDATA[Il centravanti montenegrino ha riportato una frattura composta delle ossa nasali dopo lo scontro a Lecce: da domani torner&agrave; ad allenarsi]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/atalanta/2026/12/01-152973148/krstovic_frattura_al_naso_dopo_la_gomitata_di_gandelman_con_la_lazio_giocher_con_una_mascherina/</link>
-            <guid isPermaLink="false">sn:cds:152973148</guid>
-            <pubDate>Tue, 01 Dec 2026 14:29:34 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/01/142920968-cf051980-0ba6-4f62-a707-84d2ce11d8a9.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/01/142920968-cf051980-0ba6-4f62-a707-84d2ce11d8a9.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/01/142920968-cf051980-0ba6-4f62-a707-84d2ce11d8a9.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il centravanti montenegrino ha riportato una frattura composta delle ossa nasali dopo lo scontro a Lecce: da domani torner&agrave; ad allenarsi]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Il discorso di De Laurentiis alla cena: &quot;Il Napoli punter&agrave; in alto anche nel 2027&quot;]]></title>
-            <description><![CDATA[Il presidente del club partenopeo ha svelato gli obiettivi futuri nel corso della cena di Natale]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/01-152971191/il_discorso_di_de_laurentiis_alla_cena_il_napoli_punter_in_alto_anche_nel_2027/</link>
-            <guid isPermaLink="false">sn:cds:152971191</guid>
-            <category><![CDATA[napoli]]></category>
-            <category><![CDATA[De Laurentiis]]></category>
-            <pubDate>Tue, 01 Dec 2026 12:40:47 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/01/124043538-3e11230d-317c-490b-8612-66d5061b07b0.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/01/124043538-3e11230d-317c-490b-8612-66d5061b07b0.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/01/124043538-3e11230d-317c-490b-8612-66d5061b07b0.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il presidente del club partenopeo ha svelato gli obiettivi futuri nel corso della cena di Natale]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[<p>Kolo Muani, due giornate di squalifica dopo l&#39;espulsione in Como-Juve</p>
-]]></title>
-            <description><![CDATA[Ecco quali partite salter&agrave; l&#39;attaccante francese (che &egrave; stato anche multato) dopo la follia del Sinigaglia]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/12/01-152970242/kolo_muani_due_giornate_di_squalifica_dopo_l_espulsione_in_como-juve/</link>
-            <guid isPermaLink="false">sn:cds:152970242</guid>
-            <category><![CDATA[Kolo Muani]]></category>
-            <category><![CDATA[Juventus]]></category>
-            <pubDate>Tue, 01 Dec 2026 12:13:47 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/01/150941756-3e94fe5b-a540-41f4-8e9a-fb38fcf958da.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/01/150941756-3e94fe5b-a540-41f4-8e9a-fb38fcf958da.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/01/150941756-3e94fe5b-a540-41f4-8e9a-fb38fcf958da.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Ecco quali partite salter&agrave; l&#39;attaccante francese (che &egrave; stato anche multato) dopo la follia del Sinigaglia]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
     </channel>

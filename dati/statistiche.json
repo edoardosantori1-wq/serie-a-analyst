@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-02T23:56:46+00:00",
+ "aggiornato": "2026-12-03T02:21:01+00:00",
  "giornata": 14,
  "partite": [
   {
@@ -16,7 +16,7 @@
      "linee": [
       {
        "linea": 7.5,
-       "p_over": 0.6181,
+       "p_over": 0.6182,
        "giusta_over": 1.62,
        "giusta_under": 2.62
       },
@@ -60,20 +60,20 @@
      "linee": [
       {
        "linea": 6.5,
-       "p_over": 0.7167,
+       "p_over": 0.7168,
        "giusta_over": 1.4,
        "giusta_under": 3.53
       },
       {
        "linea": 7.5,
-       "p_over": 0.6189,
+       "p_over": 0.619,
        "giusta_over": 1.62,
        "giusta_under": 2.62
       },
       {
        "linea": 8.5,
-       "p_over": 0.5195,
-       "giusta_over": 1.93,
+       "p_over": 0.5196,
+       "giusta_over": 1.92,
        "giusta_under": 2.08
       },
       {
@@ -84,7 +84,7 @@
       },
       {
        "linea": 10.5,
-       "p_over": 0.3379,
+       "p_over": 0.338,
        "giusta_over": 2.96,
        "giusta_under": 1.51
       }
@@ -98,7 +98,7 @@
      "linee": [
       {
        "linea": 2.5,
-       "p_over": 0.6901,
+       "p_over": 0.69,
        "giusta_over": 1.45,
        "giusta_under": 3.23
       },
@@ -110,8 +110,8 @@
       },
       {
        "linea": 4.5,
-       "p_over": 0.3242,
-       "giusta_over": 3.08,
+       "p_over": 0.3241,
+       "giusta_over": 3.09,
        "giusta_under": 1.48
       },
       {
@@ -122,7 +122,7 @@
       },
       {
        "linea": 6.5,
-       "p_over": 0.1061,
+       "p_over": 0.106,
        "giusta_over": 9.43,
        "giusta_under": 1.12
       }
@@ -150,7 +150,7 @@
       },
       {
        "linea": 8.5,
-       "p_over": 0.4514,
+       "p_over": 0.4515,
        "giusta_over": 2.22,
        "giusta_under": 1.82
       },
@@ -168,7 +168,7 @@
       },
       {
        "linea": 11.5,
-       "p_over": 0.2075,
+       "p_over": 0.2076,
        "giusta_over": 4.82,
        "giusta_under": 1.26
       }
@@ -177,7 +177,7 @@
     "tiri_porta": {
      "etichetta": "Tiri in porta",
      "casa": 3.9,
-     "ospite": 6.44,
+     "ospite": 6.43,
      "totale": 10.33,
      "linee": [
       {
@@ -233,7 +233,7 @@
       {
        "linea": 4.5,
        "p_over": 0.2894,
-       "giusta_over": 3.45,
+       "giusta_over": 3.46,
        "giusta_under": 1.41
       },
       {
@@ -304,31 +304,31 @@
      "linee": [
       {
        "linea": 6.5,
-       "p_over": 0.9141,
+       "p_over": 0.914,
        "giusta_over": 1.09,
-       "giusta_under": 11.64
+       "giusta_under": 11.63
       },
       {
        "linea": 7.5,
-       "p_over": 0.869,
+       "p_over": 0.8688,
        "giusta_over": 1.15,
-       "giusta_under": 7.63
+       "giusta_under": 7.62
       },
       {
        "linea": 8.5,
-       "p_over": 0.8138,
+       "p_over": 0.8136,
        "giusta_over": 1.23,
        "giusta_under": 5.37
       },
       {
        "linea": 9.5,
-       "p_over": 0.7503,
+       "p_over": 0.7501,
        "giusta_over": 1.33,
-       "giusta_under": 4.01
+       "giusta_under": 4.0
       },
       {
        "linea": 10.5,
-       "p_over": 0.6809,
+       "p_over": 0.6807,
        "giusta_over": 1.47,
        "giusta_under": 3.13
       }
@@ -421,7 +421,7 @@
     "tiri_porta": {
      "etichetta": "Tiri in porta",
      "casa": 6.85,
-     "ospite": 3.17,
+     "ospite": 3.18,
      "totale": 10.02,
      "linee": [
       {
@@ -464,13 +464,13 @@
      "linee": [
       {
        "linea": 2.5,
-       "p_over": 0.4953,
+       "p_over": 0.4954,
        "giusta_over": 2.02,
        "giusta_under": 1.98
       },
       {
        "linea": 3.5,
-       "p_over": 0.2937,
+       "p_over": 0.2938,
        "giusta_over": 3.4,
        "giusta_under": 1.42
       },
@@ -489,7 +489,7 @@
       {
        "linea": 6.5,
        "p_over": 0.0322,
-       "giusta_over": 31.04,
+       "giusta_over": 31.03,
        "giusta_under": 1.03
       }
      ]
@@ -548,32 +548,32 @@
      "linee": [
       {
        "linea": 6.5,
-       "p_over": 0.559,
+       "p_over": 0.5593,
        "giusta_over": 1.79,
        "giusta_under": 2.27
       },
       {
        "linea": 7.5,
-       "p_over": 0.4461,
+       "p_over": 0.4464,
        "giusta_over": 2.24,
        "giusta_under": 1.81
       },
       {
        "linea": 8.5,
-       "p_over": 0.3439,
+       "p_over": 0.3441,
        "giusta_over": 2.91,
        "giusta_under": 1.52
       },
       {
        "linea": 9.5,
-       "p_over": 0.2567,
-       "giusta_over": 3.9,
+       "p_over": 0.2569,
+       "giusta_over": 3.89,
        "giusta_under": 1.35
       },
       {
        "linea": 10.5,
-       "p_over": 0.186,
-       "giusta_over": 5.38,
+       "p_over": 0.1862,
+       "giusta_over": 5.37,
        "giusta_under": 1.23
       }
      ]
@@ -586,7 +586,7 @@
      "linee": [
       {
        "linea": 2.5,
-       "p_over": 0.5659,
+       "p_over": 0.566,
        "giusta_over": 1.77,
        "giusta_under": 2.3
       },
@@ -598,7 +598,7 @@
       },
       {
        "linea": 4.5,
-       "p_over": 0.2061,
+       "p_over": 0.2062,
        "giusta_over": 4.85,
        "giusta_under": 1.26
       },
@@ -900,7 +900,7 @@
       },
       {
        "linea": 11.5,
-       "p_over": 0.2511,
+       "p_over": 0.2512,
        "giusta_over": 3.98,
        "giusta_under": 1.34
       }
@@ -914,32 +914,32 @@
      "linee": [
       {
        "linea": 6.5,
-       "p_over": 0.701,
+       "p_over": 0.7011,
        "giusta_over": 1.43,
-       "giusta_under": 3.34
+       "giusta_under": 3.35
       },
       {
        "linea": 7.5,
-       "p_over": 0.6025,
+       "p_over": 0.6026,
        "giusta_over": 1.66,
        "giusta_under": 2.52
       },
       {
        "linea": 8.5,
-       "p_over": 0.5037,
-       "giusta_over": 1.99,
+       "p_over": 0.5038,
+       "giusta_over": 1.98,
        "giusta_under": 2.02
       },
       {
        "linea": 9.5,
-       "p_over": 0.4103,
+       "p_over": 0.4104,
        "giusta_over": 2.44,
        "giusta_under": 1.7
       },
       {
        "linea": 10.5,
-       "p_over": 0.3262,
-       "giusta_over": 3.07,
+       "p_over": 0.3263,
+       "giusta_over": 3.06,
        "giusta_under": 1.48
       }
      ]
@@ -952,13 +952,13 @@
      "linee": [
       {
        "linea": 2.5,
-       "p_over": 0.5553,
+       "p_over": 0.5554,
        "giusta_over": 1.8,
        "giusta_under": 2.25
       },
       {
        "linea": 3.5,
-       "p_over": 0.3499,
+       "p_over": 0.35,
        "giusta_over": 2.86,
        "giusta_under": 1.54
       },
@@ -1010,7 +1010,7 @@
       },
       {
        "linea": 9.5,
-       "p_over": 0.4485,
+       "p_over": 0.4486,
        "giusta_over": 2.23,
        "giusta_under": 1.81
       },
@@ -1056,11 +1056,11 @@
        "linea": 9.5,
        "p_over": 0.5402,
        "giusta_over": 1.85,
-       "giusta_under": 2.17
+       "giusta_under": 2.18
       },
       {
        "linea": 10.5,
-       "p_over": 0.4526,
+       "p_over": 0.4527,
        "giusta_over": 2.21,
        "giusta_under": 1.83
       }
@@ -1080,14 +1080,14 @@
       },
       {
        "linea": 3.5,
-       "p_over": 0.3482,
+       "p_over": 0.3483,
        "giusta_over": 2.87,
        "giusta_under": 1.53
       },
       {
        "linea": 4.5,
        "p_over": 0.1951,
-       "giusta_over": 5.13,
+       "giusta_over": 5.12,
        "giusta_under": 1.24
       },
       {
@@ -1099,7 +1099,7 @@
       {
        "linea": 6.5,
        "p_over": 0.046,
-       "giusta_over": 21.75,
+       "giusta_over": 21.74,
        "giusta_under": 1.05
       }
      ]
@@ -1132,7 +1132,7 @@
       },
       {
        "linea": 9.5,
-       "p_over": 0.4827,
+       "p_over": 0.4828,
        "giusta_over": 2.07,
        "giusta_under": 1.93
       },
@@ -1164,13 +1164,13 @@
       },
       {
        "linea": 7.5,
-       "p_over": 0.6761,
+       "p_over": 0.6762,
        "giusta_over": 1.48,
        "giusta_under": 3.09
       },
       {
        "linea": 8.5,
-       "p_over": 0.5829,
+       "p_over": 0.583,
        "giusta_over": 1.72,
        "giusta_under": 2.4
       },
@@ -1208,7 +1208,7 @@
       },
       {
        "linea": 4.5,
-       "p_over": 0.2572,
+       "p_over": 0.2571,
        "giusta_over": 3.89,
        "giusta_under": 1.35
       },

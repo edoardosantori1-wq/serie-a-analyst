@@ -5,7 +5,64 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Thu, 03 Dec 2026 08:30:05 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 03 Dec 2026 11:15:17 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Il gioco dell&#39;oca]]></title>
+            <description><![CDATA[Leggi il commento sulla decisione del Viminale dopo i violenti scontri sull&#39;A1 tra le tifoserie di Napoli e Fiorentina]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/03-153004776/il_gioco_dell_oca/</link>
+            <guid isPermaLink="false">sn:cds:153004776</guid>
+            <category><![CDATA[oggi]]></category>
+            <category><![CDATA[trasferte vietate]]></category>
+            <category><![CDATA[napoli]]></category>
+            <category><![CDATA[Fiorentina]]></category>
+            <pubDate>Thu, 03 Dec 2026 09:42:54 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/03/094135363-b484e93b-7380-46f6-a35b-603a400ad64e.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/03/094135363-b484e93b-7380-46f6-a35b-603a400ad64e.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>FOTO MOSCA</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/03/094135363-b484e93b-7380-46f6-a35b-603a400ad64e.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Leggi il commento sulla decisione del Viminale dopo i violenti scontri sull&#39;A1 tra le tifoserie di Napoli e Fiorentina]]></dcterms:alternative>
+            <dc:creator><![CDATA[Massimiliano Gallo]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[La sfida di Lotito e il mito del Maestro]]></title>
+            <description><![CDATA[A 50 anni dalla scomparsa di Tommaso Maestrelli, il presidente della Lazio si prepara a ritrovare i tifosi allo stadio: decisivo il fattore Gattuso]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/03-153004772/la_sfida_di_lotito_e_il_mito_del_maestro/</link>
+            <guid isPermaLink="false">sn:cds:153004772</guid>
+            <category><![CDATA[oggi]]></category>
+            <category><![CDATA[Lotito]]></category>
+            <category><![CDATA[Lazio]]></category>
+            <category><![CDATA[Gattuso]]></category>
+            <pubDate>Thu, 03 Dec 2026 09:30:37 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/02/113232173-d43b200e-9e2d-4a1a-8401-4b09961bb30a.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/02/113232173-d43b200e-9e2d-4a1a-8401-4b09961bb30a.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>BARTOLETTI</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/02/113232173-d43b200e-9e2d-4a1a-8401-4b09961bb30a.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[A 50 anni dalla scomparsa di Tommaso Maestrelli, il presidente della Lazio si prepara a ritrovare i tifosi allo stadio: decisivo il fattore Gattuso]]></dcterms:alternative>
+            <dc:creator><![CDATA[Franco Recanatesi]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Hartono tra latte, nichel e paletti Uefa]]></title>
+            <description><![CDATA[In assenza di utili, il conto lo paga sempre l&rsquo;azionista. La metafora di Suwarso rende l&#39;idea: &quot;I calciatori sono le vostre mucche&quot;]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/como/2026/12/03-153004470/hartono_tra_latte_nichel_e_paletti_uefa/</link>
+            <guid isPermaLink="false">sn:cds:153004470</guid>
+            <category><![CDATA[oggi]]></category>
+            <category><![CDATA[hartono]]></category>
+            <category><![CDATA[Como]]></category>
+            <category><![CDATA[Uefa]]></category>
+            <pubDate>Thu, 03 Dec 2026 09:20:23 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/03/091125544-b5563e33-c4a9-4eb8-9cc3-9178fdbaf6ce.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/03/091125544-b5563e33-c4a9-4eb8-9cc3-9178fdbaf6ce.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>ANSA</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/03/091125544-b5563e33-c4a9-4eb8-9cc3-9178fdbaf6ce.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[In assenza di utili, il conto lo paga sempre l&rsquo;azionista. La metafora di Suwarso rende l&#39;idea: &quot;I calciatori sono le vostre mucche&quot;]]></dcterms:alternative>
+            <dc:creator><![CDATA[Alessandro F. Giudice]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Mastantuono e Fagioli sono due casi, Dragusin non d&agrave; sicurezza: tutte le spine della Fiorentina]]></title>
             <description><![CDATA[<p>L&rsquo;argentino &egrave; prevedibile, Nicol&ograve; irriconoscibile. Ecco il check up completo dei viola: le colpe sono innanzitutto di chi va in campo</p>
@@ -494,57 +551,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Il numero uno del club fa i complimenti a Gattuso: &quot;Grandi valori umani, &egrave; uno di famiglia&quot;. Sui tifosi: &quot;Sono un valore se sostengono la squadra...&quot;]]></dcterms:alternative>
             <dc:creator><![CDATA[Marco Ercole]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Roma, sponsor e U23: il club &egrave; al lavoro]]></title>
-            <description><![CDATA[Il piano del club: dal lavoro con Adidas al settore giovanile, fino al nuovo stadio. Tutte le novit&agrave;]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/02-152983359/roma_sponsor_e_u23_il_club_al_lavoro/</link>
-            <guid isPermaLink="false">sn:cds:152983359</guid>
-            <pubDate>Wed, 02 Dec 2026 06:53:56 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/02/054018562-9574eb1d-eb53-415a-9dd9-f4854c5321ce.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/02/054018562-9574eb1d-eb53-415a-9dd9-f4854c5321ce.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>BARTOLETTI</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/02/054018562-9574eb1d-eb53-415a-9dd9-f4854c5321ce.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il piano del club: dal lavoro con Adidas al settore giovanile, fino al nuovo stadio. Tutte le novit&agrave;]]></dcterms:alternative>
-            <dc:creator><![CDATA[Aliprandi-Marota]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Lotito: &quot;Gattuso &egrave; entrato nel mio cuore. Lazio in testa? Non &egrave; la mia rivincita&quot;]]></title>
-            <description><![CDATA[Il presidente biancoceleste si coccola l&#39;allenatore e mantiene il profilo basso nonostante il primo posto in campionato]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/01-152979409/lotito_gattuso_entrato_nel_mio_cuore_lazio_in_testa_non_la_mia_rivincita/</link>
-            <guid isPermaLink="false">sn:cds:152979409</guid>
-            <category><![CDATA[Lotito]]></category>
-            <category><![CDATA[Lazio]]></category>
-            <category><![CDATA[Gattuso]]></category>
-            <pubDate>Tue, 01 Dec 2026 21:00:37 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/01/205606991-3523bfaa-5bbf-4dd6-9ec1-9b20b497f59b.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/01/205606991-3523bfaa-5bbf-4dd6-9ec1-9b20b497f59b.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/01/205606991-3523bfaa-5bbf-4dd6-9ec1-9b20b497f59b.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il presidente biancoceleste si coccola l&#39;allenatore e mantiene il profilo basso nonostante il primo posto in campionato]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Bologna-Roma, ancora stallo per la trasferta a 72 ore dal match: la decisione dell&rsquo;Osservatorio]]></title>
-            <description><![CDATA[Da giorni si parla della possibilit&agrave; che la trasferta venga vietata alla luce di alcuni disordini verificatisi in occasione della sfida del 21 novembre]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/01-152977967/bologna-roma_ancora_stallo_per_la_trasferta_a_72_ore_dal_match_la_decisione_dellosservatorio/</link>
-            <guid isPermaLink="false">sn:cds:152977967</guid>
-            <category><![CDATA[Roma]]></category>
-            <category><![CDATA[tifosi]]></category>
-            <category><![CDATA[Trasferta]]></category>
-            <pubDate>Tue, 01 Dec 2026 20:04:19 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/01/200347208-dd9c2d5b-7c3e-413f-8240-1229afed9138.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/01/200347208-dd9c2d5b-7c3e-413f-8240-1229afed9138.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>BARTOLETTI</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/01/200347208-dd9c2d5b-7c3e-413f-8240-1229afed9138.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Da giorni si parla della possibilit&agrave; che la trasferta venga vietata alla luce di alcuni disordini verificatisi in occasione della sfida del 21 novembre]]></dcterms:alternative>
-            <dc:creator><![CDATA[Giorgio Marota]]></dc:creator>
         </item>
     </channel>
 </rss>

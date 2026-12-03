@@ -5,7 +5,25 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Thu, 03 Dec 2026 20:58:16 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 03 Dec 2026 22:40:20 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[I tifosi della Juve non perdonano Spalletti dopo la citazione dell&#39;inno dell&#39;Inter: ecco come lo ha accolto lo Stadium]]></title>
+            <description><![CDATA[Durante la sfida di Coppa Italia col Sassuolo, dalla curva sud &egrave; partito un coro rivolto all&#39;allenatore bianconero, ancora nel mirino per quel verso nerazzurro detto dopo la sconfitta di Como]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/12/03-153019056/i_tifosi_della_juve_non_perdonano_spalletti_dopo_la_citazione_dell_inno_dell_inter_ecco_come_lo_ha_accolto_lo_stadium/</link>
+            <guid isPermaLink="false">sn:cds:153019056</guid>
+            <category><![CDATA[Spalletti]]></category>
+            <category><![CDATA[juve]]></category>
+            <category><![CDATA[Inter]]></category>
+            <pubDate>Thu, 03 Dec 2026 21:19:06 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/03/211902236-d943becb-8451-4a60-8af8-0033dfadbe09.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/03/211902236-d943becb-8451-4a60-8af8-0033dfadbe09.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/03/211902236-d943becb-8451-4a60-8af8-0033dfadbe09.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Durante la sfida di Coppa Italia col Sassuolo, dalla curva sud &egrave; partito un coro rivolto all&#39;allenatore bianconero, ancora nel mirino per quel verso nerazzurro detto dopo la sconfitta di Como]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Il Napoli apre le porte allo sport paralimpico: al Training Center la visita di CIP e FISPIC]]></title>
             <description><![CDATA[Il judoka Simone Cannizzaro, fresco di bronzo in Coppa del Mondo in Egitto, ospite degli azzurri insieme allo staff tecnico della federazione per ipovedenti e ciechi]]></description>
@@ -532,24 +550,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[La Fiorentina &egrave; il problema: tifosi inferociti e quattro punti interrogativi]]></dcterms:alternative>
             <dc:creator><![CDATA[Alberto Polverosi]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Mix Vanoli, con l&rsquo;Udinese 4 variazioni in 90 minuti]]></title>
-            <description><![CDATA[Il tecnico della Fiorentina cerca un&rsquo;identit&agrave;: servono certezze]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/fiorentina/2026/12/02-152987032/mix_vanoli_con_ludinese_4_variazioni_in_90_minuti/</link>
-            <guid isPermaLink="false">sn:cds:152987032</guid>
-            <category><![CDATA[vanoli]]></category>
-            <category><![CDATA[Fiorentina]]></category>
-            <category><![CDATA[oggi]]></category>
-            <pubDate>Wed, 02 Dec 2026 09:52:39 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/02/094946820-8d6e4b5c-5f5c-4c5b-87c8-58657c3c903d.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/02/094946820-8d6e4b5c-5f5c-4c5b-87c8-58657c3c903d.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/02/094946820-8d6e4b5c-5f5c-4c5b-87c8-58657c3c903d.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il tecnico della Fiorentina cerca un&rsquo;identit&agrave;: servono certezze]]></dcterms:alternative>
-            <dc:creator><![CDATA[Francesco Gensini]]></dc:creator>
         </item>
     </channel>
 </rss>

@@ -5,7 +5,43 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Thu, 03 Dec 2026 11:15:17 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 03 Dec 2026 14:07:59 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Nainggolan annuncia il ritiro: &quot;Posso ancora dire la mia, ma gli allenamenti...&quot;]]></title>
+            <description><![CDATA[Il centrocampista belga, protagonista con la maglia della Roma dal 2014 al 2018, gioca ora in patria con il Patro Eisden ma lascer&agrave; il calcio a fine stagione: i dettagli]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/03-153009679/nainggolan_annuncia_il_ritiro_posso_ancora_dire_la_mia_ma_gli_allenamenti_/</link>
+            <guid isPermaLink="false">sn:cds:153009679</guid>
+            <category><![CDATA[Nainggolan]]></category>
+            <category><![CDATA[Roma]]></category>
+            <category><![CDATA[Inter]]></category>
+            <pubDate>Thu, 03 Dec 2026 13:05:26 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/03/125858818-723d86d8-a064-421c-b11c-130da6caeaad.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/03/125858818-723d86d8-a064-421c-b11c-130da6caeaad.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/03/125858818-723d86d8-a064-421c-b11c-130da6caeaad.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Il centrocampista belga, protagonista con la maglia della Roma dal 2014 al 2018, gioca ora in patria con il Patro Eisden ma lascer&agrave; il calcio a fine stagione: i dettagli]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Gasperini sul mercato di gennaio: &quot;Galantic &egrave; stato chiaro, faremo il possibile&quot;. Poi sulle condizioni di Malen e Kon&eacute;]]></title>
+            <description><![CDATA[Le parole del tecnico della Roma alla vigilia della sfida contro il Bologna di Palladino: &quot;Friedkin?&nbsp;La loro presenza settimana scorsa &egrave; un segnale positivo&quot;]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/03-153008626/gasperini_sul_mercato_di_gennaio_galantic_stato_chiaro_faremo_il_possibile_poi_sulle_condizioni_di_malen_e_kon/</link>
+            <guid isPermaLink="false">sn:cds:153008626</guid>
+            <category><![CDATA[Gasperini]]></category>
+            <category><![CDATA[Roma]]></category>
+            <category><![CDATA[Conferenza]]></category>
+            <pubDate>Thu, 03 Dec 2026 12:58:21 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/03/121134392-cec4f4f3-48dd-43ad-ba3a-863375598e02.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/03/121134392-cec4f4f3-48dd-43ad-ba3a-863375598e02.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>AS Roma via Getty Images</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/03/121134392-cec4f4f3-48dd-43ad-ba3a-863375598e02.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Le parole del tecnico della Roma alla vigilia della sfida contro il Bologna di Palladino: &quot;Friedkin?&nbsp;La loro presenza settimana scorsa &egrave; un segnale positivo&quot;]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Il gioco dell&#39;oca]]></title>
             <description><![CDATA[Leggi il commento sulla decisione del Viminale dopo i violenti scontri sull&#39;A1 tra le tifoserie di Napoli e Fiorentina]]></description>
@@ -515,42 +551,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Allegri spera che sabato il belga andr&agrave; almeno in panchina dopo l&rsquo;ultimo forfait per affaticamento]]></dcterms:alternative>
             <dc:creator><![CDATA[Fabio Mandarini]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Lazio, zero rischi sulla strada di Taylor: obiettivo derby]]></title>
-            <description><![CDATA[L&rsquo;olandese migliora ma niente rush per domenica: l&rsquo;obiettivo &egrave; arrivare al derby da titolare&nbsp;]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/02-152983363/lazio_zero_rischi_sulla_strada_di_taylor_obiettivo_derby/</link>
-            <guid isPermaLink="false">sn:cds:152983363</guid>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[Lazio]]></category>
-            <category><![CDATA[Taylor]]></category>
-            <pubDate>Wed, 02 Dec 2026 06:56:24 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/02/054924658-17dca396-e718-4c59-9639-61d76e6d99bc.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/02/054924658-17dca396-e718-4c59-9639-61d76e6d99bc.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/02/054924658-17dca396-e718-4c59-9639-61d76e6d99bc.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[L&rsquo;olandese migliora ma niente rush per domenica: l&rsquo;obiettivo &egrave; arrivare al derby da titolare&nbsp;]]></dcterms:alternative>
-            <dc:creator><![CDATA[Carlo Roscito]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Lotito: &quot;Il presidente si contesta altrove. Felice, zero rivincite&quot;]]></title>
-            <description><![CDATA[Il numero uno del club fa i complimenti a Gattuso: &quot;Grandi valori umani, &egrave; uno di famiglia&quot;. Sui tifosi: &quot;Sono un valore se sostengono la squadra...&quot;]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/02-152983361/lotito_il_presidente_si_contesta_altrove_felice_zero_rivincite/</link>
-            <guid isPermaLink="false">sn:cds:152983361</guid>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[Lotito]]></category>
-            <category><![CDATA[Lazio]]></category>
-            <pubDate>Wed, 02 Dec 2026 06:56:05 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/02/054304567-56f2e2b5-aa04-495e-a4f9-8277c81d4b72.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/02/054304567-56f2e2b5-aa04-495e-a4f9-8277c81d4b72.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>ANSA</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/02/054304567-56f2e2b5-aa04-495e-a4f9-8277c81d4b72.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il numero uno del club fa i complimenti a Gattuso: &quot;Grandi valori umani, &egrave; uno di famiglia&quot;. Sui tifosi: &quot;Sono un valore se sostengono la squadra...&quot;]]></dcterms:alternative>
-            <dc:creator><![CDATA[Marco Ercole]]></dc:creator>
         </item>
     </channel>
 </rss>

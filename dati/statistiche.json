@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-03T11:24:16+00:00",
+ "aggiornato": "2026-12-03T14:14:54+00:00",
  "giornata": 14,
  "partite": [
   {
@@ -1240,22 +1240,22 @@
    "logloss_modello": 0.6811,
    "logloss_ingenuo": 0.6897,
    "verifica": {
-    "partite": 69,
-    "logloss_modello": 0.6577,
-    "logloss_ingenuo": 0.6815
+    "partite": 79,
+    "logloss_modello": 0.6682,
+    "logloss_ingenuo": 0.6854
    },
    "calibrazione": [
     {
      "fascia": "0-40%",
-     "partite": 626,
+     "partite": 627,
      "prevista": 0.339,
-     "reale": 0.388
+     "reale": 0.389
     },
     {
      "fascia": "40-50%",
-     "partite": 660,
+     "partite": 667,
      "prevista": 0.447,
-     "reale": 0.456
+     "reale": 0.459
     },
     {
      "fascia": "50-60%",
@@ -1265,9 +1265,9 @@
     },
     {
      "fascia": "60-100%",
-     "partite": 82,
-     "prevista": 0.639,
-     "reale": 0.646
+     "partite": 84,
+     "prevista": 0.638,
+     "reale": 0.643
     }
    ]
   },
@@ -1276,9 +1276,9 @@
    "logloss_modello": 0.6786,
    "logloss_ingenuo": 0.6876,
    "verifica": {
-    "partite": 69,
-    "logloss_modello": 0.6548,
-    "logloss_ingenuo": 0.6599
+    "partite": 79,
+    "logloss_modello": 0.6469,
+    "logloss_ingenuo": 0.6565
    },
    "calibrazione": [
     {
@@ -1289,21 +1289,21 @@
     },
     {
      "fascia": "40-50%",
-     "partite": 627,
-     "prevista": 0.448,
-     "reale": 0.467
+     "partite": 630,
+     "prevista": 0.449,
+     "reale": 0.468
     },
     {
      "fascia": "50-60%",
-     "partite": 306,
-     "prevista": 0.541,
-     "reale": 0.52
+     "partite": 310,
+     "prevista": 0.54,
+     "reale": 0.519
     },
     {
      "fascia": "60-100%",
-     "partite": 88,
-     "prevista": 0.656,
-     "reale": 0.739
+     "partite": 91,
+     "prevista": 0.658,
+     "reale": 0.747
     }
    ]
   },
@@ -1312,22 +1312,22 @@
    "logloss_modello": 0.6547,
    "logloss_ingenuo": 0.6787,
    "verifica": {
-    "partite": 69,
-    "logloss_modello": 0.6443,
-    "logloss_ingenuo": 0.6634
+    "partite": 79,
+    "logloss_modello": 0.6162,
+    "logloss_ingenuo": 0.6309
    },
    "calibrazione": [
     {
      "fascia": "0-40%",
-     "partite": 665,
+     "partite": 674,
      "prevista": 0.301,
-     "reale": 0.289
+     "reale": 0.286
     },
     {
      "fascia": "40-50%",
-     "partite": 517,
-     "prevista": 0.45,
-     "reale": 0.516
+     "partite": 518,
+     "prevista": 0.449,
+     "reale": 0.515
     },
     {
      "fascia": "50-60%",

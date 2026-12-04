@@ -5,7 +5,79 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 04 Dec 2026 09:11:37 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 04 Dec 2026 11:01:09 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[La scelta di Gila: &quot;Amorim mi ha convinto, con il Milan puoi godere tantissimo&quot;]]></title>
+            <description><![CDATA[Dalla sua crescita all&#39;impatto col mondo rossonero, fino agli attaccanti pi&ugrave; difficili da marcare: c&#39;&egrave; Lautaro Martinez tra gli avversari pi&ugrave; apprezzati dal difensore spagnolo]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/milan/2026/12/04-153028181/la_scelta_di_gila_amorim_mi_ha_convinto_con_il_milan_puoi_godere_tantissimo/</link>
+            <guid isPermaLink="false">sn:cds:153028181</guid>
+            <category><![CDATA[gila]]></category>
+            <category><![CDATA[Milan]]></category>
+            <category><![CDATA[Amorim]]></category>
+            <category><![CDATA[Lautaro Martinez]]></category>
+            <pubDate>Fri, 04 Dec 2026 10:38:18 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/04/103136520-449291a2-8e5a-47d1-aa39-09fc3e1ae2e7.jpeg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/04/103136520-449291a2-8e5a-47d1-aa39-09fc3e1ae2e7.jpeg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>DAZN</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/04/103136520-449291a2-8e5a-47d1-aa39-09fc3e1ae2e7.jpeg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Dalla sua crescita all&#39;impatto col mondo rossonero, fino agli attaccanti pi&ugrave; difficili da marcare: c&#39;&egrave; Lautaro Martinez tra gli avversari pi&ugrave; apprezzati dal difensore spagnolo]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Neres punta al tridente con Hojlund e Lang: Allegri studia le mosse per il Lecce con De Bruyne e Anguissa da verificare]]></title>
+            <description><![CDATA[Il tecnico degli azzurri &egrave; tentato dall&#39;idea di rilanciare il brasiliano dal pimo minuto contro i giallorossi]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/04-153027749/neres_punta_al_tridente_con_hojlund_e_lang_allegri_studia_le_mosse_per_il_lecce_con_de_bruyne_e_anguissa_da_verificare/</link>
+            <guid isPermaLink="false">sn:cds:153027749</guid>
+            <category><![CDATA[oggi]]></category>
+            <category><![CDATA[napoli]]></category>
+            <category><![CDATA[Neres]]></category>
+            <pubDate>Fri, 04 Dec 2026 09:41:15 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/04/093500508-a68dcc5e-a923-409e-93ee-114f66e735bc.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/04/093500508-a68dcc5e-a923-409e-93ee-114f66e735bc.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>FOTO MOSCA</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/04/093500508-a68dcc5e-a923-409e-93ee-114f66e735bc.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Il tecnico degli azzurri &egrave; tentato dall&#39;idea di rilanciare il brasiliano dal pimo minuto contro i giallorossi]]></dcterms:alternative>
+            <dc:creator><![CDATA[Fabio Mandarini]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Sarri prepara il gran ritorno all&#39;Olimpico: la coreografia dei tifosi della Lazio in Curva Nord e Tribuna Tevere]]></title>
+            <description><![CDATA[Full immersion per il mese di dicembre dei supporter biancocelesti, pronti ad accogliere l&rsquo;ex tecnico]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/04-153027641/sarri_prepara_il_gran_ritorno_all_olimpico_la_coreografia_dei_tifosi_della_lazio_in_curva_nord_e_tribuna_tevere/</link>
+            <guid isPermaLink="false">sn:cds:153027641</guid>
+            <pubDate>Fri, 04 Dec 2026 09:27:35 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/04/092341015-b3dc9bd8-6d31-4b85-8d3f-94f75faddf82.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/04/092341015-b3dc9bd8-6d31-4b85-8d3f-94f75faddf82.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>BARTOLETTI</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/04/092341015-b3dc9bd8-6d31-4b85-8d3f-94f75faddf82.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Full immersion per il mese di dicembre dei supporter biancocelesti, pronti ad accogliere l&rsquo;ex tecnico]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Il divieto di trasferta ai tifosi della Roma include la beffa? Perch&eacute; c&#39;&egrave; il rischio di un nuovo stop dopo il 14 marzo]]></title>
+            <description><![CDATA[<p>Il 10 marzo potrebbe terminare la punizione, ma attenzione alla trasferta di Genova: ecco le scenario</p>
+]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/04-153027345/il_divieto_di_trasferta_ai_tifosi_della_roma_include_la_beffa_perch_c_il_rischio_di_un_nuovo_stop_dopo_il_14_marzo/</link>
+            <guid isPermaLink="false">sn:cds:153027345</guid>
+            <category><![CDATA[oggi]]></category>
+            <category><![CDATA[Roma]]></category>
+            <category><![CDATA[trasferte]]></category>
+            <pubDate>Fri, 04 Dec 2026 09:15:57 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/04/091255713-dbe917ed-4e65-4715-81c3-29418ef2b2e5.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/04/091255713-dbe917ed-4e65-4715-81c3-29418ef2b2e5.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>BARTOLETTI</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/04/091255713-dbe917ed-4e65-4715-81c3-29418ef2b2e5.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[<p>Il 10 marzo potrebbe terminare la punizione, ma attenzione alla trasferta di Genova: ecco le scenario</p>
+]]></dcterms:alternative>
+            <dc:creator><![CDATA[Giorgio Marota]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[<p>Retroscena Costacurta-Moreira: dopo il botta e risposta in tv, ecco come &egrave; andato il chiarimento a Milanello</p>
 ]]></title>
@@ -480,79 +552,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Il rigore qualificazione parato in Coppa Italia dopo le prodezze in campionato. Giocher&agrave; anche a Frosinone ma poi cosa accadr&agrave;?&nbsp;&nbsp;]]></dcterms:alternative>
             <dc:creator><![CDATA[Pietro Guadagno]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Gilmour tuttofare: regista, mezzala o incursore, con Allegri &egrave; un protagonista]]></title>
-            <description><![CDATA[Alle spalle la stagione condizionata dalla pubalgia, in questo Napoli gioca da protagonista]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/03-153001078/gilmour_tuttofare_tegista_mezzala_o_incursore_con_allegri_un_protagonista/</link>
-            <guid isPermaLink="false">sn:cds:153001078</guid>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[napoli]]></category>
-            <category><![CDATA[Gilmour]]></category>
-            <category><![CDATA[Gilmour ]]></category>
-            <pubDate>Thu, 03 Dec 2026 07:01:49 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/03/061256002-45d7adba-a90c-4036-a740-d3a9a51af6ab.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/03/061256002-45d7adba-a90c-4036-a740-d3a9a51af6ab.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/03/061256002-45d7adba-a90c-4036-a740-d3a9a51af6ab.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Alle spalle la stagione condizionata dalla pubalgia, in questo Napoli gioca da protagonista]]></dcterms:alternative>
-            <dc:creator><![CDATA[Fabio Tarantino]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Si ferma ancora Raspadori, problemi alla coscia: &egrave; a rischio per Lazio-Atalanta]]></title>
-            <description><![CDATA[Nuovo infortunio per l&#39;attaccante nerazzurro, che potrebbe saltare la sfida dell&#39;Olimpico contro la formazione di Gattuso]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/atalanta/2026/12/02-152993249/si_ferma_ancora_raspadori_problemi_alla_coscia_a_rischio_per_lazio-atalanta/</link>
-            <guid isPermaLink="false">sn:cds:152993249</guid>
-            <category><![CDATA[raspadori]]></category>
-            <category><![CDATA[Lazio-Atalanta]]></category>
-            <category><![CDATA[Sarri]]></category>
-            <pubDate>Wed, 02 Dec 2026 18:35:52 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/02/182904018-579f7fed-6a55-4886-8340-1ce806028ae8.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/02/182904018-579f7fed-6a55-4886-8340-1ce806028ae8.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/02/182904018-579f7fed-6a55-4886-8340-1ce806028ae8.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Nuovo infortunio per l&#39;attaccante nerazzurro, che potrebbe saltare la sfida dell&#39;Olimpico contro la formazione di Gattuso]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Krstovic, il bomber mascherato della Dea &egrave; l&#39;uomo in pi&ugrave; di Sarri con vista Lazio]]></title>
-            <description><![CDATA[Dal colpo in testa contro il Borussia Dortmund In Champions alla frattura del setto nasale rimediata a Lecce che non impedir&agrave; di giocare all&#39;Olimpico al bomber. Nikola, gi&agrave; a quota 15 gol fra Atalanta e Montenegro, &egrave; fondamentale nel rilancio nerazzurro]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/atalanta/2026/12/02-152992327/krstovic_il_bomber_mascherato_della_dea_l_uomo_in_pi_di_sarri_con_vista_lazio/</link>
-            <guid isPermaLink="false">sn:cds:152992327</guid>
-            <category><![CDATA[Krstovic]]></category>
-            <category><![CDATA[atalanta]]></category>
-            <category><![CDATA[Lazio]]></category>
-            <category><![CDATA[Serie A]]></category>
-            <pubDate>Wed, 02 Dec 2026 17:19:50 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/02/171556549-7cf40c0e-7973-4b0d-99a9-508a4e5fbefe.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/02/171556549-7cf40c0e-7973-4b0d-99a9-508a4e5fbefe.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/02/171556549-7cf40c0e-7973-4b0d-99a9-508a4e5fbefe.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Dal colpo in testa contro il Borussia Dortmund In Champions alla frattura del setto nasale rimediata a Lecce che non impedir&agrave; di giocare all&#39;Olimpico al bomber. Nikola, gi&agrave; a quota 15 gol fra Atalanta e Montenegro, &egrave; fondamentale nel rilancio nerazzurro]]></dcterms:alternative>
-            <dc:creator><![CDATA[Xavier Jacobelli]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Venezia, nuovo stadio pronto tra un anno ma le Private Suites sono gi&agrave; in vendita]]></title>
-            <description><![CDATA[Si tratta della prima offerta hospitality a essere commercializzata al Bosco dello Sport: l&#39;impianto sportivo sorger&agrave; tra circa un anno nei pressi dell&#39;aeroporto Marco Polo]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/venezia/2026/12/02-152992094/venezia_nuovo_stadio_pronto_tra_un_anno_ma_le_private_suites_sono_gi_in_vendita/</link>
-            <guid isPermaLink="false">sn:cds:152992094</guid>
-            <category><![CDATA[Venezia]]></category>
-            <category><![CDATA[Bosco dello Sport]]></category>
-            <pubDate>Wed, 02 Dec 2026 16:44:34 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/02/163019316-e8c5b771-9364-4770-b11b-e03281035564.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/02/163019316-e8c5b771-9364-4770-b11b-e03281035564.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Venezia FC</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/02/163019316-e8c5b771-9364-4770-b11b-e03281035564.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Si tratta della prima offerta hospitality a essere commercializzata al Bosco dello Sport: l&#39;impianto sportivo sorger&agrave; tra circa un anno nei pressi dell&#39;aeroporto Marco Polo]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
     </channel>
 </rss>

@@ -5,7 +5,26 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 04 Dec 2026 19:14:37 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 04 Dec 2026 20:49:10 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Miranda e il curioso caso della scarpa durante Bologna-Roma: il siparietto con l&#39;arbitro e Cambiaghi]]></title>
+            <description><![CDATA[Al 33&#39; del match al Dall&#39;Ara gioco momentaneamente sospeso per un singolare problema sotto gli occhi di Marcenaro, Theate e Dybala]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/04-153041183/miranda_e_il_curioso_caso_della_scarpa_durante_bologna-roma_il_siparietto_con_l_arbitro_e_cambiaghi/</link>
+            <guid isPermaLink="false">sn:cds:153041183</guid>
+            <category><![CDATA[Miranda]]></category>
+            <category><![CDATA[cambiaghi]]></category>
+            <category><![CDATA[Bologna-Roma]]></category>
+            <category><![CDATA[marcenaro]]></category>
+            <pubDate>Fri, 04 Dec 2026 20:42:48 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/04/202404924-24bc931c-bb92-4ec0-858f-7b13e91833e8.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/04/202404924-24bc931c-bb92-4ec0-858f-7b13e91833e8.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/04/202404924-24bc931c-bb92-4ec0-858f-7b13e91833e8.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Al 33&#39; del match al Dall&#39;Ara gioco momentaneamente sospeso per un singolare problema sotto gli occhi di Marcenaro, Theate e Dybala]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Bologna-Roma diretta, segui la sfida di Serie A: il risultato in tempo reale, aggiornamenti LIVE]]></title>
             <description><![CDATA[La squadra di Gasperini sfida quella di Palladino al Dall&#39;Ara nell&#39;anticipo della 14&ordf; giornata. Per Gasperini l&#39;obiettivo &egrave; tentare il sorpasso sulla Lazio&nbsp;]]></description>
@@ -14,11 +33,11 @@
             <category><![CDATA[liveblog]]></category>
             <category><![CDATA[Bologna-Roma]]></category>
             <pubDate>Fri, 04 Dec 2026 18:31:13 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/04/183025270-3ee7afe4-620d-487c-8f7c-ec930b8672c0.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/04/183025270-3ee7afe4-620d-487c-8f7c-ec930b8672c0.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>ANSA</media:credit>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/04/201112472-3b69fca3-5e15-488b-82f1-e10b62a80469.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/04/201112472-3b69fca3-5e15-488b-82f1-e10b62a80469.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
             </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/04/183025270-3ee7afe4-620d-487c-8f7c-ec930b8672c0.jpg">
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/04/201112472-3b69fca3-5e15-488b-82f1-e10b62a80469.jpg">
             </media:thumbnail>
             <dcterms:alternative><![CDATA[La squadra di Gasperini sfida quella di Palladino al Dall&#39;Ara nell&#39;anticipo della 14&ordf; giornata. Per Gasperini l&#39;obiettivo &egrave; tentare il sorpasso sulla Lazio&nbsp;]]></dcterms:alternative>
             <dc:creator><![CDATA[Chiara Zucchelli]]></dc:creator>
@@ -521,24 +540,6 @@
             <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/03/173922967-1bcd9761-4b2a-4700-9e2c-a7288886f140.jpg">
             </media:thumbnail>
             <dcterms:alternative><![CDATA[L&#39;intervista doppia a coach Valerio Bianchini, &quot;il Vate&quot;, presidente onorario della BC Roma e al figlio Tommaso Bianchini, dg Area Business del Napoli]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Il post Instagram pi&ugrave; popolare nel 2026? Il dato incredibile di Dybala...]]></title>
-            <description><![CDATA[La Joya piazza due contenuti nella top 10 in Italia: il saluto a Messi per l&#39;addio all&#39;Albiceleste e il carosello del derby con Oriana Sabatini e la figlia Gia]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/03-153015334/il_post_instagram_pi_popolare_nel_2026_il_dato_incredibile_di_dybala_/</link>
-            <guid isPermaLink="false">sn:cds:153015334</guid>
-            <category><![CDATA[Dybala]]></category>
-            <category><![CDATA[Roma]]></category>
-            <category><![CDATA[Instagram]]></category>
-            <pubDate>Thu, 03 Dec 2026 17:22:46 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/03/171705593-ff9d1e92-6789-4be0-bcf0-53b72807b0f1.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/03/171705593-ff9d1e92-6789-4be0-bcf0-53b72807b0f1.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>AS Roma via Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/03/171705593-ff9d1e92-6789-4be0-bcf0-53b72807b0f1.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[La Joya piazza due contenuti nella top 10 in Italia: il saluto a Messi per l&#39;addio all&#39;Albiceleste e il carosello del derby con Oriana Sabatini e la figlia Gia]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
     </channel>

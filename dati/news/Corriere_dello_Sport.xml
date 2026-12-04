@@ -5,7 +5,25 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 04 Dec 2026 11:01:09 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 04 Dec 2026 12:02:51 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Dzeko non resiste a Trinit&agrave; dei Monti: la dolce dedica della moglie Amra per il ritorno a Roma]]></title>
+            <description><![CDATA[L&#39;attaccante bosniaco, fresco di addio alla Nazionale, ha fatto nuovamente capolino nella Capitale, a cui &egrave; rimasto particolarmente legato]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/04-153030052/dzeko_non_resiste_a_trinit_dei_monti_la_dolce_dedica_della_moglie_amra_per_il_ritorno_a_roma/</link>
+            <guid isPermaLink="false">sn:cds:153030052</guid>
+            <category><![CDATA[Edin Dzeko]]></category>
+            <category><![CDATA[Amra Dzeko]]></category>
+            <category><![CDATA[Roma]]></category>
+            <pubDate>Fri, 04 Dec 2026 11:41:25 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/04/113356525-28b495b8-2911-4eb0-a0eb-8e27410aa986.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/04/113356525-28b495b8-2911-4eb0-a0eb-8e27410aa986.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/04/113356525-28b495b8-2911-4eb0-a0eb-8e27410aa986.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[L&#39;attaccante bosniaco, fresco di addio alla Nazionale, ha fatto nuovamente capolino nella Capitale, a cui &egrave; rimasto particolarmente legato]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[La scelta di Gila: &quot;Amorim mi ha convinto, con il Milan puoi godere tantissimo&quot;]]></title>
             <description><![CDATA[Dalla sua crescita all&#39;impatto col mondo rossonero, fino agli attaccanti pi&ugrave; difficili da marcare: c&#39;&egrave; Lautaro Martinez tra gli avversari pi&ugrave; apprezzati dal difensore spagnolo]]></description>
@@ -532,26 +550,6 @@
 <p>&nbsp;</p>
 ]]></dcterms:alternative>
             <dc:creator><![CDATA[Alberto Polverosi]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[<p>Chivu al bivio, deve decidere il portiere dell&#39;Inter: Martinez &egrave; out e Provedel trasmette tanta fiducia</p>
-]]></title>
-            <description><![CDATA[Il rigore qualificazione parato in Coppa Italia dopo le prodezze in campionato. Giocher&agrave; anche a Frosinone ma poi cosa accadr&agrave;?&nbsp;&nbsp;]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/inter/2026/12/03-153001088/chivu_al_bivio_deve_decidere_il_portiere_dell_inter_martinez_out_e_provedel_trasmette_tanta_fiducia/</link>
-            <guid isPermaLink="false">sn:cds:153001088</guid>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[Inter]]></category>
-            <category><![CDATA[provedel]]></category>
-            <category><![CDATA[Martinez]]></category>
-            <pubDate>Thu, 03 Dec 2026 07:04:55 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/03/063135471-f0c84edc-bc33-46ff-baa5-f5db9ac8613f.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/03/063135471-f0c84edc-bc33-46ff-baa5-f5db9ac8613f.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/03/063135471-f0c84edc-bc33-46ff-baa5-f5db9ac8613f.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il rigore qualificazione parato in Coppa Italia dopo le prodezze in campionato. Giocher&agrave; anche a Frosinone ma poi cosa accadr&agrave;?&nbsp;&nbsp;]]></dcterms:alternative>
-            <dc:creator><![CDATA[Pietro Guadagno]]></dc:creator>
         </item>
     </channel>
 </rss>

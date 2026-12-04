@@ -14,6 +14,15 @@
     </image>
     <atom:link href="https://www.tuttomercatoweb.com/rss/" rel="self" type="application/rss+xml"/>
     <item>
+      <guid isPermaLink="false">https://www.tuttomercatoweb.com/altre-notizie/i-le-partite-oggi-i-programma-venerdi-4-dicembre-2300056</guid>
+      <pubDate>Fri, 04 Dec 2026 04:30:53 +0100</pubDate>
+      <title>Le partite di oggi: il programma di venerdì 4 dicembre</title>
+      <link>https://www.tuttomercatoweb.com/altre-notizie/i-le-partite-oggi-i-programma-venerdi-4-dicembre-2300056</link>
+      <description>Il calcio internazionale torna protagonista con una serata ricca di sfide tra campionati europei.</description>
+      <category>Altre Notizie</category>
+      <enclosure url="https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/42/42d7fb5685a5c4eefa6867b9c45689c6-65573-oooz0000.jpeg" length="76592" type="image/jpeg"/>
+    </item>
+    <item>
       <guid isPermaLink="false">https://www.tuttomercatoweb.com/editoriale/juve-convince-sorride-coppe-caccia-attaccante-gennaio-prendere-zirkzee-errore-perche-acquisto-cognom-2300237</guid>
       <pubDate>Fri, 04 Dec 2026 01:05:00 +0100</pubDate>
       <title>La Juve non convince ma sorride grazie alle coppe. Tutti a caccia dell'attaccante a gennaio: prendere Zirkzee sarebbe un errore, ecco perché. L'acquisto da fare ha un solo nome e cognome: Gustavo Varela. Le big non abbiano paura</title>
@@ -182,15 +191,6 @@
       <description>Il futuro societario del Pescara è ufficialmente passato nelle mani di Giorgio Fraccastoro.</description>
       <category>Serie C</category>
       <enclosure url="https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/b1/b153519bf920fe2b26dd2585c5d39b89-26853-oooz0000.jpeg" length="213522" type="image/jpeg"/>
-    </item>
-    <item>
-      <guid isPermaLink="false">https://www.tuttomercatoweb.com/accadde-oggi/4-dicembre-2011-muore-socrates-albert-einstein-san-paolo-fiorentina-2299481</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:52 +0100</pubDate>
-      <title>4 dicembre 2011, muore Socrates all'Albert Einstein di San Paolo. Un anno alla Fiorentina</title>
-      <link>https://www.tuttomercatoweb.com/accadde-oggi/4-dicembre-2011-muore-socrates-albert-einstein-san-paolo-fiorentina-2299481</link>
-      <description>Il 4 dicembre del 2011 una parte di San Paolo se ne va.</description>
-      <category>Accadde Oggi...</category>
-      <enclosure url="https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/79/79ef575937798a7d27b1022673c59ca7-72359-oooz0000.jpeg" length="60994" type="image/jpeg"/>
     </item>
   </channel>
 </rss>

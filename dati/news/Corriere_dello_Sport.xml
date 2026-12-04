@@ -5,7 +5,24 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 04 Dec 2026 17:59:02 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 04 Dec 2026 19:14:37 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Bologna-Roma diretta, segui la sfida di Serie A: il risultato in tempo reale, aggiornamenti LIVE]]></title>
+            <description><![CDATA[La squadra di Gasperini sfida quella di Palladino al Dall&#39;Ara nell&#39;anticipo della 14&ordf; giornata. Per Gasperini l&#39;obiettivo &egrave; tentare il sorpasso sulla Lazio&nbsp;]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/04-153036612/bologna-roma_diretta_segui_la_sfida_di_serie_a_il_risultato_in_tempo_reale_aggiornamenti_live/</link>
+            <guid isPermaLink="false">sn:cds:153036612</guid>
+            <category><![CDATA[liveblog]]></category>
+            <category><![CDATA[Bologna-Roma]]></category>
+            <pubDate>Fri, 04 Dec 2026 18:31:13 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/04/183025270-3ee7afe4-620d-487c-8f7c-ec930b8672c0.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/04/183025270-3ee7afe4-620d-487c-8f7c-ec930b8672c0.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>ANSA</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/04/183025270-3ee7afe4-620d-487c-8f7c-ec930b8672c0.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[La squadra di Gasperini sfida quella di Palladino al Dall&#39;Ara nell&#39;anticipo della 14&ordf; giornata. Per Gasperini l&#39;obiettivo &egrave; tentare il sorpasso sulla Lazio&nbsp;]]></dcterms:alternative>
+            <dc:creator><![CDATA[Chiara Zucchelli]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Juve, arriva un nuovo infortunio per Spalletti: Cabal dovr&agrave; operarsi]]></title>
             <description><![CDATA[Il terzino colombiano &egrave; stato costretto a lasciare il campo all&#39;intervallo del match di Coppa Italia contro il Sassuolo: l&#39;esito degli esami strumentali]]></description>
@@ -352,7 +369,7 @@
         </item>
         <item>
             <title><![CDATA[Dove vedere Bologna-Roma in tv? Dazn o Sky, orario]]></title>
-            <description><![CDATA[Al Dall&#39;Ara si apre la 14esima giornata del campionato di Serie A: le probabili scelte di Palladino e Gasperini]]></description>
+            <description><![CDATA[Al Dall&#39;Ara si apre la quattordicesima giornata del campionato di Serie A: le scelte ufficiali di Palladino e Gasperini]]></description>
             <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/04-153026202/dove_vedere_bologna-roma_in_tv_dazn_o_sky_orario/</link>
             <guid isPermaLink="false">sn:cds:153026202</guid>
             <category><![CDATA[Serie A]]></category>
@@ -365,7 +382,7 @@
             </media:content>
             <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/04/081034020-fd986ba2-babf-4422-bae0-b7a722d63fa3.jpg">
             </media:thumbnail>
-            <dcterms:alternative><![CDATA[Al Dall&#39;Ara si apre la 14esima giornata del campionato di Serie A: le probabili scelte di Palladino e Gasperini]]></dcterms:alternative>
+            <dcterms:alternative><![CDATA[Al Dall&#39;Ara si apre la quattordicesima giornata del campionato di Serie A: le scelte ufficiali di Palladino e Gasperini]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
         <item>
@@ -522,24 +539,6 @@
             <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/03/171705593-ff9d1e92-6789-4be0-bcf0-53b72807b0f1.jpg">
             </media:thumbnail>
             <dcterms:alternative><![CDATA[La Joya piazza due contenuti nella top 10 in Italia: il saluto a Messi per l&#39;addio all&#39;Albiceleste e il carosello del derby con Oriana Sabatini e la figlia Gia]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[La Lazio e il &#39;Regalo Sospeso&#39;: Goldoni, Frattesi e Pernaselci partecipano all&#39;iniziativa Unicef]]></title>
-            <description><![CDATA[La giocatrice e i due giocatori biancocelesti hanno consegnato dei cofanetti regalo ai bambini ospiti dell&rsquo;Azienda Ospedaliero Universitaria Policlinico Umberto I di Roma]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/03-153015113/la_lazio_e_il_regalo_sospeso_goldoni_frattesi_e_pernaselci_partecipano_all_iniziativa_unicef/</link>
-            <guid isPermaLink="false">sn:cds:153015113</guid>
-            <category><![CDATA[Lazio]]></category>
-            <category><![CDATA[Regalo Sospeso]]></category>
-            <category><![CDATA[Unicef]]></category>
-            <pubDate>Thu, 03 Dec 2026 17:16:43 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/03/165714976-671675dc-817f-4bbe-b900-0d810b3a5a31.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/03/165714976-671675dc-817f-4bbe-b900-0d810b3a5a31.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/03/165714976-671675dc-817f-4bbe-b900-0d810b3a5a31.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[La giocatrice e i due giocatori biancocelesti hanno consegnato dei cofanetti regalo ai bambini ospiti dell&rsquo;Azienda Ospedaliero Universitaria Policlinico Umberto I di Roma]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
     </channel>

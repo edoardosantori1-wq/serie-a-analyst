@@ -5,7 +5,25 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 04 Dec 2026 21:49:06 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 04 Dec 2026 22:50:00 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Gasperini non ci sta: &quot;Le critiche di formazione? Castro, Dybala e Mora hanno fatto bene, abbiamo avuto tante occasioni...&quot;]]></title>
+            <description><![CDATA[L&#39;analisi postpartita del tecnico della Roma dopo la sconfitta al Dall&#39;Ara contro il Bologna nell&#39;anticipo della quattordicesima giornata di Serie A&nbsp;]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/04-153035422/gasperini_non_ci_sta_le_critiche_di_formazione_castro_dybala_e_mora_hanno_fatto_bene_abbiamo_avuto_tante_occasioni_/</link>
+            <guid isPermaLink="false">sn:cds:153035422</guid>
+            <category><![CDATA[Gasperini]]></category>
+            <category><![CDATA[Bologna-Roma]]></category>
+            <category><![CDATA[Serie A]]></category>
+            <pubDate>Fri, 04 Dec 2026 22:28:08 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/04/222405828-d725192b-07bd-4f23-a0d8-f3cf2bf6665f.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/04/222405828-d725192b-07bd-4f23-a0d8-f3cf2bf6665f.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/04/222405828-d725192b-07bd-4f23-a0d8-f3cf2bf6665f.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[L&#39;analisi postpartita del tecnico della Roma dopo la sconfitta al Dall&#39;Ara contro il Bologna nell&#39;anticipo della quattordicesima giornata di Serie A&nbsp;]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Infortunio muscolare per Wesley, Roma in emergenza sulle fasce per Champions e derby: come stanno le cose]]></title>
             <description><![CDATA[Brutte notizie da Bologna: le possibili soluzioni per Gasperini sugli esterni in vista dei match contro lo Sporting e la Lazio]]></description>
@@ -45,8 +63,8 @@
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
         <item>
-            <title><![CDATA[Bologna-Roma diretta, segui la sfida di Serie A: il risultato in tempo reale, aggiornamenti LIVE]]></title>
-            <description><![CDATA[La squadra di Gasperini sfida quella di Palladino al Dall&#39;Ara nell&#39;anticipo della 14&ordf; giornata: decisiva la rete di Pobega]]></description>
+            <title><![CDATA[La Roma cade a Bologna: segna Pobega, Malen sbaglia un rigore. E a rovinare la serata di Gasperini c&#39;&egrave; l&#39;infortunio di Wesley]]></title>
+            <description><![CDATA[Al Dall&#39;Ara nell&#39;anticipo della 14&ordf; giornata decisive anche le parate di Skorupski]]></description>
             <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/04-153036612/bologna-roma_diretta_segui_la_sfida_di_serie_a_il_risultato_in_tempo_reale_aggiornamenti_live/</link>
             <guid isPermaLink="false">sn:cds:153036612</guid>
             <category><![CDATA[liveblog]]></category>
@@ -58,7 +76,7 @@
             </media:content>
             <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/04/214133349-d31f4b89-1bc7-4d32-8eb0-4ffda8b686ca.jpg">
             </media:thumbnail>
-            <dcterms:alternative><![CDATA[La squadra di Gasperini sfida quella di Palladino al Dall&#39;Ara nell&#39;anticipo della 14&ordf; giornata: decisiva la rete di Pobega]]></dcterms:alternative>
+            <dcterms:alternative><![CDATA[Al Dall&#39;Ara nell&#39;anticipo della 14&ordf; giornata decisive anche le parate di Skorupski]]></dcterms:alternative>
             <dc:creator><![CDATA[Chiara Zucchelli]]></dc:creator>
         </item>
         <item>
@@ -528,22 +546,6 @@
             <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/03/211902236-d943becb-8451-4a60-8af8-0033dfadbe09.jpg">
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Durante la sfida di Coppa Italia col Sassuolo, dalla curva sud &egrave; partito un coro rivolto all&#39;allenatore bianconero, ancora nel mirino per quel verso nerazzurro detto dopo la sconfitta di Como]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Il Napoli apre le porte allo sport paralimpico: al Training Center la visita di CIP e FISPIC]]></title>
-            <description><![CDATA[Il judoka Simone Cannizzaro, fresco di bronzo in Coppa del Mondo in Egitto, ospite degli azzurri insieme allo staff tecnico della federazione per ipovedenti e ciechi]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/03-153015647/il_napoli_apre_le_porte_allo_sport_paralimpico_al_training_center_la_visita_di_cip_e_fispic/</link>
-            <guid isPermaLink="false">sn:cds:153015647</guid>
-            <category><![CDATA[napoli]]></category>
-            <pubDate>Thu, 03 Dec 2026 18:12:02 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/03/180629950-4fbc7a27-c70a-4ab6-a0bd-0e9fc897b635.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/03/180629950-4fbc7a27-c70a-4ab6-a0bd-0e9fc897b635.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/03/180629950-4fbc7a27-c70a-4ab6-a0bd-0e9fc897b635.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il judoka Simone Cannizzaro, fresco di bronzo in Coppa del Mondo in Egitto, ospite degli azzurri insieme allo staff tecnico della federazione per ipovedenti e ciechi]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
     </channel>

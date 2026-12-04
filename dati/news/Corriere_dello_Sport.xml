@@ -5,7 +5,62 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 04 Dec 2026 12:02:51 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 04 Dec 2026 13:24:48 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Mandas: &quot;Alla Lazio ogni giorno spingiamo forte&quot;. E poi elogia la mentalit&agrave; di Gattuso&nbsp;]]></title>
+            <description><![CDATA[Il portiere: &quot;L&#39;Atalanta &egrave; una squadra che ha l&#39;indole di attaccare, ma non cambieremo il nostro modo di giocare&quot;&nbsp;]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/04-153031299/mandas_alla_lazio_ogni_giorno_spingiamo_forte_e_poi_elogia_la_mentalit_di_gattuso/</link>
+            <guid isPermaLink="false">sn:cds:153031299</guid>
+            <category><![CDATA[Lazio]]></category>
+            <category><![CDATA[Mandas]]></category>
+            <category><![CDATA[Gattuso]]></category>
+            <pubDate>Fri, 04 Dec 2026 12:52:39 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/02/070502260-55109bc0-4d58-4449-8ebf-6439a09ffd67.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/02/070502260-55109bc0-4d58-4449-8ebf-6439a09ffd67.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>Getty Images</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/02/070502260-55109bc0-4d58-4449-8ebf-6439a09ffd67.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Il portiere: &quot;L&#39;Atalanta &egrave; una squadra che ha l&#39;indole di attaccare, ma non cambieremo il nostro modo di giocare&quot;&nbsp;]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Pellegrini nostalgico per la Roma: &quot;Potrei tornare addirittura prima di gennaio, ma vediamo&quot;]]></title>
+            <description><![CDATA[Procede a gonfie vele il recupero del centrocampista, che &egrave; fermo ai box da ottobre per un infortunio muscolare e ora freme per rientrare: co&#39;s&#39;ha detto]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/04-153030862/pellegrini_nostalgico_per_la_roma_potrei_tornare_addirittura_prima_di_gennaio_ma_vediamo/</link>
+            <guid isPermaLink="false">sn:cds:153030862</guid>
+            <category><![CDATA[Roma]]></category>
+            <category><![CDATA[Pellegrini]]></category>
+            <category><![CDATA[ministero della salute]]></category>
+            <category><![CDATA[prevenzione]]></category>
+            <pubDate>Fri, 04 Dec 2026 12:32:46 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/04/122844303-caf4e9b5-39ae-491c-9e5d-166262c951ff.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/04/122844303-caf4e9b5-39ae-491c-9e5d-166262c951ff.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>AS Roma via Getty Images</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/04/122844303-caf4e9b5-39ae-491c-9e5d-166262c951ff.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Procede a gonfie vele il recupero del centrocampista, che &egrave; fermo ai box da ottobre per un infortunio muscolare e ora freme per rientrare: co&#39;s&#39;ha detto]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Sospiro di sollievo per Turati: esclusi problemi dopo il colpo in testa in Juve-Sassuolo]]></title>
+            <description><![CDATA[Gli accertamenti ai quali si &egrave; sottoposto il portiere hanno escluso problematiche. Salter&agrave; Venezia-Sassuolo per precauzione]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/sassuolo/2026/12/04-153030867/sospiro_di_sollievo_per_turati_esclusi_problemi_dopo_il_colpo_in_testa_in_juve-sassuolo/</link>
+            <guid isPermaLink="false">sn:cds:153030867</guid>
+            <category><![CDATA[Sassuolo]]></category>
+            <category><![CDATA[Turati]]></category>
+            <category><![CDATA[coppa italia]]></category>
+            <pubDate>Fri, 04 Dec 2026 12:30:02 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/04/122931149-e30884de-ddb2-460e-9ddd-8ea16552bf0d.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/04/122931149-e30884de-ddb2-460e-9ddd-8ea16552bf0d.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/04/122931149-e30884de-ddb2-460e-9ddd-8ea16552bf0d.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Gli accertamenti ai quali si &egrave; sottoposto il portiere hanno escluso problematiche. Salter&agrave; Venezia-Sassuolo per precauzione]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Dzeko non resiste a Trinit&agrave; dei Monti: la dolce dedica della moglie Amra per il ritorno a Roma]]></title>
             <description><![CDATA[L&#39;attaccante bosniaco, fresco di addio alla Nazionale, ha fatto nuovamente capolino nella Capitale, a cui &egrave; rimasto particolarmente legato]]></description>
@@ -489,67 +544,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Leggi il commento sulla decisione del Viminale dopo i violenti scontri sull&#39;A1 tra le tifoserie di Napoli e Fiorentina]]></dcterms:alternative>
             <dc:creator><![CDATA[Massimiliano Gallo]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[La sfida di Lotito e il mito del Maestro]]></title>
-            <description><![CDATA[A 50 anni dalla scomparsa di Tommaso Maestrelli, il presidente della Lazio si prepara a ritrovare i tifosi allo stadio: decisivo il fattore Gattuso]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/03-153004772/la_sfida_di_lotito_e_il_mito_del_maestro/</link>
-            <guid isPermaLink="false">sn:cds:153004772</guid>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[Lotito]]></category>
-            <category><![CDATA[Lazio]]></category>
-            <category><![CDATA[Gattuso]]></category>
-            <pubDate>Thu, 03 Dec 2026 09:30:37 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/02/113232173-d43b200e-9e2d-4a1a-8401-4b09961bb30a.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/02/113232173-d43b200e-9e2d-4a1a-8401-4b09961bb30a.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>BARTOLETTI</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/02/113232173-d43b200e-9e2d-4a1a-8401-4b09961bb30a.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[A 50 anni dalla scomparsa di Tommaso Maestrelli, il presidente della Lazio si prepara a ritrovare i tifosi allo stadio: decisivo il fattore Gattuso]]></dcterms:alternative>
-            <dc:creator><![CDATA[Franco Recanatesi]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Hartono tra latte, nichel e paletti Uefa]]></title>
-            <description><![CDATA[In assenza di utili, il conto lo paga sempre l&rsquo;azionista. La metafora di Suwarso rende l&#39;idea: &quot;I calciatori sono le vostre mucche&quot;]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/como/2026/12/03-153004470/hartono_tra_latte_nichel_e_paletti_uefa/</link>
-            <guid isPermaLink="false">sn:cds:153004470</guid>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[hartono]]></category>
-            <category><![CDATA[Como]]></category>
-            <category><![CDATA[Uefa]]></category>
-            <pubDate>Thu, 03 Dec 2026 09:20:23 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/03/091125544-b5563e33-c4a9-4eb8-9cc3-9178fdbaf6ce.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/03/091125544-b5563e33-c4a9-4eb8-9cc3-9178fdbaf6ce.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>ANSA</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/03/091125544-b5563e33-c4a9-4eb8-9cc3-9178fdbaf6ce.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[In assenza di utili, il conto lo paga sempre l&rsquo;azionista. La metafora di Suwarso rende l&#39;idea: &quot;I calciatori sono le vostre mucche&quot;]]></dcterms:alternative>
-            <dc:creator><![CDATA[Alessandro F. Giudice]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Mastantuono e Fagioli sono due casi, Dragusin non d&agrave; sicurezza: tutte le spine della Fiorentina]]></title>
-            <description><![CDATA[<p>L&rsquo;argentino &egrave; prevedibile, Nicol&ograve; irriconoscibile. Ecco il check up completo dei viola: le colpe sono innanzitutto di chi va in campo</p>
-
-<p>&nbsp;</p>
-]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/fiorentina/2026/12/03-153002698/mastantuono_e_fagioli_sono_due_casi_dragusin_non_d_sicurezza_tutte_le_spine_della_fiorentina/</link>
-            <guid isPermaLink="false">sn:cds:153002698</guid>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[Fiorentina]]></category>
-            <pubDate>Thu, 03 Dec 2026 07:36:59 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/03/070818841-ab452866-7d04-4c3d-875e-5054eba65f18.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/03/070818841-ab452866-7d04-4c3d-875e-5054eba65f18.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/03/070818841-ab452866-7d04-4c3d-875e-5054eba65f18.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[<p>L&rsquo;argentino &egrave; prevedibile, Nicol&ograve; irriconoscibile. Ecco il check up completo dei viola: le colpe sono innanzitutto di chi va in campo</p>
-
-<p>&nbsp;</p>
-]]></dcterms:alternative>
-            <dc:creator><![CDATA[Alberto Polverosi]]></dc:creator>
         </item>
     </channel>
 </rss>

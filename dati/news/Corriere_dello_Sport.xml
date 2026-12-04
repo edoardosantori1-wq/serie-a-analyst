@@ -5,7 +5,42 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 04 Dec 2026 17:05:09 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 04 Dec 2026 17:59:02 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Juve, arriva un nuovo infortunio per Spalletti: Cabal dovr&agrave; operarsi]]></title>
+            <description><![CDATA[Il terzino colombiano &egrave; stato costretto a lasciare il campo all&#39;intervallo del match di Coppa Italia contro il Sassuolo: l&#39;esito degli esami strumentali]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/12/04-153035542/juve_arriva_un_nuovo_infortunio_per_spalletti_cabal_dovr_operarsi/</link>
+            <guid isPermaLink="false">sn:cds:153035542</guid>
+            <category><![CDATA[cabal]]></category>
+            <category><![CDATA[juve]]></category>
+            <category><![CDATA[calcio]]></category>
+            <pubDate>Fri, 04 Dec 2026 17:46:25 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/04/174558409-8d4f83d5-e8c9-4915-a492-4339bba5dade.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/04/174558409-8d4f83d5-e8c9-4915-a492-4339bba5dade.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/04/174558409-8d4f83d5-e8c9-4915-a492-4339bba5dade.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Il terzino colombiano &egrave; stato costretto a lasciare il campo all&#39;intervallo del match di Coppa Italia contro il Sassuolo: l&#39;esito degli esami strumentali]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Fabregas rialza il Como dopo il ko con la Cremonese: &quot;Rifarei le stesse scelte altre mille volte&quot;]]></title>
+            <description><![CDATA[<p>Il tecnico spagnolo: &quot;Abbiamo fatto il possibile ma non si pu&ograve; far giocare sempre gli stessi calciatori. E ricordo che abbiamo battuto la Juve!&quot;</p>
+]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/como/2026/12/04-153035541/fabregas_rialza_il_como_dopo_il_ko_con_la_cremonese_rifarei_le_stesse_scelte_altre_mille_volte/</link>
+            <guid isPermaLink="false">sn:cds:153035541</guid>
+            <pubDate>Fri, 04 Dec 2026 17:42:00 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/04/174113326-977438c4-0e68-4c81-a442-eb5d38c8a585.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/04/174113326-977438c4-0e68-4c81-a442-eb5d38c8a585.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/04/174113326-977438c4-0e68-4c81-a442-eb5d38c8a585.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[<p>Il tecnico spagnolo: &quot;Abbiamo fatto il possibile ma non si pu&ograve; far giocare sempre gli stessi calciatori. E ricordo che abbiamo battuto la Juve!&quot;</p>
+]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Yildiz si allena in parte con il gruppo: la Juve sta per ritrovare la sua stella&nbsp;]]></title>
             <description><![CDATA[Buone notizie per Spalletti che ritrova il turco durante una seduta a Vinovo: i dettagli&nbsp;]]></description>
@@ -505,42 +540,6 @@
             <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/03/165714976-671675dc-817f-4bbe-b900-0d810b3a5a31.jpg">
             </media:thumbnail>
             <dcterms:alternative><![CDATA[La giocatrice e i due giocatori biancocelesti hanno consegnato dei cofanetti regalo ai bambini ospiti dell&rsquo;Azienda Ospedaliero Universitaria Policlinico Umberto I di Roma]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[I convocati di Gasperini per Bologna-Roma: la decisione su Kon&eacute; e Malen]]></title>
-            <description><![CDATA[Al Dall&#39;Ara, il tecnico dei giallorossi si presenta con ventuno giocatori in lista per la sfida di venerd&igrave; sera]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/03-153015121/i_convocati_di_gasperini_per_bologna-roma_la_decisione_su_kon_e_malen/</link>
-            <guid isPermaLink="false">sn:cds:153015121</guid>
-            <category><![CDATA[Roma]]></category>
-            <category><![CDATA[Gasperini]]></category>
-            <category><![CDATA[Konè]]></category>
-            <category><![CDATA[malen]]></category>
-            <pubDate>Thu, 03 Dec 2026 17:10:12 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/03/170506993-24bcbbb8-8090-4f28-a6bb-9f5a66e21e7e.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/03/170506993-24bcbbb8-8090-4f28-a6bb-9f5a66e21e7e.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>AS Roma via Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/03/170506993-24bcbbb8-8090-4f28-a6bb-9f5a66e21e7e.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Al Dall&#39;Ara, il tecnico dei giallorossi si presenta con ventuno giocatori in lista per la sfida di venerd&igrave; sera]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Colombo operato dopo la lesione del crociato: &quot;Esito favorevole&quot;, il bollettino del Genoa]]></title>
-            <description><![CDATA[L&#39;attaccante rossobl&ugrave; &egrave; finito sotto i ferri a Lione dopo l&#39;infortunio di Reggio Emilia contro il Sassuolo: ora la riabilitazione]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/genoa/2026/12/03-153014427/colombo_operato_dopo_la_lesione_del_crociato_esito_favorevole_il_bollettino_del_genoa/</link>
-            <guid isPermaLink="false">sn:cds:153014427</guid>
-            <category><![CDATA[colombo]]></category>
-            <category><![CDATA[Genoa]]></category>
-            <pubDate>Thu, 03 Dec 2026 16:38:11 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/03/163827816-0d56d648-1c8e-48ae-aef5-401153874a34.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/03/163827816-0d56d648-1c8e-48ae-aef5-401153874a34.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/03/163827816-0d56d648-1c8e-48ae-aef5-401153874a34.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[L&#39;attaccante rossobl&ugrave; &egrave; finito sotto i ferri a Lione dopo l&#39;infortunio di Reggio Emilia contro il Sassuolo: ora la riabilitazione]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
     </channel>

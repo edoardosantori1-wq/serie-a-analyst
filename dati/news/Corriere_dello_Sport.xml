@@ -5,10 +5,27 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 04 Dec 2026 15:11:27 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 04 Dec 2026 17:05:09 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Yildiz si allena in parte con il gruppo: la Juve sta per ritrovare la sua stella&nbsp;]]></title>
+            <description><![CDATA[Buone notizie per Spalletti che ritrova il turco durante una seduta a Vinovo: i dettagli&nbsp;]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/12/04-153033406/yildiz_si_allena_in_parte_con_il_gruppo_la_juve_sta_per_ritrovare_la_sua_stella/</link>
+            <guid isPermaLink="false">sn:cds:153033406</guid>
+            <category><![CDATA[Yildiz]]></category>
+            <category><![CDATA[juve]]></category>
+            <pubDate>Fri, 04 Dec 2026 15:15:55 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/04/151134616-ebe70af6-4008-4910-ac03-f0858b60eb60.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/04/151134616-ebe70af6-4008-4910-ac03-f0858b60eb60.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/04/151134616-ebe70af6-4008-4910-ac03-f0858b60eb60.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Buone notizie per Spalletti che ritrova il turco durante una seduta a Vinovo: i dettagli&nbsp;]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Buone notizie per Gasperini, Malen ci sar&agrave;: le ultime sulla rifinitura della Roma prima del Bologna]]></title>
-            <description><![CDATA[L&#39;olandese ha recuperato dopo il problema accusato contro il Monza e far&agrave; parte dei convocati per la trasferta del &#39;Dall&#39;Ara&#39;: i dettagli]]></description>
+            <description><![CDATA[L&#39;olandese ha recuperato dopo il problema accusato contro il Monza e far&agrave; parte dei convocati per la trasferta del &#39;Dall&#39;Ara&#39;, ballottaggio De Roon-Kon&eacute;: i dettagli]]></description>
             <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/04-153033404/buone_notizie_per_gasperini_malen_ci_sar_le_ultime_sulla_rifinitura_della_roma_prima_del_bologna/</link>
             <guid isPermaLink="false">sn:cds:153033404</guid>
             <category><![CDATA[malen]]></category>
@@ -23,24 +40,24 @@
             </media:content>
             <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/04/150944080-815c696b-a0a1-4130-b55b-6bdb3fb78f36.jpg">
             </media:thumbnail>
-            <dcterms:alternative><![CDATA[L&#39;olandese ha recuperato dopo il problema accusato contro il Monza e far&agrave; parte dei convocati per la trasferta del &#39;Dall&#39;Ara&#39;: i dettagli]]></dcterms:alternative>
+            <dcterms:alternative><![CDATA[L&#39;olandese ha recuperato dopo il problema accusato contro il Monza e far&agrave; parte dei convocati per la trasferta del &#39;Dall&#39;Ara&#39;, ballottaggio De Roon-Kon&eacute;: i dettagli]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
         <item>
-            <title><![CDATA[Napoli, l&#39;artista Marco Adamo ha realizzato una tela specile per il Centenario&nbsp;]]></title>
-            <description><![CDATA[Il club ha ricevuto in dono un&#39;opera di football painting dedicata ai Cento anni di storia]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/04-153033308/napoli_l_artista_marco_adamo_ha_realizzato_una_tela_specile_per_il_centenario/</link>
+            <title><![CDATA[Napoli, l&#39;artista Marco Adamo ha realizzato una tela speciale per il Centenario&nbsp;]]></title>
+            <description><![CDATA[Il club azzurro ha ricevuto in dono un&#39;opera di football painting in occasione dell&#39;evento &ldquo;Passione e Identit&agrave; - Arte, sport e rinascita a Caivano&rdquo;]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/04-153033308/napoli_l_artista_marco_adamo_ha_realizzato_una_tela_speciale_per_il_centenario/</link>
             <guid isPermaLink="false">sn:cds:153033308</guid>
             <category><![CDATA[napoli]]></category>
             <category><![CDATA[marco adamo]]></category>
             <pubDate>Fri, 04 Dec 2026 15:08:50 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/04/150550486-b1454733-b2a3-4f51-84a8-41f8a12cdf85.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/04/150550486-b1454733-b2a3-4f51-84a8-41f8a12cdf85.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/04/164029465-20c50fb0-cd05-4d93-ba33-a9caca9a8afb.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/04/164029465-20c50fb0-cd05-4d93-ba33-a9caca9a8afb.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
                 <media:credit></media:credit>
             </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/04/150550486-b1454733-b2a3-4f51-84a8-41f8a12cdf85.jpg">
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/04/164029465-20c50fb0-cd05-4d93-ba33-a9caca9a8afb.jpg">
             </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il club ha ricevuto in dono un&#39;opera di football painting dedicata ai Cento anni di storia]]></dcterms:alternative>
+            <dcterms:alternative><![CDATA[Il club azzurro ha ricevuto in dono un&#39;opera di football painting in occasione dell&#39;evento &ldquo;Passione e Identit&agrave; - Arte, sport e rinascita a Caivano&rdquo;]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
         <item>
@@ -524,24 +541,6 @@
             <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/03/163827816-0d56d648-1c8e-48ae-aef5-401153874a34.jpg">
             </media:thumbnail>
             <dcterms:alternative><![CDATA[L&#39;attaccante rossobl&ugrave; &egrave; finito sotto i ferri a Lione dopo l&#39;infortunio di Reggio Emilia contro il Sassuolo: ora la riabilitazione]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[<p>Palladino avvisa il Bologna: &quot;La Roma &egrave; fortissima. Gasperini? Mi porto la sua mentalit&agrave;&quot;</p>
-]]></title>
-            <description><![CDATA[Le dichiarazioni dell&#39;allenatore dei rossobl&ugrave; in conferenza stampa]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/bologna/2026/12/03-153013401/palladino_avvisa_il_bologna_la_roma_fortissima_gasperini_mi_porto_la_sua_mentalit/</link>
-            <guid isPermaLink="false">sn:cds:153013401</guid>
-            <category><![CDATA[palladino]]></category>
-            <category><![CDATA[Bologna]]></category>
-            <pubDate>Thu, 03 Dec 2026 15:48:39 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/03/154620526-9095de64-105e-49eb-84bb-236ae263ae2f.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/03/154620526-9095de64-105e-49eb-84bb-236ae263ae2f.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/03/154620526-9095de64-105e-49eb-84bb-236ae263ae2f.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Le dichiarazioni dell&#39;allenatore dei rossobl&ugrave; in conferenza stampa]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
     </channel>

@@ -5,7 +5,22 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 04 Dec 2026 05:13:10 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 04 Dec 2026 07:16:06 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Frosinone al top in Europa: &egrave; la terza squadra pi&ugrave; overperformante. Poi il derby tra Lazio e Roma...]]></title>
+            <description><![CDATA[Le squadre della regione si piazzano ai vertici della speciale classifica elaborata dal Cies: nei top 5 campionati, fanno meglio solo Brest e Hull City. Ecco la situazione della Serie A]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/frosinone/2026/12/04-153018364/frosinone_al_top_in_europa_la_terza_squadra_pi_overperformante_poi_il_derby_tra_lazio_e_roma_/</link>
+            <guid isPermaLink="false">sn:cds:153018364</guid>
+            <pubDate>Fri, 04 Dec 2026 07:00:00 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/03/204653531-a900e160-4556-4bbb-8ae5-1ce84158c54e.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/03/204653531-a900e160-4556-4bbb-8ae5-1ce84158c54e.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/03/204653531-a900e160-4556-4bbb-8ae5-1ce84158c54e.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Le squadre della regione si piazzano ai vertici della speciale classifica elaborata dal Cies: nei top 5 campionati, fanno meglio solo Brest e Hull City. Ecco la situazione della Serie A]]></dcterms:alternative>
+            <dc:creator><![CDATA[Giulia Mazzi]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[I tifosi della Juve non perdonano Spalletti dopo la citazione dell&#39;inno dell&#39;Inter: ecco come lo ha accolto lo Stadium]]></title>
             <description><![CDATA[Durante la sfida di Coppa Italia col Sassuolo, dalla curva sud &egrave; partito un coro rivolto all&#39;allenatore bianconero, ancora nel mirino per quel verso nerazzurro detto dopo la sconfitta di Como]]></description>
@@ -533,23 +548,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Le dichiarazioni del presidente biancoceleste sulle proteste della tifoseria e tanto altro ancora: stadio, FIGC e Scudetto]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[La squadra che non c&rsquo;&egrave;]]></title>
-            <description><![CDATA[La Fiorentina &egrave; il problema: tifosi inferociti e quattro punti interrogativi]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/fiorentina/2026/12/02-152987227/la_squadra_che_non_c/</link>
-            <guid isPermaLink="false">sn:cds:152987227</guid>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[Fiorentina]]></category>
-            <pubDate>Wed, 02 Dec 2026 10:08:30 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/02/100350107-66271e1f-91b4-4b47-81a7-c2389e540be6.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/02/100350107-66271e1f-91b4-4b47-81a7-c2389e540be6.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>ANSA</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/02/100350107-66271e1f-91b4-4b47-81a7-c2389e540be6.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[La Fiorentina &egrave; il problema: tifosi inferociti e quattro punti interrogativi]]></dcterms:alternative>
-            <dc:creator><![CDATA[Alberto Polverosi]]></dc:creator>
         </item>
     </channel>
 </rss>

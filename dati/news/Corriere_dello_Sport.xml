@@ -5,7 +5,44 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 05 Dec 2026 19:50:22 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 05 Dec 2026 20:45:04 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[<p>Manna e il mercato di gennaio: &quot;Il Napoli si far&agrave; trovare pronto, stiamo lavorando&quot;</p>
+]]></title>
+            <description><![CDATA[Le dichiarazioni del direttore sportivo del club partenopeo prima della partita contro il Lecce]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/05-153072255/manna_e_il_mercato_di_gennaio_il_napoli_si_far_trovare_pronto_stiamo_lavorando/</link>
+            <guid isPermaLink="false">sn:cds:153072255</guid>
+            <category><![CDATA[manna]]></category>
+            <category><![CDATA[De Bruyne]]></category>
+            <category><![CDATA[napoli]]></category>
+            <pubDate>Sat, 05 Dec 2026 20:27:18 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/05/202305065-45d4bfce-d85f-48ac-bec8-1a24cc0311b3.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/05/202305065-45d4bfce-d85f-48ac-bec8-1a24cc0311b3.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>FOTO GIANLUCA MOSCA</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/05/202305065-45d4bfce-d85f-48ac-bec8-1a24cc0311b3.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Le dichiarazioni del direttore sportivo del club partenopeo prima della partita contro il Lecce]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Chivu difende l&#39;Inter: &quot;Presuntuosi? Si sta esagerando, c&#39;&egrave; chi sta peggio di noi...&quot;]]></title>
+            <description><![CDATA[L&#39;allenatore nerazzurro commenta il rocambolesco pareggio 4-4 in casa del Frosinone di Alvini: tutti le sue parole]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/inter/2026/12/05-153069051/chivu_difende_l_inter_noi_presuntuosi_si_sta_esagerando_c_chi_sta_peggio_di_noi_/</link>
+            <guid isPermaLink="false">sn:cds:153069051</guid>
+            <category><![CDATA[Chivu]]></category>
+            <category><![CDATA[Inter]]></category>
+            <category><![CDATA[Frosinone]]></category>
+            <pubDate>Sat, 05 Dec 2026 19:58:56 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/05/191414557-7ccb936f-f663-4724-826b-fbc5bf8171fa.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/05/191414557-7ccb936f-f663-4724-826b-fbc5bf8171fa.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>ANSA</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/05/191414557-7ccb936f-f663-4724-826b-fbc5bf8171fa.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[L&#39;allenatore nerazzurro commenta il rocambolesco pareggio 4-4 in casa del Frosinone di Alvini: tutti le sue parole]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Inter, che rimonta! Da 4-1 a 4-4: Chivu ringrazia Pio Esposito e aggancia la Roma al secondo posto]]></title>
             <description><![CDATA[Partita incredibile allo Stirpe: gli uomini di Alvini vanno al riposo avanti di tre gol (a bersaglio Ghedjemis, Thuram, Oyono, Bobcek, Zerbin), Chivu rimonta nel finale con Luis Henrique e una doppietta del centravanti della Nazionale]]></description>
@@ -520,41 +557,6 @@
             <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/04/150944080-815c696b-a0a1-4130-b55b-6bdb3fb78f36.jpg">
             </media:thumbnail>
             <dcterms:alternative><![CDATA[L&#39;olandese ha recuperato dopo il problema accusato contro il Monza e far&agrave; parte dei convocati per la trasferta del &#39;Dall&#39;Ara&#39;, ballottaggio De Roon-Kon&eacute;: i dettagli]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Napoli, l&#39;artista Marco Adamo ha realizzato una tela speciale per il Centenario&nbsp;]]></title>
-            <description><![CDATA[Il club azzurro ha ricevuto in dono un&#39;opera di football painting in occasione dell&#39;evento &ldquo;Passione e Identit&agrave; - Arte, sport e rinascita a Caivano&rdquo;]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/04-153033308/napoli_l_artista_marco_adamo_ha_realizzato_una_tela_speciale_per_il_centenario/</link>
-            <guid isPermaLink="false">sn:cds:153033308</guid>
-            <category><![CDATA[napoli]]></category>
-            <category><![CDATA[marco adamo]]></category>
-            <pubDate>Fri, 04 Dec 2026 15:08:50 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/04/164029465-20c50fb0-cd05-4d93-ba33-a9caca9a8afb.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/04/164029465-20c50fb0-cd05-4d93-ba33-a9caca9a8afb.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/04/164029465-20c50fb0-cd05-4d93-ba33-a9caca9a8afb.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il club azzurro ha ricevuto in dono un&#39;opera di football painting in occasione dell&#39;evento &ldquo;Passione e Identit&agrave; - Arte, sport e rinascita a Caivano&rdquo;]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[De Rossi avverte il Torino e manda un messaggio alla squadra: &quot;Non voglio fermarmi&quot;]]></title>
-            <description><![CDATA[Il tecnico rossobl&ugrave; presenta la sfida del Ferraris, elogia il lavoro di Abate e fa il punto sulle condizioni di Baldanzi: le sue parole]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/genoa/2026/12/04-153031785/de_rossi_avverte_il_torino_e_manda_un_messaggio_alla_squadra_non_voglio_fermarmi/</link>
-            <guid isPermaLink="false">sn:cds:153031785</guid>
-            <category><![CDATA[Genoa]]></category>
-            <category><![CDATA[De Rossi]]></category>
-            <category><![CDATA[Torino]]></category>
-            <pubDate>Fri, 04 Dec 2026 13:28:01 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/04/132632463-73b86c80-299c-496b-bef3-09f8a8f5d350.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/04/132632463-73b86c80-299c-496b-bef3-09f8a8f5d350.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>LAPRESSE</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/04/132632463-73b86c80-299c-496b-bef3-09f8a8f5d350.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il tecnico rossobl&ugrave; presenta la sfida del Ferraris, elogia il lavoro di Abate e fa il punto sulle condizioni di Baldanzi: le sue parole]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
     </channel>

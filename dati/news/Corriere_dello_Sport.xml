@@ -5,7 +5,25 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 05 Dec 2026 18:50:06 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 05 Dec 2026 19:50:22 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Inter, che rimonta! Da 4-1 a 4-4: Chivu ringrazia Pio Esposito e aggancia la Roma al secondo posto]]></title>
+            <description><![CDATA[Partita incredibile allo Stirpe: gli uomini di Alvini vanno al riposo avanti di tre gol (a bersaglio Ghedjemis, Thuram, Oyono, Bobcek, Zerbin), Chivu rimonta nel finale con Luis Henrique e una doppietta del centravanti della Nazionale]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/05-153062362/inter_che_rimonta_da_4-1_a_4-4_chivu_ringrazia_pio_esposito_e_aggancia_la_roma_al_secondo_posto/</link>
+            <guid isPermaLink="false">sn:cds:153062362</guid>
+            <category><![CDATA[Serie A]]></category>
+            <category><![CDATA[Frosinone]]></category>
+            <category><![CDATA[Inter]]></category>
+            <pubDate>Sat, 05 Dec 2026 19:05:00 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/05/185450985-1c37d75f-6173-4d06-af6c-e1bed5028ba9.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/05/185450985-1c37d75f-6173-4d06-af6c-e1bed5028ba9.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/05/185450985-1c37d75f-6173-4d06-af6c-e1bed5028ba9.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Partita incredibile allo Stirpe: gli uomini di Alvini vanno al riposo avanti di tre gol (a bersaglio Ghedjemis, Thuram, Oyono, Bobcek, Zerbin), Chivu rimonta nel finale con Luis Henrique e una doppietta del centravanti della Nazionale]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Napoli-Lecce diretta: Di Lorenzo di nuovo titolare, Allegri chiede una vittoria]]></title>
             <description><![CDATA[Dopo i pareggi con Manchester City e Sassuolo, gli azzurri cercano tre punti per ripartire]]></description>
@@ -537,24 +555,6 @@
             <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/04/132632463-73b86c80-299c-496b-bef3-09f8a8f5d350.jpg">
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Il tecnico rossobl&ugrave; presenta la sfida del Ferraris, elogia il lavoro di Abate e fa il punto sulle condizioni di Baldanzi: le sue parole]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Di Francesco ritrova Berisha prima di Napoli-Lecce: &quot;&Egrave; un calciatore diverso dagli altri&quot;]]></title>
-            <description><![CDATA[Le parole del tecnico dei salentini alla vigilia della sfida del Maradona: &quot;Siamo in un momento di difficolt&agrave;&quot;]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lecce/2026/12/04-153031786/di_francesco_ritrova_berisha_prima_di_napoli-lecce_un_calciatore_diverso_dagli_altri/</link>
-            <guid isPermaLink="false">sn:cds:153031786</guid>
-            <category><![CDATA[Di Francesco]]></category>
-            <category><![CDATA[Serie A]]></category>
-            <category><![CDATA[Lecce]]></category>
-            <pubDate>Fri, 04 Dec 2026 13:27:35 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/04/132753972-9b973f4e-f679-464c-9358-4625489d526a.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/04/132753972-9b973f4e-f679-464c-9358-4625489d526a.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/04/132753972-9b973f4e-f679-464c-9358-4625489d526a.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Le parole del tecnico dei salentini alla vigilia della sfida del Maradona: &quot;Siamo in un momento di difficolt&agrave;&quot;]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
     </channel>

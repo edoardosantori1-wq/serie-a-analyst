@@ -1,25 +1,25 @@
 {
- "aggiornato": "2026-12-05T18:54:18+00:00",
+ "aggiornato": "2026-12-05T19:57:59+00:00",
  "totale": {
-  "giocate": 47,
+  "giocate": 48,
   "vinte": 18,
-  "perse": 29,
-  "aperte": 26,
-  "hit": 0.383,
-  "unita": -2.69,
-  "roi": -0.0572
+  "perse": 30,
+  "aperte": 25,
+  "hit": 0.375,
+  "unita": -3.69,
+  "roi": -0.0768
  },
  "categorie": [
   {
    "cat": "pronostico",
    "nome": "Pronostici partita",
-   "giocate": 22,
+   "giocate": 23,
    "vinte": 10,
-   "perse": 12,
-   "aperte": 8,
-   "hit": 0.4545,
-   "unita": -6.65,
-   "roi": -0.3023
+   "perse": 13,
+   "aperte": 7,
+   "hit": 0.4348,
+   "unita": -7.65,
+   "roi": -0.3326
   },
   {
    "cat": "tripla_semplice",
@@ -146,13 +146,13 @@
  "giornate": [
   {
    "giornata": 14,
-   "giocate": 3,
+   "giocate": 4,
    "vinte": 1,
-   "perse": 2,
-   "aperte": 22,
-   "hit": 0.3333,
-   "unita": -1.4,
-   "roi": -0.4667
+   "perse": 3,
+   "aperte": 21,
+   "hit": 0.25,
+   "unita": -2.4,
+   "roi": -0.6
   },
   {
    "giornata": 13,
@@ -440,13 +440,13 @@
      "partita": "Monza-Como",
      "mercato": "12",
      "esito": 1,
-     "risultato": null
+     "risultato": "2-0"
     },
     {
      "partita": "Frosinone-Inter",
      "mercato": "X2",
-     "esito": null,
-     "risultato": null
+     "esito": 1,
+     "risultato": "4-4"
     },
     {
      "partita": "Napoli-Lecce",
@@ -471,13 +471,13 @@
      "partita": "Monza-Como",
      "mercato": "U3.5",
      "esito": 1,
-     "risultato": null
+     "risultato": "2-0"
     },
     {
      "partita": "Frosinone-Inter",
      "mercato": "O2.5",
-     "esito": null,
-     "risultato": null
+     "esito": 1,
+     "risultato": "4-4"
     },
     {
      "partita": "Napoli-Lecce",
@@ -502,13 +502,13 @@
      "partita": "Monza-Como",
      "mercato": "C:2 + No Goal",
      "esito": 0,
-     "risultato": null
+     "risultato": "2-0"
     },
     {
      "partita": "Frosinone-Inter",
      "mercato": "C:2 + Goal + Over 3.5",
-     "esito": null,
-     "risultato": null
+     "esito": 0,
+     "risultato": "4-4"
     },
     {
      "partita": "Napoli-Lecce",
@@ -525,10 +525,10 @@
    "mercato": "2",
    "quota": 1.47,
    "p": 0.6697,
-   "esito": null,
-   "profitto": null,
+   "esito": 0,
+   "profitto": -1.0,
    "inizio": "2026-12-05T17:00:00+00:00",
-   "risultato": null
+   "risultato": "4-4"
   },
   {
    "cat": "marcatore",
@@ -540,7 +540,7 @@
    "esito": null,
    "profitto": null,
    "inizio": "2026-12-05T17:00:00+00:00",
-   "risultato": null
+   "risultato": "4-4"
   },
   {
    "cat": "pronostico",
@@ -552,7 +552,7 @@
    "esito": 1,
    "profitto": 0.6,
    "inizio": "2026-12-05T14:00:00+00:00",
-   "risultato": null
+   "risultato": "2-0"
   },
   {
    "cat": "marcatore",
@@ -564,7 +564,7 @@
    "esito": null,
    "profitto": null,
    "inizio": "2026-12-05T14:00:00+00:00",
-   "risultato": null
+   "risultato": "2-0"
   },
   {
    "cat": "pronostico",

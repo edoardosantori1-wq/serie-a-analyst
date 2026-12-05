@@ -1,10 +1,10 @@
 {
- "aggiornato": "2026-12-05T17:50:42+00:00",
+ "aggiornato": "2026-12-05T18:54:18+00:00",
  "totale": {
   "giocate": 47,
   "vinte": 18,
   "perse": 29,
-  "aperte": 25,
+  "aperte": 26,
   "hit": 0.383,
   "unita": -2.69,
   "roi": -0.0572
@@ -82,7 +82,7 @@
    "giocate": 1,
    "vinte": 1,
    "perse": 0,
-   "aperte": 0,
+   "aperte": 1,
    "hit": 1.0,
    "unita": 0.9,
    "roi": 0.9
@@ -149,7 +149,7 @@
    "giocate": 3,
    "vinte": 1,
    "perse": 2,
-   "aperte": 21,
+   "aperte": 22,
    "hit": 0.3333,
    "unita": -1.4,
    "roi": -0.4667
@@ -390,6 +390,18 @@
    "risultato": null
   },
   {
+   "cat": "value",
+   "giornata": 14,
+   "desc": "Napoli-Lecce",
+   "mercato": "U2.5",
+   "quota": 2.75,
+   "p": 0.3747,
+   "esito": null,
+   "profitto": null,
+   "inizio": "2026-12-05T19:45:00Z",
+   "risultato": null
+  },
+  {
    "cat": "pronostico",
    "giornata": 14,
    "desc": "Napoli-Lecce",
@@ -428,7 +440,7 @@
      "partita": "Monza-Como",
      "mercato": "12",
      "esito": 1,
-     "risultato": "2-0"
+     "risultato": null
     },
     {
      "partita": "Frosinone-Inter",
@@ -459,7 +471,7 @@
      "partita": "Monza-Como",
      "mercato": "U3.5",
      "esito": 1,
-     "risultato": "2-0"
+     "risultato": null
     },
     {
      "partita": "Frosinone-Inter",
@@ -490,7 +502,7 @@
      "partita": "Monza-Como",
      "mercato": "C:2 + No Goal",
      "esito": 0,
-     "risultato": "2-0"
+     "risultato": null
     },
     {
      "partita": "Frosinone-Inter",
@@ -540,7 +552,7 @@
    "esito": 1,
    "profitto": 0.6,
    "inizio": "2026-12-05T14:00:00+00:00",
-   "risultato": "2-0"
+   "risultato": null
   },
   {
    "cat": "marcatore",
@@ -552,7 +564,7 @@
    "esito": null,
    "profitto": null,
    "inizio": "2026-12-05T14:00:00+00:00",
-   "risultato": "2-0"
+   "risultato": null
   },
   {
    "cat": "pronostico",
@@ -1365,11 +1377,11 @@
   }
  ],
  "clv": {
-  "n": 56,
+  "n": 58,
   "battute": 3,
   "pari": 44,
-  "peggiori": 9,
-  "medio": -0.0215
+  "peggiori": 11,
+  "medio": -0.0235
  },
  "clv_giornate": {
   "12": {
@@ -1387,11 +1399,11 @@
    "medio": -0.0309
   },
   "14": {
-   "n": 9,
+   "n": 11,
    "battute": 3,
    "pari": 1,
-   "peggiori": 5,
-   "medio": -0.0551
+   "peggiori": 7,
+   "medio": -0.0592
   }
  }
 }

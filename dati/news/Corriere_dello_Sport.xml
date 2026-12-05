@@ -5,7 +5,27 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 05 Dec 2026 17:47:37 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 05 Dec 2026 18:50:06 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Napoli-Lecce diretta: Di Lorenzo di nuovo titolare, Allegri chiede una vittoria]]></title>
+            <description><![CDATA[Dopo i pareggi con Manchester City e Sassuolo, gli azzurri cercano tre punti per ripartire]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/05-153057152/napoli-lecce_diretta_di_lorenzo_di_nuovo_titolare_allegri_chiede_una_vittoria/</link>
+            <guid isPermaLink="false">sn:cds:153057152</guid>
+            <category><![CDATA[napoli]]></category>
+            <category><![CDATA[Lecce]]></category>
+            <category><![CDATA[Serie A]]></category>
+            <category><![CDATA[Diretta]]></category>
+            <category><![CDATA[liveblog]]></category>
+            <pubDate>Sat, 05 Dec 2026 18:41:00 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/05/152152412-cdea1e5f-ebec-4498-adfd-5597935ea679.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/05/152152412-cdea1e5f-ebec-4498-adfd-5597935ea679.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>FOTO GIANLUCA MOSCA</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/05/152152412-cdea1e5f-ebec-4498-adfd-5597935ea679.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Dopo i pareggi con Manchester City e Sassuolo, gli azzurri cercano tre punti per ripartire]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Segna sempre Varela, Mangas chiude i conti e il derby &egrave; del Monza: cade ancora il Como]]></title>
             <description><![CDATA[Al Brianteo i biancorossi di Juric battono i biancobl&ugrave; di Fabregas alla seconda sconfitta di fila dopo l&#39;eliminazione in Coppa Italia]]></description>
@@ -153,7 +173,7 @@
         </item>
         <item>
             <title><![CDATA[Dove vedere Napoli-Lecce in tv? Dazn o Sky, orario]]></title>
-            <description><![CDATA[Al Maradona si chiude il sabato della quindicesima giornata del campionato di Serie A: le possibili scelte di Allegri e Di Francesco]]></description>
+            <description><![CDATA[Al Maradona si chiude il sabato della quindicesima giornata del campionato di Serie A: le scelte ufficiali di Allegri e Di Francesco]]></description>
             <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/05-153049371/dove_vedere_napoli-lecce_in_tv_dazn_o_sky_orario/</link>
             <guid isPermaLink="false">sn:cds:153049371</guid>
             <category><![CDATA[Serie A]]></category>
@@ -166,7 +186,7 @@
             </media:content>
             <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/05/081448066-e1b2d7b3-2a34-472e-aedb-c7041b428005.jpg">
             </media:thumbnail>
-            <dcterms:alternative><![CDATA[Al Maradona si chiude il sabato della quindicesima giornata del campionato di Serie A: le possibili scelte di Allegri e Di Francesco]]></dcterms:alternative>
+            <dcterms:alternative><![CDATA[Al Maradona si chiude il sabato della quindicesima giornata del campionato di Serie A: le scelte ufficiali di Allegri e Di Francesco]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
         <item>
@@ -535,24 +555,6 @@
             <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/04/132753972-9b973f4e-f679-464c-9358-4625489d526a.jpg">
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Le parole del tecnico dei salentini alla vigilia della sfida del Maradona: &quot;Siamo in un momento di difficolt&agrave;&quot;]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Mandas: &quot;Alla Lazio ogni giorno spingiamo forte&quot;. E poi elogia la mentalit&agrave; di Gattuso&nbsp;]]></title>
-            <description><![CDATA[Il portiere: &quot;L&#39;Atalanta &egrave; una squadra che ha l&#39;indole di attaccare, ma non cambieremo il nostro modo di giocare&quot;&nbsp;]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/04-153031299/mandas_alla_lazio_ogni_giorno_spingiamo_forte_e_poi_elogia_la_mentalit_di_gattuso/</link>
-            <guid isPermaLink="false">sn:cds:153031299</guid>
-            <category><![CDATA[Lazio]]></category>
-            <category><![CDATA[Mandas]]></category>
-            <category><![CDATA[Gattuso]]></category>
-            <pubDate>Fri, 04 Dec 2026 12:52:39 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/02/070502260-55109bc0-4d58-4449-8ebf-6439a09ffd67.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/02/070502260-55109bc0-4d58-4449-8ebf-6439a09ffd67.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/02/070502260-55109bc0-4d58-4449-8ebf-6439a09ffd67.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il portiere: &quot;L&#39;Atalanta &egrave; una squadra che ha l&#39;indole di attaccare, ma non cambieremo il nostro modo di giocare&quot;&nbsp;]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
     </channel>

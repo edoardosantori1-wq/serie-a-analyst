@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-05T08:54:44+00:00",
+ "aggiornato": "2026-12-05T09:57:10+00:00",
  "giornata": 14,
  "partite": [
   {
@@ -25,18 +25,18 @@
        "p_over": 0.4584,
        "giusta_over": 2.18,
        "giusta_under": 1.85,
-       "pin_over": 1.645,
+       "pin_over": 1.662,
        "pin_under": 2.23,
-       "p_pin": 0.5755
+       "p_pin": 0.573
       },
       {
        "linea": 9.5,
        "p_over": 0.3644,
        "giusta_over": 2.74,
        "giusta_under": 1.57,
-       "pin_over": 2.06,
+       "pin_over": 2.09,
        "pin_under": 1.751,
-       "p_pin": 0.4595
+       "p_pin": 0.4559
       },
       {
        "linea": 10.5,
@@ -159,27 +159,27 @@
        "p_over": 0.707,
        "giusta_over": 1.41,
        "giusta_under": 3.41,
-       "pin_over": 1.568,
-       "pin_under": 2.35,
-       "p_pin": 0.5998
+       "pin_over": 1.561,
+       "pin_under": 2.4,
+       "p_pin": 0.6059
       },
       {
        "linea": 10.5,
        "p_over": 0.6315,
        "giusta_over": 1.58,
        "giusta_under": 2.71,
-       "pin_over": 1.934,
-       "pin_under": 1.9,
-       "p_pin": 0.4956
+       "pin_over": 1.909,
+       "pin_under": 1.934,
+       "p_pin": 0.5033
       },
       {
        "linea": 11.5,
        "p_over": 0.5544,
        "giusta_over": 1.8,
        "giusta_under": 2.24,
-       "pin_over": 2.37,
-       "pin_under": 1.558,
-       "p_pin": 0.3966
+       "pin_over": 2.34,
+       "pin_under": 1.588,
+       "p_pin": 0.4043
       }
      ]
     },
@@ -424,9 +424,9 @@
        "p_over": 0.4036,
        "giusta_over": 2.48,
        "giusta_under": 1.68,
-       "pin_over": 2.29,
+       "pin_over": 2.28,
        "pin_under": 1.602,
-       "p_pin": 0.4116
+       "p_pin": 0.4127
       },
       {
        "linea": 10.5,
@@ -934,8 +934,8 @@
        "giusta_over": 1.83,
        "giusta_under": 2.2,
        "pin_over": 1.568,
-       "pin_under": 2.36,
-       "p_pin": 0.6008
+       "pin_under": 2.35,
+       "p_pin": 0.5998
       },
       {
        "linea": 9.5,

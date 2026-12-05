@@ -5,7 +5,41 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 05 Dec 2026 08:46:29 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 05 Dec 2026 09:48:16 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Lupi nella tenuta di Spalletti a Montaione: uccisi due alpaca della &quot;Rimessa&quot;]]></title>
+            <description><![CDATA[Il branco &egrave; entrato di notte nella propriet&agrave; del tecnico della Juventus in Valdelsa: sbranati Navigator e Gaetano, ferito Ombrone]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/12/05-153050505/lupi_nella_tenuta_di_spalletti_a_montaione_uccisi_due_alpaca_della_rimessa/</link>
+            <guid isPermaLink="false">sn:cds:153050505</guid>
+            <category><![CDATA[Spalletti]]></category>
+            <pubDate>Sat, 05 Dec 2026 09:41:07 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/05/093242880-384352c7-defd-4be6-ad93-bb33c58eabd0.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/05/093242880-384352c7-defd-4be6-ad93-bb33c58eabd0.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/05/093242880-384352c7-defd-4be6-ad93-bb33c58eabd0.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Il branco &egrave; entrato di notte nella propriet&agrave; del tecnico della Juventus in Valdelsa: sbranati Navigator e Gaetano, ferito Ombrone]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[La Roma ritrova Paulo Fonseca: dalle polemiche in Portogallo a cosa pensa sulla formazione, le ultime news]]></title>
+            <description><![CDATA[Il tecnico dello Sporting difende i pasti ad Alcochete prima delle gare casalinghe e annuncia rotazioni in vista della sfida di Champions League all&#39;Olimpico contro i giallorossi]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/05-153050278/la_roma_ritrova_paulo_fonseca_dalle_polemiche_in_portogallo_a_cosa_pensa_sulla_formazione_le_ultime_news/</link>
+            <guid isPermaLink="false">sn:cds:153050278</guid>
+            <category><![CDATA[Sporting]]></category>
+            <category><![CDATA[Fonseca]]></category>
+            <category><![CDATA[Roma]]></category>
+            <pubDate>Sat, 05 Dec 2026 09:21:42 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/05/090854759-7a8e3636-7478-47a4-8327-b2ecdb6fc8b2.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/05/090854759-7a8e3636-7478-47a4-8327-b2ecdb6fc8b2.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>EPA</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/05/090854759-7a8e3636-7478-47a4-8327-b2ecdb6fc8b2.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Il tecnico dello Sporting difende i pasti ad Alcochete prima delle gare casalinghe e annuncia rotazioni in vista della sfida di Champions League all&#39;Olimpico contro i giallorossi]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Dove vedere Monza-Como in tv? Dazn o Sky, orario]]></title>
             <description><![CDATA[Al Brianteo si apre il sabato della quindicesima giornata del campionato di Serie A: le possibili scelte di Juric e Fabregas]]></description>
@@ -518,39 +552,6 @@
             <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/04/103136520-449291a2-8e5a-47d1-aa39-09fc3e1ae2e7.jpeg">
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Dalla sua crescita all&#39;impatto col mondo rossonero, fino agli attaccanti pi&ugrave; difficili da marcare: c&#39;&egrave; Lautaro Martinez tra gli avversari pi&ugrave; apprezzati dal difensore spagnolo]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Neres punta al tridente con Hojlund e Lang: Allegri studia le mosse per il Lecce con De Bruyne e Anguissa da verificare]]></title>
-            <description><![CDATA[Il tecnico degli azzurri &egrave; tentato dall&#39;idea di rilanciare il brasiliano dal pimo minuto contro i giallorossi]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/04-153027749/neres_punta_al_tridente_con_hojlund_e_lang_allegri_studia_le_mosse_per_il_lecce_con_de_bruyne_e_anguissa_da_verificare/</link>
-            <guid isPermaLink="false">sn:cds:153027749</guid>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[napoli]]></category>
-            <category><![CDATA[Neres]]></category>
-            <pubDate>Fri, 04 Dec 2026 09:41:15 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/04/093500508-a68dcc5e-a923-409e-93ee-114f66e735bc.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/04/093500508-a68dcc5e-a923-409e-93ee-114f66e735bc.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>FOTO MOSCA</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/04/093500508-a68dcc5e-a923-409e-93ee-114f66e735bc.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il tecnico degli azzurri &egrave; tentato dall&#39;idea di rilanciare il brasiliano dal pimo minuto contro i giallorossi]]></dcterms:alternative>
-            <dc:creator><![CDATA[Fabio Mandarini]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Sarri prepara il gran ritorno all&#39;Olimpico: la coreografia dei tifosi della Lazio in Curva Nord e Tribuna Tevere]]></title>
-            <description><![CDATA[Full immersion per il mese di dicembre dei supporter biancocelesti, pronti ad accogliere l&rsquo;ex tecnico]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/04-153027641/sarri_prepara_il_gran_ritorno_all_olimpico_la_coreografia_dei_tifosi_della_lazio_in_curva_nord_e_tribuna_tevere/</link>
-            <guid isPermaLink="false">sn:cds:153027641</guid>
-            <pubDate>Fri, 04 Dec 2026 09:27:35 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/04/092341015-b3dc9bd8-6d31-4b85-8d3f-94f75faddf82.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/04/092341015-b3dc9bd8-6d31-4b85-8d3f-94f75faddf82.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>BARTOLETTI</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/04/092341015-b3dc9bd8-6d31-4b85-8d3f-94f75faddf82.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Full immersion per il mese di dicembre dei supporter biancocelesti, pronti ad accogliere l&rsquo;ex tecnico]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
     </channel>

@@ -5,7 +5,97 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 05 Dec 2026 07:13:26 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 05 Dec 2026 08:46:29 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Dove vedere Monza-Como in tv? Dazn o Sky, orario]]></title>
+            <description><![CDATA[Al Brianteo si apre il sabato della quindicesima giornata del campionato di Serie A: le possibili scelte di Juric e Fabregas]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/05-153049570/dove_vedere_monza-como_in_tv_dazn_o_sky_orario/</link>
+            <guid isPermaLink="false">sn:cds:153049570</guid>
+            <category><![CDATA[Serie A]]></category>
+            <category><![CDATA[Monza]]></category>
+            <category><![CDATA[Como]]></category>
+            <pubDate>Sat, 05 Dec 2026 08:44:23 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/05/084354182-abdb2961-6ef8-4763-82c6-4d912e8551b1.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/05/084354182-abdb2961-6ef8-4763-82c6-4d912e8551b1.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/05/084354182-abdb2961-6ef8-4763-82c6-4d912e8551b1.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Al Brianteo si apre il sabato della quindicesima giornata del campionato di Serie A: le possibili scelte di Juric e Fabregas]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Dove vedere Frosinone-Inter in tv? Dazn o Sky, orario]]></title>
+            <description><![CDATA[Allo Stirpe va in scena il match della 14esima giornata del campionato di Serie A: le probabili scelte di Alvini e Chivu]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/05-153049367/dove_vedere_frosinone-inter_in_tv_dazn_o_sky_orario/</link>
+            <guid isPermaLink="false">sn:cds:153049367</guid>
+            <category><![CDATA[Frosinone]]></category>
+            <category><![CDATA[Inter]]></category>
+            <category><![CDATA[Serie A]]></category>
+            <pubDate>Sat, 05 Dec 2026 08:26:08 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/05/081945232-1a84469b-8cea-4839-b305-05923ce584e5.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/05/081945232-1a84469b-8cea-4839-b305-05923ce584e5.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/05/081945232-1a84469b-8cea-4839-b305-05923ce584e5.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Allo Stirpe va in scena il match della 14esima giornata del campionato di Serie A: le probabili scelte di Alvini e Chivu]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Dove vedere Napoli-Lecce in tv? Dazn o Sky, orario]]></title>
+            <description><![CDATA[Al Maradona si chiude il sabato della quindicesima giornata del campionato di Serie A: le possibili scelte di Allegri e Di Francesco]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/05-153049371/dove_vedere_napoli-lecce_in_tv_dazn_o_sky_orario/</link>
+            <guid isPermaLink="false">sn:cds:153049371</guid>
+            <category><![CDATA[Serie A]]></category>
+            <category><![CDATA[napoli]]></category>
+            <category><![CDATA[Lecce]]></category>
+            <pubDate>Sat, 05 Dec 2026 08:19:37 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/05/081448066-e1b2d7b3-2a34-472e-aedb-c7041b428005.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/05/081448066-e1b2d7b3-2a34-472e-aedb-c7041b428005.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/05/081448066-e1b2d7b3-2a34-472e-aedb-c7041b428005.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Al Maradona si chiude il sabato della quindicesima giornata del campionato di Serie A: le possibili scelte di Allegri e Di Francesco]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Perch&eacute; De Roon ha abbracciato Palladino e il significato dietro la maglietta in regalo]]></title>
+            <description><![CDATA[Il centrocampista giallorosso ha salutato il suo ex allenatore dell&#39;Atalanta dopo il ko del Dall&#39;Ara interrompendo la conferenza]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/05-153049068/perch_de_roon_ha_abbracciato_palladino_e_il_significato_dietro_la_maglietta_in_regalo/</link>
+            <guid isPermaLink="false">sn:cds:153049068</guid>
+            <category><![CDATA[Roma]]></category>
+            <category><![CDATA[Bologna]]></category>
+            <category><![CDATA[palladino]]></category>
+            <category><![CDATA[De Roon]]></category>
+            <pubDate>Sat, 05 Dec 2026 08:09:41 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/05/080041173-a7751a46-8e0e-4587-8351-ac7c4e4049f0.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/05/080041173-a7751a46-8e0e-4587-8351-ac7c4e4049f0.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/05/080041173-a7751a46-8e0e-4587-8351-ac7c4e4049f0.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Il centrocampista giallorosso ha salutato il suo ex allenatore dell&#39;Atalanta dopo il ko del Dall&#39;Ara interrompendo la conferenza]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Fiorentina, arriva l&rsquo;ultimatum con il Cagliari: i tifosi ora chiedono la svolta]]></title>
+            <description><![CDATA[L&rsquo;ultimo successo a Campo di Marte &egrave; arrivato 8 mesi fa e i tifosi per luned&igrave; chiedono qualcosa di pi&ugrave; dopo un periodo di troppe delusioni: venduti circa 20.000 biglietti]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/fiorentina/2026/12/05-153048176/fiorentina_arriva_lultimatum_con_il_cagliari_i_tifosi_ora_chiedono_la_svolta/</link>
+            <guid isPermaLink="false">sn:cds:153048176</guid>
+            <category><![CDATA[Fiorentina]]></category>
+            <category><![CDATA[oggi]]></category>
+            <pubDate>Sat, 05 Dec 2026 07:46:44 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/05/070521776-57b39d14-a1b8-402c-8c85-f60271a25b30.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/05/070521776-57b39d14-a1b8-402c-8c85-f60271a25b30.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/05/070521776-57b39d14-a1b8-402c-8c85-f60271a25b30.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[L&rsquo;ultimo successo a Campo di Marte &egrave; arrivato 8 mesi fa e i tifosi per luned&igrave; chiedono qualcosa di pi&ugrave; dopo un periodo di troppe delusioni: venduti circa 20.000 biglietti]]></dcterms:alternative>
+            <dc:creator><![CDATA[Francesco Gensini ]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Bruno Fernandes la grande idea del Milan: perch&eacute; il portoghese pu&ograve; dire s&igrave; ad Amorim]]></title>
             <description><![CDATA[Il fantasista portoghese, che da capitano sta vivendo il caos del Manchester United, &egrave; pi&ugrave; di un&#39;idea per giugno]]></description>
@@ -462,100 +552,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Full immersion per il mese di dicembre dei supporter biancocelesti, pronti ad accogliere l&rsquo;ex tecnico]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Il divieto di trasferta ai tifosi della Roma include la beffa? Perch&eacute; c&#39;&egrave; il rischio di un nuovo stop dopo il 14 marzo]]></title>
-            <description><![CDATA[<p>Il 10 marzo potrebbe terminare la punizione, ma attenzione alla trasferta di Genova: ecco le scenario</p>
-]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/04-153027345/il_divieto_di_trasferta_ai_tifosi_della_roma_include_la_beffa_perch_c_il_rischio_di_un_nuovo_stop_dopo_il_14_marzo/</link>
-            <guid isPermaLink="false">sn:cds:153027345</guid>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[Roma]]></category>
-            <category><![CDATA[trasferte]]></category>
-            <pubDate>Fri, 04 Dec 2026 09:15:57 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/04/091255713-dbe917ed-4e65-4715-81c3-29418ef2b2e5.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/04/091255713-dbe917ed-4e65-4715-81c3-29418ef2b2e5.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>BARTOLETTI</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/04/091255713-dbe917ed-4e65-4715-81c3-29418ef2b2e5.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[<p>Il 10 marzo potrebbe terminare la punizione, ma attenzione alla trasferta di Genova: ecco le scenario</p>
-]]></dcterms:alternative>
-            <dc:creator><![CDATA[Giorgio Marota]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[<p>Retroscena Costacurta-Moreira: dopo il botta e risposta in tv, ecco come &egrave; andato il chiarimento a Milanello</p>
-]]></title>
-            <description><![CDATA[Sorrisi e abbracci tra l&#39;ex bandiera rossonera e l&#39;esterno, dopo il siparietto televisivo]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/milan/2026/12/04-153024128/retroscena_costacurta-moreira_dopo_il_botta_e_risposta_in_tv_ecco_come_andato_il_chiarimento_a_milanello/</link>
-            <guid isPermaLink="false">sn:cds:153024128</guid>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[Milan]]></category>
-            <category><![CDATA[Moreira]]></category>
-            <category><![CDATA[Costacurta]]></category>
-            <pubDate>Fri, 04 Dec 2026 08:39:04 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/04/072021694-d1f42b46-b489-4981-b955-cfb5766f2f3a.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/04/072021694-d1f42b46-b489-4981-b955-cfb5766f2f3a.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/04/072021694-d1f42b46-b489-4981-b955-cfb5766f2f3a.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Sorrisi e abbracci tra l&#39;ex bandiera rossonera e l&#39;esterno, dopo il siparietto televisivo]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Mkhitaryan e quella corsa senza tempo: quanti chilometri ha percorso pochi giorni fa]]></title>
-            <description><![CDATA[Tra i migliori contro il Genoa in Coppa Italia, l&#39;armeno si fa sempre trovare pronto quando viene chiamato in causa da Chivu]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/inter/2026/12/04-153026700/mkhitaryan_e_quella_corsa_senza_tempo_quanti_chilometri_ha_percorso_pochi_giorni_fa/</link>
-            <guid isPermaLink="false">sn:cds:153026700</guid>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[Mkhitaryan]]></category>
-            <category><![CDATA[Inter]]></category>
-            <pubDate>Fri, 04 Dec 2026 08:36:16 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/04/083153470-0f87dfdf-f26f-4fce-8065-0cae25f886e3.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/04/083153470-0f87dfdf-f26f-4fce-8065-0cae25f886e3.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Inter via Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/04/083153470-0f87dfdf-f26f-4fce-8065-0cae25f886e3.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Tra i migliori contro il Genoa in Coppa Italia, l&#39;armeno si fa sempre trovare pronto quando viene chiamato in causa da Chivu]]></dcterms:alternative>
-            <dc:creator><![CDATA[Pietro Guadagno]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Fiorentina, il Franchi a pezzi. E non solo per i lavori: i dati dell&rsquo;incubo viola]]></title>
-            <description><![CDATA[Dall&rsquo;inizio della scorsa stagione in A, 9 sconfitte con 34 gol sub&igrave;ti. Solo il 16% di successi nelle gare giocate in casa: l&rsquo;ultimo 8 mesi fa]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/fiorentina/2026/12/04-153024784/fiorentina_il_franchi_a_pezzi_e_non_solo_per_i_lavori_i_dati_dellincubo_viola/</link>
-            <guid isPermaLink="false">sn:cds:153024784</guid>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[Fiorentina]]></category>
-            <pubDate>Fri, 04 Dec 2026 08:36:01 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/04/072403663-cc00397e-4605-4224-a10e-08f2e20ecb36.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/04/072403663-cc00397e-4605-4224-a10e-08f2e20ecb36.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/04/072403663-cc00397e-4605-4224-a10e-08f2e20ecb36.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Dall&rsquo;inizio della scorsa stagione in A, 9 sconfitte con 34 gol sub&igrave;ti. Solo il 16% di successi nelle gare giocate in casa: l&rsquo;ultimo 8 mesi fa]]></dcterms:alternative>
-            <dc:creator><![CDATA[Francesco Gensini]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Palladino e Gasperini, allievo e maestro targati Juve: tutto quello che c&rsquo;&egrave; da sapere sul loro rapporto]]></title>
-            <description><![CDATA[Il primo incontro tra i due nelle giovanili bianconere: un legame profondo, nato tra le fila della Vecchia Signora. Oggi c&#39;&egrave; Bologna-Roma]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/04-153026696/palladino_e_gasperini_allievo_e_maestro_targati_juve_tutto_quello_che_c_da_sapere_sul_loro_rapporto/</link>
-            <guid isPermaLink="false">sn:cds:153026696</guid>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[palladino]]></category>
-            <category><![CDATA[Gasperini]]></category>
-            <category><![CDATA[Bologna-Roma]]></category>
-            <pubDate>Fri, 04 Dec 2026 08:28:28 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/04/082824228-75b176e8-09df-45ac-8b8f-e387c2852564.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/04/082824228-75b176e8-09df-45ac-8b8f-e387c2852564.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/04/082824228-75b176e8-09df-45ac-8b8f-e387c2852564.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il primo incontro tra i due nelle giovanili bianconere: un legame profondo, nato tra le fila della Vecchia Signora. Oggi c&#39;&egrave; Bologna-Roma]]></dcterms:alternative>
-            <dc:creator><![CDATA[Adriano Ancona]]></dc:creator>
         </item>
     </channel>
 </rss>

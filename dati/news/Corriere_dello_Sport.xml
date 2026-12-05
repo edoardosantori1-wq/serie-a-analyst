@@ -5,7 +5,23 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 05 Dec 2026 21:44:45 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 05 Dec 2026 22:45:58 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[<p>Allegri: &ldquo;Una mazzata inaspettata. &Egrave; una stagione difficile, inutile negarlo&rdquo;</p>
+]]></title>
+            <description><![CDATA[Le dichiarazioni dell&#39;allenatore del Napoli dopo la sconfitta contro il Lecce al Maradona]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/05-153076891/allegri_una_mazzata_inaspettata_una_stagione_difficile_inutile_negarlo/</link>
+            <guid isPermaLink="false">sn:cds:153076891</guid>
+            <pubDate>Sat, 05 Dec 2026 22:40:20 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/05/223848073-6a333a7b-f190-422a-9396-c01f9639a5a6.jpeg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/05/223848073-6a333a7b-f190-422a-9396-c01f9639a5a6.jpeg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/05/223848073-6a333a7b-f190-422a-9396-c01f9639a5a6.jpeg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Le dichiarazioni dell&#39;allenatore del Napoli dopo la sconfitta contro il Lecce al Maradona]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Alvini non si d&agrave; pace per il 4-4 con l&#39;Inter: &quot;Restano delusione e rabbia&quot;]]></title>
             <description><![CDATA[L&#39;allenatore del Frosinone si mangia le mani per la rimonta dei nerazzurri, che perdevano 4-1 fino al 72&#39;: &quot;Avevamo la partita in mano&quot;]]></description>
@@ -97,7 +113,7 @@
             <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/05/214140168-fa024b52-88c6-493c-abf6-999e7a06cb6c.jpg">
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Dopo i pareggi con Manchester City e Sassuolo, arriva una brutta sconfitta per la squadra di Allegri]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+            <dc:creator><![CDATA[Daniele Liberati]]></dc:creator>
         </item>
         <item>
             <title><![CDATA[Segna sempre Varela, Mangas chiude i conti e il derby &egrave; del Monza: cade ancora il Como]]></title>
@@ -538,23 +554,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[<p>Il tecnico spagnolo: &quot;Abbiamo fatto il possibile ma non si pu&ograve; far giocare sempre gli stessi calciatori. E ricordo che abbiamo battuto la Juve!&quot;</p>
 ]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Yildiz si allena in parte con il gruppo: la Juve sta per ritrovare la sua stella&nbsp;]]></title>
-            <description><![CDATA[Buone notizie per Spalletti che ritrova il turco durante una seduta a Vinovo: i dettagli&nbsp;]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/12/04-153033406/yildiz_si_allena_in_parte_con_il_gruppo_la_juve_sta_per_ritrovare_la_sua_stella/</link>
-            <guid isPermaLink="false">sn:cds:153033406</guid>
-            <category><![CDATA[Yildiz]]></category>
-            <category><![CDATA[juve]]></category>
-            <pubDate>Fri, 04 Dec 2026 15:15:55 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/04/151134616-ebe70af6-4008-4910-ac03-f0858b60eb60.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/04/151134616-ebe70af6-4008-4910-ac03-f0858b60eb60.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>LAPRESSE</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/04/151134616-ebe70af6-4008-4910-ac03-f0858b60eb60.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Buone notizie per Spalletti che ritrova il turco durante una seduta a Vinovo: i dettagli&nbsp;]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
     </channel>

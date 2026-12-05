@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-05T11:54:59+00:00",
+ "aggiornato": "2026-12-05T13:03:45+00:00",
  "giornata": 14,
  "partite": [
   {
@@ -25,24 +25,27 @@
        "p_over": 0.4584,
        "giusta_over": 2.18,
        "giusta_under": 1.85,
-       "pin_over": 1.662,
-       "pin_under": 2.23,
-       "p_pin": 0.573
+       "pin_over": 1.595,
+       "pin_under": 2.32,
+       "p_pin": 0.5926
       },
       {
        "linea": 9.5,
        "p_over": 0.3644,
        "giusta_over": 2.74,
        "giusta_under": 1.57,
-       "pin_over": 2.09,
-       "pin_under": 1.751,
-       "p_pin": 0.4559
+       "pin_over": 2.02,
+       "pin_under": 1.826,
+       "p_pin": 0.4748
       },
       {
        "linea": 10.5,
        "p_over": 0.2821,
        "giusta_over": 3.55,
-       "giusta_under": 1.39
+       "giusta_under": 1.39,
+       "pin_over": 2.51,
+       "pin_under": 1.515,
+       "p_pin": 0.3764
       },
       {
        "linea": 11.5,
@@ -159,27 +162,27 @@
        "p_over": 0.707,
        "giusta_over": 1.41,
        "giusta_under": 3.41,
-       "pin_over": 1.561,
-       "pin_under": 2.4,
-       "p_pin": 0.6059
+       "pin_over": 1.518,
+       "pin_under": 2.5,
+       "p_pin": 0.6222
       },
       {
        "linea": 10.5,
        "p_over": 0.6315,
        "giusta_over": 1.58,
        "giusta_under": 2.71,
-       "pin_over": 1.909,
-       "pin_under": 1.934,
-       "p_pin": 0.5033
+       "pin_over": 1.826,
+       "pin_under": 2.02,
+       "p_pin": 0.5252
       },
       {
        "linea": 11.5,
        "p_over": 0.5544,
        "giusta_over": 1.8,
        "giusta_under": 2.24,
-       "pin_over": 2.34,
-       "pin_under": 1.588,
-       "p_pin": 0.4043
+       "pin_over": 2.25,
+       "pin_under": 1.632,
+       "p_pin": 0.4204
       }
      ]
     },
@@ -290,18 +293,18 @@
        "p_over": 0.553,
        "giusta_over": 1.81,
        "giusta_under": 2.24,
-       "pin_over": 1.689,
-       "pin_under": 2.16,
-       "p_pin": 0.5612
+       "pin_over": 1.694,
+       "pin_under": 2.17,
+       "p_pin": 0.5616
       },
       {
        "linea": 10.5,
        "p_over": 0.4678,
        "giusta_over": 2.14,
        "giusta_under": 1.88,
-       "pin_over": 2.1,
-       "pin_under": 1.724,
-       "p_pin": 0.4508
+       "pin_over": 2.11,
+       "pin_under": 1.729,
+       "p_pin": 0.4504
       },
       {
        "linea": 11.5,

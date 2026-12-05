@@ -1,47 +1,47 @@
 {
- "aggiornato": "2026-12-05T20:53:12+00:00",
+ "aggiornato": "2026-12-05T21:50:34+00:00",
  "totale": {
-  "giocate": 48,
-  "vinte": 18,
+  "giocate": 53,
+  "vinte": 23,
   "perse": 30,
-  "aperte": 25,
-  "hit": 0.375,
-  "unita": -3.69,
-  "roi": -0.0768
+  "aperte": 20,
+  "hit": 0.434,
+  "unita": 4.64,
+  "roi": 0.0876
  },
  "categorie": [
   {
    "cat": "pronostico",
    "nome": "Pronostici partita",
-   "giocate": 23,
-   "vinte": 10,
+   "giocate": 24,
+   "vinte": 11,
    "perse": 13,
-   "aperte": 7,
-   "hit": 0.4348,
-   "unita": -7.65,
-   "roi": -0.3326
+   "aperte": 6,
+   "hit": 0.4583,
+   "unita": -7.12,
+   "roi": -0.2967
   },
   {
    "cat": "tripla_semplice",
    "nome": "Triple semplici",
-   "giocate": 4,
-   "vinte": 1,
+   "giocate": 5,
+   "vinte": 2,
    "perse": 3,
-   "aperte": 2,
-   "hit": 0.25,
-   "unita": -2.11,
-   "roi": -0.5268
+   "aperte": 1,
+   "hit": 0.4,
+   "unita": -1.1,
+   "roi": -0.2202
   },
   {
    "cat": "tripla_media",
    "nome": "Triple medie",
-   "giocate": 4,
-   "vinte": 0,
+   "giocate": 5,
+   "vinte": 1,
    "perse": 4,
-   "aperte": 2,
-   "hit": 0.0,
-   "unita": -4.0,
-   "roi": -1.0
+   "aperte": 1,
+   "hit": 0.2,
+   "unita": -0.35,
+   "roi": -0.0708
   },
   {
    "cat": "tripla_aggressiva",
@@ -68,24 +68,24 @@
   {
    "cat": "singola",
    "nome": "Singole",
-   "giocate": 8,
-   "vinte": 2,
+   "giocate": 9,
+   "vinte": 3,
    "perse": 6,
-   "aperte": 4,
-   "hit": 0.25,
-   "unita": -3.6,
-   "roi": -0.45
+   "aperte": 3,
+   "hit": 0.3333,
+   "unita": -2.2,
+   "roi": -0.2444
   },
   {
    "cat": "value",
    "nome": "Value bet",
-   "giocate": 1,
-   "vinte": 1,
+   "giocate": 2,
+   "vinte": 2,
    "perse": 0,
-   "aperte": 1,
+   "aperte": 0,
    "hit": 1.0,
-   "unita": 0.9,
-   "roi": 0.9
+   "unita": 2.65,
+   "roi": 1.325
   },
   {
    "cat": "cl_pronostico",
@@ -146,13 +146,13 @@
  "giornate": [
   {
    "giornata": 14,
-   "giocate": 4,
-   "vinte": 1,
+   "giocate": 9,
+   "vinte": 6,
    "perse": 3,
-   "aperte": 21,
-   "hit": 0.25,
-   "unita": -2.4,
-   "roi": -0.6
+   "aperte": 16,
+   "hit": 0.6667,
+   "unita": 5.93,
+   "roi": 0.6591
   },
   {
    "giornata": 13,
@@ -396,10 +396,10 @@
    "mercato": "U2.5",
    "quota": 2.75,
    "p": 0.3747,
-   "esito": null,
-   "profitto": null,
+   "esito": 1,
+   "profitto": 1.75,
    "inizio": "2026-12-05T19:45:00Z",
-   "risultato": null
+   "risultato": "0-1"
   },
   {
    "cat": "pronostico",
@@ -408,10 +408,10 @@
    "mercato": "U3.5",
    "quota": 1.53,
    "p": 0.6902,
-   "esito": null,
-   "profitto": null,
+   "esito": 1,
+   "profitto": 0.53,
    "inizio": "2026-12-05T19:45:00+00:00",
-   "risultato": null
+   "risultato": "0-1"
   },
   {
    "cat": "singola",
@@ -420,10 +420,10 @@
    "mercato": "U2.5",
    "quota": 2.4,
    "p": 0.4676,
-   "esito": null,
-   "profitto": null,
+   "esito": 1,
+   "profitto": 1.4,
    "inizio": "2026-12-05T19:45:00+00:00",
-   "risultato": null
+   "risultato": "0-1"
   },
   {
    "cat": "tripla_semplice",
@@ -432,8 +432,8 @@
    "mercato": "Monza-Como: 12 · Frosinone-Inter: X2 · Napoli-Lecce: U3.5",
    "quota": 2.01,
    "p": null,
-   "esito": null,
-   "profitto": null,
+   "esito": 1,
+   "profitto": 1.006,
    "inizio": "2026-12-05T19:45:00+00:00",
    "dettaglio": [
     {
@@ -451,8 +451,8 @@
     {
      "partita": "Napoli-Lecce",
      "mercato": "U3.5",
-     "esito": null,
-     "risultato": null
+     "esito": 1,
+     "risultato": "0-1"
     }
    ]
   },
@@ -463,8 +463,8 @@
    "mercato": "Monza-Como: U3.5 · Frosinone-Inter: O2.5 · Napoli-Lecce: U2.5",
    "quota": 4.65,
    "p": null,
-   "esito": null,
-   "profitto": null,
+   "esito": 1,
+   "profitto": 3.646,
    "inizio": "2026-12-05T19:45:00+00:00",
    "dettaglio": [
     {
@@ -482,8 +482,8 @@
     {
      "partita": "Napoli-Lecce",
      "mercato": "U2.5",
-     "esito": null,
-     "risultato": null
+     "esito": 1,
+     "risultato": "0-1"
     }
    ]
   },
@@ -513,8 +513,8 @@
     {
      "partita": "Napoli-Lecce",
      "mercato": "C:1 + Under 3.5",
-     "esito": null,
-     "risultato": null
+     "esito": 0,
+     "risultato": "0-1"
     }
    ]
   },

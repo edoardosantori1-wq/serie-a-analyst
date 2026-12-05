@@ -5,7 +5,25 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 05 Dec 2026 20:45:04 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 05 Dec 2026 21:44:45 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Alvini non si d&agrave; pace per il 4-4 con l&#39;Inter: &quot;Restano delusione e rabbia&quot;]]></title>
+            <description><![CDATA[L&#39;allenatore del Frosinone si mangia le mani per la rimonta dei nerazzurri, che perdevano 4-1 fino al 72&#39;: &quot;Avevamo la partita in mano&quot;]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/frosinone/2026/12/05-153074322/alvini_non_si_d_pace_per_il_4-4_con_l_inter_restano_delusione_e_rabbia/</link>
+            <guid isPermaLink="false">sn:cds:153074322</guid>
+            <category><![CDATA[Frosinone]]></category>
+            <category><![CDATA[alvini]]></category>
+            <category><![CDATA[Inter]]></category>
+            <pubDate>Sat, 05 Dec 2026 21:20:28 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/05/211238916-27e5a4be-40fa-42d3-acba-2f44a52e505d.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/05/211238916-27e5a4be-40fa-42d3-acba-2f44a52e505d.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/05/211238916-27e5a4be-40fa-42d3-acba-2f44a52e505d.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[L&#39;allenatore del Frosinone si mangia le mani per la rimonta dei nerazzurri, che perdevano 4-1 fino al 72&#39;: &quot;Avevamo la partita in mano&quot;]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[<p>Manna e il mercato di gennaio: &quot;Il Napoli si far&agrave; trovare pronto, stiamo lavorando&quot;</p>
 ]]></title>
@@ -62,8 +80,8 @@
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
         <item>
-            <title><![CDATA[Napoli-Lecce diretta: Di Lorenzo di nuovo titolare, Allegri chiede una vittoria]]></title>
-            <description><![CDATA[Dopo i pareggi con Manchester City e Sassuolo, gli azzurri cercano tre punti per ripartire]]></description>
+            <title><![CDATA[Il Napoli cade, fischi del Maradona: festa Lecce con Geubbels, McTominay sbaglia un rigore]]></title>
+            <description><![CDATA[Dopo i pareggi con Manchester City e Sassuolo, arriva una brutta sconfitta per la squadra di Allegri]]></description>
             <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/05-153057152/napoli-lecce_diretta_di_lorenzo_di_nuovo_titolare_allegri_chiede_una_vittoria/</link>
             <guid isPermaLink="false">sn:cds:153057152</guid>
             <category><![CDATA[napoli]]></category>
@@ -72,13 +90,13 @@
             <category><![CDATA[Diretta]]></category>
             <category><![CDATA[liveblog]]></category>
             <pubDate>Sat, 05 Dec 2026 18:41:00 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/05/152152412-cdea1e5f-ebec-4498-adfd-5597935ea679.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/05/152152412-cdea1e5f-ebec-4498-adfd-5597935ea679.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>FOTO GIANLUCA MOSCA</media:credit>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/05/214140168-fa024b52-88c6-493c-abf6-999e7a06cb6c.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/05/214140168-fa024b52-88c6-493c-abf6-999e7a06cb6c.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>Getty Images</media:credit>
             </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/05/152152412-cdea1e5f-ebec-4498-adfd-5597935ea679.jpg">
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/05/214140168-fa024b52-88c6-493c-abf6-999e7a06cb6c.jpg">
             </media:thumbnail>
-            <dcterms:alternative><![CDATA[Dopo i pareggi con Manchester City e Sassuolo, gli azzurri cercano tre punti per ripartire]]></dcterms:alternative>
+            <dcterms:alternative><![CDATA[Dopo i pareggi con Manchester City e Sassuolo, arriva una brutta sconfitta per la squadra di Allegri]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
         <item>
@@ -537,26 +555,6 @@
             <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/04/151134616-ebe70af6-4008-4910-ac03-f0858b60eb60.jpg">
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Buone notizie per Spalletti che ritrova il turco durante una seduta a Vinovo: i dettagli&nbsp;]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Buone notizie per Gasperini, Malen ci sar&agrave;: le ultime sulla rifinitura della Roma prima del Bologna]]></title>
-            <description><![CDATA[L&#39;olandese ha recuperato dopo il problema accusato contro il Monza e far&agrave; parte dei convocati per la trasferta del &#39;Dall&#39;Ara&#39;, ballottaggio De Roon-Kon&eacute;: i dettagli]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/04-153033404/buone_notizie_per_gasperini_malen_ci_sar_le_ultime_sulla_rifinitura_della_roma_prima_del_bologna/</link>
-            <guid isPermaLink="false">sn:cds:153033404</guid>
-            <category><![CDATA[malen]]></category>
-            <category><![CDATA[Roma]]></category>
-            <category><![CDATA[Gasperini]]></category>
-            <category><![CDATA[Bologna]]></category>
-            <category><![CDATA[Serie A]]></category>
-            <pubDate>Fri, 04 Dec 2026 15:09:53 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/04/150944080-815c696b-a0a1-4130-b55b-6bdb3fb78f36.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/04/150944080-815c696b-a0a1-4130-b55b-6bdb3fb78f36.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/04/150944080-815c696b-a0a1-4130-b55b-6bdb3fb78f36.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[L&#39;olandese ha recuperato dopo il problema accusato contro il Monza e far&agrave; parte dei convocati per la trasferta del &#39;Dall&#39;Ara&#39;, ballottaggio De Roon-Kon&eacute;: i dettagli]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
     </channel>

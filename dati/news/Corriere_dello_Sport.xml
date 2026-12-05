@@ -5,13 +5,15 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 05 Dec 2026 22:45:58 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 05 Dec 2026 23:46:35 GMT</lastBuildDate>
         <item>
             <title><![CDATA[<p>Allegri: &ldquo;Una mazzata inaspettata. &Egrave; una stagione difficile, inutile negarlo&rdquo;</p>
 ]]></title>
             <description><![CDATA[Le dichiarazioni dell&#39;allenatore del Napoli dopo la sconfitta contro il Lecce al Maradona]]></description>
             <link>https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/05-153076891/allegri_una_mazzata_inaspettata_una_stagione_difficile_inutile_negarlo/</link>
             <guid isPermaLink="false">sn:cds:153076891</guid>
+            <category><![CDATA[napoli]]></category>
+            <category><![CDATA[Allegri]]></category>
             <pubDate>Sat, 05 Dec 2026 22:40:20 GMT</pubDate>
             <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/05/223848073-6a333a7b-f190-422a-9396-c01f9639a5a6.jpeg" length="0" type="image/jpeg"/>
             <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/05/223848073-6a333a7b-f190-422a-9396-c01f9639a5a6.jpeg" type="image/jpg" expression="full" width="600" height="400" medium="image">

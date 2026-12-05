@@ -5,7 +5,25 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 05 Dec 2026 15:43:09 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 05 Dec 2026 16:43:17 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Segna sempre Varela, Mangas chiude i conti e il derby &egrave; del Monza: cade ancora il Como]]></title>
+            <description><![CDATA[Al Brianteo i biancorossi di Juric battono i biancobl&ugrave; di Fabregas alla seconda sconfitta di fila dopo l&#39;eliminazione in Coppa Italia]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/05-153053745/segna_sempre_varela_mangas_chiude_i_conti_e_il_derby_del_monza_cade_ancora_il_como/</link>
+            <guid isPermaLink="false">sn:cds:153053745</guid>
+            <category><![CDATA[Serie A]]></category>
+            <category><![CDATA[Monza]]></category>
+            <category><![CDATA[Como]]></category>
+            <pubDate>Sat, 05 Dec 2026 16:06:26 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/05/155742717-d79cc61f-f85c-4315-8b81-bac7af3255a1.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/05/155742717-d79cc61f-f85c-4315-8b81-bac7af3255a1.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/05/155742717-d79cc61f-f85c-4315-8b81-bac7af3255a1.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Al Brianteo i biancorossi di Juric battono i biancobl&ugrave; di Fabregas alla seconda sconfitta di fila dopo l&#39;eliminazione in Coppa Italia]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Sarri netto: &quot;Come sar&agrave; ritrovare Lotito? Mi interessa meno. Lazio prima sorprendente, merito di Fabiani&quot;]]></title>
             <description><![CDATA[L&#39;allenatore dell&#39;Atalanta torna da ex all&#39;Olimpico per la gara valida per la quattordicesima giornata di Serie A: in conferenza stampa si &egrave; ampiamente soffermato sulla scorsa stagione in biancoceleste]]></description>
@@ -117,7 +135,7 @@
         </item>
         <item>
             <title><![CDATA[Dove vedere Frosinone-Inter in tv? Dazn o Sky, orario]]></title>
-            <description><![CDATA[Allo Stirpe va in scena il match della 14esima giornata del campionato di Serie A: le probabili scelte di Alvini e Chivu]]></description>
+            <description><![CDATA[Allo Stirpe va in scena il match della 14esima giornata del campionato di Serie A: le scelte ufficiali di Alvini e Chivu]]></description>
             <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/05-153049367/dove_vedere_frosinone-inter_in_tv_dazn_o_sky_orario/</link>
             <guid isPermaLink="false">sn:cds:153049367</guid>
             <category><![CDATA[Frosinone]]></category>
@@ -130,7 +148,7 @@
             </media:content>
             <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/05/081945232-1a84469b-8cea-4839-b305-05923ce584e5.jpg">
             </media:thumbnail>
-            <dcterms:alternative><![CDATA[Allo Stirpe va in scena il match della 14esima giornata del campionato di Serie A: le probabili scelte di Alvini e Chivu]]></dcterms:alternative>
+            <dcterms:alternative><![CDATA[Allo Stirpe va in scena il match della 14esima giornata del campionato di Serie A: le scelte ufficiali di Alvini e Chivu]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
         <item>
@@ -535,25 +553,6 @@
             <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/02/070502260-55109bc0-4d58-4449-8ebf-6439a09ffd67.jpg">
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Il portiere: &quot;L&#39;Atalanta &egrave; una squadra che ha l&#39;indole di attaccare, ma non cambieremo il nostro modo di giocare&quot;&nbsp;]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Pellegrini nostalgico per la Roma: &quot;Potrei tornare addirittura prima di gennaio, ma vediamo&quot;]]></title>
-            <description><![CDATA[Procede a gonfie vele il recupero del centrocampista, che &egrave; fermo ai box da ottobre per un infortunio muscolare e ora freme per rientrare: co&#39;s&#39;ha detto]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/04-153030862/pellegrini_nostalgico_per_la_roma_potrei_tornare_addirittura_prima_di_gennaio_ma_vediamo/</link>
-            <guid isPermaLink="false">sn:cds:153030862</guid>
-            <category><![CDATA[Roma]]></category>
-            <category><![CDATA[Pellegrini]]></category>
-            <category><![CDATA[ministero della salute]]></category>
-            <category><![CDATA[prevenzione]]></category>
-            <pubDate>Fri, 04 Dec 2026 12:32:46 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/04/122844303-caf4e9b5-39ae-491c-9e5d-166262c951ff.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/04/122844303-caf4e9b5-39ae-491c-9e5d-166262c951ff.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>AS Roma via Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/04/122844303-caf4e9b5-39ae-491c-9e5d-166262c951ff.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Procede a gonfie vele il recupero del centrocampista, che &egrave; fermo ai box da ottobre per un infortunio muscolare e ora freme per rientrare: co&#39;s&#39;ha detto]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
     </channel>

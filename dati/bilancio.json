@@ -1,25 +1,25 @@
 {
- "aggiornato": "2026-12-05T15:50:02+00:00",
+ "aggiornato": "2026-12-05T16:53:05+00:00",
  "totale": {
-  "giocate": 45,
-  "vinte": 17,
-  "perse": 28,
-  "aperte": 27,
-  "hit": 0.3778,
-  "unita": -2.29,
-  "roi": -0.0508
+  "giocate": 47,
+  "vinte": 18,
+  "perse": 29,
+  "aperte": 25,
+  "hit": 0.383,
+  "unita": -2.69,
+  "roi": -0.0572
  },
  "categorie": [
   {
    "cat": "pronostico",
    "nome": "Pronostici partita",
-   "giocate": 21,
-   "vinte": 9,
+   "giocate": 22,
+   "vinte": 10,
    "perse": 12,
-   "aperte": 9,
-   "hit": 0.4286,
-   "unita": -7.25,
-   "roi": -0.3452
+   "aperte": 8,
+   "hit": 0.4545,
+   "unita": -6.65,
+   "roi": -0.3023
   },
   {
    "cat": "tripla_semplice",
@@ -46,13 +46,13 @@
   {
    "cat": "tripla_aggressiva",
    "nome": "Triple aggressive",
-   "giocate": 3,
+   "giocate": 4,
    "vinte": 1,
-   "perse": 2,
-   "aperte": 2,
-   "hit": 0.3333,
-   "unita": 11.57,
-   "roi": 3.8563
+   "perse": 3,
+   "aperte": 1,
+   "hit": 0.25,
+   "unita": 10.57,
+   "roi": 2.6423
   },
   {
    "cat": "marcatore",
@@ -146,13 +146,13 @@
  "giornate": [
   {
    "giornata": 14,
-   "giocate": 1,
-   "vinte": 0,
-   "perse": 1,
-   "aperte": 23,
-   "hit": 0.0,
-   "unita": -1.0,
-   "roi": -1.0
+   "giocate": 3,
+   "vinte": 1,
+   "perse": 2,
+   "aperte": 21,
+   "hit": 0.3333,
+   "unita": -1.4,
+   "roi": -0.4667
   },
   {
    "giornata": 13,
@@ -427,8 +427,8 @@
     {
      "partita": "Monza-Como",
      "mercato": "12",
-     "esito": null,
-     "risultato": null
+     "esito": 1,
+     "risultato": "2-0"
     },
     {
      "partita": "Frosinone-Inter",
@@ -458,8 +458,8 @@
     {
      "partita": "Monza-Como",
      "mercato": "U3.5",
-     "esito": null,
-     "risultato": null
+     "esito": 1,
+     "risultato": "2-0"
     },
     {
      "partita": "Frosinone-Inter",
@@ -482,15 +482,15 @@
    "mercato": "Monza-Como: C:2 + No Goal · Frosinone-Inter: C:2 + Goal + Over 3.5 · Napoli-Lecce: C:1 + Under 3.5",
    "quota": 14.98,
    "p": null,
-   "esito": null,
-   "profitto": null,
+   "esito": 0,
+   "profitto": -1.0,
    "inizio": "2026-12-05T19:45:00+00:00",
    "dettaglio": [
     {
      "partita": "Monza-Como",
      "mercato": "C:2 + No Goal",
-     "esito": null,
-     "risultato": null
+     "esito": 0,
+     "risultato": "2-0"
     },
     {
      "partita": "Frosinone-Inter",
@@ -537,10 +537,10 @@
    "mercato": "U3.5",
    "quota": 1.6,
    "p": 0.6153,
-   "esito": null,
-   "profitto": null,
+   "esito": 1,
+   "profitto": 0.6,
    "inizio": "2026-12-05T14:00:00+00:00",
-   "risultato": null
+   "risultato": "2-0"
   },
   {
    "cat": "marcatore",
@@ -552,7 +552,7 @@
    "esito": null,
    "profitto": null,
    "inizio": "2026-12-05T14:00:00+00:00",
-   "risultato": null
+   "risultato": "2-0"
   },
   {
    "cat": "pronostico",

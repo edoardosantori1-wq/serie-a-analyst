@@ -14,6 +14,15 @@
     </image>
     <atom:link href="https://www.tuttomercatoweb.com/rss/" rel="self" type="application/rss+xml"/>
     <item>
+      <guid isPermaLink="false">https://www.tuttomercatoweb.com/altre-notizie/i-le-partite-oggi-i-programma-sabato-5-dicembre-2300358</guid>
+      <pubDate>Sat, 05 Dec 2026 04:30:29 +0100</pubDate>
+      <title>Le partite di oggi: il programma di sabato 5 dicembre</title>
+      <link>https://www.tuttomercatoweb.com/altre-notizie/i-le-partite-oggi-i-programma-sabato-5-dicembre-2300358</link>
+      <description>Sabato ricco di calcio internazionale, con i principali campionati europei protagonisti e un programma che accompagnerà gli appassionati dal primo pomeriggio fino a tarda sera.</description>
+      <category>Altre Notizie</category>
+      <enclosure url="https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/42/42d7fb5685a5c4eefa6867b9c45689c6-65573-oooz0000.jpeg" length="76592" type="image/jpeg"/>
+    </item>
+    <item>
       <guid isPermaLink="false">https://www.tuttomercatoweb.com/serie-a/i-calciomercato-stop-i-indiscrezioni-trattative-retroscena-4-dicembre-2300471</guid>
       <pubDate>Sat, 05 Dec 2026 01:00:00 +0100</pubDate>
       <title>Calciomercato no stop - Indiscrezioni, trattative e retroscena del 4 dicembre</title>
@@ -183,15 +192,6 @@
       <description>Arrivano novità dal campo d'allenamento della Lazio, in vista della sfida che la squadra di Gennaro Gattuso affronterà contro l'Atalanta dell'ex Maurizio Sarri.</description>
       <category>Serie A</category>
       <enclosure url="https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/86/8603fe69b37fba84302e3537c170b032-57563-oooz0000.jpeg" length="71436" type="image/jpeg"/>
-    </item>
-    <item>
-      <guid isPermaLink="false">https://www.tuttomercatoweb.com/serie-a/roma-balerdi-2300550</guid>
-      <pubDate>Fri, 04 Dec 2026 23:58:00 +0100</pubDate>
-      <title>Roma, Balerdi: "La parte più difficile? Quando il pallone non entra"</title>
-      <link>https://www.tuttomercatoweb.com/serie-a/roma-balerdi-2300550</link>
-      <description>Leonardo Balerdi, difensore della Roma, ha parlato ai microfoni di Dazn dopo la prima sconfitta in campionato, contro il Bologna: "Siamo venuti qua per vincere, ma è stata tosta.</description>
-      <category>Serie A</category>
-      <enclosure url="https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/93/930f0e3a87c68661b9c33e0f62572a8b-45534-oooz0000.jpeg" length="65170" type="image/jpeg"/>
     </item>
   </channel>
 </rss>

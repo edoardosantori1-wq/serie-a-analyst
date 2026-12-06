@@ -5,7 +5,25 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 06 Dec 2026 15:45:01 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 06 Dec 2026 16:47:24 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Gattuso carico: &quot;Questa Lazio&nbsp;&egrave; stata tanta roba. Tifosi? Era uno dei miei obiettivi&quot;]]></title>
+            <description><![CDATA[Le parole del tecnico biancoceleste dopo il pareggio contro l&#39;Atalanta all&#39;Olimpico: &quot;Oggi &egrave; stata giocata l&#39;ennesima partita incredibile dei miei ragazzi&quot;]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/06-153096599/gattuso_carico_questa_lazio_stata_tanta_roba_tifosi_era_uno_dei_miei_obiettivi/</link>
+            <guid isPermaLink="false">sn:cds:153096599</guid>
+            <category><![CDATA[Lazio]]></category>
+            <category><![CDATA[Gattuso]]></category>
+            <category><![CDATA[interviste]]></category>
+            <pubDate>Sun, 06 Dec 2026 16:39:48 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/06/163351971-540cdfa9-3d43-4f49-9438-b453da5c2c0b.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/163351971-540cdfa9-3d43-4f49-9438-b453da5c2c0b.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/163351971-540cdfa9-3d43-4f49-9438-b453da5c2c0b.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Le parole del tecnico biancoceleste dopo il pareggio contro l&#39;Atalanta all&#39;Olimpico: &quot;Oggi &egrave; stata giocata l&#39;ennesima partita incredibile dei miei ragazzi&quot;]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[De Bruyne si allena con la squadra: il Napoli conta di averlo per il Bruges]]></title>
             <description><![CDATA[Il belga ha svolto l&#39;intero allenamento con la squadra in vista della Champions]]></description>
@@ -98,8 +116,8 @@
             <dc:creator><![CDATA[Fabio Mandarini]]></dc:creator>
         </item>
         <item>
-            <title><![CDATA[Lazio-Atalanta diretta Serie A: segui la sfida tra Gattuso e Sarri, il risultato LIVE]]></title>
-            <description><![CDATA[All&#39;Olimpico la capolista, davanti ai propri tifosi di nuovo sugli spalti, cerca di approfittare degli stop di Roma e Inter: aggiornamenti in tempo reale]]></description>
+            <title><![CDATA[La Lazio pareggia all&#39;Olimpico contro l&#39;Atalanta: Zaccagni di tacco salva Gattuso]]></title>
+            <description><![CDATA[Pari all&#39;Olimpico della capolista, davanti ai propri tifosi di nuovo sugli spalti: i biancocelesti rimontano due gol ma non approfittano degli stop di Roma e Inter]]></description>
             <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/06-153086483/lazio-atalanta_diretta_serie_a_segui_la_sfida_tra_gattuso_e_sarri_il_risultato_live/</link>
             <guid isPermaLink="false">sn:cds:153086483</guid>
             <category><![CDATA[Lazio]]></category>
@@ -107,13 +125,13 @@
             <category><![CDATA[liveblog]]></category>
             <category><![CDATA[Serie A]]></category>
             <pubDate>Sun, 06 Dec 2026 12:30:17 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/06/120942909-4723cc85-7fb2-4c1e-bae6-d23832e04a23.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/120942909-4723cc85-7fb2-4c1e-bae6-d23832e04a23.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/06/160334280-fd34c140-ab99-4a52-86eb-123eba8f330f.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/160334280-fd34c140-ab99-4a52-86eb-123eba8f330f.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>Getty Images</media:credit>
             </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/120942909-4723cc85-7fb2-4c1e-bae6-d23832e04a23.jpg">
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/160334280-fd34c140-ab99-4a52-86eb-123eba8f330f.jpg">
             </media:thumbnail>
-            <dcterms:alternative><![CDATA[All&#39;Olimpico la capolista, davanti ai propri tifosi di nuovo sugli spalti, cerca di approfittare degli stop di Roma e Inter: aggiornamenti in tempo reale]]></dcterms:alternative>
+            <dcterms:alternative><![CDATA[Pari all&#39;Olimpico della capolista, davanti ai propri tifosi di nuovo sugli spalti: i biancocelesti rimontano due gol ma non approfittano degli stop di Roma e Inter]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
         <item>
@@ -325,7 +343,7 @@
         </item>
         <item>
             <title><![CDATA[Dove vedere Juve-Udinese in tv? Dazn o Sky, orario]]></title>
-            <description><![CDATA[Scopri tutto ci&ograve; che c&#39;&egrave; da sapere sulla sfida all&#39;Allianz Stadium, valida per la quattordicesima giornata di Serie A: le probabili formazioni di Spalletti e Zanetti]]></description>
+            <description><![CDATA[Scopri tutto ci&ograve; che c&#39;&egrave; da sapere sulla sfida all&#39;Allianz Stadium, valida per la quattordicesima giornata di Serie A: le formazioni ufficiali di Spalletti e Zanetti]]></description>
             <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/06-153081782/dove_vedere_juve-udinese_in_tv_dazn_o_sky_orario/</link>
             <guid isPermaLink="false">sn:cds:153081782</guid>
             <category><![CDATA[Serie A]]></category>
@@ -338,7 +356,7 @@
             </media:content>
             <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/090340267-89ee9c5e-9382-45a2-925b-27e4b6e7855a.jpg">
             </media:thumbnail>
-            <dcterms:alternative><![CDATA[Scopri tutto ci&ograve; che c&#39;&egrave; da sapere sulla sfida all&#39;Allianz Stadium, valida per la quattordicesima giornata di Serie A: le probabili formazioni di Spalletti e Zanetti]]></dcterms:alternative>
+            <dcterms:alternative><![CDATA[Scopri tutto ci&ograve; che c&#39;&egrave; da sapere sulla sfida all&#39;Allianz Stadium, valida per la quattordicesima giornata di Serie A: le formazioni ufficiali di Spalletti e Zanetti]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
         <item>
@@ -541,24 +559,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Il tecnico, che marted&igrave; torner&agrave; all&#39;Olimpico con lo Sporting, &egrave; arrivato dopo gli addii di Totti e De Rossi e prima di Mourinho: tutto quello che non sapete, o forse non ricordate]]></dcterms:alternative>
             <dc:creator><![CDATA[Chiara Zucchelli]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[<p>Allegri: &ldquo;Una mazzata inaspettata. &Egrave; una stagione difficile, inutile negarlo&rdquo;</p>
-]]></title>
-            <description><![CDATA[Le dichiarazioni dell&#39;allenatore del Napoli dopo la sconfitta contro il Lecce al Maradona]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/05-153076891/allegri_una_mazzata_inaspettata_una_stagione_difficile_inutile_negarlo/</link>
-            <guid isPermaLink="false">sn:cds:153076891</guid>
-            <category><![CDATA[napoli]]></category>
-            <category><![CDATA[Allegri]]></category>
-            <pubDate>Sat, 05 Dec 2026 22:40:20 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/05/223848073-6a333a7b-f190-422a-9396-c01f9639a5a6.jpeg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/05/223848073-6a333a7b-f190-422a-9396-c01f9639a5a6.jpeg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/05/223848073-6a333a7b-f190-422a-9396-c01f9639a5a6.jpeg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Le dichiarazioni dell&#39;allenatore del Napoli dopo la sconfitta contro il Lecce al Maradona]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
     </channel>
 </rss>

@@ -14,6 +14,15 @@
     </image>
     <atom:link href="https://www.tuttomercatoweb.com/rss/" rel="self" type="application/rss+xml"/>
     <item>
+      <guid isPermaLink="false">https://www.tuttomercatoweb.com/altre-notizie/i-le-partite-oggi-i-programma-domenica-6-dicembre-2300889</guid>
+      <pubDate>Sun, 06 Dec 2026 04:30:02 +0100</pubDate>
+      <title>Le partite di oggi: il programma di domenica 6 dicembre</title>
+      <link>https://www.tuttomercatoweb.com/altre-notizie/i-le-partite-oggi-i-programma-domenica-6-dicembre-2300889</link>
+      <description>In Serie A riflettori puntati su Genoa-Torino, Lazio-Atalanta, Juventus-Udinese e Milan-Parma, mentre in Premier League spicca il derby londinese tra Tottenham e Arsenal.</description>
+      <category>Altre Notizie</category>
+      <enclosure url="https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/8a/8a1d6060e95a313fd0c272576ca1e013-13454-oooz0000.jpeg" length="89579" type="image/jpeg"/>
+    </item>
+    <item>
       <guid isPermaLink="false">https://www.tuttomercatoweb.com/serie-a/i-calciomercato-stop-i-indiscrezioni-trattative-retroscena-5-dicembre-2300871</guid>
       <pubDate>Sun, 06 Dec 2026 01:00:32 +0100</pubDate>
       <title>Calciomercato no stop - Indiscrezioni, trattative e retroscena del 5 dicembre</title>
@@ -206,15 +215,6 @@ Dubbi e certezze per mister Daniele De Rossi dopo la doppia sfida di San Siro co
       <description>L'Italia Femminile conquista la qualificazione al Mondiale per la terza volta consecutiva grazie al 2-0 sulla Finlandia allo stadio Iacovone di Taranto.</description>
       <category>Calcio femminile</category>
       <enclosure url="https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/de/de423237352ad5f9df30aa133eb2bfc8-14646-oooz0000.jpeg" length="98807" type="image/jpeg"/>
-    </item>
-    <item>
-      <guid isPermaLink="false">https://www.tuttomercatoweb.com/calcio-femminile/italia-mondiale-caruso-gode-qualificazione-abbiamo-dimostrato-squadra-2300910</guid>
-      <pubDate>Sun, 06 Dec 2026 00:18:09 +0100</pubDate>
-      <title>Italia al Mondiale, Caruso si gode la qualificazione: "Abbiamo dimostrato di essere una grande squadra"</title>
-      <link>https://www.tuttomercatoweb.com/calcio-femminile/italia-mondiale-caruso-gode-qualificazione-abbiamo-dimostrato-squadra-2300910</link>
-      <description>Dopo il successo per 2-0 sulla Finlandia e la qualificazione al Mondiale, anche Arianna Caruso ha commentato la serata ai microfoni di Rai Sport.</description>
-      <category>Calcio femminile</category>
-      <enclosure url="https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/27/27bdd592a1bb9105cfcf4b685febd652-36802-oooz0000.jpeg" length="52473" type="image/jpeg"/>
     </item>
   </channel>
 </rss>

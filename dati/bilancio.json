@@ -1,25 +1,25 @@
 {
- "aggiornato": "2026-12-06T16:51:47+00:00",
+ "aggiornato": "2026-12-06T17:49:03+00:00",
  "totale": {
-  "giocate": 54,
+  "giocate": 55,
   "vinte": 24,
-  "perse": 30,
-  "aperte": 19,
-  "hit": 0.4444,
-  "unita": 4.99,
-  "roi": 0.0925
+  "perse": 31,
+  "aperte": 18,
+  "hit": 0.4364,
+  "unita": 3.99,
+  "roi": 0.0726
  },
  "categorie": [
   {
    "cat": "pronostico",
    "nome": "Pronostici partita",
-   "giocate": 25,
+   "giocate": 26,
    "vinte": 12,
-   "perse": 13,
-   "aperte": 5,
-   "hit": 0.48,
-   "unita": -6.77,
-   "roi": -0.2708
+   "perse": 14,
+   "aperte": 4,
+   "hit": 0.4615,
+   "unita": -7.77,
+   "roi": -0.2988
   },
   {
    "cat": "tripla_semplice",
@@ -146,13 +146,13 @@
  "giornate": [
   {
    "giornata": 14,
-   "giocate": 10,
+   "giocate": 11,
    "vinte": 7,
-   "perse": 3,
-   "aperte": 15,
-   "hit": 0.7,
-   "unita": 6.28,
-   "roi": 0.6282
+   "perse": 4,
+   "aperte": 14,
+   "hit": 0.6364,
+   "unita": 5.28,
+   "roi": 0.4802
   },
   {
    "giornata": 13,
@@ -275,7 +275,7 @@
      "partita": "Genoa-Torino",
      "mercato": "O1.5",
      "esito": 1,
-     "risultato": null
+     "risultato": "2-2"
     },
     {
      "partita": "Juventus-Udinese",
@@ -306,7 +306,7 @@
      "partita": "Genoa-Torino",
      "mercato": "A_O0.5",
      "esito": 1,
-     "risultato": null
+     "risultato": "2-2"
     },
     {
      "partita": "Juventus-Udinese",
@@ -349,13 +349,13 @@
      "partita": "Genoa-Torino",
      "mercato": "C:X2 + Over 1.5",
      "esito": 1,
-     "risultato": null
+     "risultato": "2-2"
     },
     {
      "partita": "Lazio-Atalanta",
      "mercato": "C:X2 + Over 1.5",
-     "esito": null,
-     "risultato": null
+     "esito": 1,
+     "risultato": "2-2"
     },
     {
      "partita": "Juventus-Udinese",
@@ -372,10 +372,10 @@
    "mercato": "U3.5",
    "quota": 1.65,
    "p": 0.6103,
-   "esito": null,
-   "profitto": null,
+   "esito": 0,
+   "profitto": -1.0,
    "inizio": "2026-12-06T14:00:00+00:00",
-   "risultato": null
+   "risultato": "2-2"
   },
   {
    "cat": "pronostico",
@@ -387,7 +387,7 @@
    "esito": 1,
    "profitto": 0.35,
    "inizio": "2026-12-06T11:30:00+00:00",
-   "risultato": null
+   "risultato": "2-2"
   },
   {
    "cat": "value",
@@ -399,7 +399,7 @@
    "esito": 1,
    "profitto": 1.75,
    "inizio": "2026-12-05T19:45:00Z",
-   "risultato": null
+   "risultato": "0-1"
   },
   {
    "cat": "pronostico",
@@ -411,7 +411,7 @@
    "esito": 1,
    "profitto": 0.53,
    "inizio": "2026-12-05T19:45:00+00:00",
-   "risultato": null
+   "risultato": "0-1"
   },
   {
    "cat": "singola",
@@ -423,7 +423,7 @@
    "esito": 1,
    "profitto": 1.4,
    "inizio": "2026-12-05T19:45:00+00:00",
-   "risultato": null
+   "risultato": "0-1"
   },
   {
    "cat": "tripla_semplice",
@@ -440,19 +440,19 @@
      "partita": "Monza-Como",
      "mercato": "12",
      "esito": 1,
-     "risultato": null
+     "risultato": "2-0"
     },
     {
      "partita": "Frosinone-Inter",
      "mercato": "X2",
      "esito": 1,
-     "risultato": null
+     "risultato": "4-4"
     },
     {
      "partita": "Napoli-Lecce",
      "mercato": "U3.5",
      "esito": 1,
-     "risultato": null
+     "risultato": "0-1"
     }
    ]
   },
@@ -471,19 +471,19 @@
      "partita": "Monza-Como",
      "mercato": "U3.5",
      "esito": 1,
-     "risultato": null
+     "risultato": "2-0"
     },
     {
      "partita": "Frosinone-Inter",
      "mercato": "O2.5",
      "esito": 1,
-     "risultato": null
+     "risultato": "4-4"
     },
     {
      "partita": "Napoli-Lecce",
      "mercato": "U2.5",
      "esito": 1,
-     "risultato": null
+     "risultato": "0-1"
     }
    ]
   },
@@ -502,19 +502,19 @@
      "partita": "Monza-Como",
      "mercato": "C:2 + No Goal",
      "esito": 0,
-     "risultato": null
+     "risultato": "2-0"
     },
     {
      "partita": "Frosinone-Inter",
      "mercato": "C:2 + Goal + Over 3.5",
      "esito": 0,
-     "risultato": null
+     "risultato": "4-4"
     },
     {
      "partita": "Napoli-Lecce",
      "mercato": "C:1 + Under 3.5",
      "esito": 0,
-     "risultato": null
+     "risultato": "0-1"
     }
    ]
   },
@@ -528,7 +528,7 @@
    "esito": 0,
    "profitto": -1.0,
    "inizio": "2026-12-05T17:00:00+00:00",
-   "risultato": null
+   "risultato": "4-4"
   },
   {
    "cat": "marcatore",
@@ -540,7 +540,7 @@
    "esito": null,
    "profitto": null,
    "inizio": "2026-12-05T17:00:00+00:00",
-   "risultato": null
+   "risultato": "4-4"
   },
   {
    "cat": "pronostico",
@@ -552,7 +552,7 @@
    "esito": 1,
    "profitto": 0.6,
    "inizio": "2026-12-05T14:00:00+00:00",
-   "risultato": null
+   "risultato": "2-0"
   },
   {
    "cat": "marcatore",
@@ -564,7 +564,7 @@
    "esito": null,
    "profitto": null,
    "inizio": "2026-12-05T14:00:00+00:00",
-   "risultato": null
+   "risultato": "2-0"
   },
   {
    "cat": "pronostico",

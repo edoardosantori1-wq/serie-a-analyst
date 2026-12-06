@@ -5,7 +5,42 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 06 Dec 2026 16:47:24 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 06 Dec 2026 17:48:50 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[<p>Sarri: &quot;Rapporto logoro con Lotito, alla Lazio non ero pi&ugrave; felice. Gattuso primo? Se ci fossi stato io...&quot;</p>
+]]></title>
+            <description><![CDATA[Il tecnico dell&#39;Atalanta accetta il pari dell&#39;Olimpico nonostante la rimonta subita: &quot;Stiamo uscendo da un momento difficilissimo&quot;]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/06-153098625/sarri_ammette_lazio_prima_se_ci_fossi_stato_io_/</link>
+            <guid isPermaLink="false">sn:cds:153098625</guid>
+            <category><![CDATA[Serie A]]></category>
+            <category><![CDATA[atalanta]]></category>
+            <category><![CDATA[Lazio]]></category>
+            <category><![CDATA[Sarri]]></category>
+            <pubDate>Sun, 06 Dec 2026 17:18:16 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/06/164045020-9225533d-8649-44b5-be7e-bba5e7768240.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/164045020-9225533d-8649-44b5-be7e-bba5e7768240.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/164045020-9225533d-8649-44b5-be7e-bba5e7768240.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Il tecnico dell&#39;Atalanta accetta il pari dell&#39;Olimpico nonostante la rimonta subita: &quot;Stiamo uscendo da un momento difficilissimo&quot;]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Spalletti e l&#39;attacco a quelli del &#39;videino&#39;: spiega il cambio di Gatti, poi si arrabbia: &quot;Parlano solo col cellulare&quot;. E ricorda gli alpaca morti]]></title>
+            <description><![CDATA[Il tecnico della Juve scatenato prima della sfida contro l&#39;Udinese: &quot;Non ho inserito Gatti nel finale per fargli fare brutta figura ma perch&eacute; Celik mi ha detto che stava male&quot;]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/12/06-153098530/spalletti_e_l_attacco_a_quelli_del_videino_spiega_il_cambio_di_gatti_poi_si_arrabbia_parlano_solo_col_cellulare_e_rico/</link>
+            <guid isPermaLink="false">sn:cds:153098530</guid>
+            <pubDate>Sun, 06 Dec 2026 16:59:23 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/06/165918399-bdd623e9-51c6-4385-84e3-31e88e0de4e5.jpeg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/165918399-bdd623e9-51c6-4385-84e3-31e88e0de4e5.jpeg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/165918399-bdd623e9-51c6-4385-84e3-31e88e0de4e5.jpeg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Il tecnico della Juve scatenato prima della sfida contro l&#39;Udinese: &quot;Non ho inserito Gatti nel finale per fargli fare brutta figura ma perch&eacute; Celik mi ha detto che stava male&quot;]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Gattuso carico: &quot;Questa Lazio&nbsp;&egrave; stata tanta roba. Tifosi? Era uno dei miei obiettivi&quot;]]></title>
             <description><![CDATA[Le parole del tecnico biancoceleste dopo il pareggio contro l&#39;Atalanta all&#39;Olimpico: &quot;Oggi &egrave; stata giocata l&#39;ennesima partita incredibile dei miei ragazzi&quot;]]></description>
@@ -527,38 +562,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Gli episodi pi&ugrave; discussi della sfida tra gli azzurri di Allegri e i giallorossi di Di Francesco]]></dcterms:alternative>
             <dc:creator><![CDATA[Dario Cervellati]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[I tifosi del Napoli meritano altro]]></title>
-            <description><![CDATA[Leggi il commento al momento degli azzurri di Allegri dopo il ko casalingo con il Lecce]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/06-153078229/i_tifosi_del_napoli_meritano_altro/</link>
-            <guid isPermaLink="false">sn:cds:153078229</guid>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[napoli]]></category>
-            <pubDate>Sun, 06 Dec 2026 07:20:44 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/06/062859577-f991fc77-93f5-4ca6-bcfa-fdb18b03d435.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/062859577-f991fc77-93f5-4ca6-bcfa-fdb18b03d435.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>FOTO GIANLUCA MOSCA</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/062859577-f991fc77-93f5-4ca6-bcfa-fdb18b03d435.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Leggi il commento al momento degli azzurri di Allegri dopo il ko casalingo con il Lecce]]></dcterms:alternative>
-            <dc:creator><![CDATA[Pasquale Salvione]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Paulo Fonseca e la Roma, due anni di retroscena: il ciuffo, il pantalone bianco al derby, i sei cambi e quella lite a Trigoria...]]></title>
-            <description><![CDATA[Il tecnico, che marted&igrave; torner&agrave; all&#39;Olimpico con lo Sporting, &egrave; arrivato dopo gli addii di Totti e De Rossi e prima di Mourinho: tutto quello che non sapete, o forse non ricordate]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/06-153051974/paulo_fonseca_e_la_roma_due_anni_di_retroscena_il_ciuffo_il_pantalone_bianco_al_derby_i_sei_cambi_e_quella_lite_a_trigor/</link>
-            <guid isPermaLink="false">sn:cds:153051974</guid>
-            <pubDate>Sun, 06 Dec 2026 06:31:00 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/06/080052563-7bf9b124-f95a-43dc-8dc1-1e473425e0e5.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/080052563-7bf9b124-f95a-43dc-8dc1-1e473425e0e5.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/080052563-7bf9b124-f95a-43dc-8dc1-1e473425e0e5.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il tecnico, che marted&igrave; torner&agrave; all&#39;Olimpico con lo Sporting, &egrave; arrivato dopo gli addii di Totti e De Rossi e prima di Mourinho: tutto quello che non sapete, o forse non ricordate]]></dcterms:alternative>
-            <dc:creator><![CDATA[Chiara Zucchelli]]></dc:creator>
         </item>
     </channel>
 </rss>

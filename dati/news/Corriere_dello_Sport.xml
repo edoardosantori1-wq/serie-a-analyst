@@ -5,7 +5,44 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 06 Dec 2026 10:53:35 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 06 Dec 2026 11:44:27 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Crisi Napoli, Allegri appeso a un filo. De Laurentiis furibondo]]></title>
+            <description><![CDATA[La posizione di Max &egrave; davvero in discussione, non &egrave; mai stata cos&igrave; in bilico. Marted&igrave; il Bruges al Maradona, crocevia decisivo]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/06-153084100/crisi_napoli_allegri_appeso_a_un_filo_de_laurentiis_furibondo/</link>
+            <guid isPermaLink="false">sn:cds:153084100</guid>
+            <category><![CDATA[napoli]]></category>
+            <category><![CDATA[Allegri]]></category>
+            <category><![CDATA[De Laurentiis]]></category>
+            <pubDate>Sun, 06 Dec 2026 11:31:00 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/06/112906961-b2972660-0848-47c4-8f5d-bd62d170057b.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/112906961-b2972660-0848-47c4-8f5d-bd62d170057b.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/112906961-b2972660-0848-47c4-8f5d-bd62d170057b.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[La posizione di Max &egrave; davvero in discussione, non &egrave; mai stata cos&igrave; in bilico. Marted&igrave; il Bruges al Maradona, crocevia decisivo]]></dcterms:alternative>
+            <dc:creator><![CDATA[Fabio Mandarini]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Roma, si ferma Wesley: salter&agrave; il derby contro la Lazio. Quando pu&ograve; rientrare]]></title>
+            <description><![CDATA[Brutte notizie per Gasperini dagli esami a cui si &egrave; sottoposto l&#39;esterno brasiliano, infortunatosi nel match di campionato perso a Bologna: i dettagli]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/06-153084255/roma_si_ferma_wesley_le_condizioni_e_quando_pu_rientrare/</link>
+            <guid isPermaLink="false">sn:cds:153084255</guid>
+            <category><![CDATA[Wesley]]></category>
+            <category><![CDATA[Roma]]></category>
+            <category><![CDATA[Serie A]]></category>
+            <category><![CDATA[Infortuni]]></category>
+            <pubDate>Sun, 06 Dec 2026 11:24:15 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/06/112402827-457c2e42-efda-4420-8524-5f533b9c7c79.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/112402827-457c2e42-efda-4420-8524-5f533b9c7c79.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>Getty Images</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/112402827-457c2e42-efda-4420-8524-5f533b9c7c79.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Brutte notizie per Gasperini dagli esami a cui si &egrave; sottoposto l&#39;esterno brasiliano, infortunatosi nel match di campionato perso a Bologna: i dettagli]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Lazio-Atalanta, i convocati di Gattuso: la scelta su Taylor e Nuno Tavares]]></title>
             <description><![CDATA[Il tecnico dei biancocelesti ha scelto i calciatori che sfideranno i nerazzurri di Maurizio Sarri]]></description>
@@ -523,44 +560,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Al Brianteo i biancorossi di Juric battono i biancobl&ugrave; di Fabregas alla seconda sconfitta di fila dopo l&#39;eliminazione in Coppa Italia]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Sarri netto: &quot;Come sar&agrave; ritrovare Lotito? Mi interessa meno. Lazio prima sorprendente, merito di Fabiani&quot;]]></title>
-            <description><![CDATA[L&#39;allenatore dell&#39;Atalanta torna da ex all&#39;Olimpico per la gara valida per la quattordicesima giornata di Serie A: in conferenza stampa si &egrave; ampiamente soffermato sulla scorsa stagione in biancoceleste]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/atalanta/2026/12/05-153055672/sarri_netto_come_sar_ritrovare_lotito_mi_interessa_meno_lazio_prima_sorprendente_merito_di_fabiani/</link>
-            <guid isPermaLink="false">sn:cds:153055672</guid>
-            <category><![CDATA[Sarri]]></category>
-            <category><![CDATA[Lazio]]></category>
-            <category><![CDATA[atalanta]]></category>
-            <category><![CDATA[Serie A]]></category>
-            <category><![CDATA[Lazio-Atalanta]]></category>
-            <pubDate>Sat, 05 Dec 2026 14:44:48 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/05/144313596-31689963-8443-4286-86e6-2345da0d785a.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/05/144313596-31689963-8443-4286-86e6-2345da0d785a.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/05/144313596-31689963-8443-4286-86e6-2345da0d785a.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[L&#39;allenatore dell&#39;Atalanta torna da ex all&#39;Olimpico per la gara valida per la quattordicesima giornata di Serie A: in conferenza stampa si &egrave; ampiamente soffermato sulla scorsa stagione in biancoceleste]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Gattuso e quota quaranta punti: &quot;I miei calciatori mi faranno pagare una cena cara? &#39;Sti c...&quot;]]></title>
-            <description><![CDATA[La promessa fatta al raggiungimento della cifra tonda della Lazio, ma prima c&#39;&egrave; l&#39;Atalanta di Sarri]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/05-153051967/gattuso_e_quota_quaranta_punti_i_miei_calciatori_mi_faranno_pagare_una_cena_cara_sti_c_/</link>
-            <guid isPermaLink="false">sn:cds:153051967</guid>
-            <category><![CDATA[Gattuso]]></category>
-            <category><![CDATA[Lazio]]></category>
-            <category><![CDATA[atalanta]]></category>
-            <pubDate>Sat, 05 Dec 2026 14:35:00 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/05/123347801-e37637ce-7616-4a40-abac-cbf9e5b5c173.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/05/123347801-e37637ce-7616-4a40-abac-cbf9e5b5c173.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/05/123347801-e37637ce-7616-4a40-abac-cbf9e5b5c173.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[La promessa fatta al raggiungimento della cifra tonda della Lazio, ma prima c&#39;&egrave; l&#39;Atalanta di Sarri]]></dcterms:alternative>
-            <dc:creator><![CDATA[Michele Marchetti]]></dc:creator>
         </item>
     </channel>
 </rss>

@@ -5,7 +5,43 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 06 Dec 2026 11:44:27 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 06 Dec 2026 12:52:02 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Napoli, che guaio: si ferma ancora Neres]]></title>
+            <description><![CDATA[L&#39;attaccante brasiliano, rientrato a Reggio Emilia una settimana fa dopo un lungo stop, &egrave; di nuovo indisponibile: altri problemi per Allegri]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/06-153087662/napoli_che_guaio_si_ferma_ancora_neres/</link>
+            <guid isPermaLink="false">sn:cds:153087662</guid>
+            <category><![CDATA[Neres]]></category>
+            <category><![CDATA[napoli]]></category>
+            <pubDate>Sun, 06 Dec 2026 12:34:20 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/06/123338369-7e5da8a8-27e6-49e8-942f-e3008dc3b702.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/123338369-7e5da8a8-27e6-49e8-942f-e3008dc3b702.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>FOTO GIANLUCA MOSCA</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/123338369-7e5da8a8-27e6-49e8-942f-e3008dc3b702.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[L&#39;attaccante brasiliano, rientrato a Reggio Emilia una settimana fa dopo un lungo stop, &egrave; di nuovo indisponibile: altri problemi per Allegri]]></dcterms:alternative>
+            <dc:creator><![CDATA[Fabio Mandarini]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Lazio-Atalanta diretta Serie A: segui la sfida tra Gattuso e Sarri, il risultato LIVE]]></title>
+            <description><![CDATA[All&#39;Olimpico la capolista, davanti ai propri tifosi di nuovo sugli spalti, cerca di approfittare degli stop di Roma e Inter: aggiornamenti in tempo reale]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/06-153086483/lazio-atalanta_diretta_serie_a_segui_la_sfida_tra_gattuso_e_sarri_il_risultato_live/</link>
+            <guid isPermaLink="false">sn:cds:153086483</guid>
+            <category><![CDATA[Lazio]]></category>
+            <category><![CDATA[atalanta]]></category>
+            <category><![CDATA[liveblog]]></category>
+            <category><![CDATA[Serie A]]></category>
+            <pubDate>Sun, 06 Dec 2026 12:30:17 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/06/120942909-4723cc85-7fb2-4c1e-bae6-d23832e04a23.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/120942909-4723cc85-7fb2-4c1e-bae6-d23832e04a23.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/120942909-4723cc85-7fb2-4c1e-bae6-d23832e04a23.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[All&#39;Olimpico la capolista, davanti ai propri tifosi di nuovo sugli spalti, cerca di approfittare degli stop di Roma e Inter: aggiornamenti in tempo reale]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Crisi Napoli, Allegri appeso a un filo. De Laurentiis furibondo]]></title>
             <description><![CDATA[La posizione di Max &egrave; davvero in discussione, non &egrave; mai stata cos&igrave; in bilico. Marted&igrave; il Bruges al Maradona, crocevia decisivo]]></description>
@@ -521,44 +557,6 @@
             <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/05/185450985-1c37d75f-6173-4d06-af6c-e1bed5028ba9.jpg">
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Partita incredibile allo Stirpe: gli uomini di Alvini vanno al riposo avanti di tre gol (a bersaglio Ghedjemis, Thuram, Oyono, Bobcek, Zerbin), Chivu rimonta nel finale con Luis Henrique e una doppietta del centravanti della Nazionale]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Il Napoli cade, fischi del Maradona: festa Lecce con Geubbels, McTominay sbaglia un rigore]]></title>
-            <description><![CDATA[Dopo i pareggi con Manchester City e Sassuolo, arriva una brutta sconfitta per la squadra di Allegri]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/05-153057152/napoli-lecce_diretta_di_lorenzo_di_nuovo_titolare_allegri_chiede_una_vittoria/</link>
-            <guid isPermaLink="false">sn:cds:153057152</guid>
-            <category><![CDATA[napoli]]></category>
-            <category><![CDATA[Lecce]]></category>
-            <category><![CDATA[Serie A]]></category>
-            <category><![CDATA[Diretta]]></category>
-            <category><![CDATA[liveblog]]></category>
-            <pubDate>Sat, 05 Dec 2026 18:41:00 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/05/214140168-fa024b52-88c6-493c-abf6-999e7a06cb6c.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/05/214140168-fa024b52-88c6-493c-abf6-999e7a06cb6c.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/05/214140168-fa024b52-88c6-493c-abf6-999e7a06cb6c.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Dopo i pareggi con Manchester City e Sassuolo, arriva una brutta sconfitta per la squadra di Allegri]]></dcterms:alternative>
-            <dc:creator><![CDATA[Daniele Liberati]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Segna sempre Varela, Mangas chiude i conti e il derby &egrave; del Monza: cade ancora il Como]]></title>
-            <description><![CDATA[Al Brianteo i biancorossi di Juric battono i biancobl&ugrave; di Fabregas alla seconda sconfitta di fila dopo l&#39;eliminazione in Coppa Italia]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/05-153053745/segna_sempre_varela_mangas_chiude_i_conti_e_il_derby_del_monza_cade_ancora_il_como/</link>
-            <guid isPermaLink="false">sn:cds:153053745</guid>
-            <category><![CDATA[Serie A]]></category>
-            <category><![CDATA[Monza]]></category>
-            <category><![CDATA[Como]]></category>
-            <pubDate>Sat, 05 Dec 2026 16:06:26 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/05/155742717-d79cc61f-f85c-4315-8b81-bac7af3255a1.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/05/155742717-d79cc61f-f85c-4315-8b81-bac7af3255a1.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>LAPRESSE</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/05/155742717-d79cc61f-f85c-4315-8b81-bac7af3255a1.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Al Brianteo i biancorossi di Juric battono i biancobl&ugrave; di Fabregas alla seconda sconfitta di fila dopo l&#39;eliminazione in Coppa Italia]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
     </channel>

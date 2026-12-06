@@ -5,7 +5,24 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 06 Dec 2026 20:48:18 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 06 Dec 2026 21:41:39 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Ancelotti, che emozione a San Siro: il Milan lo celebra e lui intona il coro dei tifosi]]></title>
+            <description><![CDATA[Il club rossonero inserisce l&rsquo;ex allenatore nella propria Hall of Fame: standing ovation e un tuffo nel passato, alla notte della Champions del 2007]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/milan/2026/12/06-153109915/ancelotti_che_emozione_a_san_siro_il_milan_lo_celebra_e_lui_intona_il_coro_dei_tifosi/</link>
+            <guid isPermaLink="false">sn:cds:153109915</guid>
+            <category><![CDATA[Milan]]></category>
+            <category><![CDATA[Ancelotti]]></category>
+            <pubDate>Sun, 06 Dec 2026 20:57:40 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/06/204632374-45a99210-c0a0-4f47-b082-1cd06d09f656.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/204632374-45a99210-c0a0-4f47-b082-1cd06d09f656.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/204632374-45a99210-c0a0-4f47-b082-1cd06d09f656.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Il club rossonero inserisce l&rsquo;ex allenatore nella propria Hall of Fame: standing ovation e un tuffo nel passato, alla notte della Champions del 2007]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Spalletti vede la luce in fondo al tunnel: &quot;Questa Juve si avvicina al livello che le compete&quot;]]></title>
             <description><![CDATA[Le parole del tecnico bianconero al termine della vittoria per 4-0 sull&#39;Udinese: &quot;I giocatori stanno crescendo e solo loro possono determinare il cambiamento. Woltemade? Ha tutto ma...&quot;]]></description>
@@ -543,24 +560,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Con Kolo Muani ai box per squalifica, contro l&#39;Udinese (e poi contro il Monza) sar&agrave; il tedesco a guidare l&#39;attacco di Spalletti: i dettagli]]></dcterms:alternative>
             <dc:creator><![CDATA[Filippo Bonsignore]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Cerimonia a San Siro: l&rsquo;Hall of Fame per Ancelotti]]></title>
-            <description><![CDATA[Il red carpet &egrave; pronto per accogliere uno degli allenatori che hanno fatto la storia del club rossonero]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/milan/2026/12/06-153078833/cerimonia_a_san_siro_lhall_of_fame_per_ancelotti/</link>
-            <guid isPermaLink="false">sn:cds:153078833</guid>
-            <category><![CDATA[Milan]]></category>
-            <category><![CDATA[Ancelotti]]></category>
-            <category><![CDATA[oggi]]></category>
-            <pubDate>Sun, 06 Dec 2026 08:03:11 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/06/073326938-83508b31-b89e-4906-9904-c808630e3049.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/073326938-83508b31-b89e-4906-9904-c808630e3049.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>LAPRESSE</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/073326938-83508b31-b89e-4906-9904-c808630e3049.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il red carpet &egrave; pronto per accogliere uno degli allenatori che hanno fatto la storia del club rossonero]]></dcterms:alternative>
-            <dc:creator><![CDATA[Antonio Vitiello]]></dc:creator>
         </item>
     </channel>
 </rss>

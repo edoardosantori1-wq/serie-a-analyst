@@ -1,36 +1,36 @@
 {
- "aggiornato": "2026-12-06T20:52:42+00:00",
+ "aggiornato": "2026-12-06T21:51:39+00:00",
  "totale": {
-  "giocate": 58,
+  "giocate": 61,
   "vinte": 25,
-  "perse": 33,
-  "aperte": 15,
-  "hit": 0.431,
-  "unita": 11.81,
-  "roi": 0.2037
+  "perse": 36,
+  "aperte": 12,
+  "hit": 0.4098,
+  "unita": 8.81,
+  "roi": 0.1445
  },
  "categorie": [
   {
    "cat": "pronostico",
    "nome": "Pronostici partita",
-   "giocate": 27,
+   "giocate": 28,
    "vinte": 12,
-   "perse": 15,
-   "aperte": 3,
-   "hit": 0.4444,
-   "unita": -8.77,
-   "roi": -0.3248
+   "perse": 16,
+   "aperte": 2,
+   "hit": 0.4286,
+   "unita": -9.77,
+   "roi": -0.3489
   },
   {
    "cat": "tripla_semplice",
    "nome": "Triple semplici",
-   "giocate": 5,
+   "giocate": 6,
    "vinte": 2,
-   "perse": 3,
-   "aperte": 1,
-   "hit": 0.4,
-   "unita": -1.1,
-   "roi": -0.2202
+   "perse": 4,
+   "aperte": 0,
+   "hit": 0.3333,
+   "unita": -2.1,
+   "roi": -0.3502
   },
   {
    "cat": "tripla_media",
@@ -68,13 +68,13 @@
   {
    "cat": "singola",
    "nome": "Singole",
-   "giocate": 9,
+   "giocate": 10,
    "vinte": 3,
-   "perse": 6,
-   "aperte": 3,
-   "hit": 0.3333,
-   "unita": -2.2,
-   "roi": -0.2444
+   "perse": 7,
+   "aperte": 2,
+   "hit": 0.3,
+   "unita": -3.2,
+   "roi": -0.32
   },
   {
    "cat": "value",
@@ -146,13 +146,13 @@
  "giornate": [
   {
    "giornata": 14,
-   "giocate": 14,
+   "giocate": 17,
    "vinte": 8,
-   "perse": 6,
-   "aperte": 11,
-   "hit": 0.5714,
-   "unita": 13.1,
-   "roi": 0.9359
+   "perse": 9,
+   "aperte": 8,
+   "hit": 0.4706,
+   "unita": 10.1,
+   "roi": 0.5943
   },
   {
    "giornata": 13,
@@ -231,10 +231,10 @@
    "mercato": "A_O0.5",
    "quota": 2.05,
    "p": 0.5587,
-   "esito": null,
-   "profitto": null,
+   "esito": 0,
+   "profitto": -1.0,
    "inizio": "2026-12-06T19:45:00+00:00",
-   "risultato": null
+   "risultato": "1-0"
   },
   {
    "cat": "singola",
@@ -243,10 +243,10 @@
    "mercato": "X2",
    "quota": 4.2,
    "p": 0.3209,
-   "esito": null,
-   "profitto": null,
+   "esito": 0,
+   "profitto": -1.0,
    "inizio": "2026-12-06T19:45:00+00:00",
-   "risultato": null
+   "risultato": "1-0"
   },
   {
    "cat": "marcatore",
@@ -258,7 +258,7 @@
    "esito": null,
    "profitto": null,
    "inizio": "2026-12-06T19:45:00+00:00",
-   "risultato": null
+   "risultato": "1-0"
   },
   {
    "cat": "tripla_semplice",
@@ -267,8 +267,8 @@
    "mercato": "Genoa-Torino: O1.5 · Juventus-Udinese: O1.5 · Milan-Parma: O1.5",
    "quota": 1.88,
    "p": null,
-   "esito": null,
-   "profitto": null,
+   "esito": 0,
+   "profitto": -1.0,
    "inizio": "2026-12-06T19:45:00+00:00",
    "dettaglio": [
     {
@@ -286,8 +286,8 @@
     {
      "partita": "Milan-Parma",
      "mercato": "O1.5",
-     "esito": null,
-     "risultato": null
+     "esito": 0,
+     "risultato": "1-0"
     }
    ]
   },
@@ -317,8 +317,8 @@
     {
      "partita": "Milan-Parma",
      "mercato": "A_O0.5",
-     "esito": null,
-     "risultato": null
+     "esito": 0,
+     "risultato": "1-0"
     }
    ]
   },

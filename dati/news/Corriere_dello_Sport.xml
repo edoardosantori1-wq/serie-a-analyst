@@ -5,7 +5,43 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 06 Dec 2026 18:43:19 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 06 Dec 2026 19:50:03 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Spalletti vede la luce in fondo al tunnel: &quot;Questa Juve si avvicina al livello che le compete&quot;]]></title>
+            <description><![CDATA[Le parole del tecnico bianconero al termine della vittoria per 4-0 sull&#39;Udinese: &quot;I giocatori stanno crescendo e solo loro possono determinare il cambiamento. Woltemade? Ha tutto ma...&quot;]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/06-153107408/spalletti_vede_la_luce_in_fondo_al_tunnel_questa_juve_si_avvicina_al_livello_che_le_compete/</link>
+            <guid isPermaLink="false">sn:cds:153107408</guid>
+            <category><![CDATA[Serie A]]></category>
+            <category><![CDATA[Juventus]]></category>
+            <category><![CDATA[Udinese]]></category>
+            <category><![CDATA[Spalletti]]></category>
+            <category><![CDATA[woltemade]]></category>
+            <pubDate>Sun, 06 Dec 2026 19:48:28 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/06/194800621-b32c7991-2fca-4170-b7bc-d8df322a22e3.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/194800621-b32c7991-2fca-4170-b7bc-d8df322a22e3.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/194800621-b32c7991-2fca-4170-b7bc-d8df322a22e3.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Le parole del tecnico bianconero al termine della vittoria per 4-0 sull&#39;Udinese: &quot;I giocatori stanno crescendo e solo loro possono determinare il cambiamento. Woltemade? Ha tutto ma...&quot;]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[<p>Woltemade gol da grande bomber, Conceicao imprendibile: la Juve travolge l&#39;Udinese e aggancia il sesto posto</p>
+]]></title>
+            <description><![CDATA[Vittoria convincente della squadra di Spalletti che affianca in classifica il Frosinone e rosicchia punti al Como. A segno anche Boga]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/06-153102252/woltemade_gol_da_grande_bomber_conceicao_imprendibile_la_juve_travolge_l_udinese_e_aggancia_il_sesto_posto/</link>
+            <guid isPermaLink="false">sn:cds:153102252</guid>
+            <pubDate>Sun, 06 Dec 2026 18:53:56 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/06/184425430-811c8115-bc62-4fa7-a58d-d792be7ed441.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/184425430-811c8115-bc62-4fa7-a58d-d792be7ed441.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/184425430-811c8115-bc62-4fa7-a58d-d792be7ed441.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Vittoria convincente della squadra di Spalletti che affianca in classifica il Frosinone e rosicchia punti al Como. A segno anche Boga]]></dcterms:alternative>
+            <dc:creator><![CDATA[Mattia Rotondi]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Woltemade segna un grande gol, Spalletti reagisce cos&igrave; dalla panchina]]></title>
             <description><![CDATA[L&#39;attaccante tedesco firma il raddoppio bianconero al 51&#39; con una splendida conclusione di prima intenzione su assist di Concei&ccedil;ao]]></description>
@@ -413,7 +449,7 @@
         </item>
         <item>
             <title><![CDATA[Dove vedere Milan-Parma in tv? Dazn o Sky, orario]]></title>
-            <description><![CDATA[Al &quot;Meazza&quot; si chiude la domenica della 14esima giornata di Serie A: le possibili scelte di Amorim e Gilardino]]></description>
+            <description><![CDATA[Al &quot;Meazza&quot; si chiude la domenica della 14esima giornata di Serie A: le scelte ufficiali di Amorim e Gilardino]]></description>
             <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/06-153081784/dove_vedere_milan-parma_in_tv_dazn_o_sky_orario/</link>
             <guid isPermaLink="false">sn:cds:153081784</guid>
             <category><![CDATA[Milan]]></category>
@@ -426,7 +462,7 @@
             </media:content>
             <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/085540556-bf909163-7226-4931-a599-61318d63da14.jpg">
             </media:thumbnail>
-            <dcterms:alternative><![CDATA[Al &quot;Meazza&quot; si chiude la domenica della 14esima giornata di Serie A: le possibili scelte di Amorim e Gilardino]]></dcterms:alternative>
+            <dcterms:alternative><![CDATA[Al &quot;Meazza&quot; si chiude la domenica della 14esima giornata di Serie A: le scelte ufficiali di Amorim e Gilardino]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
         <item>
@@ -525,42 +561,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Il red carpet &egrave; pronto per accogliere uno degli allenatori che hanno fatto la storia del club rossonero]]></dcterms:alternative>
             <dc:creator><![CDATA[Antonio Vitiello]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[La Lazio e tifosi in volo: 45mila all&rsquo;Olimpico per la fuga]]></title>
-            <description><![CDATA[Gattuso prova ad andare a +5 su Roma e Inter. Deve difendere&nbsp; l&rsquo;imbattibilit&agrave; nel ricordo di Maestrelli &nbsp;]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/06-153078241/la_lazio_e_tifosi_in_volo_45mila_allolimpico_per_la_fuga/</link>
-            <guid isPermaLink="false">sn:cds:153078241</guid>
-            <category><![CDATA[ogi]]></category>
-            <category><![CDATA[Gattuso]]></category>
-            <category><![CDATA[Sarri]]></category>
-            <pubDate>Sun, 06 Dec 2026 07:32:38 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/06/065131135-85264c1b-86a7-43cc-9491-b32617ba2df3.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/065131135-85264c1b-86a7-43cc-9491-b32617ba2df3.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/065131135-85264c1b-86a7-43cc-9491-b32617ba2df3.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Gattuso prova ad andare a +5 su Roma e Inter. Deve difendere&nbsp; l&rsquo;imbattibilit&agrave; nel ricordo di Maestrelli &nbsp;]]></dcterms:alternative>
-            <dc:creator><![CDATA[Daniele Rindone]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Le parole di Gasperini alla squadra per rialzare la Roma: &quot;Non crolleremo&quot;]]></title>
-            <description><![CDATA[Nello spogliatoio del Dall&rsquo;Ara e poi a Trigoria ha motivato la sua squadra: Sporting, Lazio e Juve per tornare a correre]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/06-153078237/le_parole_di_gasperini_alla_squadra_per_rialzare_la_roma_non_crolleremo/</link>
-            <guid isPermaLink="false">sn:cds:153078237</guid>
-            <category><![CDATA[Gasperini]]></category>
-            <category><![CDATA[Roma]]></category>
-            <category><![CDATA[oggi]]></category>
-            <pubDate>Sun, 06 Dec 2026 07:31:40 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/06/065134818-fb94f11d-936f-401d-9ebc-6fc39c25b620.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/065134818-fb94f11d-936f-401d-9ebc-6fc39c25b620.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>ANSA</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/065134818-fb94f11d-936f-401d-9ebc-6fc39c25b620.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Nello spogliatoio del Dall&rsquo;Ara e poi a Trigoria ha motivato la sua squadra: Sporting, Lazio e Juve per tornare a correre]]></dcterms:alternative>
-            <dc:creator><![CDATA[Giorgio Marota ]]></dc:creator>
         </item>
     </channel>
 </rss>

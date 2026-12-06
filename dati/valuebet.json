@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-05T18:54:14+00:00",
+ "aggiornato": "2026-12-06T09:56:12+00:00",
  "bookmaker": [
   "Eurobet",
   "Sisal",
@@ -10,33 +10,6 @@
  ],
  "ev_min": 0.03,
  "kelly": 0.25,
- "giocate": [
-  {
-   "partita": "Napoli-Lecce",
-   "casa": "Napoli",
-   "ospite": "Lecce",
-   "inizio": "2026-12-05T19:45:00Z",
-   "mercato": "U2.5",
-   "label": "Under 2.5",
-   "book": "Sisal",
-   "quota": 2.75,
-   "p": 0.3747,
-   "ev": 0.0304,
-   "kelly": 0.0043,
-   "quota_giusta": 2.67,
-   "p_modello": 0.4676,
-   "ev_modello": 0.2859,
-   "quota_modello": 2.14,
-   "altre": {
-    "Sisal": 2.75,
-    "Snai": 2.75,
-    "Eurobet": 2.65,
-    "bet365": 2.62,
-    "Goldbet": 2.6
-   },
-   "match_id": 558508,
-   "giornata": 14
-  }
- ],
+ "giocate": [],
  "scartate_senza_conferma": 0
 }

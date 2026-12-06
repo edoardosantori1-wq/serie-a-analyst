@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-06T08:54:41+00:00",
+ "aggiornato": "2026-12-06T09:56:16+00:00",
  "giornata": 14,
  "partite": [
   {
@@ -19,9 +19,9 @@
        "p_over": 0.5993,
        "giusta_over": 1.67,
        "giusta_under": 2.5,
-       "pin_over": 1.446,
-       "pin_under": 2.67,
-       "p_pin": 0.6487
+       "pin_over": 1.45,
+       "pin_under": 2.7,
+       "p_pin": 0.6506
       },
       {
        "linea": 8.5,
@@ -29,8 +29,8 @@
        "giusta_over": 2.01,
        "giusta_under": 1.99,
        "pin_over": 1.813,
-       "pin_under": 2.02,
-       "p_pin": 0.527
+       "pin_under": 2.03,
+       "p_pin": 0.5282
       },
       {
        "linea": 9.5,
@@ -38,8 +38,8 @@
        "giusta_over": 2.48,
        "giusta_under": 1.68,
        "pin_over": 2.28,
-       "pin_under": 1.602,
-       "p_pin": 0.4127
+       "pin_under": 1.613,
+       "p_pin": 0.4143
       },
       {
        "linea": 10.5,
@@ -156,27 +156,27 @@
        "p_over": 0.5845,
        "giusta_over": 1.71,
        "giusta_under": 2.41,
-       "pin_over": 1.518,
-       "pin_under": 2.47,
-       "p_pin": 0.6194
+       "pin_over": 1.485,
+       "pin_under": 2.59,
+       "p_pin": 0.6356
       },
       {
        "linea": 9.5,
        "p_over": 0.4915,
        "giusta_over": 2.03,
        "giusta_under": 1.97,
-       "pin_over": 1.892,
-       "pin_under": 1.943,
-       "p_pin": 0.5066
+       "pin_over": 1.819,
+       "pin_under": 2.03,
+       "p_pin": 0.5274
       },
       {
        "linea": 10.5,
        "p_over": 0.4037,
        "giusta_over": 2.48,
        "giusta_under": 1.68,
-       "pin_over": 2.37,
-       "pin_under": 1.558,
-       "p_pin": 0.3966
+       "pin_over": 2.29,
+       "pin_under": 1.609,
+       "p_pin": 0.4127
       },
       {
        "linea": 11.5,
@@ -293,18 +293,18 @@
        "p_over": 0.6312,
        "giusta_over": 1.58,
        "giusta_under": 2.71,
-       "pin_over": 1.704,
+       "pin_over": 1.724,
        "pin_under": 2.13,
-       "p_pin": 0.5556
+       "p_pin": 0.5527
       },
       {
        "linea": 10.5,
        "p_over": 0.5499,
        "giusta_over": 1.82,
        "giusta_under": 2.22,
-       "pin_over": 2.12,
+       "pin_over": 2.14,
        "pin_under": 1.714,
-       "p_pin": 0.4471
+       "p_pin": 0.4447
       },
       {
        "linea": 11.5,
@@ -415,9 +415,9 @@
        "p_over": 0.5132,
        "giusta_over": 1.95,
        "giusta_under": 2.05,
-       "pin_over": 1.591,
-       "pin_under": 2.31,
-       "p_pin": 0.5922
+       "pin_over": 1.606,
+       "pin_under": 2.3,
+       "p_pin": 0.5888
       },
       {
        "linea": 9.5,
@@ -425,17 +425,14 @@
        "giusta_over": 2.38,
        "giusta_under": 1.72,
        "pin_over": 2.04,
-       "pin_under": 1.787,
-       "p_pin": 0.4669
+       "pin_under": 1.769,
+       "p_pin": 0.4644
       },
       {
        "linea": 10.5,
        "p_over": 0.3345,
        "giusta_over": 2.99,
-       "giusta_under": 1.5,
-       "pin_over": 2.56,
-       "pin_under": 1.483,
-       "p_pin": 0.3668
+       "giusta_under": 1.5
       },
       {
        "linea": 11.5,
@@ -677,27 +674,27 @@
        "p_over": 0.5721,
        "giusta_over": 1.75,
        "giusta_under": 2.34,
-       "pin_over": 1.502,
-       "pin_under": 2.51,
-       "p_pin": 0.6256
+       "pin_over": 1.49,
+       "pin_under": 2.54,
+       "p_pin": 0.6303
       },
       {
        "linea": 9.5,
        "p_over": 0.4796,
        "giusta_over": 2.08,
        "giusta_under": 1.92,
-       "pin_over": 1.869,
-       "pin_under": 1.961,
-       "p_pin": 0.512
+       "pin_over": 1.84,
+       "pin_under": 1.99,
+       "p_pin": 0.5196
       },
       {
        "linea": 10.5,
        "p_over": 0.3929,
        "giusta_over": 2.55,
        "giusta_under": 1.65,
-       "pin_over": 2.35,
-       "pin_under": 1.571,
-       "p_pin": 0.4007
+       "pin_over": 2.32,
+       "pin_under": 1.584,
+       "p_pin": 0.4057
       },
       {
        "linea": 11.5,

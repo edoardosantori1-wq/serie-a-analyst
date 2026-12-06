@@ -5,7 +5,24 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 06 Dec 2026 17:48:50 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 06 Dec 2026 18:43:19 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Woltemade segna un grande gol, Spalletti reagisce cos&igrave; dalla panchina]]></title>
+            <description><![CDATA[L&#39;attaccante tedesco firma il raddoppio bianconero al 51&#39; con una splendida conclusione di prima intenzione su assist di Concei&ccedil;ao]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/12/06-153103681/woltemade_segna_un_grande_gol_spalletti_reagisce_cos_dalla_panchina/</link>
+            <guid isPermaLink="false">sn:cds:153103681</guid>
+            <category><![CDATA[juve]]></category>
+            <category><![CDATA[Spalletti]]></category>
+            <pubDate>Sun, 06 Dec 2026 18:24:34 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/06/181726828-7ca232df-0eab-42b5-91e2-105b5c9b3316.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/181726828-7ca232df-0eab-42b5-91e2-105b5c9b3316.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/181726828-7ca232df-0eab-42b5-91e2-105b5c9b3316.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[L&#39;attaccante tedesco firma il raddoppio bianconero al 51&#39; con una splendida conclusione di prima intenzione su assist di Concei&ccedil;ao]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[<p>Sarri: &quot;Rapporto logoro con Lotito, alla Lazio non ero pi&ugrave; felice. Gattuso primo? Se ci fossi stato io...&quot;</p>
 ]]></title>
@@ -544,24 +561,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Nello spogliatoio del Dall&rsquo;Ara e poi a Trigoria ha motivato la sua squadra: Sporting, Lazio e Juve per tornare a correre]]></dcterms:alternative>
             <dc:creator><![CDATA[Giorgio Marota ]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Moviola Napoli-Lecce: Zufferli con personalit&agrave;. Hojlund, non &egrave; rigore]]></title>
-            <description><![CDATA[Gli episodi pi&ugrave; discussi della sfida tra gli azzurri di Allegri e i giallorossi di Di Francesco]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/06-153078236/moviola_napoli-lecce_zufferli_con_personalit_hojlund_non_rigore/</link>
-            <guid isPermaLink="false">sn:cds:153078236</guid>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[Moviola]]></category>
-            <category><![CDATA[Napoli-Lecce]]></category>
-            <pubDate>Sun, 06 Dec 2026 07:22:00 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/06/063209457-c7ffd155-95c6-4394-b238-34cbd1616161.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/063209457-c7ffd155-95c6-4394-b238-34cbd1616161.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>FOTO GIANLUCA MOSCA</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/063209457-c7ffd155-95c6-4394-b238-34cbd1616161.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Gli episodi pi&ugrave; discussi della sfida tra gli azzurri di Allegri e i giallorossi di Di Francesco]]></dcterms:alternative>
-            <dc:creator><![CDATA[Dario Cervellati]]></dc:creator>
         </item>
     </channel>
 </rss>

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-06T17:49:03+00:00",
+ "aggiornato": "2026-12-06T18:53:27+00:00",
  "giornata": 14,
  "partite": [
   {
@@ -25,18 +25,18 @@
        "p_over": 0.5132,
        "giusta_over": 1.95,
        "giusta_under": 2.05,
-       "pin_over": 1.649,
-       "pin_under": 2.25,
-       "p_pin": 0.5771
+       "pin_over": 1.641,
+       "pin_under": 2.26,
+       "p_pin": 0.5793
       },
       {
        "linea": 9.5,
        "p_over": 0.4194,
        "giusta_over": 2.38,
        "giusta_under": 1.72,
-       "pin_over": 2.11,
-       "pin_under": 1.735,
-       "p_pin": 0.4512
+       "pin_over": 2.1,
+       "pin_under": 1.746,
+       "p_pin": 0.454
       },
       {
        "linea": 10.5,

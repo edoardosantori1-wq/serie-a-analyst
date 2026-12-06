@@ -1,25 +1,25 @@
 {
- "aggiornato": "2026-12-06T19:57:08+00:00",
+ "aggiornato": "2026-12-06T20:52:42+00:00",
  "totale": {
-  "giocate": 55,
-  "vinte": 24,
-  "perse": 31,
-  "aperte": 18,
-  "hit": 0.4364,
-  "unita": 3.99,
-  "roi": 0.0726
+  "giocate": 58,
+  "vinte": 25,
+  "perse": 33,
+  "aperte": 15,
+  "hit": 0.431,
+  "unita": 11.81,
+  "roi": 0.2037
  },
  "categorie": [
   {
    "cat": "pronostico",
    "nome": "Pronostici partita",
-   "giocate": 26,
+   "giocate": 27,
    "vinte": 12,
-   "perse": 14,
-   "aperte": 4,
-   "hit": 0.4615,
-   "unita": -7.77,
-   "roi": -0.2988
+   "perse": 15,
+   "aperte": 3,
+   "hit": 0.4444,
+   "unita": -8.77,
+   "roi": -0.3248
   },
   {
    "cat": "tripla_semplice",
@@ -35,24 +35,24 @@
   {
    "cat": "tripla_media",
    "nome": "Triple medie",
-   "giocate": 5,
+   "giocate": 6,
    "vinte": 1,
-   "perse": 4,
-   "aperte": 1,
-   "hit": 0.2,
-   "unita": -0.35,
-   "roi": -0.0708
+   "perse": 5,
+   "aperte": 0,
+   "hit": 0.1667,
+   "unita": -1.35,
+   "roi": -0.2257
   },
   {
    "cat": "tripla_aggressiva",
    "nome": "Triple aggressive",
-   "giocate": 4,
-   "vinte": 1,
+   "giocate": 5,
+   "vinte": 2,
    "perse": 3,
-   "aperte": 1,
-   "hit": 0.25,
-   "unita": 10.57,
-   "roi": 2.6423
+   "aperte": 0,
+   "hit": 0.4,
+   "unita": 20.39,
+   "roi": 4.078
   },
   {
    "cat": "marcatore",
@@ -146,13 +146,13 @@
  "giornate": [
   {
    "giornata": 14,
-   "giocate": 11,
-   "vinte": 7,
-   "perse": 4,
-   "aperte": 14,
-   "hit": 0.6364,
-   "unita": 5.28,
-   "roi": 0.4802
+   "giocate": 14,
+   "vinte": 8,
+   "perse": 6,
+   "aperte": 11,
+   "hit": 0.5714,
+   "unita": 13.1,
+   "roi": 0.9359
   },
   {
    "giornata": 13,
@@ -275,13 +275,13 @@
      "partita": "Genoa-Torino",
      "mercato": "O1.5",
      "esito": 1,
-     "risultato": null
+     "risultato": "2-2"
     },
     {
      "partita": "Juventus-Udinese",
      "mercato": "O1.5",
-     "esito": null,
-     "risultato": null
+     "esito": 1,
+     "risultato": "4-0"
     },
     {
      "partita": "Milan-Parma",
@@ -298,21 +298,21 @@
    "mercato": "Genoa-Torino: A_O0.5 · Juventus-Udinese: A_O0.5 · Milan-Parma: A_O0.5",
    "quota": 4.82,
    "p": null,
-   "esito": null,
-   "profitto": null,
+   "esito": 0,
+   "profitto": -1.0,
    "inizio": "2026-12-06T19:45:00+00:00",
    "dettaglio": [
     {
      "partita": "Genoa-Torino",
      "mercato": "A_O0.5",
      "esito": 1,
-     "risultato": null
+     "risultato": "2-2"
     },
     {
      "partita": "Juventus-Udinese",
      "mercato": "A_O0.5",
-     "esito": null,
-     "risultato": null
+     "esito": 0,
+     "risultato": "4-0"
     },
     {
      "partita": "Milan-Parma",
@@ -329,10 +329,10 @@
    "mercato": "A_O0.5",
    "quota": 1.68,
    "p": 0.6152,
-   "esito": null,
-   "profitto": null,
+   "esito": 0,
+   "profitto": -1.0,
    "inizio": "2026-12-06T17:00:00+00:00",
-   "risultato": null
+   "risultato": "4-0"
   },
   {
    "cat": "tripla_aggressiva",
@@ -341,27 +341,27 @@
    "mercato": "Genoa-Torino: C:X2 + Over 1.5 · Lazio-Atalanta: C:X2 + Over 1.5 · Juventus-Udinese: C:1 + Over 2.5",
    "quota": 10.82,
    "p": null,
-   "esito": null,
-   "profitto": null,
+   "esito": 1,
+   "profitto": 9.821,
    "inizio": "2026-12-06T17:00:00+00:00",
    "dettaglio": [
     {
      "partita": "Genoa-Torino",
      "mercato": "C:X2 + Over 1.5",
      "esito": 1,
-     "risultato": null
+     "risultato": "2-2"
     },
     {
      "partita": "Lazio-Atalanta",
      "mercato": "C:X2 + Over 1.5",
      "esito": 1,
-     "risultato": null
+     "risultato": "2-2"
     },
     {
      "partita": "Juventus-Udinese",
      "mercato": "C:1 + Over 2.5",
-     "esito": null,
-     "risultato": null
+     "esito": 1,
+     "risultato": "4-0"
     }
    ]
   },
@@ -375,7 +375,7 @@
    "esito": 0,
    "profitto": -1.0,
    "inizio": "2026-12-06T14:00:00+00:00",
-   "risultato": null
+   "risultato": "2-2"
   },
   {
    "cat": "pronostico",
@@ -387,7 +387,7 @@
    "esito": 1,
    "profitto": 0.35,
    "inizio": "2026-12-06T11:30:00+00:00",
-   "risultato": null
+   "risultato": "2-2"
   },
   {
    "cat": "value",
@@ -399,7 +399,7 @@
    "esito": 1,
    "profitto": 1.75,
    "inizio": "2026-12-05T19:45:00Z",
-   "risultato": null
+   "risultato": "0-1"
   },
   {
    "cat": "pronostico",
@@ -411,7 +411,7 @@
    "esito": 1,
    "profitto": 0.53,
    "inizio": "2026-12-05T19:45:00+00:00",
-   "risultato": null
+   "risultato": "0-1"
   },
   {
    "cat": "singola",
@@ -423,7 +423,7 @@
    "esito": 1,
    "profitto": 1.4,
    "inizio": "2026-12-05T19:45:00+00:00",
-   "risultato": null
+   "risultato": "0-1"
   },
   {
    "cat": "tripla_semplice",
@@ -440,19 +440,19 @@
      "partita": "Monza-Como",
      "mercato": "12",
      "esito": 1,
-     "risultato": null
+     "risultato": "2-0"
     },
     {
      "partita": "Frosinone-Inter",
      "mercato": "X2",
      "esito": 1,
-     "risultato": null
+     "risultato": "4-4"
     },
     {
      "partita": "Napoli-Lecce",
      "mercato": "U3.5",
      "esito": 1,
-     "risultato": null
+     "risultato": "0-1"
     }
    ]
   },
@@ -471,19 +471,19 @@
      "partita": "Monza-Como",
      "mercato": "U3.5",
      "esito": 1,
-     "risultato": null
+     "risultato": "2-0"
     },
     {
      "partita": "Frosinone-Inter",
      "mercato": "O2.5",
      "esito": 1,
-     "risultato": null
+     "risultato": "4-4"
     },
     {
      "partita": "Napoli-Lecce",
      "mercato": "U2.5",
      "esito": 1,
-     "risultato": null
+     "risultato": "0-1"
     }
    ]
   },
@@ -502,19 +502,19 @@
      "partita": "Monza-Como",
      "mercato": "C:2 + No Goal",
      "esito": 0,
-     "risultato": null
+     "risultato": "2-0"
     },
     {
      "partita": "Frosinone-Inter",
      "mercato": "C:2 + Goal + Over 3.5",
      "esito": 0,
-     "risultato": null
+     "risultato": "4-4"
     },
     {
      "partita": "Napoli-Lecce",
      "mercato": "C:1 + Under 3.5",
      "esito": 0,
-     "risultato": null
+     "risultato": "0-1"
     }
    ]
   },
@@ -528,7 +528,7 @@
    "esito": 0,
    "profitto": -1.0,
    "inizio": "2026-12-05T17:00:00+00:00",
-   "risultato": null
+   "risultato": "4-4"
   },
   {
    "cat": "marcatore",
@@ -540,7 +540,7 @@
    "esito": null,
    "profitto": null,
    "inizio": "2026-12-05T17:00:00+00:00",
-   "risultato": null
+   "risultato": "4-4"
   },
   {
    "cat": "pronostico",
@@ -552,7 +552,7 @@
    "esito": 1,
    "profitto": 0.6,
    "inizio": "2026-12-05T14:00:00+00:00",
-   "risultato": null
+   "risultato": "2-0"
   },
   {
    "cat": "marcatore",
@@ -564,7 +564,7 @@
    "esito": null,
    "profitto": null,
    "inizio": "2026-12-05T14:00:00+00:00",
-   "risultato": null
+   "risultato": "2-0"
   },
   {
    "cat": "pronostico",

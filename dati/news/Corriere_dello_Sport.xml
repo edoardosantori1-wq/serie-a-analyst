@@ -5,7 +5,43 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 06 Dec 2026 21:41:39 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 06 Dec 2026 22:43:09 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[<p>Amorim non si accontenta e svela il retroscena su Rabiot: &quot;Questa cosa mi fa arrabbiare&quot;</p>
+]]></title>
+            <description><![CDATA[Il tecnico del Milan, dopo la vittoria per 1-0 sul Parma, commenta il momento della squadra e non pensa in grande: le sue parole]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/milan/2026/12/06-153110108/amorim_non_si_accontenta_e_svela_il_retroscena_su_rabiot_questa_cosa_mi_fa_arrabbiare/</link>
+            <guid isPermaLink="false">sn:cds:153110108</guid>
+            <category><![CDATA[Milan]]></category>
+            <category><![CDATA[Amorim]]></category>
+            <pubDate>Sun, 06 Dec 2026 22:36:20 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/06/210539730-019d7f75-f0ed-43ac-881a-36664ff61b36.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/210539730-019d7f75-f0ed-43ac-881a-36664ff61b36.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/210539730-019d7f75-f0ed-43ac-881a-36664ff61b36.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Il tecnico del Milan, dopo la vittoria per 1-0 sul Parma, commenta il momento della squadra e non pensa in grande: le sue parole]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Jashari fa sognare il Milan, Amorim batte anche il Parma e aggancia Roma e Inter]]></title>
+            <description><![CDATA[Lo svizzero entra e segna in rovesciata, rossoneri a -3 dalla Lazio. Espulso Fabbian nel finale]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/06-153098147/jashari_fa_sognare_il_milan_amorim_batte_anche_il_parma_e_aggancia_roma_e_inter/</link>
+            <guid isPermaLink="false">sn:cds:153098147</guid>
+            <category><![CDATA[Milan]]></category>
+            <category><![CDATA[parma]]></category>
+            <category><![CDATA[Serie A]]></category>
+            <pubDate>Sun, 06 Dec 2026 21:45:00 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/06/215908726-a0b8675e-4194-40e5-b714-fe331e6180d9.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/215908726-a0b8675e-4194-40e5-b714-fe331e6180d9.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>AC Milan via Getty Images</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/215908726-a0b8675e-4194-40e5-b714-fe331e6180d9.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Lo svizzero entra e segna in rovesciata, rossoneri a -3 dalla Lazio. Espulso Fabbian nel finale]]></dcterms:alternative>
+            <dc:creator><![CDATA[Daniele Liberati]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Ancelotti, che emozione a San Siro: il Milan lo celebra e lui intona il coro dei tifosi]]></title>
             <description><![CDATA[Il club rossonero inserisce l&rsquo;ex allenatore nella propria Hall of Fame: standing ovation e un tuffo nel passato, alla notte della Champions del 2007]]></description>
@@ -517,49 +553,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[All&#39;Olimpico i biancocelesti hanno occasione di allungare in testa: le scelte di Gattuso e Sarri]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Moviola Frosinone-Inter: Cittadini ferma Thuram, ecco perch&eacute; &egrave; giallo]]></title>
-            <description><![CDATA[Il giudizio sulla direzione di Marinelli nel match pareggiato 4-4 dai nerazzurri in Ciociaria: i dettagli]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/06-153078240/moviola_frosinone-inter_cittadini_ferma_thuram_ecco_perch_giallo/</link>
-            <guid isPermaLink="false">sn:cds:153078240</guid>
-            <category><![CDATA[Moviola]]></category>
-            <category><![CDATA[Inter]]></category>
-            <category><![CDATA[Frosinone]]></category>
-            <category><![CDATA[Marinelli]]></category>
-            <category><![CDATA[Arbitri]]></category>
-            <category><![CDATA[Var]]></category>
-            <category><![CDATA[Serie A]]></category>
-            <pubDate>Sun, 06 Dec 2026 08:05:31 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/06/070350996-9e2bdfa1-fe98-4c67-9c57-34fbeb47c4ac.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/070350996-9e2bdfa1-fe98-4c67-9c57-34fbeb47c4ac.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/070350996-9e2bdfa1-fe98-4c67-9c57-34fbeb47c4ac.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il giudizio sulla direzione di Marinelli nel match pareggiato 4-4 dai nerazzurri in Ciociaria: i dettagli]]></dcterms:alternative>
-            <dc:creator><![CDATA[Dario Cervellati]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Woltemade l&rsquo;unica via: ora la Juve &egrave; tutta sulle sue spalle]]></title>
-            <description><![CDATA[Con Kolo Muani ai box per squalifica, contro l&#39;Udinese (e poi contro il Monza) sar&agrave; il tedesco a guidare l&#39;attacco di Spalletti: i dettagli]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/12/06-153078261/woltemade_lunica_via_ora_la_juve_tutta_sulle_sue_spalle/</link>
-            <guid isPermaLink="false">sn:cds:153078261</guid>
-            <category><![CDATA[juve]]></category>
-            <category><![CDATA[woltemade]]></category>
-            <category><![CDATA[Spalletti]]></category>
-            <category><![CDATA[Udinese]]></category>
-            <category><![CDATA[Kolo Muani]]></category>
-            <category><![CDATA[Serie A]]></category>
-            <pubDate>Sun, 06 Dec 2026 08:04:19 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/06/072840333-a068fcff-e41c-485a-b411-cce880c24430.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/072840333-a068fcff-e41c-485a-b411-cce880c24430.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>LAPRESSE</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/072840333-a068fcff-e41c-485a-b411-cce880c24430.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Con Kolo Muani ai box per squalifica, contro l&#39;Udinese (e poi contro il Monza) sar&agrave; il tedesco a guidare l&#39;attacco di Spalletti: i dettagli]]></dcterms:alternative>
-            <dc:creator><![CDATA[Filippo Bonsignore]]></dc:creator>
         </item>
     </channel>
 </rss>

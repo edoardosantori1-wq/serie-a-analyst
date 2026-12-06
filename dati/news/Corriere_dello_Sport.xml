@@ -5,7 +5,45 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 06 Dec 2026 12:52:02 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 06 Dec 2026 13:55:57 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Pisacane carica il Cagliari: &quot;Dobbiamo reggere l&#39;urto della Fiorentina, ci servono punti&quot;]]></title>
+            <description><![CDATA[&quot;La squadra sta bene e corre&quot;. Verso la conferma del tandem offensivo Mendy-Maldini]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/cagliari/2026/12/06-153089332/pisacane_carica_il_cagliari_dobbiamo_reggere_l_urto_della_fiorentina_ci_servono_punti/</link>
+            <guid isPermaLink="false">sn:cds:153089332</guid>
+            <category><![CDATA[Pisacane]]></category>
+            <category><![CDATA[Mendy]]></category>
+            <category><![CDATA[Maldini]]></category>
+            <category><![CDATA[Franchi]]></category>
+            <pubDate>Sun, 06 Dec 2026 13:28:56 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/06/130426346-8b6b47b9-78c3-4654-a47d-0c613422ffe9.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/130426346-8b6b47b9-78c3-4654-a47d-0c613422ffe9.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/130426346-8b6b47b9-78c3-4654-a47d-0c613422ffe9.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[&quot;La squadra sta bene e corre&quot;. Verso la conferma del tandem offensivo Mendy-Maldini]]></dcterms:alternative>
+            <dc:creator><![CDATA[Michele Marchetti]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Pellegri, la dura legge dell&rsquo;ex: segna al 90&rsquo;, chiede scusa e tra Genoa e Torino finisce 2-2]]></title>
+            <description><![CDATA[Al Ferraris i rossobl&ugrave; di De Rossi rimontano il vantaggio di Casadei con Traor&eacute; e Messias, ma allo scadere il figlio del team manager genoano punisce la squadra in cui &egrave; cresciuto]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/06-153087660/pellegri_la_dura_legge_dellex_segna_al_90_chiede_scusa_e_tra_genoa_e_torino_finisce_2-2/</link>
+            <guid isPermaLink="false">sn:cds:153087660</guid>
+            <category><![CDATA[Serie A]]></category>
+            <category><![CDATA[Genoa]]></category>
+            <category><![CDATA[Torino]]></category>
+            <category><![CDATA[De Rossi]]></category>
+            <pubDate>Sun, 06 Dec 2026 13:28:18 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/06/132810942-db606549-5f46-41a3-9534-80f24f962037.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/132810942-db606549-5f46-41a3-9534-80f24f962037.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>Getty Images</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/132810942-db606549-5f46-41a3-9534-80f24f962037.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Al Ferraris i rossobl&ugrave; di De Rossi rimontano il vantaggio di Casadei con Traor&eacute; e Messias, ma allo scadere il figlio del team manager genoano punisce la squadra in cui &egrave; cresciuto]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Napoli, che guaio: si ferma ancora Neres]]></title>
             <description><![CDATA[L&#39;attaccante brasiliano, rientrato a Reggio Emilia una settimana fa dopo un lungo stop, &egrave; di nuovo indisponibile: altri problemi per Allegri]]></description>
@@ -305,7 +343,7 @@
         </item>
         <item>
             <title><![CDATA[Dove vedere Lazio-Atalanta in tv? Dazn o Sky, orario]]></title>
-            <description><![CDATA[All&#39;Olimpico i biancocelesti hanno occasione di allungare in testa: le possibili scelte di Gattuso e Sarri]]></description>
+            <description><![CDATA[All&#39;Olimpico i biancocelesti hanno occasione di allungare in testa: le scelte di Gattuso e Sarri]]></description>
             <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/06-153080813/dove_vedere_lazio-atalanta_in_tv_dazn_o_sky_orario/</link>
             <guid isPermaLink="false">sn:cds:153080813</guid>
             <category><![CDATA[Lazio]]></category>
@@ -318,7 +356,7 @@
             </media:content>
             <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/082247507-cd0b698f-50b5-4fc9-8385-bb61c55c3b5f.jpg">
             </media:thumbnail>
-            <dcterms:alternative><![CDATA[All&#39;Olimpico i biancocelesti hanno occasione di allungare in testa: le possibili scelte di Gattuso e Sarri]]></dcterms:alternative>
+            <dcterms:alternative><![CDATA[All&#39;Olimpico i biancocelesti hanno occasione di allungare in testa: le scelte di Gattuso e Sarri]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
         <item>
@@ -521,42 +559,6 @@
             <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/05/202305065-45d4bfce-d85f-48ac-bec8-1a24cc0311b3.jpg">
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Le dichiarazioni del direttore sportivo del club partenopeo prima della partita contro il Lecce]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Chivu difende l&#39;Inter: &quot;Presuntuosi? Si sta esagerando, c&#39;&egrave; chi sta peggio di noi...&quot;]]></title>
-            <description><![CDATA[L&#39;allenatore nerazzurro commenta il rocambolesco pareggio 4-4 in casa del Frosinone di Alvini: tutti le sue parole]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/inter/2026/12/05-153069051/chivu_difende_l_inter_noi_presuntuosi_si_sta_esagerando_c_chi_sta_peggio_di_noi_/</link>
-            <guid isPermaLink="false">sn:cds:153069051</guid>
-            <category><![CDATA[Chivu]]></category>
-            <category><![CDATA[Inter]]></category>
-            <category><![CDATA[Frosinone]]></category>
-            <pubDate>Sat, 05 Dec 2026 19:58:56 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/05/191414557-7ccb936f-f663-4724-826b-fbc5bf8171fa.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/05/191414557-7ccb936f-f663-4724-826b-fbc5bf8171fa.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>ANSA</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/05/191414557-7ccb936f-f663-4724-826b-fbc5bf8171fa.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[L&#39;allenatore nerazzurro commenta il rocambolesco pareggio 4-4 in casa del Frosinone di Alvini: tutti le sue parole]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Inter, che rimonta! Da 4-1 a 4-4: Chivu ringrazia Pio Esposito e aggancia la Roma al secondo posto]]></title>
-            <description><![CDATA[Partita incredibile allo Stirpe: gli uomini di Alvini vanno al riposo avanti di tre gol (a bersaglio Ghedjemis, Thuram, Oyono, Bobcek, Zerbin), Chivu rimonta nel finale con Luis Henrique e una doppietta del centravanti della Nazionale]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/05-153062362/inter_che_rimonta_da_4-1_a_4-4_chivu_ringrazia_pio_esposito_e_aggancia_la_roma_al_secondo_posto/</link>
-            <guid isPermaLink="false">sn:cds:153062362</guid>
-            <category><![CDATA[Serie A]]></category>
-            <category><![CDATA[Frosinone]]></category>
-            <category><![CDATA[Inter]]></category>
-            <pubDate>Sat, 05 Dec 2026 19:05:00 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/05/185450985-1c37d75f-6173-4d06-af6c-e1bed5028ba9.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/05/185450985-1c37d75f-6173-4d06-af6c-e1bed5028ba9.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>LAPRESSE</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/05/185450985-1c37d75f-6173-4d06-af6c-e1bed5028ba9.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Partita incredibile allo Stirpe: gli uomini di Alvini vanno al riposo avanti di tre gol (a bersaglio Ghedjemis, Thuram, Oyono, Bobcek, Zerbin), Chivu rimonta nel finale con Luis Henrique e una doppietta del centravanti della Nazionale]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
     </channel>

@@ -1,25 +1,25 @@
 {
- "aggiornato": "2026-12-06T12:59:25+00:00",
+ "aggiornato": "2026-12-06T14:05:13+00:00",
  "totale": {
-  "giocate": 53,
-  "vinte": 23,
+  "giocate": 54,
+  "vinte": 24,
   "perse": 30,
-  "aperte": 20,
-  "hit": 0.434,
-  "unita": 4.64,
-  "roi": 0.0876
+  "aperte": 19,
+  "hit": 0.4444,
+  "unita": 4.99,
+  "roi": 0.0925
  },
  "categorie": [
   {
    "cat": "pronostico",
    "nome": "Pronostici partita",
-   "giocate": 24,
-   "vinte": 11,
+   "giocate": 25,
+   "vinte": 12,
    "perse": 13,
-   "aperte": 6,
-   "hit": 0.4583,
-   "unita": -7.12,
-   "roi": -0.2967
+   "aperte": 5,
+   "hit": 0.48,
+   "unita": -6.77,
+   "roi": -0.2708
   },
   {
    "cat": "tripla_semplice",
@@ -146,13 +146,13 @@
  "giornate": [
   {
    "giornata": 14,
-   "giocate": 9,
-   "vinte": 6,
+   "giocate": 10,
+   "vinte": 7,
    "perse": 3,
-   "aperte": 16,
-   "hit": 0.6667,
-   "unita": 5.93,
-   "roi": 0.6591
+   "aperte": 15,
+   "hit": 0.7,
+   "unita": 6.28,
+   "roi": 0.6282
   },
   {
    "giornata": 13,
@@ -274,8 +274,8 @@
     {
      "partita": "Genoa-Torino",
      "mercato": "O1.5",
-     "esito": null,
-     "risultato": null
+     "esito": 1,
+     "risultato": "2-2"
     },
     {
      "partita": "Juventus-Udinese",
@@ -305,8 +305,8 @@
     {
      "partita": "Genoa-Torino",
      "mercato": "A_O0.5",
-     "esito": null,
-     "risultato": null
+     "esito": 1,
+     "risultato": "2-2"
     },
     {
      "partita": "Juventus-Udinese",
@@ -348,8 +348,8 @@
     {
      "partita": "Genoa-Torino",
      "mercato": "C:X2 + Over 1.5",
-     "esito": null,
-     "risultato": null
+     "esito": 1,
+     "risultato": "2-2"
     },
     {
      "partita": "Lazio-Atalanta",
@@ -384,10 +384,10 @@
    "mercato": "O1.5",
    "quota": 1.35,
    "p": 0.746,
-   "esito": null,
-   "profitto": null,
+   "esito": 1,
+   "profitto": 0.35,
    "inizio": "2026-12-06T11:30:00+00:00",
-   "risultato": null
+   "risultato": "2-2"
   },
   {
    "cat": "value",

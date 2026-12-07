@@ -5,7 +5,80 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Mon, 07 Dec 2026 08:38:16 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 07 Dec 2026 10:20:00 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Milan, tutto il peso del ruolo]]></title>
+            <description><![CDATA[Leggi il commento sul momento della squadra di Amorim, reduce dalla vittoria interna con il Parma di Gilardino]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/milan/2026/12/07-153117075/milan_tutto_il_peso_del_ruolo/</link>
+            <guid isPermaLink="false">sn:cds:153117075</guid>
+            <category><![CDATA[oggi]]></category>
+            <category><![CDATA[Milan]]></category>
+            <category><![CDATA[Amorim]]></category>
+            <pubDate>Mon, 07 Dec 2026 10:02:39 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/07/095407372-c4be099a-0714-4fb2-b83c-894960f82376.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/07/095407372-c4be099a-0714-4fb2-b83c-894960f82376.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>Getty Images</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/07/095407372-c4be099a-0714-4fb2-b83c-894960f82376.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Leggi il commento sul momento della squadra di Amorim, reduce dalla vittoria interna con il Parma di Gilardino]]></dcterms:alternative>
+            <dc:creator><![CDATA[Franco Ordine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Juve, il segnale che serviva]]></title>
+            <description><![CDATA[Leggi il commento sulla vittoria convincente della squadra di Spalletti contro l&#39;Udinese di Zanetti, piegata dai colpi di Concei&ccedil;ao, Woltemade e Alajbegovic]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/12/07-153116450/juve_il_segnale_che_serviva/</link>
+            <guid isPermaLink="false">sn:cds:153116450</guid>
+            <category><![CDATA[oggi]]></category>
+            <category><![CDATA[juve]]></category>
+            <category><![CDATA[Spalletti]]></category>
+            <pubDate>Mon, 07 Dec 2026 09:17:51 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/07/084852663-1c230e66-0df6-492e-a69d-53aed574730d.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/07/084852663-1c230e66-0df6-492e-a69d-53aed574730d.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>ANSA</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/07/084852663-1c230e66-0df6-492e-a69d-53aed574730d.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Leggi il commento sulla vittoria convincente della squadra di Spalletti contro l&#39;Udinese di Zanetti, piegata dai colpi di Concei&ccedil;ao, Woltemade e Alajbegovic]]></dcterms:alternative>
+            <dc:creator><![CDATA[Vittorio Oreggia]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Le certezze di Pio Esposito e gli errori di Akanji: i due opposti dell&rsquo;Inter]]></title>
+            <description><![CDATA[L&rsquo;attacco che non perdona, la difesa che tradisce: due giocatori fotograno bene gli alti e bassi dei campioni]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/inter/2026/12/07-153115933/le_certezze_di_pio_esposito_e_gli_errori_di_akanji_i_due_opposti_dellinter/</link>
+            <guid isPermaLink="false">sn:cds:153115933</guid>
+            <category><![CDATA[esposito]]></category>
+            <category><![CDATA[akanji]]></category>
+            <category><![CDATA[Inter]]></category>
+            <category><![CDATA[oggi]]></category>
+            <pubDate>Mon, 07 Dec 2026 08:50:21 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/07/075710642-2495b73f-352a-446f-bb65-3990fe0692e1.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/07/075710642-2495b73f-352a-446f-bb65-3990fe0692e1.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/07/075710642-2495b73f-352a-446f-bb65-3990fe0692e1.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[L&rsquo;attacco che non perdona, la difesa che tradisce: due giocatori fotograno bene gli alti e bassi dei campioni]]></dcterms:alternative>
+            <dc:creator><![CDATA[Pietro Guadagno]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Dove vedere Fiorentina-Cagliari in tv? Dazn o Sky, orario]]></title>
+            <description><![CDATA[Monday Night a Firenze, dove la squadra di Paolo Vanoli si gioca tantissimo contro la formazione di Pisacane: le probabili scelte dei due allenatori]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/07-153116260/dove_vedere_fiorentina-cagliari_in_tv_dazn_o_sky_orario/</link>
+            <guid isPermaLink="false">sn:cds:153116260</guid>
+            <category><![CDATA[Serie A]]></category>
+            <category><![CDATA[Fiorentina]]></category>
+            <category><![CDATA[Cagliari]]></category>
+            <pubDate>Mon, 07 Dec 2026 08:46:22 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/07/083542033-dbeb691b-1527-48e0-ade3-1cb49f5500b4.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/07/083542033-dbeb691b-1527-48e0-ade3-1cb49f5500b4.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>Getty Images</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/07/083542033-dbeb691b-1527-48e0-ade3-1cb49f5500b4.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Monday Night a Firenze, dove la squadra di Paolo Vanoli si gioca tantissimo contro la formazione di Pisacane: le probabili scelte dei due allenatori]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Dove vedere Venezia-Sassuolo in tv? Dazn o Sky, orario]]></title>
             <description><![CDATA[Scopri tutto ci&ograve; che c&#39;&egrave; da sapere sulla sfida valida per la 14esima giornata del campionato di Serie A: le probabili scelte di Nicola e D&#39;Aversa]]></description>
@@ -477,82 +550,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[I due big del tecnico biancocelesti vengono gestiti con prudenza in vista della stracittadina contro la Roma]]></dcterms:alternative>
             <dc:creator><![CDATA[Marco Ercole]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Roma, nessuno psicodramma]]></title>
-            <description><![CDATA[Leggi il commento sui giallorossi dopo la sconfitta al Dall&#39;Ara contro il Bologna di Palladino]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/06-153082363/roma_nessuno_psicodramma/</link>
-            <guid isPermaLink="false">sn:cds:153082363</guid>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[Roma]]></category>
-            <category><![CDATA[Gasperini]]></category>
-            <category><![CDATA[Serie A]]></category>
-            <pubDate>Sun, 06 Dec 2026 09:39:12 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/06/093040010-7ade5b23-9c77-4a90-aa84-cc243d51ea9d.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/093040010-7ade5b23-9c77-4a90-aa84-cc243d51ea9d.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>ANSA</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/093040010-7ade5b23-9c77-4a90-aa84-cc243d51ea9d.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Leggi il commento sui giallorossi dopo la sconfitta al Dall&#39;Ara contro il Bologna di Palladino]]></dcterms:alternative>
-            <dc:creator><![CDATA[Mimmo Ferretti]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Lazio-Atalanta, l&rsquo;effetto che fa]]></title>
-            <description><![CDATA[La partita &egrave; diventata molto speciale per una serie di motivi. Gattuso punta alla storia]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/06-153082366/lazio-atalanta_leffetto_che_fa/</link>
-            <guid isPermaLink="false">sn:cds:153082366</guid>
-            <category><![CDATA[Serie A]]></category>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[Lazio]]></category>
-            <category><![CDATA[atalanta]]></category>
-            <pubDate>Sun, 06 Dec 2026 09:32:17 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/06/093214353-34f592f4-2022-430a-bbf4-eb0443ee6d8e.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/093214353-34f592f4-2022-430a-bbf4-eb0443ee6d8e.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>LAPRESSE</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/093214353-34f592f4-2022-430a-bbf4-eb0443ee6d8e.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[La partita &egrave; diventata molto speciale per una serie di motivi. Gattuso punta alla storia]]></dcterms:alternative>
-            <dc:creator><![CDATA[Franco Recanatesi]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Como, allergia al derby]]></title>
-            <description><![CDATA[Leggi il commento sulla sconfitta degli uomini di Fabregas contro il Monza di Juric]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/como/2026/12/06-153082362/como_allergia_al_derby/</link>
-            <guid isPermaLink="false">sn:cds:153082362</guid>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[Como]]></category>
-            <category><![CDATA[monza-como]]></category>
-            <category><![CDATA[derby]]></category>
-            <category><![CDATA[Serie A]]></category>
-            <pubDate>Sun, 06 Dec 2026 09:24:12 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/06/092307633-df2a4447-15ba-46a5-b0e2-c5342032080c.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/092307633-df2a4447-15ba-46a5-b0e2-c5342032080c.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/092307633-df2a4447-15ba-46a5-b0e2-c5342032080c.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Leggi il commento sulla sconfitta degli uomini di Fabregas contro il Monza di Juric]]></dcterms:alternative>
-            <dc:creator><![CDATA[Xavier Jacobelli]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Inter, quattro verticale]]></title>
-            <description><![CDATA[I nerazzurri continuano il loro schizofrenico campionato. Il primo tempo del Frosinone uno dei momenti pi&ugrave; belli del campionato]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/inter/2026/12/06-153081788/inter_quattro_verticale/</link>
-            <guid isPermaLink="false">sn:cds:153081788</guid>
-            <category><![CDATA[Inter]]></category>
-            <category><![CDATA[Frosinone]]></category>
-            <category><![CDATA[oggi]]></category>
-            <pubDate>Sun, 06 Dec 2026 09:12:52 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/06/090557833-177903ca-1d31-42c4-9a2e-d01dce7693e3.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/090557833-177903ca-1d31-42c4-9a2e-d01dce7693e3.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>LAPRESSE</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/090557833-177903ca-1d31-42c4-9a2e-d01dce7693e3.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[I nerazzurri continuano il loro schizofrenico campionato. Il primo tempo del Frosinone uno dei momenti pi&ugrave; belli del campionato]]></dcterms:alternative>
-            <dc:creator><![CDATA[Alberto Polverosi]]></dc:creator>
         </item>
     </channel>
 </rss>

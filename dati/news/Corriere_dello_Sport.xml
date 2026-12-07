@@ -5,7 +5,42 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Mon, 07 Dec 2026 20:28:46 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 07 Dec 2026 21:59:00 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Pellegrino rilancia la Fiorentina: vittoria in rimonta contro il Cagliari]]></title>
+            <description><![CDATA[Il Franchi torna a festeggiare: la doppietta dell&#39;argentino regala tre punti importantissimi alla squadra di Vanoli. Terza sconfitta consecutiva per Pisacane]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/07-153132729/pellegrino_rilancia_la_fiorentina_vittoria_in_rimonta_contro_il_cagliari/</link>
+            <guid isPermaLink="false">sn:cds:153132729</guid>
+            <category><![CDATA[Serie A]]></category>
+            <category><![CDATA[Fiorentina]]></category>
+            <category><![CDATA[Cagliari]]></category>
+            <pubDate>Mon, 07 Dec 2026 21:48:49 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/07/211950099-543bfd40-4056-4f86-beae-47426e7cbebc.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/07/211950099-543bfd40-4056-4f86-beae-47426e7cbebc.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/07/211950099-543bfd40-4056-4f86-beae-47426e7cbebc.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Il Franchi torna a festeggiare: la doppietta dell&#39;argentino regala tre punti importantissimi alla squadra di Vanoli. Terza sconfitta consecutiva per Pisacane]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[John Elkann carica la Juve alla cena di Natale: &quot;Un anno difficile, ma la nostra forza &egrave; proiettata verso il futuro&quot;]]></title>
+            <description><![CDATA[Il numero uno di Exor brinda a squadra e staff senza nascondere le difficolt&agrave; dell&#39;ultima annata: ecco cosa ha detto]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/12/07-153132441/john_elkann_carica_la_juve_alla_cena_di_natale_un_anno_difficile_ma_la_nostra_forza_proiettata_verso_il_futuro/</link>
+            <guid isPermaLink="false">sn:cds:153132441</guid>
+            <category><![CDATA[Elkann]]></category>
+            <category><![CDATA[juve]]></category>
+            <pubDate>Mon, 07 Dec 2026 21:17:46 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/07/211742421-45328a5c-e206-438a-b660-b8be69fe10ff.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/07/211742421-45328a5c-e206-438a-b660-b8be69fe10ff.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>ANSA</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/07/211742421-45328a5c-e206-438a-b660-b8be69fe10ff.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Il numero uno di Exor brinda a squadra e staff senza nascondere le difficolt&agrave; dell&#39;ultima annata: ecco cosa ha detto]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Nicola si gode il Venezia: &quot;Espulsione giusta, con Moreno era diverso&quot;]]></title>
             <description><![CDATA[Il tecnico arancioneroverde dopo la rimonta sul Sassuolo: &quot;Ogni partita pu&ograve; darci qualcosa di importante. Bravi i cambi&quot;]]></description>
@@ -512,43 +547,6 @@
             <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/123338369-7e5da8a8-27e6-49e8-942f-e3008dc3b702.jpg">
             </media:thumbnail>
             <dcterms:alternative><![CDATA[L&#39;attaccante brasiliano, rientrato a Reggio Emilia una settimana fa dopo un lungo stop, &egrave; di nuovo indisponibile: altri problemi per Allegri]]></dcterms:alternative>
-            <dc:creator><![CDATA[Fabio Mandarini]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[La Lazio pareggia all&#39;Olimpico contro l&#39;Atalanta: Zaccagni di tacco salva Gattuso]]></title>
-            <description><![CDATA[Pari all&#39;Olimpico della capolista, davanti ai propri tifosi di nuovo sugli spalti: i biancocelesti rimontano due gol ma non approfittano degli stop di Roma e Inter]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/06-153086483/lazio-atalanta_diretta_serie_a_segui_la_sfida_tra_gattuso_e_sarri_il_risultato_live/</link>
-            <guid isPermaLink="false">sn:cds:153086483</guid>
-            <category><![CDATA[Lazio]]></category>
-            <category><![CDATA[atalanta]]></category>
-            <category><![CDATA[liveblog]]></category>
-            <category><![CDATA[Serie A]]></category>
-            <pubDate>Sun, 06 Dec 2026 12:30:17 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/06/160334280-fd34c140-ab99-4a52-86eb-123eba8f330f.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/160334280-fd34c140-ab99-4a52-86eb-123eba8f330f.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/160334280-fd34c140-ab99-4a52-86eb-123eba8f330f.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Pari all&#39;Olimpico della capolista, davanti ai propri tifosi di nuovo sugli spalti: i biancocelesti rimontano due gol ma non approfittano degli stop di Roma e Inter]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Crisi Napoli, Allegri appeso a un filo. De Laurentiis furibondo]]></title>
-            <description><![CDATA[La posizione di Max &egrave; davvero in discussione, non &egrave; mai stata cos&igrave; in bilico. Marted&igrave; il Bruges al Maradona, crocevia decisivo]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/06-153084100/crisi_napoli_allegri_appeso_a_un_filo_de_laurentiis_furibondo/</link>
-            <guid isPermaLink="false">sn:cds:153084100</guid>
-            <category><![CDATA[napoli]]></category>
-            <category><![CDATA[Allegri]]></category>
-            <category><![CDATA[De Laurentiis]]></category>
-            <pubDate>Sun, 06 Dec 2026 11:31:00 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/06/112906961-b2972660-0848-47c4-8f5d-bd62d170057b.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/112906961-b2972660-0848-47c4-8f5d-bd62d170057b.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/112906961-b2972660-0848-47c4-8f5d-bd62d170057b.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[La posizione di Max &egrave; davvero in discussione, non &egrave; mai stata cos&igrave; in bilico. Marted&igrave; il Bruges al Maradona, crocevia decisivo]]></dcterms:alternative>
             <dc:creator><![CDATA[Fabio Mandarini]]></dc:creator>
         </item>
     </channel>

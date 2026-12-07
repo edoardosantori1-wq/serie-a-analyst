@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-07T20:34:55+00:00",
+ "aggiornato": "2026-12-07T22:03:06+00:00",
  "totale": {
   "giocate": 63,
   "vinte": 25,
@@ -210,7 +210,7 @@
    "esito": 0,
    "profitto": -1.0,
    "inizio": "2026-12-07T17:30:00+00:00",
-   "risultato": "2-1"
+   "risultato": null
   },
   {
    "cat": "singola",
@@ -222,7 +222,7 @@
    "esito": 0,
    "profitto": -1.0,
    "inizio": "2026-12-07T17:30:00+00:00",
-   "risultato": "2-1"
+   "risultato": null
   },
   {
    "cat": "pronostico",

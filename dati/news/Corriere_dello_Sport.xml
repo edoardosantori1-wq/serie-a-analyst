@@ -5,7 +5,26 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Mon, 07 Dec 2026 16:53:29 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 07 Dec 2026 18:05:10 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Bowie segna e provoca la curva del Venezia: il gesto che fa infuriare il Penzo]]></title>
+            <description><![CDATA[L&#39;attaccante del Sassuolo, ex Verona, porta in vantaggio i neroverdi e va sotto il settore dei tifosi arancioneroverdi]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/sassuolo/2026/12/07-153127435/bowie_segna_e_provoca_la_curva_del_venezia_il_gesto_che_fa_infuriare_il_penzo/</link>
+            <guid isPermaLink="false">sn:cds:153127435</guid>
+            <category><![CDATA[Bowie]]></category>
+            <category><![CDATA[Venezia]]></category>
+            <category><![CDATA[Sassuolo]]></category>
+            <category><![CDATA[Serie A]]></category>
+            <pubDate>Mon, 07 Dec 2026 17:54:19 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/07/174930763-03d03689-6f7e-4054-99af-166c35e4bcf8.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/07/174930763-03d03689-6f7e-4054-99af-166c35e4bcf8.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/07/174930763-03d03689-6f7e-4054-99af-166c35e4bcf8.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[L&#39;attaccante del Sassuolo, ex Verona, porta in vantaggio i neroverdi e va sotto il settore dei tifosi arancioneroverdi]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Rabiot ko, Milan in emergenza: quanto star&agrave; fuori e quali partite salter&agrave;]]></title>
             <description><![CDATA[Amorim perde uno dei suoi calciatori pi&ugrave; importanti in vista del rush finale del 2026]]></description>
@@ -528,29 +547,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[La forma fisica &egrave; in crescita ma Paulo vede meno la porta e non segna da gennaio]]></dcterms:alternative>
             <dc:creator><![CDATA[Giorgio Marota]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Frattesi &egrave; il sogno mancato di Sarri: lo aveva chiesto a Lotito ed oggi &egrave; il nuovo re della Lazio]]></title>
-            <description><![CDATA[Il centrocampista biancoceleste &egrave; il rimpianto del &#39;Comandante&#39;, atteso al ritorno da ex all&#39;Olimpico con la sua Atalanta: i dettagli]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/06-153082369/frattesi_il_sogno_mancato_di_sarri_lo_aveva_chiesto_a_lotito_ed_oggi_il_nuovo_re_della_lazio/</link>
-            <guid isPermaLink="false">sn:cds:153082369</guid>
-            <category><![CDATA[frattesi]]></category>
-            <category><![CDATA[Lazio]]></category>
-            <category><![CDATA[Sarri]]></category>
-            <category><![CDATA[atalanta]]></category>
-            <category><![CDATA[Gattuso]]></category>
-            <category><![CDATA[Serie A]]></category>
-            <category><![CDATA[Calciomercato]]></category>
-            <category><![CDATA[oggi]]></category>
-            <pubDate>Sun, 06 Dec 2026 10:00:31 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/06/100008934-854f82d4-390d-471b-9680-279f67003ba8.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/100008934-854f82d4-390d-471b-9680-279f67003ba8.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/100008934-854f82d4-390d-471b-9680-279f67003ba8.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il centrocampista biancoceleste &egrave; il rimpianto del &#39;Comandante&#39;, atteso al ritorno da ex all&#39;Olimpico con la sua Atalanta: i dettagli]]></dcterms:alternative>
-            <dc:creator><![CDATA[Marco Ercole]]></dc:creator>
         </item>
     </channel>
 </rss>

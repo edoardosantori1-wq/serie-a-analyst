@@ -14,6 +14,23 @@
     </image>
     <atom:link href="https://www.tuttomercatoweb.com/rss/" rel="self" type="application/rss+xml"/>
     <item>
+      <guid isPermaLink="false">https://www.tuttomercatoweb.com/nato-oggi/john-terry-capitano-chelsea-perso-champions-protagonista-2300378</guid>
+      <pubDate>Mon, 07 Dec 2026 05:00:38 +0100</pubDate>
+      <title>John Terry, capitano del Chelsea. Che ha perso una Champions come protagonista</title>
+      <link>https://www.tuttomercatoweb.com/nato-oggi/john-terry-capitano-chelsea-perso-champions-protagonista-2300378</link>
+      <description>Chi potrà mai sopravanzare John Terry nel ricordo dei tifosi del Chelsea? Domanda difficile.</description>
+      <category>Nato Oggi...</category>
+    </item>
+    <item>
+      <guid isPermaLink="false">https://www.tuttomercatoweb.com/altre-notizie/i-le-partite-oggi-i-programma-lunedi-7-dicembre-2301224</guid>
+      <pubDate>Mon, 07 Dec 2026 04:30:58 +0100</pubDate>
+      <title>Le partite di oggi: il programma di lunedì 7 dicembre</title>
+      <link>https://www.tuttomercatoweb.com/altre-notizie/i-le-partite-oggi-i-programma-lunedi-7-dicembre-2301224</link>
+      <description>Questo lunedì calcistico propone un programma ricco di appuntamenti tra Italia ed estero.</description>
+      <category>Altre Notizie</category>
+      <enclosure url="https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/42/42d7fb5685a5c4eefa6867b9c45689c6-65573-oooz0000.jpeg" length="76592" type="image/jpeg"/>
+    </item>
+    <item>
       <guid isPermaLink="false">https://www.tuttomercatoweb.com/serie-a/calciomercato-stop-indiscrezioni-trattative-retroscena-6-dicembre-2301248</guid>
       <pubDate>Mon, 07 Dec 2026 01:25:52 +0100</pubDate>
       <title>Calciomercato no stop - Indiscrezioni, trattative e retroscena del 6 dicembre</title>
@@ -173,23 +190,6 @@
       <description>In zona-scudetto ora c’è anche il Milan.</description>
       <category>Editoriale</category>
       <enclosure url="https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/e3/e3a5a38b89394f05bc66b7551ff2bc1e-21568-oooz0000.jpeg" length="67025" type="image/jpeg"/>
-    </item>
-    <item>
-      <guid isPermaLink="false">https://www.tuttomercatoweb.com/accadde-oggi/7-dicembre-2018-muore-gigi-radice-scudetti-retrocessione-fiorentina-2300412</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:36 +0100</pubDate>
-      <title>7 dicembre 2018, muore Gigi Radice. Quattro Scudetti e la non retrocessione con la Fiorentina</title>
-      <link>https://www.tuttomercatoweb.com/accadde-oggi/7-dicembre-2018-muore-gigi-radice-scudetti-retrocessione-fiorentina-2300412</link>
-      <description>Il 7 dicembre del 2018 salutava, a 83 anni, Luigi Radice detto Gigi.</description>
-      <category>Accadde Oggi...</category>
-      <enclosure url="https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/37/377d0e307c986d1a31fa546656626ca4-30924-oooz0000.jpeg" length="15843" type="image/jpeg"/>
-    </item>
-    <item>
-      <guid isPermaLink="false">https://www.tuttomercatoweb.com/serie-a/udinese-zanetti-non-preoccupato-inca-ato-buono-2301179</guid>
-      <pubDate>Sun, 06 Dec 2026 23:59:38 +0100</pubDate>
-      <title>Udinese, Zanetti: "Non sono preoccupato, ma molto inca**ato. Oggi nulla di buono"</title>
-      <link>https://www.tuttomercatoweb.com/serie-a/udinese-zanetti-non-preoccupato-inca-ato-buono-2301179</link>
-      <description>Paolo Zanetti, allenatore dell'Udinese, dopo la sconfitta rimediata in casa della Juventus è intervenuto al microfono di Dazn: "Non sono preoccupato.</description>
-      <category>Serie A</category>
     </item>
   </channel>
 </rss>

@@ -5,7 +5,65 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Mon, 07 Dec 2026 18:05:10 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 07 Dec 2026 20:28:46 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Nicola si gode il Venezia: &quot;Espulsione giusta, con Moreno era diverso&quot;]]></title>
+            <description><![CDATA[Il tecnico arancioneroverde dopo la rimonta sul Sassuolo: &quot;Ogni partita pu&ograve; darci qualcosa di importante. Bravi i cambi&quot;]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/venezia/2026/12/07-153129281/nicola_si_gode_il_venezia_espulsione_giusta_con_moreno_era_diverso/</link>
+            <guid isPermaLink="false">sn:cds:153129281</guid>
+            <category><![CDATA[Venezia]]></category>
+            <category><![CDATA[Sassuolo]]></category>
+            <category><![CDATA[nicola]]></category>
+            <category><![CDATA[Serie A]]></category>
+            <pubDate>Mon, 07 Dec 2026 20:21:32 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/07/190155132-ef7325bb-79f4-40f6-a76f-a1c294db4711.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/07/190155132-ef7325bb-79f4-40f6-a76f-a1c294db4711.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/07/190155132-ef7325bb-79f4-40f6-a76f-a1c294db4711.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Il tecnico arancioneroverde dopo la rimonta sul Sassuolo: &quot;Ogni partita pu&ograve; darci qualcosa di importante. Bravi i cambi&quot;]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[D&#39;Aversa non ci sta dopo Venezia-Sassuolo: &quot;Con Doveri gestione impari&quot;]]></title>
+            <description><![CDATA[Il tecnico neroverde dopo il ko in rimonta al Penzo: &quot;Il rosso a Bowie ha pesato tre volte, ma sull&#39;atteggiamento non ho nulla da rimproverare ai miei&quot;]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/sassuolo/2026/12/07-153129284/d_aversa_non_ci_sta_dopo_venezia-sassuolo_con_doveri_gestione_impari/</link>
+            <guid isPermaLink="false">sn:cds:153129284</guid>
+            <category><![CDATA[d'aversa]]></category>
+            <category><![CDATA[Venezia]]></category>
+            <category><![CDATA[Sassuolo]]></category>
+            <category><![CDATA[Serie A]]></category>
+            <pubDate>Mon, 07 Dec 2026 20:15:24 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/07/190538233-e7143b27-0f41-433a-afa3-786277f65422.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/07/190538233-e7143b27-0f41-433a-afa3-786277f65422.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>ANSA</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/07/190538233-e7143b27-0f41-433a-afa3-786277f65422.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Il tecnico neroverde dopo il ko in rimonta al Penzo: &quot;Il rosso a Bowie ha pesato tre volte, ma sull&#39;atteggiamento non ho nulla da rimproverare ai miei&quot;]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Il Venezia rimonta e sorpassa il Sassuolo: gol e rosso per Bowie, poi lo show di Adorante]]></title>
+            <description><![CDATA[Avanti gli ospiti che restano per&ograve; in dieci dal 18&#39; e vengono piegati nella ripresa da due reti dell&#39;attaccante, al rientro dall&#39;infortunio: Nicola a +1 su D&#39;Aversa]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/07-153128479/il_venezia_rimonta_e_sorpassa_il_sassuolo_gol_e_rosso_per_bowie_poi_lo_show_di_adorante/</link>
+            <guid isPermaLink="false">sn:cds:153128479</guid>
+            <category><![CDATA[Venezia]]></category>
+            <category><![CDATA[Sassuolo]]></category>
+            <category><![CDATA[Serie A]]></category>
+            <category><![CDATA[Bowie]]></category>
+            <category><![CDATA[adorante]]></category>
+            <pubDate>Mon, 07 Dec 2026 19:41:49 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/07/194144987-30152fd2-cd59-4d18-bbc0-2dffc3d048cb.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/07/194144987-30152fd2-cd59-4d18-bbc0-2dffc3d048cb.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/07/194144987-30152fd2-cd59-4d18-bbc0-2dffc3d048cb.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Avanti gli ospiti che restano per&ograve; in dieci dal 18&#39; e vengono piegati nella ripresa da due reti dell&#39;attaccante, al rientro dall&#39;infortunio: Nicola a +1 su D&#39;Aversa]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Bowie segna e provoca la curva del Venezia: il gesto che fa infuriare il Penzo]]></title>
             <description><![CDATA[L&#39;attaccante del Sassuolo, ex Verona, porta in vantaggio i neroverdi e va sotto il settore dei tifosi arancioneroverdi]]></description>
@@ -118,7 +176,7 @@
         </item>
         <item>
             <title><![CDATA[Dove vedere Fiorentina-Cagliari in tv? Dazn o Sky, orario]]></title>
-            <description><![CDATA[Monday Night a Firenze, dove la squadra di Paolo Vanoli si gioca tantissimo contro la formazione di Pisacane: le probabili scelte dei due allenatori]]></description>
+            <description><![CDATA[Monday Night a Firenze, dove la squadra di Paolo Vanoli si gioca tantissimo contro la formazione di Pisacane: le scelte dei due allenatori]]></description>
             <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/07-153116260/dove_vedere_fiorentina-cagliari_in_tv_dazn_o_sky_orario/</link>
             <guid isPermaLink="false">sn:cds:153116260</guid>
             <category><![CDATA[Serie A]]></category>
@@ -131,7 +189,7 @@
             </media:content>
             <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/07/083542033-dbeb691b-1527-48e0-ade3-1cb49f5500b4.jpg">
             </media:thumbnail>
-            <dcterms:alternative><![CDATA[Monday Night a Firenze, dove la squadra di Paolo Vanoli si gioca tantissimo contro la formazione di Pisacane: le probabili scelte dei due allenatori]]></dcterms:alternative>
+            <dcterms:alternative><![CDATA[Monday Night a Firenze, dove la squadra di Paolo Vanoli si gioca tantissimo contro la formazione di Pisacane: le scelte dei due allenatori]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
         <item>
@@ -492,61 +550,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[La posizione di Max &egrave; davvero in discussione, non &egrave; mai stata cos&igrave; in bilico. Marted&igrave; il Bruges al Maradona, crocevia decisivo]]></dcterms:alternative>
             <dc:creator><![CDATA[Fabio Mandarini]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Roma, si ferma Wesley: salter&agrave; il derby contro la Lazio. Quando pu&ograve; rientrare]]></title>
-            <description><![CDATA[Brutte notizie per Gasperini dagli esami a cui si &egrave; sottoposto l&#39;esterno brasiliano, infortunatosi nel match di campionato perso a Bologna: i dettagli]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/06-153084255/roma_si_ferma_wesley_le_condizioni_e_quando_pu_rientrare/</link>
-            <guid isPermaLink="false">sn:cds:153084255</guid>
-            <category><![CDATA[Wesley]]></category>
-            <category><![CDATA[Roma]]></category>
-            <category><![CDATA[Serie A]]></category>
-            <category><![CDATA[Infortuni]]></category>
-            <pubDate>Sun, 06 Dec 2026 11:24:15 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/06/112402827-457c2e42-efda-4420-8524-5f533b9c7c79.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/112402827-457c2e42-efda-4420-8524-5f533b9c7c79.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/112402827-457c2e42-efda-4420-8524-5f533b9c7c79.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Brutte notizie per Gasperini dagli esami a cui si &egrave; sottoposto l&#39;esterno brasiliano, infortunatosi nel match di campionato perso a Bologna: i dettagli]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Lazio-Atalanta, i convocati di Gattuso: la scelta su Taylor e Nuno Tavares]]></title>
-            <description><![CDATA[Il tecnico dei biancocelesti ha scelto i calciatori che sfideranno i nerazzurri di Maurizio Sarri]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/06-153084207/lazio-atalanta_i_convocati_di_gattuso_la_scelta_su_taylor_e_nuno_tavares/</link>
-            <guid isPermaLink="false">sn:cds:153084207</guid>
-            <category><![CDATA[Lazio]]></category>
-            <category><![CDATA[atalanta]]></category>
-            <category><![CDATA[Gattuso]]></category>
-            <category><![CDATA[convocati]]></category>
-            <pubDate>Sun, 06 Dec 2026 10:52:54 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/06/105145232-d8417715-e3d5-487b-8bf8-df601539fb94.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/105145232-d8417715-e3d5-487b-8bf8-df601539fb94.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/105145232-d8417715-e3d5-487b-8bf8-df601539fb94.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il tecnico dei biancocelesti ha scelto i calciatori che sfideranno i nerazzurri di Maurizio Sarri]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[La miglior Roma? Solo con Dybala&nbsp;di nuovo al top]]></title>
-            <description><![CDATA[La forma fisica &egrave; in crescita ma Paulo vede meno la porta e non segna da gennaio]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/06-153082379/la_miglior_roma_solo_con_dybala_di_nuovo_al_top/</link>
-            <guid isPermaLink="false">sn:cds:153082379</guid>
-            <category><![CDATA[Roma]]></category>
-            <category><![CDATA[Dybala]]></category>
-            <pubDate>Sun, 06 Dec 2026 10:08:33 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/06/100551960-1e4b1bb1-5fd2-4121-9a42-4bb541e853de.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/100551960-1e4b1bb1-5fd2-4121-9a42-4bb541e853de.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>LAPRESSE</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/100551960-1e4b1bb1-5fd2-4121-9a42-4bb541e853de.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[La forma fisica &egrave; in crescita ma Paulo vede meno la porta e non segna da gennaio]]></dcterms:alternative>
-            <dc:creator><![CDATA[Giorgio Marota]]></dc:creator>
         </item>
     </channel>
 </rss>

@@ -1,25 +1,25 @@
 {
- "aggiornato": "2026-12-07T18:08:56+00:00",
+ "aggiornato": "2026-12-07T20:34:55+00:00",
  "totale": {
-  "giocate": 61,
+  "giocate": 63,
   "vinte": 25,
-  "perse": 36,
-  "aperte": 12,
-  "hit": 0.4098,
-  "unita": 8.81,
-  "roi": 0.1445
+  "perse": 38,
+  "aperte": 10,
+  "hit": 0.3968,
+  "unita": 6.82,
+  "roi": 0.1082
  },
  "categorie": [
   {
    "cat": "pronostico",
    "nome": "Pronostici partita",
-   "giocate": 28,
+   "giocate": 29,
    "vinte": 12,
-   "perse": 16,
-   "aperte": 2,
-   "hit": 0.4286,
-   "unita": -9.77,
-   "roi": -0.3489
+   "perse": 17,
+   "aperte": 1,
+   "hit": 0.4138,
+   "unita": -10.77,
+   "roi": -0.3714
   },
   {
    "cat": "tripla_semplice",
@@ -68,13 +68,13 @@
   {
    "cat": "singola",
    "nome": "Singole",
-   "giocate": 10,
+   "giocate": 11,
    "vinte": 3,
-   "perse": 7,
-   "aperte": 2,
-   "hit": 0.3,
-   "unita": -3.2,
-   "roi": -0.32
+   "perse": 8,
+   "aperte": 1,
+   "hit": 0.2727,
+   "unita": -4.2,
+   "roi": -0.3818
   },
   {
    "cat": "value",
@@ -146,13 +146,13 @@
  "giornate": [
   {
    "giornata": 14,
-   "giocate": 17,
+   "giocate": 19,
    "vinte": 8,
-   "perse": 9,
-   "aperte": 8,
-   "hit": 0.4706,
-   "unita": 10.1,
-   "roi": 0.5943
+   "perse": 11,
+   "aperte": 6,
+   "hit": 0.4211,
+   "unita": 8.1,
+   "roi": 0.4265
   },
   {
    "giornata": 13,
@@ -207,10 +207,10 @@
    "mercato": "DNB2",
    "quota": 2.2,
    "p": 0.6132,
-   "esito": null,
-   "profitto": null,
+   "esito": 0,
+   "profitto": -1.0,
    "inizio": "2026-12-07T17:30:00+00:00",
-   "risultato": null
+   "risultato": "2-1"
   },
   {
    "cat": "singola",
@@ -219,10 +219,10 @@
    "mercato": "2",
    "quota": 3.1,
    "p": 0.459,
-   "esito": null,
-   "profitto": null,
+   "esito": 0,
+   "profitto": -1.0,
    "inizio": "2026-12-07T17:30:00+00:00",
-   "risultato": null
+   "risultato": "2-1"
   },
   {
    "cat": "pronostico",

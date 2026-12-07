@@ -5,7 +5,43 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Mon, 07 Dec 2026 10:20:00 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 07 Dec 2026 11:54:15 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Rabiot ko, Milan in emergenza: quanto star&agrave; fuori e quali partite salter&agrave;]]></title>
+            <description><![CDATA[Amorim perde uno dei suoi calciatori pi&ugrave; importanti in vista del rush finale del 2026]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/milan/2026/12/07-153118368/rabiot_ko_milan_in_emergenza_quanto_star_fuori_e_quali_partite_salter/</link>
+            <guid isPermaLink="false">sn:cds:153118368</guid>
+            <category><![CDATA[Rabiot]]></category>
+            <category><![CDATA[Milan]]></category>
+            <pubDate>Mon, 07 Dec 2026 11:32:50 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/07/113247021-6f16d98c-933f-4127-9398-8c653c99bd05.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/07/113247021-6f16d98c-933f-4127-9398-8c653c99bd05.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>AC Milan via Getty Images</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/07/113247021-6f16d98c-933f-4127-9398-8c653c99bd05.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Amorim perde uno dei suoi calciatori pi&ugrave; importanti in vista del rush finale del 2026]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Le soluzioni di Gasperini: Ghilardi e Pisilli sono i jolly della Roma tra Champions e derby&nbsp; &nbsp;]]></title>
+            <description><![CDATA[L&#39;allenatore studia le mosse per far fronte alle difficolt&agrave;: l&rsquo;emergenza sulle fasce e il tris in calendario aprono nuovi spazi&nbsp;]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/07-153117377/le_soluzioni_di_gasperini_ghilardi_e_pisilli_sono_i_jolly_della_roma/</link>
+            <guid isPermaLink="false">sn:cds:153117377</guid>
+            <category><![CDATA[Roma]]></category>
+            <category><![CDATA[Ghilardi]]></category>
+            <category><![CDATA[Pisilli]]></category>
+            <category><![CDATA[oggi]]></category>
+            <pubDate>Mon, 07 Dec 2026 10:22:57 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/07/101352270-5e988477-d808-4933-a96c-8c3a9b3d7699.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/07/101352270-5e988477-d808-4933-a96c-8c3a9b3d7699.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/07/101352270-5e988477-d808-4933-a96c-8c3a9b3d7699.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[L&#39;allenatore studia le mosse per far fronte alle difficolt&agrave;: l&rsquo;emergenza sulle fasce e il tris in calendario aprono nuovi spazi&nbsp;]]></dcterms:alternative>
+            <dc:creator><![CDATA[Lorenzo Scalia ]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Milan, tutto il peso del ruolo]]></title>
             <description><![CDATA[Leggi il commento sul momento della squadra di Amorim, reduce dalla vittoria interna con il Parma di Gilardino]]></description>
@@ -514,41 +550,6 @@
             <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/100008934-854f82d4-390d-471b-9680-279f67003ba8.jpg">
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Il centrocampista biancoceleste &egrave; il rimpianto del &#39;Comandante&#39;, atteso al ritorno da ex all&#39;Olimpico con la sua Atalanta: i dettagli]]></dcterms:alternative>
-            <dc:creator><![CDATA[Marco Ercole]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Che numeri per la Roma in fase d&#39;attacco: &egrave; da record pure nella sconfitta]]></title>
-            <description><![CDATA[La fase offensiva convince anche a Bologna. Nonostante il ko, Gasperini pu&ograve; sorridere]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/06-153082373/che_numeri_per_la_roma_in_fase_d_attacco_da_record_pure_nella_sconfitta/</link>
-            <guid isPermaLink="false">sn:cds:153082373</guid>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[Roma]]></category>
-            <pubDate>Sun, 06 Dec 2026 09:57:04 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/06/095556142-66f3c71e-950f-4263-ab9f-59f17c4e7981.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/095556142-66f3c71e-950f-4263-ab9f-59f17c4e7981.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>AS Roma via Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/095556142-66f3c71e-950f-4263-ab9f-59f17c4e7981.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[La fase offensiva convince anche a Bologna. Nonostante il ko, Gasperini pu&ograve; sorridere]]></dcterms:alternative>
-            <dc:creator><![CDATA[Giorgio Marota]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Taylor e Tavares risparmiati per il derby: Gattuso ha un piano]]></title>
-            <description><![CDATA[I due big del tecnico biancocelesti vengono gestiti con prudenza in vista della stracittadina contro la Roma]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/06-153082370/taylor_e_tavares_risparmiati_per_il_derby_gattuso_ha_un_piano/</link>
-            <guid isPermaLink="false">sn:cds:153082370</guid>
-            <category><![CDATA[Lazio]]></category>
-            <category><![CDATA[Taylor]]></category>
-            <category><![CDATA[Tavares]]></category>
-            <pubDate>Sun, 06 Dec 2026 09:56:02 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/06/095344824-6493b661-c28d-4864-a0f4-f8073312cae2.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/095344824-6493b661-c28d-4864-a0f4-f8073312cae2.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>LAPRESSE</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/095344824-6493b661-c28d-4864-a0f4-f8073312cae2.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[I due big del tecnico biancocelesti vengono gestiti con prudenza in vista della stracittadina contro la Roma]]></dcterms:alternative>
             <dc:creator><![CDATA[Marco Ercole]]></dc:creator>
         </item>
     </channel>

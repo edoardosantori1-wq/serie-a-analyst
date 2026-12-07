@@ -5,7 +5,42 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Mon, 07 Dec 2026 21:59:00 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 07 Dec 2026 23:08:20 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Pisacane chiede scusa dopo il ko con la Fiorentina: &quot;Partita brutta, il responsabile sono io&quot;]]></title>
+            <description><![CDATA[Le parole dell&#39;allenatore dei sardi dopo la terza sconfitta consecutiva: ecco cosa ha detto]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/cagliari/2026/12/07-153133288/pisacane_fa_mea_culpa_dopo_il_ko_con_la_fiorentina_partita_brutta_il_responsabile_sono_io/</link>
+            <guid isPermaLink="false">sn:cds:153133288</guid>
+            <category><![CDATA[Pisacane]]></category>
+            <category><![CDATA[Cagliari]]></category>
+            <category><![CDATA[Fiorentina]]></category>
+            <pubDate>Mon, 07 Dec 2026 22:28:00 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/07/214815101-5fc03544-ea24-40bd-9377-b540534991ad.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/07/214815101-5fc03544-ea24-40bd-9377-b540534991ad.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>Getty Images</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/07/214815101-5fc03544-ea24-40bd-9377-b540534991ad.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Le parole dell&#39;allenatore dei sardi dopo la terza sconfitta consecutiva: ecco cosa ha detto]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Vanoli esalta la Fiorentina: &quot;Mai avuto dubbi sui miei ragazzi&quot;]]></title>
+            <description><![CDATA[Le parole del tecnico dei viola al termine della sfida con il Cagliari: &quot;Un successo che dedichiamo ai tifosi e alla famiglia Commisso&quot;]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/fiorentina/2026/12/07-153133190/vanoli_esalta_la_fiorentina_mai_avuto_dubbi_sui_miei_ragazzi/</link>
+            <guid isPermaLink="false">sn:cds:153133190</guid>
+            <category><![CDATA[Fiorentina]]></category>
+            <category><![CDATA[vanoli]]></category>
+            <pubDate>Mon, 07 Dec 2026 22:26:01 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/07/213941396-b20b7dd3-a349-49fa-a870-9d641795355b.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/07/213941396-b20b7dd3-a349-49fa-a870-9d641795355b.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/07/213941396-b20b7dd3-a349-49fa-a870-9d641795355b.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Le parole del tecnico dei viola al termine della sfida con il Cagliari: &quot;Un successo che dedichiamo ai tifosi e alla famiglia Commisso&quot;]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Pellegrino rilancia la Fiorentina: vittoria in rimonta contro il Cagliari]]></title>
             <description><![CDATA[Il Franchi torna a festeggiare: la doppietta dell&#39;argentino regala tre punti importantissimi alla squadra di Vanoli. Terza sconfitta consecutiva per Pisacane]]></description>
@@ -512,42 +547,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[&quot;La squadra sta bene e corre&quot;. Verso la conferma del tandem offensivo Mendy-Maldini]]></dcterms:alternative>
             <dc:creator><![CDATA[Michele Marchetti]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Pellegri, la dura legge dell&rsquo;ex: segna al 90&rsquo;, chiede scusa e tra Genoa e Torino finisce 2-2]]></title>
-            <description><![CDATA[Al Ferraris i rossobl&ugrave; di De Rossi rimontano il vantaggio di Casadei con Traor&eacute; e Messias, ma allo scadere il figlio del team manager genoano punisce la squadra in cui &egrave; cresciuto]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/06-153087660/pellegri_la_dura_legge_dellex_segna_al_90_chiede_scusa_e_tra_genoa_e_torino_finisce_2-2/</link>
-            <guid isPermaLink="false">sn:cds:153087660</guid>
-            <category><![CDATA[Serie A]]></category>
-            <category><![CDATA[Genoa]]></category>
-            <category><![CDATA[Torino]]></category>
-            <category><![CDATA[De Rossi]]></category>
-            <pubDate>Sun, 06 Dec 2026 13:28:18 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/06/132810942-db606549-5f46-41a3-9534-80f24f962037.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/132810942-db606549-5f46-41a3-9534-80f24f962037.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/132810942-db606549-5f46-41a3-9534-80f24f962037.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Al Ferraris i rossobl&ugrave; di De Rossi rimontano il vantaggio di Casadei con Traor&eacute; e Messias, ma allo scadere il figlio del team manager genoano punisce la squadra in cui &egrave; cresciuto]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Napoli, che guaio: si ferma ancora Neres]]></title>
-            <description><![CDATA[L&#39;attaccante brasiliano, rientrato a Reggio Emilia una settimana fa dopo un lungo stop, &egrave; di nuovo indisponibile: altri problemi per Allegri]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/06-153087662/napoli_che_guaio_si_ferma_ancora_neres/</link>
-            <guid isPermaLink="false">sn:cds:153087662</guid>
-            <category><![CDATA[Neres]]></category>
-            <category><![CDATA[napoli]]></category>
-            <pubDate>Sun, 06 Dec 2026 12:34:20 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/06/123338369-7e5da8a8-27e6-49e8-942f-e3008dc3b702.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/123338369-7e5da8a8-27e6-49e8-942f-e3008dc3b702.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>FOTO GIANLUCA MOSCA</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/123338369-7e5da8a8-27e6-49e8-942f-e3008dc3b702.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[L&#39;attaccante brasiliano, rientrato a Reggio Emilia una settimana fa dopo un lungo stop, &egrave; di nuovo indisponibile: altri problemi per Allegri]]></dcterms:alternative>
-            <dc:creator><![CDATA[Fabio Mandarini]]></dc:creator>
         </item>
     </channel>
 </rss>

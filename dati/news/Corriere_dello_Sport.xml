@@ -5,7 +5,25 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Tue, 08 Dec 2026 05:56:42 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 08 Dec 2026 07:21:48 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Allegri, vietato sbagliare ancora: Max si gioca il Napoli. E ci sono due nomi pronti a sostituirlo]]></title>
+            <description><![CDATA[Il tecnico azzurro deve vincere in Champions contro il Bruges: &quot;Non ho parlato con De Laurentiis, sul futuro decide lui&quot;. In caso di divorzio, due allenatori sono pronti a subentrare]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/08-153134407/allegri_vietato_sbagliare_ancora_max_si_gioca_il_napoli_e_ci_sono_due_nomi_pronti_a_sostituirlo/</link>
+            <guid isPermaLink="false">sn:cds:153134407</guid>
+            <category><![CDATA[Allegri]]></category>
+            <category><![CDATA[napoli]]></category>
+            <category><![CDATA[oggi]]></category>
+            <pubDate>Tue, 08 Dec 2026 07:17:19 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/08/061806640-367cef91-b0df-4adc-b4fc-47e129a4c881.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/08/061806640-367cef91-b0df-4adc-b4fc-47e129a4c881.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/08/061806640-367cef91-b0df-4adc-b4fc-47e129a4c881.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Il tecnico azzurro deve vincere in Champions contro il Bruges: &quot;Non ho parlato con De Laurentiis, sul futuro decide lui&quot;. In caso di divorzio, due allenatori sono pronti a subentrare]]></dcterms:alternative>
+            <dc:creator><![CDATA[Fabio Mandarini  ]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Pisacane chiede scusa dopo il ko con la Fiorentina: &quot;Partita brutta, il responsabile sono io&quot;]]></title>
             <description><![CDATA[Le parole dell&#39;allenatore dei sardi dopo la terza sconfitta consecutiva: ecco cosa ha detto]]></description>
@@ -528,25 +546,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Le parole dell&#39;allenatore del Genoa dopo il 2-2 contro il Torino al &#39;Ferraris&#39;: i dettagli]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Pisacane carica il Cagliari: &quot;Dobbiamo reggere l&#39;urto della Fiorentina, ci servono punti&quot;]]></title>
-            <description><![CDATA[&quot;La squadra sta bene e corre&quot;. Verso la conferma del tandem offensivo Mendy-Maldini]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/cagliari/2026/12/06-153089332/pisacane_carica_il_cagliari_dobbiamo_reggere_l_urto_della_fiorentina_ci_servono_punti/</link>
-            <guid isPermaLink="false">sn:cds:153089332</guid>
-            <category><![CDATA[Pisacane]]></category>
-            <category><![CDATA[Mendy]]></category>
-            <category><![CDATA[Maldini]]></category>
-            <category><![CDATA[Franchi]]></category>
-            <pubDate>Sun, 06 Dec 2026 13:28:56 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/06/130426346-8b6b47b9-78c3-4654-a47d-0c613422ffe9.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/130426346-8b6b47b9-78c3-4654-a47d-0c613422ffe9.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>LAPRESSE</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/130426346-8b6b47b9-78c3-4654-a47d-0c613422ffe9.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[&quot;La squadra sta bene e corre&quot;. Verso la conferma del tandem offensivo Mendy-Maldini]]></dcterms:alternative>
-            <dc:creator><![CDATA[Michele Marchetti]]></dc:creator>
         </item>
     </channel>
 </rss>

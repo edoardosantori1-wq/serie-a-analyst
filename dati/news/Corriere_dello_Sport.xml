@@ -5,7 +5,25 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Tue, 08 Dec 2026 18:59:08 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 08 Dec 2026 20:01:51 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[<p>McKennie: &quot;Juve, dobbiamo tornare a vincere. L&#39;Europa League e la Coppa Italia sono due buone opportunit&agrave;&quot;</p>
+]]></title>
+            <description><![CDATA[Le dichiarazioni del centrocampista bianconero in vista dell&#39;anno nuovo]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/12/08-153149148/mckennie_juve_dobbiamo_tornare_a_vincere_l_europa_league_e_la_coppa_italia_sono_due_buone_opportunit/</link>
+            <guid isPermaLink="false">sn:cds:153149148</guid>
+            <category><![CDATA[Juventus]]></category>
+            <category><![CDATA[mckennie]]></category>
+            <pubDate>Tue, 08 Dec 2026 19:11:44 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/08/190805810-edfc79a2-cd3b-4a2e-8b6d-201999c8abfd.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/08/190805810-edfc79a2-cd3b-4a2e-8b6d-201999c8abfd.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>Juventus FC via Getty Images</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/08/190805810-edfc79a2-cd3b-4a2e-8b6d-201999c8abfd.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Le dichiarazioni del centrocampista bianconero in vista dell&#39;anno nuovo]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Rodrigo Mora si tiene stretta la Roma: &quot;Sono molto contento. L&#39;interesse del Psg...&quot;]]></title>
             <description><![CDATA[Il talento classe 2007 ha commentato cos&igrave; le voci di mercato che nei giorni scorsi lo avvicinavano al Psg di Luis Enrique]]></description>
@@ -527,24 +545,6 @@
             <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/07/083542033-dbeb691b-1527-48e0-ade3-1cb49f5500b4.jpg">
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Monday Night a Firenze, dove la squadra di Paolo Vanoli si gioca tantissimo contro la formazione di Pisacane: le scelte dei due allenatori]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Dove vedere Venezia-Sassuolo in tv? Dazn o Sky, orario]]></title>
-            <description><![CDATA[Scopri tutto ci&ograve; che c&#39;&egrave; da sapere sulla sfida valida per la 14esima giornata del campionato di Serie A: le scelte ufficiali di Nicola e D&#39;Aversa]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/07-153116151/dove_vedere_venezia-sassuolo_in_tv_dazn_o_sky_orario/</link>
-            <guid isPermaLink="false">sn:cds:153116151</guid>
-            <category><![CDATA[Serie A]]></category>
-            <category><![CDATA[Venezia]]></category>
-            <category><![CDATA[Sassuolo]]></category>
-            <pubDate>Mon, 07 Dec 2026 08:31:25 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/07/082307809-b532b664-6ce6-4277-bf2d-dfbaa04a4371.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/07/082307809-b532b664-6ce6-4277-bf2d-dfbaa04a4371.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>ANSA</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/07/082307809-b532b664-6ce6-4277-bf2d-dfbaa04a4371.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Scopri tutto ci&ograve; che c&#39;&egrave; da sapere sulla sfida valida per la 14esima giornata del campionato di Serie A: le scelte ufficiali di Nicola e D&#39;Aversa]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
     </channel>

@@ -5,7 +5,130 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Tue, 08 Dec 2026 09:02:58 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 08 Dec 2026 10:57:15 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Un gioco all&rsquo;improvviso]]></title>
+            <description><![CDATA[Pellegrino trascina la Fiorentina: rimonta, metodo e fine dell&#39;astinenza al Franchi. Ma i problemi non sono risolti]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/fiorentina/2026/12/08-153138660/un_gioco_allimprovviso/</link>
+            <guid isPermaLink="false">sn:cds:153138660</guid>
+            <category><![CDATA[Fiorentina]]></category>
+            <category><![CDATA[vanoli]]></category>
+            <category><![CDATA[Serie A]]></category>
+            <pubDate>Tue, 08 Dec 2026 09:39:35 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/08/094001497-003449b4-d150-474a-9a52-e5d868828179.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/08/094001497-003449b4-d150-474a-9a52-e5d868828179.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/08/094001497-003449b4-d150-474a-9a52-e5d868828179.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Pellegrino trascina la Fiorentina: rimonta, metodo e fine dell&#39;astinenza al Franchi. Ma i problemi non sono risolti]]></dcterms:alternative>
+            <dc:creator><![CDATA[Alberto Polverosi]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Squadra sprint e baricentro pi&ugrave; alto: il calcio all&#39;inglese della Lazio di Gattuso]]></title>
+            <description><![CDATA[Rino ha parlato di gioco all&rsquo;inglese: picchi di intensit&agrave; e velocit&agrave;. Copertura del campo record]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/08-153135479/squadra_sprint_e_baricentro_pi_alto_il_calcio_all_inglese_della_lazio_di_gattuso/</link>
+            <guid isPermaLink="false">sn:cds:153135479</guid>
+            <category><![CDATA[Lazio]]></category>
+            <category><![CDATA[Gattuso]]></category>
+            <pubDate>Tue, 08 Dec 2026 09:36:35 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/08/073746106-f2d0e91e-c0fa-4472-9f65-4b3e03830744.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/08/073746106-f2d0e91e-c0fa-4472-9f65-4b3e03830744.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>BARTOLETTI</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/08/073746106-f2d0e91e-c0fa-4472-9f65-4b3e03830744.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Rino ha parlato di gioco all&rsquo;inglese: picchi di intensit&agrave; e velocit&agrave;. Copertura del campo record]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Effetto Amorim, la media punti &egrave; migliore del Milan dello scudetto]]></title>
+            <description><![CDATA[Il tecnico rossonero ha saputo ridare fiducia al gruppo e un gioco efficace. Grande sintonia e coinvolgimento con la propriet&agrave;]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/milan/2026/12/08-153136245/effetto_amorim_la_media_punti_migliore_del_milan_dello_scudetto/</link>
+            <guid isPermaLink="false">sn:cds:153136245</guid>
+            <category><![CDATA[Milan]]></category>
+            <category><![CDATA[Amorim]]></category>
+            <pubDate>Tue, 08 Dec 2026 09:35:57 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/08/080304873-907a5d0c-8f6a-4c4e-87d7-dc9fe782ea1e.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/08/080304873-907a5d0c-8f6a-4c4e-87d7-dc9fe782ea1e.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/08/080304873-907a5d0c-8f6a-4c4e-87d7-dc9fe782ea1e.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Il tecnico rossonero ha saputo ridare fiducia al gruppo e un gioco efficace. Grande sintonia e coinvolgimento con la propriet&agrave;]]></dcterms:alternative>
+            <dc:creator><![CDATA[Antonio Vitiello ]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Bologna, Miranda corre e d&agrave; fiducia: Palladino ritrova uno dei big]]></title>
+            <description><![CDATA[<p>Tornato non al top contro la Roma, ha tenuto testa a Molina e Dybala. Il difensore si &egrave; allenato regolarmente in gruppo;&nbsp;Juan guarda al traguardo delle 100 partite e del rinnovo</p>
+]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/bologna/2026/12/08-153138437/bologna_miranda_corre_e_d_fiducia_palladino_ritrova_uno_dei_big/</link>
+            <guid isPermaLink="false">sn:cds:153138437</guid>
+            <category><![CDATA[Miranda]]></category>
+            <category><![CDATA[Bologna]]></category>
+            <pubDate>Tue, 08 Dec 2026 09:33:05 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/08/092850098-b1a6542c-f01e-4f44-920d-60aa7cc03f6c.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/08/092850098-b1a6542c-f01e-4f44-920d-60aa7cc03f6c.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>FOTO SCHICCHI</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/08/092850098-b1a6542c-f01e-4f44-920d-60aa7cc03f6c.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[<p>Tornato non al top contro la Roma, ha tenuto testa a Molina e Dybala. Il difensore si &egrave; allenato regolarmente in gruppo;&nbsp;Juan guarda al traguardo delle 100 partite e del rinnovo</p>
+]]></dcterms:alternative>
+            <dc:creator><![CDATA[Stefano Brunetti]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Un derby alla Maestrelli]]></title>
+            <description><![CDATA[Dalla Lazio di Tommaso a quella di Rino: a 54 anni di distanza, un derby per il primato che sembra gi&agrave; visto]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/08-153138049/un_derby_alla_maestrelli/</link>
+            <guid isPermaLink="false">sn:cds:153138049</guid>
+            <category><![CDATA[Maestrelli]]></category>
+            <category><![CDATA[Lazio]]></category>
+            <category><![CDATA[Gattuso]]></category>
+            <category><![CDATA[Serie A]]></category>
+            <pubDate>Tue, 08 Dec 2026 09:19:15 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/08/091233164-ecb7b854-1436-43c9-87cc-b9ba7471eb4b.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/08/091233164-ecb7b854-1436-43c9-87cc-b9ba7471eb4b.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>BARTOLETTI</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/08/091233164-ecb7b854-1436-43c9-87cc-b9ba7471eb4b.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Dalla Lazio di Tommaso a quella di Rino: a 54 anni di distanza, un derby per il primato che sembra gi&agrave; visto]]></dcterms:alternative>
+            <dc:creator><![CDATA[Franco Recanatesi]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Se il &ldquo;9&rdquo; (vero) era Bonimba]]></title>
+            <description><![CDATA[Chi sarebbe oggi Boninsegna: cacciatore di attimi, domatore di destini]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/08-153138048/se_il_9_vero_era_bonimba/</link>
+            <guid isPermaLink="false">sn:cds:153138048</guid>
+            <category><![CDATA[boninsegna]]></category>
+            <pubDate>Tue, 08 Dec 2026 09:11:03 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/08/091055061-79bbf8be-082d-4e42-bfba-cefd77bd8391.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/08/091055061-79bbf8be-082d-4e42-bfba-cefd77bd8391.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>ANSA</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/08/091055061-79bbf8be-082d-4e42-bfba-cefd77bd8391.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Chi sarebbe oggi Boninsegna: cacciatore di attimi, domatore di destini]]></dcterms:alternative>
+            <dc:creator><![CDATA[Roberto Beccantini]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Juve, Koopmeiners &egrave; tornato: non &egrave; pi&ugrave; solo un tappabuchi]]></title>
+            <description><![CDATA[Evidente il suo cambio di marcia, anche grazie alla continuit&agrave; di cui ha potuto godere per gli infortuni dei compagni. Spalletti ha tessuto le lodi dell&rsquo;olandese contro l&rsquo;Udinese]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/12/08-153137955/juve_koopmeiners_tornato_non_pi_solo_un_tappabuchi/</link>
+            <guid isPermaLink="false">sn:cds:153137955</guid>
+            <category><![CDATA[koopmeiners]]></category>
+            <category><![CDATA[juve]]></category>
+            <pubDate>Tue, 08 Dec 2026 09:03:36 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/08/090217775-6d8b668e-9e66-484f-a2c7-ec94680f689c.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/08/090217775-6d8b668e-9e66-484f-a2c7-ec94680f689c.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>Juventus FC via Getty Images</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/08/090217775-6d8b668e-9e66-484f-a2c7-ec94680f689c.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Evidente il suo cambio di marcia, anche grazie alla continuit&agrave; di cui ha potuto godere per gli infortuni dei compagni. Spalletti ha tessuto le lodi dell&rsquo;olandese contro l&rsquo;Udinese]]></dcterms:alternative>
+            <dc:creator><![CDATA[Andrea Losapio]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Taylor si scalda per il derby e la Lazio sorride. Per Tavares si aspettano garanzie]]></title>
             <description><![CDATA[L&rsquo;olandese e Nuno ieri hanno lavorato a Formello: il primo domani pu&ograve; tornare in gruppo, per il secondo dipende]]></description>
@@ -421,131 +544,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Leggi il commento sulla prima prestazione della squadra di Gattuso con l&#39;Olimpico pieno, dopo aver riportato i tifosi allo stadio contro l&#39;Atalanta]]></dcterms:alternative>
             <dc:creator><![CDATA[Massimiliano Gallo]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Allegri rischia, decisivo il Bruges: dallo sfogo di De Laurentiis in tribuna alle voci su Tudor e Montella]]></title>
-            <description><![CDATA[Tensione altissima in casa azzurra dopo la sconfitta contro il Lecce: cosa succede ora]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/07-153112945/allegri_rischia_decisivo_il_bruges_dallo_sfogo_di_de_laurentiis_in_tribuna_alle_voci_su_tudor_e_montella/</link>
-            <guid isPermaLink="false">sn:cds:153112945</guid>
-            <category><![CDATA[Allegri]]></category>
-            <category><![CDATA[napoli]]></category>
-            <category><![CDATA[oggi]]></category>
-            <pubDate>Mon, 07 Dec 2026 06:50:32 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/07/065010887-1c096fdd-c571-4dee-a3a8-2e66542a375b.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/07/065010887-1c096fdd-c571-4dee-a3a8-2e66542a375b.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/07/065010887-1c096fdd-c571-4dee-a3a8-2e66542a375b.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Tensione altissima in casa azzurra dopo la sconfitta contro il Lecce: cosa succede ora]]></dcterms:alternative>
-            <dc:creator><![CDATA[Fabio Mandarini]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Lettera ad Allegri: caro Max, oggi ce l&rsquo;ho con te]]></title>
-            <description><![CDATA[Leggi il commento del Direttore del Corriere dello Sport - Stadio]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/07-153112086/lettera_ad_allegri_caro_max_oggi_ce_lho_con_te/</link>
-            <guid isPermaLink="false">sn:cds:153112086</guid>
-            <category><![CDATA[Allegri]]></category>
-            <category><![CDATA[napoli]]></category>
-            <category><![CDATA[oggi]]></category>
-            <pubDate>Mon, 07 Dec 2026 06:23:17 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/07/062235758-d53c0dcb-84ae-4804-b18a-3e4b7097a8c0.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/07/062235758-d53c0dcb-84ae-4804-b18a-3e4b7097a8c0.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/07/062235758-d53c0dcb-84ae-4804-b18a-3e4b7097a8c0.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Leggi il commento del Direttore del Corriere dello Sport - Stadio]]></dcterms:alternative>
-            <dc:creator><![CDATA[Ivan Zazzaroni]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[<p>Amorim non si accontenta e svela il retroscena su Rabiot: &quot;Questa cosa mi fa arrabbiare&quot;</p>
-]]></title>
-            <description><![CDATA[Il tecnico del Milan, dopo la vittoria per 1-0 sul Parma, commenta il momento della squadra e non pensa in grande: le sue parole]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/milan/2026/12/06-153110108/amorim_non_si_accontenta_e_svela_il_retroscena_su_rabiot_questa_cosa_mi_fa_arrabbiare/</link>
-            <guid isPermaLink="false">sn:cds:153110108</guid>
-            <category><![CDATA[Milan]]></category>
-            <category><![CDATA[Amorim]]></category>
-            <pubDate>Sun, 06 Dec 2026 22:36:20 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/06/210539730-019d7f75-f0ed-43ac-881a-36664ff61b36.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/210539730-019d7f75-f0ed-43ac-881a-36664ff61b36.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>LAPRESSE</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/210539730-019d7f75-f0ed-43ac-881a-36664ff61b36.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il tecnico del Milan, dopo la vittoria per 1-0 sul Parma, commenta il momento della squadra e non pensa in grande: le sue parole]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Jashari fa sognare il Milan, Amorim batte anche il Parma e aggancia Roma e Inter]]></title>
-            <description><![CDATA[Lo svizzero entra e segna in rovesciata, rossoneri a -3 dalla Lazio. Espulso Fabbian nel finale]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/06-153098147/jashari_fa_sognare_il_milan_amorim_batte_anche_il_parma_e_aggancia_roma_e_inter/</link>
-            <guid isPermaLink="false">sn:cds:153098147</guid>
-            <category><![CDATA[Milan]]></category>
-            <category><![CDATA[parma]]></category>
-            <category><![CDATA[Serie A]]></category>
-            <pubDate>Sun, 06 Dec 2026 21:45:00 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/06/215908726-a0b8675e-4194-40e5-b714-fe331e6180d9.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/215908726-a0b8675e-4194-40e5-b714-fe331e6180d9.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>AC Milan via Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/215908726-a0b8675e-4194-40e5-b714-fe331e6180d9.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Lo svizzero entra e segna in rovesciata, rossoneri a -3 dalla Lazio. Espulso Fabbian nel finale]]></dcterms:alternative>
-            <dc:creator><![CDATA[Daniele Liberati]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Ancelotti, che emozione a San Siro: il Milan lo celebra e lui intona il coro dei tifosi]]></title>
-            <description><![CDATA[Il club rossonero inserisce l&rsquo;ex allenatore nella propria Hall of Fame: standing ovation e un tuffo nel passato, alla notte della Champions del 2007]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/milan/2026/12/06-153109915/ancelotti_che_emozione_a_san_siro_il_milan_lo_celebra_e_lui_intona_il_coro_dei_tifosi/</link>
-            <guid isPermaLink="false">sn:cds:153109915</guid>
-            <category><![CDATA[Milan]]></category>
-            <category><![CDATA[Ancelotti]]></category>
-            <pubDate>Sun, 06 Dec 2026 20:57:40 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/06/204632374-45a99210-c0a0-4f47-b082-1cd06d09f656.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/204632374-45a99210-c0a0-4f47-b082-1cd06d09f656.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/204632374-45a99210-c0a0-4f47-b082-1cd06d09f656.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il club rossonero inserisce l&rsquo;ex allenatore nella propria Hall of Fame: standing ovation e un tuffo nel passato, alla notte della Champions del 2007]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Spalletti vede la luce in fondo al tunnel: &quot;Questa Juve si avvicina al livello che le compete&quot;]]></title>
-            <description><![CDATA[Le parole del tecnico bianconero al termine della vittoria per 4-0 sull&#39;Udinese: &quot;I giocatori stanno crescendo e solo loro possono determinare il cambiamento. Woltemade? Ha tutto ma...&quot;]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/06-153107408/spalletti_vede_la_luce_in_fondo_al_tunnel_questa_juve_si_avvicina_al_livello_che_le_compete/</link>
-            <guid isPermaLink="false">sn:cds:153107408</guid>
-            <category><![CDATA[Serie A]]></category>
-            <category><![CDATA[Juventus]]></category>
-            <category><![CDATA[Udinese]]></category>
-            <category><![CDATA[Spalletti]]></category>
-            <category><![CDATA[woltemade]]></category>
-            <pubDate>Sun, 06 Dec 2026 19:48:28 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/06/194800621-b32c7991-2fca-4170-b7bc-d8df322a22e3.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/194800621-b32c7991-2fca-4170-b7bc-d8df322a22e3.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>LAPRESSE</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/194800621-b32c7991-2fca-4170-b7bc-d8df322a22e3.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Le parole del tecnico bianconero al termine della vittoria per 4-0 sull&#39;Udinese: &quot;I giocatori stanno crescendo e solo loro possono determinare il cambiamento. Woltemade? Ha tutto ma...&quot;]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[<p>Woltemade gol da grande bomber, Conceicao imprendibile: la Juve travolge l&#39;Udinese e aggancia il sesto posto</p>
-]]></title>
-            <description><![CDATA[Vittoria convincente della squadra di Spalletti che affianca in classifica il Frosinone e rosicchia punti al Como. A segno anche Boga]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/06-153102252/woltemade_gol_da_grande_bomber_conceicao_imprendibile_la_juve_travolge_l_udinese_e_aggancia_il_sesto_posto/</link>
-            <guid isPermaLink="false">sn:cds:153102252</guid>
-            <pubDate>Sun, 06 Dec 2026 18:53:56 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/06/184425430-811c8115-bc62-4fa7-a58d-d792be7ed441.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/184425430-811c8115-bc62-4fa7-a58d-d792be7ed441.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>LAPRESSE</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/06/184425430-811c8115-bc62-4fa7-a58d-d792be7ed441.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Vittoria convincente della squadra di Spalletti che affianca in classifica il Frosinone e rosicchia punti al Como. A segno anche Boga]]></dcterms:alternative>
-            <dc:creator><![CDATA[Mattia Rotondi]]></dc:creator>
         </item>
     </channel>
 </rss>

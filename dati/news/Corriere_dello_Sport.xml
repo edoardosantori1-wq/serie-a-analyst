@@ -5,7 +5,27 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Tue, 08 Dec 2026 11:58:11 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 08 Dec 2026 13:25:12 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Rodrigo Mora si tiene stretta la Roma: &quot;Sono molto contento. L&#39;interesse del Psg...&quot;]]></title>
+            <description><![CDATA[Il talento classe 2007 ha commentato cos&igrave; le voci di mercato che nei giorni scorsi lo avvicinavano al Psg di Luis Enrique]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/08-153141661/rodrigo_mora_si_tiene_stretta_la_roma_sono_molto_contento_l_interesse_del_psg_/</link>
+            <guid isPermaLink="false">sn:cds:153141661</guid>
+            <category><![CDATA[Rodrigo Mora]]></category>
+            <category><![CDATA[Roma]]></category>
+            <category><![CDATA[psg]]></category>
+            <category><![CDATA[Porto]]></category>
+            <category><![CDATA[Champions League]]></category>
+            <pubDate>Tue, 08 Dec 2026 12:21:52 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/08/121557557-3dfed5d4-ded6-4a51-8102-d72707df3bce.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/08/121557557-3dfed5d4-ded6-4a51-8102-d72707df3bce.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>BARTOLETTI</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/08/121557557-3dfed5d4-ded6-4a51-8102-d72707df3bce.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Il talento classe 2007 ha commentato cos&igrave; le voci di mercato che nei giorni scorsi lo avvicinavano al Psg di Luis Enrique]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Un gioco all&rsquo;improvviso]]></title>
             <description><![CDATA[Pellegrino trascina la Fiorentina: rimonta, metodo e fine dell&#39;astinenza al Franchi. Ma i problemi non sono risolti]]></description>
@@ -526,24 +546,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Scopri tutto ci&ograve; che c&#39;&egrave; da sapere sulla sfida valida per la 14esima giornata del campionato di Serie A: le scelte ufficiali di Nicola e D&#39;Aversa]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Lazio, maturit&agrave; con lode]]></title>
-            <description><![CDATA[Leggi il commento sulla prima prestazione della squadra di Gattuso con l&#39;Olimpico pieno, dopo aver riportato i tifosi allo stadio contro l&#39;Atalanta]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/07-153115802/lazio_maturit_con_lode/</link>
-            <guid isPermaLink="false">sn:cds:153115802</guid>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[Lazio]]></category>
-            <category><![CDATA[Gattuso]]></category>
-            <pubDate>Mon, 07 Dec 2026 08:10:42 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/07/081037394-bd61da2c-f9f0-4f5b-904a-fcb2f3f5149b.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/07/081037394-bd61da2c-f9f0-4f5b-904a-fcb2f3f5149b.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/07/081037394-bd61da2c-f9f0-4f5b-904a-fcb2f3f5149b.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Leggi il commento sulla prima prestazione della squadra di Gattuso con l&#39;Olimpico pieno, dopo aver riportato i tifosi allo stadio contro l&#39;Atalanta]]></dcterms:alternative>
-            <dc:creator><![CDATA[Massimiliano Gallo]]></dc:creator>
         </item>
     </channel>
 </rss>

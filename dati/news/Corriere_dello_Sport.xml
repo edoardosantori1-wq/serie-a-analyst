@@ -5,7 +5,62 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 09 Dec 2026 07:45:30 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 09 Dec 2026 09:47:50 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Il rilancio nel derby]]></title>
+            <description><![CDATA[La Roma deve ritrovarsi in vista della partita contro la Lazio]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/09-153166613/il_rilancio_nel_derby/</link>
+            <guid isPermaLink="false">sn:cds:153166613</guid>
+            <pubDate>Wed, 09 Dec 2026 09:39:37 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/09/093614503-c7a19af4-ad51-4a4e-b3c6-51639f7f7029.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/09/093614503-c7a19af4-ad51-4a4e-b3c6-51639f7f7029.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/09/093614503-c7a19af4-ad51-4a4e-b3c6-51639f7f7029.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[La Roma deve ritrovarsi in vista della partita contro la Lazio]]></dcterms:alternative>
+            <dc:creator><![CDATA[Guido D’Ubaldo]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Gattuso, codice da derby: preparazione mentale, disciplina e piano di lavoro]]></title>
+            <description><![CDATA[La corsa alla stracittadina con la Roma parte oggi: ecco i tre punti su cui batter&agrave; l&#39;allenatore della Lazio]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/09-153163634/gattuso_codice_da_derby_preparazione_mentale_disciplina_e_piano_di_lavoro/</link>
+            <guid isPermaLink="false">sn:cds:153163634</guid>
+            <category><![CDATA[Gattuso]]></category>
+            <category><![CDATA[Lazio]]></category>
+            <category><![CDATA[oggi]]></category>
+            <category><![CDATA[derby]]></category>
+            <category><![CDATA[Roma]]></category>
+            <pubDate>Wed, 09 Dec 2026 08:16:01 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/09/075036796-e48d92ba-7238-4cbf-9b63-6134ac7e0244.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/09/075036796-e48d92ba-7238-4cbf-9b63-6134ac7e0244.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>BARTOLETTI</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/09/075036796-e48d92ba-7238-4cbf-9b63-6134ac7e0244.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[La corsa alla stracittadina con la Roma parte oggi: ecco i tre punti su cui batter&agrave; l&#39;allenatore della Lazio]]></dcterms:alternative>
+            <dc:creator><![CDATA[Daniele Rindone]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Belahyane, c&#39;&egrave; un conto in sospeso: &egrave; rinato nella Lazio di Gattuso]]></title>
+            <description><![CDATA[Il centrocampista marocchino &egrave; in forma e ha un precedente da dimenticare nel derby con la Roma: tutti i dettagli&nbsp;]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/09-153163761/belahyane_c_un_conto_in_sospeso_rinato_nella_lazio_di_gattuso/</link>
+            <guid isPermaLink="false">sn:cds:153163761</guid>
+            <category><![CDATA[Belahyane]]></category>
+            <category><![CDATA[Lazio]]></category>
+            <category><![CDATA[oggi]]></category>
+            <category><![CDATA[Gattuso]]></category>
+            <category><![CDATA[derby]]></category>
+            <pubDate>Wed, 09 Dec 2026 08:15:37 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/09/080713393-50d6cdee-7599-4413-9813-716980944e89.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/09/080713393-50d6cdee-7599-4413-9813-716980944e89.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>BARTOLETTI</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/09/080713393-50d6cdee-7599-4413-9813-716980944e89.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Il centrocampista marocchino &egrave; in forma e ha un precedente da dimenticare nel derby con la Roma: tutti i dettagli&nbsp;]]></dcterms:alternative>
+            <dc:creator><![CDATA[Carlo Roscito]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Allegri vince ma il rapporto con De Laurentiis &egrave; da valutare: oggi la giornata decisiva]]></title>
             <description><![CDATA[L&#39;allenatore azzurro rialza la testa dopo una settimana molto complicata e torna a respirare, possibili nuovi scenari. E domenica al Maradona arrivano i rossoneri di Amorim]]></description>
@@ -491,61 +546,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Amorim perde uno dei suoi calciatori pi&ugrave; importanti in vista del rush finale del 2026]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Le soluzioni di Gasperini: Ghilardi e Pisilli sono i jolly della Roma tra Champions e derby&nbsp; &nbsp;]]></title>
-            <description><![CDATA[L&#39;allenatore studia le mosse per far fronte alle difficolt&agrave;: l&rsquo;emergenza sulle fasce e il tris in calendario aprono nuovi spazi&nbsp;]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/07-153117377/le_soluzioni_di_gasperini_ghilardi_e_pisilli_sono_i_jolly_della_roma/</link>
-            <guid isPermaLink="false">sn:cds:153117377</guid>
-            <category><![CDATA[Roma]]></category>
-            <category><![CDATA[Ghilardi]]></category>
-            <category><![CDATA[Pisilli]]></category>
-            <category><![CDATA[oggi]]></category>
-            <pubDate>Mon, 07 Dec 2026 10:22:57 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/07/101352270-5e988477-d808-4933-a96c-8c3a9b3d7699.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/07/101352270-5e988477-d808-4933-a96c-8c3a9b3d7699.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/07/101352270-5e988477-d808-4933-a96c-8c3a9b3d7699.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[L&#39;allenatore studia le mosse per far fronte alle difficolt&agrave;: l&rsquo;emergenza sulle fasce e il tris in calendario aprono nuovi spazi&nbsp;]]></dcterms:alternative>
-            <dc:creator><![CDATA[Lorenzo Scalia ]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Milan, tutto il peso del ruolo]]></title>
-            <description><![CDATA[Leggi il commento sul momento della squadra di Amorim, reduce dalla vittoria interna con il Parma di Gilardino]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/milan/2026/12/07-153117075/milan_tutto_il_peso_del_ruolo/</link>
-            <guid isPermaLink="false">sn:cds:153117075</guid>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[Milan]]></category>
-            <category><![CDATA[Amorim]]></category>
-            <pubDate>Mon, 07 Dec 2026 10:02:39 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/07/095407372-c4be099a-0714-4fb2-b83c-894960f82376.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/07/095407372-c4be099a-0714-4fb2-b83c-894960f82376.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/07/095407372-c4be099a-0714-4fb2-b83c-894960f82376.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Leggi il commento sul momento della squadra di Amorim, reduce dalla vittoria interna con il Parma di Gilardino]]></dcterms:alternative>
-            <dc:creator><![CDATA[Franco Ordine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Juve, il segnale che serviva]]></title>
-            <description><![CDATA[Leggi il commento sulla vittoria convincente della squadra di Spalletti contro l&#39;Udinese di Zanetti, piegata dai colpi di Concei&ccedil;ao, Woltemade e Alajbegovic]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/12/07-153116450/juve_il_segnale_che_serviva/</link>
-            <guid isPermaLink="false">sn:cds:153116450</guid>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[juve]]></category>
-            <category><![CDATA[Spalletti]]></category>
-            <pubDate>Mon, 07 Dec 2026 09:17:51 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/07/084852663-1c230e66-0df6-492e-a69d-53aed574730d.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/07/084852663-1c230e66-0df6-492e-a69d-53aed574730d.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>ANSA</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/07/084852663-1c230e66-0df6-492e-a69d-53aed574730d.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Leggi il commento sulla vittoria convincente della squadra di Spalletti contro l&#39;Udinese di Zanetti, piegata dai colpi di Concei&ccedil;ao, Woltemade e Alajbegovic]]></dcterms:alternative>
-            <dc:creator><![CDATA[Vittorio Oreggia]]></dc:creator>
         </item>
     </channel>
 </rss>

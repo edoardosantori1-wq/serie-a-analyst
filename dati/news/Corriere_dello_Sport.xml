@@ -5,7 +5,65 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 09 Dec 2026 15:41:46 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 09 Dec 2026 17:28:21 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Fonseca &quot;dimentica&quot; lo Sporting, la previsione sul derby &egrave; chiarissima: &quot;A fine partita la Roma sar&agrave; prima&quot;]]></title>
+            <description><![CDATA[Dopo il pari a reti inviolate in Champions League il tecnico dei portoghesi si &egrave; proiettato all&#39;attesissima sfida tra i giallorossi e la Lazio]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/09-153174258/fonseca_dimentica_lo_sporting_la_previsione_sul_derby_chiarissima_a_fine_partita_la_roma_sar_prima/</link>
+            <guid isPermaLink="false">sn:cds:153174258</guid>
+            <category><![CDATA[Fonseca]]></category>
+            <category><![CDATA[Lazio-Roma]]></category>
+            <category><![CDATA[derby]]></category>
+            <category><![CDATA[Roma]]></category>
+            <category><![CDATA[Gattuso]]></category>
+            <category><![CDATA[Gasperini]]></category>
+            <pubDate>Wed, 09 Dec 2026 16:57:46 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/09/163554795-60eda4d2-2611-4e96-8fa5-e18f36bad905.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/09/163554795-60eda4d2-2611-4e96-8fa5-e18f36bad905.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/09/163554795-60eda4d2-2611-4e96-8fa5-e18f36bad905.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Dopo il pari a reti inviolate in Champions League il tecnico dei portoghesi si &egrave; proiettato all&#39;attesissima sfida tra i giallorossi e la Lazio]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Zanetti: &quot;Balotelli? Dopo Inter-Barcellona ce lo volevamo mangiare&quot;. Poi gli elogi a Mourinho]]></title>
+            <description><![CDATA[L&#39;ex capitano nerazzurro, oggi vicepresidente, racconta alcuni aneddoti sulla leggendaria stagione del Triplete: dalle bizze di SuperMario alle intuizioni dello Special One. I dettagli]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/inter/2026/12/09-153174240/zanetti_balotelli_dopo_inter-barcellona_ce_lo_volevamo_mangiare_poi_gli_elogi_a_mourinho/</link>
+            <guid isPermaLink="false">sn:cds:153174240</guid>
+            <category><![CDATA[Zanetti]]></category>
+            <category><![CDATA[Balotelli]]></category>
+            <category><![CDATA[Mourinho]]></category>
+            <category><![CDATA[Inter]]></category>
+            <pubDate>Wed, 09 Dec 2026 16:51:44 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/09/162422449-21028fe1-bc65-45e1-8d60-04006f70e3ad.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/09/162422449-21028fe1-bc65-45e1-8d60-04006f70e3ad.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/09/162422449-21028fe1-bc65-45e1-8d60-04006f70e3ad.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[L&#39;ex capitano nerazzurro, oggi vicepresidente, racconta alcuni aneddoti sulla leggendaria stagione del Triplete: dalle bizze di SuperMario alle intuizioni dello Special One. I dettagli]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Lazio-Roma e Milan-Como in diretta gratis su DAZN: come vedere i derby]]></title>
+            <description><![CDATA[Entrambe le partite di Serie A saranno visibili in chiaro anche a chi non &egrave; abbonato, grazie all&#39;offerta Try &amp; Buy]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/09-153174232/lazio-roma_e_milan-como_in_diretta_gratis_su_dazn_come_vedere_i_derby/</link>
+            <guid isPermaLink="false">sn:cds:153174232</guid>
+            <category><![CDATA[Lazio-Roma]]></category>
+            <category><![CDATA[Milan-Como]]></category>
+            <category><![CDATA[Dazn]]></category>
+            <pubDate>Wed, 09 Dec 2026 16:31:51 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/09/163118039-8ed51de1-6483-4126-92d9-f5d7bffd596e.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/09/163118039-8ed51de1-6483-4126-92d9-f5d7bffd596e.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/09/163118039-8ed51de1-6483-4126-92d9-f5d7bffd596e.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Entrambe le partite di Serie A saranno visibili in chiaro anche a chi non &egrave; abbonato, grazie all&#39;offerta Try &amp; Buy]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Alaba, lo scacciacrisi di Zanetti: pu&ograve; giocare da play ma anche nel pacchetto arretrato]]></title>
             <description><![CDATA[Dopo il pesante ko contro il Torino, l&#39;Udinese attende il Frosinone: il ruolo chiave dell&#39;ex Real]]></description>
@@ -488,59 +546,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Dentro la Serie A orientata verso un ritorno al passato, spiccano gli adattamenti della squadra bianconera]]></dcterms:alternative>
             <dc:creator><![CDATA[Fabrizio Patania]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[L&#39;Inter da Premier non &egrave; ancora decollata: da Stones a Jones, il mercato estivo non si vede]]></title>
-            <description><![CDATA[Novanta milioni investiti per prendere tre giocatori, pi&ugrave; il centrale inglese a zero: finora per&ograve; Chivu non ha avuto da loro quello che si aspettava]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/inter/2026/12/08-153136231/l_inter_da_premier_non_ancora_decollata_da_stones_a_jones_il_mercato_estivo_non_si_vede/</link>
-            <guid isPermaLink="false">sn:cds:153136231</guid>
-            <category><![CDATA[Inter]]></category>
-            <pubDate>Tue, 08 Dec 2026 08:09:18 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/08/075622257-59d62124-934d-47cc-906f-bfe38159e385.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/08/075622257-59d62124-934d-47cc-906f-bfe38159e385.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/08/075622257-59d62124-934d-47cc-906f-bfe38159e385.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Novanta milioni investiti per prendere tre giocatori, pi&ugrave; il centrale inglese a zero: finora per&ograve; Chivu non ha avuto da loro quello che si aspettava]]></dcterms:alternative>
-            <dc:creator><![CDATA[Pietro Guadagno ]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[La richiesta dei Friedkin alla Roma: la sfida con lo Sporting vale doppio. Perch&eacute; una vittoria sarebbe cruciale]]></title>
-            <description><![CDATA[Stasera i giallorossi devono battere la squadra dell&#39;ex Fonseca per rientrare nella corsa per un posto fondamentale nei playoff di Champions: arrivare agli ottavi porta almeno 15 milioni]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/08-153134992/la_richiesta_dei_friedkin_alla_roma_la_sfida_con_lo_sporting_vale_doppio_perch_una_vittoria_sarebbe_cruciale/</link>
-            <guid isPermaLink="false">sn:cds:153134992</guid>
-            <category><![CDATA[Roma]]></category>
-            <category><![CDATA[Friedkin]]></category>
-            <category><![CDATA[Champions League]]></category>
-            <category><![CDATA[oggi]]></category>
-            <pubDate>Tue, 08 Dec 2026 07:31:39 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/08/071723538-08d3d0dc-8bc6-40f6-bff1-d3bc98d3c370.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/08/071723538-08d3d0dc-8bc6-40f6-bff1-d3bc98d3c370.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>BARTOLETTI</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/08/071723538-08d3d0dc-8bc6-40f6-bff1-d3bc98d3c370.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Stasera i giallorossi devono battere la squadra dell&#39;ex Fonseca per rientrare nella corsa per un posto fondamentale nei playoff di Champions: arrivare agli ottavi porta almeno 15 milioni]]></dcterms:alternative>
-            <dc:creator><![CDATA[Jacopo Aliprandi ]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Allegri, vietato sbagliare ancora: Max si gioca il Napoli. E ci sono due nomi pronti a sostituirlo]]></title>
-            <description><![CDATA[Il tecnico azzurro deve vincere in Champions contro il Bruges: &quot;Non ho parlato con De Laurentiis, sul futuro decide lui&quot;. In caso di divorzio, due allenatori sono pronti a subentrare]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/08-153134407/allegri_vietato_sbagliare_ancora_max_si_gioca_il_napoli_e_ci_sono_due_nomi_pronti_a_sostituirlo/</link>
-            <guid isPermaLink="false">sn:cds:153134407</guid>
-            <category><![CDATA[Allegri]]></category>
-            <category><![CDATA[napoli]]></category>
-            <category><![CDATA[oggi]]></category>
-            <pubDate>Tue, 08 Dec 2026 07:17:19 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/08/061806640-367cef91-b0df-4adc-b4fc-47e129a4c881.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/08/061806640-367cef91-b0df-4adc-b4fc-47e129a4c881.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>LAPRESSE</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/08/061806640-367cef91-b0df-4adc-b4fc-47e129a4c881.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il tecnico azzurro deve vincere in Champions contro il Bruges: &quot;Non ho parlato con De Laurentiis, sul futuro decide lui&quot;. In caso di divorzio, due allenatori sono pronti a subentrare]]></dcterms:alternative>
-            <dc:creator><![CDATA[Fabio Mandarini  ]]></dc:creator>
         </item>
     </channel>
 </rss>

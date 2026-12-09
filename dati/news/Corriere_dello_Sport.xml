@@ -5,7 +5,26 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 09 Dec 2026 17:28:21 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 09 Dec 2026 18:59:09 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Taylor e Nuno Tavares tornano in gruppo: Gattuso spera nel recupero per il derby con la Roma]]></title>
+            <description><![CDATA[I due calciatori, che avevano saltato le ultime sfide, sono tornati a lavorare con i compagni e puntano alla convicazione]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/09-153176446/taylor_e_nuno_tavares_tornano_in_gruppo_gattuso_spera_nel_recupero_per_il_derby_con_la_roma/</link>
+            <guid isPermaLink="false">sn:cds:153176446</guid>
+            <category><![CDATA[azio]]></category>
+            <category><![CDATA[Nuno Tavares]]></category>
+            <category><![CDATA[Gattuso]]></category>
+            <category><![CDATA[Taylor]]></category>
+            <pubDate>Wed, 09 Dec 2026 18:01:45 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/09/175932530-aff3c3cf-312d-42c4-b8ac-1f844bc9dc21.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/09/175932530-aff3c3cf-312d-42c4-b8ac-1f844bc9dc21.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/09/175932530-aff3c3cf-312d-42c4-b8ac-1f844bc9dc21.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[I due calciatori, che avevano saltato le ultime sfide, sono tornati a lavorare con i compagni e puntano alla convicazione]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Fonseca &quot;dimentica&quot; lo Sporting, la previsione sul derby &egrave; chiarissima: &quot;A fine partita la Roma sar&agrave; prima&quot;]]></title>
             <description><![CDATA[Dopo il pari a reti inviolate in Champions League il tecnico dei portoghesi si &egrave; proiettato all&#39;attesissima sfida tra i giallorossi e la Lazio]]></description>
@@ -529,23 +548,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Anche col Parma, l&rsquo;inglese ha fatto la differenza: in continua crescita, vuole conquistare la riconferma a fine stagione]]></dcterms:alternative>
             <dc:creator><![CDATA[Antonello Gioia]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Spalletti e la mossa a sorpresa che ha cambiato la Juve: la richiesta alla squadra &egrave; chiara]]></title>
-            <description><![CDATA[Dentro la Serie A orientata verso un ritorno al passato, spiccano gli adattamenti della squadra bianconera]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/12/08-153137471/spalletti_e_la_mossa_a_sorpresa_che_ha_cambiato_la_juve_la_richiesta_alla_squadra_chiara/</link>
-            <guid isPermaLink="false">sn:cds:153137471</guid>
-            <category><![CDATA[juve]]></category>
-            <category><![CDATA[Spalletti]]></category>
-            <pubDate>Tue, 08 Dec 2026 08:35:01 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/08/083457682-8fe3879e-7e01-4abb-ac33-cc77a109279f.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/08/083457682-8fe3879e-7e01-4abb-ac33-cc77a109279f.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>LAPRESSE</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/08/083457682-8fe3879e-7e01-4abb-ac33-cc77a109279f.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Dentro la Serie A orientata verso un ritorno al passato, spiccano gli adattamenti della squadra bianconera]]></dcterms:alternative>
-            <dc:creator><![CDATA[Fabrizio Patania]]></dc:creator>
         </item>
     </channel>
 </rss>

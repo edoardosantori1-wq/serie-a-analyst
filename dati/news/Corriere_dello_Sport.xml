@@ -5,7 +5,23 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 09 Dec 2026 11:34:51 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 09 Dec 2026 13:37:48 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Il giudice sportivo ferma Dele-Bashiru. Squalificati fino a Natale Fabbian e Mendy]]></title>
+            <description><![CDATA[Il centrocampista della Lazio salta il derby, quello del Parma e l&#39;attaccante del Cagliari sono sospesi per due giornate]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/09-153170737/il_giudice_sportivo_ferma_dele-bashiru_squalificati_fino_a_natale_fabbian_e_mendy/</link>
+            <guid isPermaLink="false">sn:cds:153170737</guid>
+            <category><![CDATA[Serie A]]></category>
+            <pubDate>Wed, 09 Dec 2026 12:53:24 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/09/125012473-bea36511-8ecb-404c-9302-82b71ea53ad5.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/09/125012473-bea36511-8ecb-404c-9302-82b71ea53ad5.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/09/125012473-bea36511-8ecb-404c-9302-82b71ea53ad5.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Il centrocampista della Lazio salta il derby, quello del Parma e l&#39;attaccante del Cagliari sono sospesi per due giornate]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Fiorentina, Oulai tra i migliori: per Vanoli &egrave; il vero uomo in pi&ugrave;]]></title>
             <description><![CDATA[Un gol al Cagliari e una prestazione di qualit&agrave; e quantit&agrave; che fa la differenza: Christ si &egrave; preso applausi, mediana e pure il posto fisso]]></description>
@@ -522,24 +538,6 @@
             <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/07/213941396-b20b7dd3-a349-49fa-a870-9d641795355b.jpg">
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Le parole del tecnico dei viola al termine della sfida con il Cagliari: &quot;Un successo che dedichiamo ai tifosi e alla famiglia Commisso&quot;]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Pellegrino rilancia la Fiorentina: vittoria in rimonta contro il Cagliari]]></title>
-            <description><![CDATA[Il Franchi torna a festeggiare: la doppietta dell&#39;argentino regala tre punti importantissimi alla squadra di Vanoli. Terza sconfitta consecutiva per Pisacane]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/07-153132729/pellegrino_rilancia_la_fiorentina_vittoria_in_rimonta_contro_il_cagliari/</link>
-            <guid isPermaLink="false">sn:cds:153132729</guid>
-            <category><![CDATA[Serie A]]></category>
-            <category><![CDATA[Fiorentina]]></category>
-            <category><![CDATA[Cagliari]]></category>
-            <pubDate>Mon, 07 Dec 2026 21:48:49 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/07/211950099-543bfd40-4056-4f86-beae-47426e7cbebc.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/07/211950099-543bfd40-4056-4f86-beae-47426e7cbebc.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/07/211950099-543bfd40-4056-4f86-beae-47426e7cbebc.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il Franchi torna a festeggiare: la doppietta dell&#39;argentino regala tre punti importantissimi alla squadra di Vanoli. Terza sconfitta consecutiva per Pisacane]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
     </channel>

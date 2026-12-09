@@ -5,7 +5,44 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 09 Dec 2026 13:37:48 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 09 Dec 2026 15:41:46 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Alaba, lo scacciacrisi di Zanetti: pu&ograve; giocare da play ma anche nel pacchetto arretrato]]></title>
+            <description><![CDATA[Dopo il pesante ko contro il Torino, l&#39;Udinese attende il Frosinone: il ruolo chiave dell&#39;ex Real]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/udinese/2026/12/09-153172944/alaba_lo_scacciacrisi_di_zanetti_pu_giocare_da_play_ma_anche_nel_pacchetto_arretrato/</link>
+            <guid isPermaLink="false">sn:cds:153172944</guid>
+            <category><![CDATA[Alaba]]></category>
+            <category><![CDATA[Frosinone]]></category>
+            <category><![CDATA[alvini]]></category>
+            <category><![CDATA[Real Madrid]]></category>
+            <pubDate>Wed, 09 Dec 2026 14:44:18 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/09/143434356-04751f57-a270-4bb6-8b2e-2abecfb2847b.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/09/143434356-04751f57-a270-4bb6-8b2e-2abecfb2847b.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/09/143434356-04751f57-a270-4bb6-8b2e-2abecfb2847b.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Dopo il pesante ko contro il Torino, l&#39;Udinese attende il Frosinone: il ruolo chiave dell&#39;ex Real]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Amorim carica il Milan: &quot;Il Sunderland ha intensit&agrave; da Premier, dobbiamo essere pronti a correre...&quot;]]></title>
+            <description><![CDATA[L&#39;allenatore alla vigilia della sfida di Europa League: &quot;Ottavi? Non sar&agrave; facile&quot;. Hutchinson: &quot;Sento la fiducia del mister&quot;]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/milan/2026/12/09-153172311/amorim_carica_il_milan_il_sunderland_ha_intensit_da_premier_dobbiamo_essere_pronti_a_correre_/</link>
+            <guid isPermaLink="false">sn:cds:153172311</guid>
+            <category><![CDATA[Milan]]></category>
+            <category><![CDATA[Europa League]]></category>
+            <category><![CDATA[Amorim]]></category>
+            <pubDate>Wed, 09 Dec 2026 14:13:29 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/09/141228499-3e0871f7-9695-4f93-be56-53feecbad394.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/09/141228499-3e0871f7-9695-4f93-be56-53feecbad394.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>AC Milan via Getty Images</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/09/141228499-3e0871f7-9695-4f93-be56-53feecbad394.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[L&#39;allenatore alla vigilia della sfida di Europa League: &quot;Ottavi? Non sar&agrave; facile&quot;. Hutchinson: &quot;Sento la fiducia del mister&quot;]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Il giudice sportivo ferma Dele-Bashiru. Squalificati fino a Natale Fabbian e Mendy]]></title>
             <description><![CDATA[Il centrocampista della Lazio salta il derby, quello del Parma e l&#39;attaccante del Cagliari sono sospesi per due giornate]]></description>
@@ -504,41 +541,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Il tecnico azzurro deve vincere in Champions contro il Bruges: &quot;Non ho parlato con De Laurentiis, sul futuro decide lui&quot;. In caso di divorzio, due allenatori sono pronti a subentrare]]></dcterms:alternative>
             <dc:creator><![CDATA[Fabio Mandarini  ]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Pisacane chiede scusa dopo il ko con la Fiorentina: &quot;Partita brutta, il responsabile sono io&quot;]]></title>
-            <description><![CDATA[Le parole dell&#39;allenatore dei sardi dopo la terza sconfitta consecutiva: ecco cosa ha detto]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/cagliari/2026/12/07-153133288/pisacane_fa_mea_culpa_dopo_il_ko_con_la_fiorentina_partita_brutta_il_responsabile_sono_io/</link>
-            <guid isPermaLink="false">sn:cds:153133288</guid>
-            <category><![CDATA[Pisacane]]></category>
-            <category><![CDATA[Cagliari]]></category>
-            <category><![CDATA[Fiorentina]]></category>
-            <pubDate>Mon, 07 Dec 2026 22:28:00 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/07/214815101-5fc03544-ea24-40bd-9377-b540534991ad.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/07/214815101-5fc03544-ea24-40bd-9377-b540534991ad.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/07/214815101-5fc03544-ea24-40bd-9377-b540534991ad.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Le parole dell&#39;allenatore dei sardi dopo la terza sconfitta consecutiva: ecco cosa ha detto]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Vanoli esalta la Fiorentina: &quot;Mai avuto dubbi sui miei ragazzi&quot;]]></title>
-            <description><![CDATA[Le parole del tecnico dei viola al termine della sfida con il Cagliari: &quot;Un successo che dedichiamo ai tifosi e alla famiglia Commisso&quot;]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/fiorentina/2026/12/07-153133190/vanoli_esalta_la_fiorentina_mai_avuto_dubbi_sui_miei_ragazzi/</link>
-            <guid isPermaLink="false">sn:cds:153133190</guid>
-            <category><![CDATA[Fiorentina]]></category>
-            <category><![CDATA[vanoli]]></category>
-            <pubDate>Mon, 07 Dec 2026 22:26:01 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/07/213941396-b20b7dd3-a349-49fa-a870-9d641795355b.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/07/213941396-b20b7dd3-a349-49fa-a870-9d641795355b.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/07/213941396-b20b7dd3-a349-49fa-a870-9d641795355b.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Le parole del tecnico dei viola al termine della sfida con il Cagliari: &quot;Un successo che dedichiamo ai tifosi e alla famiglia Commisso&quot;]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
     </channel>
 </rss>

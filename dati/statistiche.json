@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-08T23:02:04+00:00",
+ "aggiornato": "2026-12-09T00:03:28+00:00",
  "giornata": 15,
  "partite": [
   {
@@ -18,7 +18,7 @@
        "linea": 7.5,
        "p_over": 0.8754,
        "giusta_over": 1.14,
-       "giusta_under": 8.03
+       "giusta_under": 8.02
       },
       {
        "linea": 8.5,
@@ -37,7 +37,7 @@
       },
       {
        "linea": 10.5,
-       "p_over": 0.692,
+       "p_over": 0.6919,
        "giusta_over": 1.45,
        "giusta_under": 3.25,
        "pin_over": 1.877,
@@ -46,7 +46,7 @@
       },
       {
        "linea": 11.5,
-       "p_over": 0.6202,
+       "p_over": 0.6201,
        "giusta_over": 1.61,
        "giusta_under": 2.63,
        "pin_over": 2.33,
@@ -63,31 +63,31 @@
      "linee": [
       {
        "linea": 6.5,
-       "p_over": 0.8999,
+       "p_over": 0.8998,
        "giusta_over": 1.11,
-       "giusta_under": 9.99
+       "giusta_under": 9.98
       },
       {
        "linea": 7.5,
-       "p_over": 0.8492,
+       "p_over": 0.8491,
        "giusta_over": 1.18,
        "giusta_under": 6.63
       },
       {
        "linea": 8.5,
-       "p_over": 0.7883,
+       "p_over": 0.7881,
        "giusta_over": 1.27,
        "giusta_under": 4.72
       },
       {
        "linea": 9.5,
-       "p_over": 0.7194,
+       "p_over": 0.7191,
        "giusta_over": 1.39,
        "giusta_under": 3.56
       },
       {
        "linea": 10.5,
-       "p_over": 0.6453,
+       "p_over": 0.6451,
        "giusta_over": 1.55,
        "giusta_under": 2.82
       }
@@ -165,7 +165,7 @@
       },
       {
        "linea": 10.5,
-       "p_over": 0.3797,
+       "p_over": 0.3798,
        "giusta_over": 2.63,
        "giusta_under": 1.61
       },
@@ -185,7 +185,7 @@
      "linee": [
       {
        "linea": 6.5,
-       "p_over": 0.7293,
+       "p_over": 0.7294,
        "giusta_over": 1.37,
        "giusta_under": 3.69
       },
@@ -197,19 +197,19 @@
       },
       {
        "linea": 8.5,
-       "p_over": 0.5357,
+       "p_over": 0.5358,
        "giusta_over": 1.87,
        "giusta_under": 2.15
       },
       {
        "linea": 9.5,
-       "p_over": 0.441,
+       "p_over": 0.4411,
        "giusta_over": 2.27,
        "giusta_under": 1.79
       },
       {
        "linea": 10.5,
-       "p_over": 0.3541,
+       "p_over": 0.3542,
        "giusta_over": 2.82,
        "giusta_under": 1.55
       }
@@ -223,14 +223,14 @@
      "linee": [
       {
        "linea": 2.5,
-       "p_over": 0.471,
+       "p_over": 0.4711,
        "giusta_over": 2.12,
        "giusta_under": 1.89
       },
       {
        "linea": 3.5,
-       "p_over": 0.2706,
-       "giusta_over": 3.7,
+       "p_over": 0.2707,
+       "giusta_over": 3.69,
        "giusta_under": 1.37
       },
       {
@@ -248,7 +248,7 @@
       {
        "linea": 6.5,
        "p_over": 0.0262,
-       "giusta_over": 38.14,
+       "giusta_over": 38.12,
        "giusta_under": 1.03
       }
      ]
@@ -424,36 +424,36 @@
     "tiri_porta": {
      "etichetta": "Tiri in porta",
      "casa": 4.98,
-     "ospite": 2.68,
+     "ospite": 2.69,
      "totale": 7.67,
      "linee": [
       {
        "linea": 6.5,
-       "p_over": 0.5796,
-       "giusta_over": 1.73,
+       "p_over": 0.5798,
+       "giusta_over": 1.72,
        "giusta_under": 2.38
       },
       {
        "linea": 7.5,
-       "p_over": 0.4693,
+       "p_over": 0.4695,
        "giusta_over": 2.13,
-       "giusta_under": 1.88
+       "giusta_under": 1.89
       },
       {
        "linea": 8.5,
-       "p_over": 0.368,
+       "p_over": 0.3682,
        "giusta_over": 2.72,
        "giusta_under": 1.58
       },
       {
        "linea": 9.5,
-       "p_over": 0.2801,
+       "p_over": 0.2803,
        "giusta_over": 3.57,
        "giusta_under": 1.39
       },
       {
        "linea": 10.5,
-       "p_over": 0.2075,
+       "p_over": 0.2077,
        "giusta_over": 4.82,
        "giusta_under": 1.26
       }
@@ -479,7 +479,7 @@
       },
       {
        "linea": 4.5,
-       "p_over": 0.3398,
+       "p_over": 0.3397,
        "giusta_over": 2.94,
        "giusta_under": 1.51
       },
@@ -491,7 +491,7 @@
       },
       {
        "linea": 6.5,
-       "p_over": 0.115,
+       "p_over": 0.1149,
        "giusta_over": 8.7,
        "giusta_under": 1.13
       }
@@ -525,7 +525,7 @@
       },
       {
        "linea": 9.5,
-       "p_over": 0.4247,
+       "p_over": 0.4248,
        "giusta_over": 2.35,
        "giusta_under": 1.74
       },
@@ -553,11 +553,11 @@
        "linea": 6.5,
        "p_over": 0.7936,
        "giusta_over": 1.26,
-       "giusta_under": 4.85
+       "giusta_under": 4.84
       },
       {
        "linea": 7.5,
-       "p_over": 0.7111,
+       "p_over": 0.711,
        "giusta_over": 1.41,
        "giusta_under": 3.46
       },
@@ -569,7 +569,7 @@
       },
       {
        "linea": 9.5,
-       "p_over": 0.5311,
+       "p_over": 0.531,
        "giusta_over": 1.88,
        "giusta_under": 2.13
       },
@@ -601,9 +601,9 @@
       },
       {
        "linea": 4.5,
-       "p_over": 0.443,
+       "p_over": 0.4429,
        "giusta_over": 2.26,
-       "giusta_under": 1.8
+       "giusta_under": 1.79
       },
       {
        "linea": 5.5,
@@ -614,7 +614,7 @@
       {
        "linea": 6.5,
        "p_over": 0.182,
-       "giusta_over": 5.49,
+       "giusta_over": 5.5,
        "giusta_under": 1.22
       }
      ]
@@ -720,7 +720,7 @@
      "linee": [
       {
        "linea": 2.5,
-       "p_over": 0.4327,
+       "p_over": 0.4328,
        "giusta_over": 2.31,
        "giusta_under": 1.76
       },
@@ -739,13 +739,13 @@
       {
        "linea": 5.5,
        "p_over": 0.0503,
-       "giusta_over": 19.88,
+       "giusta_over": 19.87,
        "giusta_under": 1.05
       },
       {
        "linea": 6.5,
        "p_over": 0.0201,
-       "giusta_over": 49.87,
+       "giusta_over": 49.85,
        "giusta_under": 1.02
       }
      ]
@@ -804,31 +804,31 @@
      "linee": [
       {
        "linea": 6.5,
-       "p_over": 0.7355,
+       "p_over": 0.7356,
        "giusta_over": 1.36,
        "giusta_under": 3.78
       },
       {
        "linea": 7.5,
-       "p_over": 0.6412,
+       "p_over": 0.6413,
        "giusta_over": 1.56,
        "giusta_under": 2.79
       },
       {
        "linea": 8.5,
-       "p_over": 0.544,
+       "p_over": 0.5441,
        "giusta_over": 1.84,
        "giusta_under": 2.19
       },
       {
        "linea": 9.5,
-       "p_over": 0.4496,
+       "p_over": 0.4497,
        "giusta_over": 2.22,
        "giusta_under": 1.82
       },
       {
        "linea": 10.5,
-       "p_over": 0.3625,
+       "p_over": 0.3626,
        "giusta_over": 2.76,
        "giusta_under": 1.57
       }
@@ -884,7 +884,7 @@
      "etichetta": "Calci d'angolo",
      "casa": 5.96,
      "ospite": 3.23,
-     "totale": 9.19,
+     "totale": 9.2,
      "linee": [
       {
        "linea": 7.5,
@@ -932,27 +932,27 @@
       },
       {
        "linea": 7.5,
-       "p_over": 0.6203,
+       "p_over": 0.6204,
        "giusta_over": 1.61,
        "giusta_under": 2.63
       },
       {
        "linea": 8.5,
-       "p_over": 0.5227,
+       "p_over": 0.5228,
        "giusta_over": 1.91,
        "giusta_under": 2.1
       },
       {
        "linea": 9.5,
-       "p_over": 0.4293,
+       "p_over": 0.4294,
        "giusta_over": 2.33,
        "giusta_under": 1.75
       },
       {
        "linea": 10.5,
-       "p_over": 0.3442,
+       "p_over": 0.3443,
        "giusta_over": 2.9,
-       "giusta_under": 1.52
+       "giusta_under": 1.53
       }
      ]
     },
@@ -977,19 +977,19 @@
       {
        "linea": 4.5,
        "p_over": 0.1837,
-       "giusta_over": 5.45,
+       "giusta_over": 5.44,
        "giusta_under": 1.22
       },
       {
        "linea": 5.5,
        "p_over": 0.0916,
-       "giusta_over": 10.92,
+       "giusta_over": 10.91,
        "giusta_under": 1.1
       },
       {
        "linea": 6.5,
        "p_over": 0.0419,
-       "giusta_over": 23.85,
+       "giusta_over": 23.84,
        "giusta_under": 1.04
       }
      ]
@@ -1022,7 +1022,7 @@
       },
       {
        "linea": 9.5,
-       "p_over": 0.496,
+       "p_over": 0.4961,
        "giusta_over": 2.02,
        "giusta_under": 1.98
       },
@@ -1044,11 +1044,11 @@
      "etichetta": "Tiri in porta",
      "casa": 5.59,
      "ospite": 3.92,
-     "totale": 9.51,
+     "totale": 9.52,
      "linee": [
       {
        "linea": 6.5,
-       "p_over": 0.7391,
+       "p_over": 0.7392,
        "giusta_over": 1.35,
        "giusta_under": 3.83
       },
@@ -1066,13 +1066,13 @@
       },
       {
        "linea": 9.5,
-       "p_over": 0.4553,
+       "p_over": 0.4554,
        "giusta_over": 2.2,
        "giusta_under": 1.84
       },
       {
        "linea": 10.5,
-       "p_over": 0.3684,
+       "p_over": 0.3685,
        "giusta_over": 2.71,
        "giusta_under": 1.58
       }
@@ -1086,7 +1086,7 @@
      "linee": [
       {
        "linea": 2.5,
-       "p_over": 0.5309,
+       "p_over": 0.531,
        "giusta_over": 1.88,
        "giusta_under": 2.13
       },
@@ -1144,7 +1144,7 @@
       },
       {
        "linea": 9.5,
-       "p_over": 0.5305,
+       "p_over": 0.5306,
        "giusta_over": 1.88,
        "giusta_under": 2.13
       },
@@ -1170,31 +1170,31 @@
      "linee": [
       {
        "linea": 6.5,
-       "p_over": 0.8092,
+       "p_over": 0.8091,
        "giusta_over": 1.24,
        "giusta_under": 5.24
       },
       {
        "linea": 7.5,
-       "p_over": 0.7324,
+       "p_over": 0.7323,
        "giusta_over": 1.37,
        "giusta_under": 3.74
       },
       {
        "linea": 8.5,
-       "p_over": 0.6486,
+       "p_over": 0.6485,
        "giusta_over": 1.54,
        "giusta_under": 2.85
       },
       {
        "linea": 9.5,
-       "p_over": 0.5624,
+       "p_over": 0.5623,
        "giusta_over": 1.78,
-       "giusta_under": 2.29
+       "giusta_under": 2.28
       },
       {
        "linea": 10.5,
-       "p_over": 0.4779,
+       "p_over": 0.4778,
        "giusta_over": 2.09,
        "giusta_under": 1.92
       }

@@ -5,7 +5,25 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 09 Dec 2026 18:59:09 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 09 Dec 2026 20:15:09 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Dal sospetto di meningite al doppio ricovero, cosa &egrave; successo a Leo Ostigard del Genoa]]></title>
+            <description><![CDATA[Sospiro di sollievo per il difensore di De Rossi, che dopo alcune settimane di apprensione &egrave; finalmente sulla via della guarigione]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/genoa/2026/12/09-153178467/dal_sospetto_di_meningite_al_doppio_ricovero_cosa_successo_a_leo_ostigard_del_genoa/</link>
+            <guid isPermaLink="false">sn:cds:153178467</guid>
+            <category><![CDATA[Genoa]]></category>
+            <category><![CDATA[Ostigard]]></category>
+            <category><![CDATA[De Rossi]]></category>
+            <pubDate>Wed, 09 Dec 2026 19:40:11 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/09/192705451-68afe4a5-5bd2-499c-a849-c5d10ecd6a45.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/09/192705451-68afe4a5-5bd2-499c-a849-c5d10ecd6a45.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>Getty Images</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/09/192705451-68afe4a5-5bd2-499c-a849-c5d10ecd6a45.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Sospiro di sollievo per il difensore di De Rossi, che dopo alcune settimane di apprensione &egrave; finalmente sulla via della guarigione]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Taylor e Nuno Tavares tornano in gruppo: Gattuso spera nel recupero per il derby con la Roma]]></title>
             <description><![CDATA[I due calciatori, che avevano saltato le ultime sfide, sono tornati a lavorare con i compagni e puntano alla convicazione]]></description>
@@ -531,23 +549,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Difficile rinunciare a Esposito. Lautaro tre volte di fila titolare e Thuram cerca sempre l&rsquo;eurogol. Il grande dilemma di Chivu per Dortmund]]></dcterms:alternative>
             <dc:creator><![CDATA[Giorgio Coluccia]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Milan, l&rsquo;obiettivo di Hutchinson: nuovo riscatto]]></title>
-            <description><![CDATA[Anche col Parma, l&rsquo;inglese ha fatto la differenza: in continua crescita, vuole conquistare la riconferma a fine stagione]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/milan/2026/12/08-153137950/milan_lobiettivo_di_hutchinson_nuovo_riscatto/</link>
-            <guid isPermaLink="false">sn:cds:153137950</guid>
-            <category><![CDATA[hutchinson]]></category>
-            <category><![CDATA[Milan]]></category>
-            <pubDate>Tue, 08 Dec 2026 08:49:07 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/08/084903224-52b72864-2bb3-4e27-97ea-d1d06635ea3e.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/08/084903224-52b72864-2bb3-4e27-97ea-d1d06635ea3e.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>AC Milan via Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/08/084903224-52b72864-2bb3-4e27-97ea-d1d06635ea3e.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Anche col Parma, l&rsquo;inglese ha fatto la differenza: in continua crescita, vuole conquistare la riconferma a fine stagione]]></dcterms:alternative>
-            <dc:creator><![CDATA[Antonello Gioia]]></dc:creator>
         </item>
     </channel>
 </rss>

@@ -5,7 +5,25 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 09 Dec 2026 20:15:09 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 09 Dec 2026 22:11:09 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Distorsione alla caviglia per Mancini: a rischio il derby con la Lazio]]></title>
+            <description><![CDATA[Il difensore si &egrave; fermato in allenamento. In caso di forfait nella stracittadina, &egrave; pronto Balerdi]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/09-153181661/distorsione_alla_caviglia_per_mancini_a_rischio_il_derby_con_la_lazio/</link>
+            <guid isPermaLink="false">sn:cds:153181661</guid>
+            <category><![CDATA[Roma]]></category>
+            <category><![CDATA[Mancini]]></category>
+            <category><![CDATA[derby]]></category>
+            <pubDate>Wed, 09 Dec 2026 20:51:15 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/09/204846859-1d7cc260-549a-446d-8d23-89d8b98227e4.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/09/204846859-1d7cc260-549a-446d-8d23-89d8b98227e4.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>BARTOLETTI</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/09/204846859-1d7cc260-549a-446d-8d23-89d8b98227e4.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Il difensore si &egrave; fermato in allenamento. In caso di forfait nella stracittadina, &egrave; pronto Balerdi]]></dcterms:alternative>
+            <dc:creator><![CDATA[Giorgio Marota]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Dal sospetto di meningite al doppio ricovero, cosa &egrave; successo a Leo Ostigard del Genoa]]></title>
             <description><![CDATA[Sospiro di sollievo per il difensore di De Rossi, che dopo alcune settimane di apprensione &egrave; finalmente sulla via della guarigione]]></description>
@@ -531,24 +549,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[L&rsquo;olandese e Nuno ieri hanno lavorato a Formello: il primo domani pu&ograve; tornare in gruppo, per il secondo dipende]]></dcterms:alternative>
             <dc:creator><![CDATA[Daniele Rindone ]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Inter, attacco rotante: ecco la variabile Pio Esposito]]></title>
-            <description><![CDATA[Difficile rinunciare a Esposito. Lautaro tre volte di fila titolare e Thuram cerca sempre l&rsquo;eurogol. Il grande dilemma di Chivu per Dortmund]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/inter/2026/12/08-153137953/inter_attacco_rotante_ecco_la_variabile_pio_esposito/</link>
-            <guid isPermaLink="false">sn:cds:153137953</guid>
-            <category><![CDATA[esposito]]></category>
-            <category><![CDATA[Inter]]></category>
-            <category><![CDATA[Champions League]]></category>
-            <pubDate>Tue, 08 Dec 2026 08:56:49 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/08/085639507-de5bdd16-f3fd-4521-83c9-d30ee2460946.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/08/085639507-de5bdd16-f3fd-4521-83c9-d30ee2460946.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/08/085639507-de5bdd16-f3fd-4521-83c9-d30ee2460946.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Difficile rinunciare a Esposito. Lautaro tre volte di fila titolare e Thuram cerca sempre l&rsquo;eurogol. Il grande dilemma di Chivu per Dortmund]]></dcterms:alternative>
-            <dc:creator><![CDATA[Giorgio Coluccia]]></dc:creator>
         </item>
     </channel>
 </rss>

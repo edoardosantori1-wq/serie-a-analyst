@@ -5,7 +5,25 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Thu, 10 Dec 2026 19:21:14 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 10 Dec 2026 21:16:41 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Marotta non si tiene: &quot;Siamo inca**ati, non era rigore. Rinnovi e mercato? Su Calhanoglu...&quot;]]></title>
+            <description><![CDATA[Il presidente dell&#39;Inter ha parlato dopo la sconfitta in Champions League contro il Borussia Dortmund in occasione della cena di Natale del club nerazzurro]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/inter/2026/12/10-153204386/marotta_non_si_tiene_siamo_inca_ati_non_era_rigore_rinnovi_e_mercato_su_calhanoglu_/</link>
+            <guid isPermaLink="false">sn:cds:153204386</guid>
+            <category><![CDATA[Marotta]]></category>
+            <category><![CDATA[Inter]]></category>
+            <category><![CDATA[Calciomercato]]></category>
+            <pubDate>Thu, 10 Dec 2026 19:28:26 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/10/191930535-8ac52978-42aa-474d-8799-878fa116c888.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/10/191930535-8ac52978-42aa-474d-8799-878fa116c888.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>Inter via Getty Images</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/10/191930535-8ac52978-42aa-474d-8799-878fa116c888.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Il presidente dell&#39;Inter ha parlato dopo la sconfitta in Champions League contro il Borussia Dortmund in occasione della cena di Natale del club nerazzurro]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Il Napoli rinviato a giudizio a Roma per falso in bilancio: la posizione verr&agrave; riunita con quella di De Laurentiis e Chiavelli gi&agrave; a processo]]></title>
             <description><![CDATA[Il gup di Roma manda a processo anche il club per le presunte plusvalenze fittizie su Manolas e Osimhen: udienza fissata al 15 aprile]]></description>
@@ -533,24 +551,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Cisse o Hutchinson e Pulisic trequartista per fare i gol di Adrien]]></dcterms:alternative>
             <dc:creator><![CDATA[Antonello Gioia]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Le scelte di Gasperini]]></title>
-            <description><![CDATA[Il discorso Champions si fa sempre pi&ugrave; complicato]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/09-153167615/le_scelte_di_gasperini/</link>
-            <guid isPermaLink="false">sn:cds:153167615</guid>
-            <category><![CDATA[Roma]]></category>
-            <category><![CDATA[Gasperini]]></category>
-            <category><![CDATA[oggi]]></category>
-            <pubDate>Wed, 09 Dec 2026 10:01:24 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/09/100118195-ea653c24-6cd1-414a-9cd4-b834d410933d.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/09/100118195-ea653c24-6cd1-414a-9cd4-b834d410933d.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>LAPRESSE</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/09/100118195-ea653c24-6cd1-414a-9cd4-b834d410933d.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il discorso Champions si fa sempre pi&ugrave; complicato]]></dcterms:alternative>
-            <dc:creator><![CDATA[Mimmo Ferretti]]></dc:creator>
         </item>
     </channel>
 </rss>

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-10T13:49:58+00:00",
+ "aggiornato": "2026-12-10T15:47:48+00:00",
  "giornata": 15,
  "partite": [
   {
@@ -1252,34 +1252,34 @@
    "logloss_modello": 0.6811,
    "logloss_ingenuo": 0.6897,
    "verifica": {
-    "partite": 79,
-    "logloss_modello": 0.6682,
-    "logloss_ingenuo": 0.6854
+    "partite": 89,
+    "logloss_modello": 0.6642,
+    "logloss_ingenuo": 0.6872
    },
    "calibrazione": [
     {
      "fascia": "0-40%",
-     "partite": 627,
-     "prevista": 0.339,
-     "reale": 0.389
+     "partite": 629,
+     "prevista": 0.34,
+     "reale": 0.39
     },
     {
      "fascia": "40-50%",
-     "partite": 667,
+     "partite": 672,
      "prevista": 0.447,
-     "reale": 0.459
+     "reale": 0.458
     },
     {
      "fascia": "50-60%",
-     "partite": 340,
+     "partite": 342,
      "prevista": 0.54,
-     "reale": 0.518
+     "reale": 0.52
     },
     {
      "fascia": "60-100%",
-     "partite": 84,
-     "prevista": 0.638,
-     "reale": 0.643
+     "partite": 85,
+     "prevista": 0.64,
+     "reale": 0.647
     }
    ]
   },
@@ -1288,34 +1288,34 @@
    "logloss_modello": 0.6786,
    "logloss_ingenuo": 0.6876,
    "verifica": {
-    "partite": 79,
-    "logloss_modello": 0.6469,
-    "logloss_ingenuo": 0.6565
+    "partite": 89,
+    "logloss_modello": 0.6487,
+    "logloss_ingenuo": 0.6537
    },
    "calibrazione": [
     {
      "fascia": "0-40%",
-     "partite": 687,
+     "partite": 688,
      "prevista": 0.329,
-     "reale": 0.377
+     "reale": 0.378
     },
     {
      "fascia": "40-50%",
-     "partite": 630,
+     "partite": 633,
      "prevista": 0.449,
-     "reale": 0.468
+     "reale": 0.469
     },
     {
      "fascia": "50-60%",
-     "partite": 310,
+     "partite": 311,
      "prevista": 0.54,
-     "reale": 0.519
+     "reale": 0.518
     },
     {
      "fascia": "60-100%",
-     "partite": 91,
-     "prevista": 0.658,
-     "reale": 0.747
+     "partite": 96,
+     "prevista": 0.66,
+     "reale": 0.75
     }
    ]
   },
@@ -1324,16 +1324,16 @@
    "logloss_modello": 0.6547,
    "logloss_ingenuo": 0.6787,
    "verifica": {
-    "partite": 79,
-    "logloss_modello": 0.6162,
-    "logloss_ingenuo": 0.6309
+    "partite": 89,
+    "logloss_modello": 0.5915,
+    "logloss_ingenuo": 0.6044
    },
    "calibrazione": [
     {
      "fascia": "0-40%",
-     "partite": 674,
-     "prevista": 0.301,
-     "reale": 0.286
+     "partite": 684,
+     "prevista": 0.3,
+     "reale": 0.284
     },
     {
      "fascia": "40-50%",

@@ -5,7 +5,25 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Thu, 10 Dec 2026 04:49:35 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 10 Dec 2026 06:42:20 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Allegri, Ibra e il Milan: una sola verit&agrave;]]></title>
+            <description><![CDATA[Leggi il commento sul rapporto tra l&#39;attuale tecnico del Napoli e il dirigente rossonero]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/10-153185274/allegri_ibra_e_il_milan_una_sola_verit/</link>
+            <guid isPermaLink="false">sn:cds:153185274</guid>
+            <category><![CDATA[oggi]]></category>
+            <category><![CDATA[Ibrahimovic]]></category>
+            <category><![CDATA[Allegri]]></category>
+            <pubDate>Thu, 10 Dec 2026 06:30:30 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/10/054559274-1bab4f86-d48d-4d9a-8770-82d0c5c410e9.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/10/054559274-1bab4f86-d48d-4d9a-8770-82d0c5c410e9.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/10/054559274-1bab4f86-d48d-4d9a-8770-82d0c5c410e9.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Leggi il commento sul rapporto tra l&#39;attuale tecnico del Napoli e il dirigente rossonero]]></dcterms:alternative>
+            <dc:creator><![CDATA[Luca Serafini]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Distorsione alla caviglia per Mancini: a rischio il derby con la Lazio]]></title>
             <description><![CDATA[Il difensore si &egrave; fermato in allenamento. In caso di forfait nella stracittadina, &egrave; pronto Balerdi]]></description>
@@ -530,25 +548,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Evidente il suo cambio di marcia, anche grazie alla continuit&agrave; di cui ha potuto godere per gli infortuni dei compagni. Spalletti ha tessuto le lodi dell&rsquo;olandese contro l&rsquo;Udinese]]></dcterms:alternative>
             <dc:creator><![CDATA[Andrea Losapio]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Taylor si scalda per il derby e la Lazio sorride. Per Tavares si aspettano garanzie]]></title>
-            <description><![CDATA[L&rsquo;olandese e Nuno ieri hanno lavorato a Formello: il primo domani pu&ograve; tornare in gruppo, per il secondo dipende]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/08-153135853/taylor_si_scalda_per_il_derby_e_la_lazio_sorride_per_tavares_si_aspettano_garanzie/</link>
-            <guid isPermaLink="false">sn:cds:153135853</guid>
-            <category><![CDATA[Lazio]]></category>
-            <category><![CDATA[Taylor]]></category>
-            <category><![CDATA[Tavares]]></category>
-            <category><![CDATA[oggi]]></category>
-            <pubDate>Tue, 08 Dec 2026 08:58:44 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/08/074755342-73877108-901a-4ef0-92bb-c04ac9ac8a1d.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/08/074755342-73877108-901a-4ef0-92bb-c04ac9ac8a1d.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/08/074755342-73877108-901a-4ef0-92bb-c04ac9ac8a1d.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[L&rsquo;olandese e Nuno ieri hanno lavorato a Formello: il primo domani pu&ograve; tornare in gruppo, per il secondo dipende]]></dcterms:alternative>
-            <dc:creator><![CDATA[Daniele Rindone ]]></dc:creator>
         </item>
     </channel>
 </rss>

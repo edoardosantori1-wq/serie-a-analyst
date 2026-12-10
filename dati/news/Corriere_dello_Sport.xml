@@ -5,7 +5,101 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Thu, 10 Dec 2026 09:12:38 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 10 Dec 2026 11:41:04 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[L&#39;arbitro del derby Lazio-Roma &egrave; Maresca. Marcenaro per Napoli-Milan]]></title>
+            <description><![CDATA[Ufficiali le scelte per la quindicesima giornata del massimo campionato: tutti i dettagli&nbsp;]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/10-153189394/l_arbitro_del_derby_lazio-roma_maresca_marcenaro_per_napoli-milan/</link>
+            <guid isPermaLink="false">sn:cds:153189394</guid>
+            <category><![CDATA[Serie A]]></category>
+            <category><![CDATA[Arbitri]]></category>
+            <category><![CDATA[Lazio]]></category>
+            <category><![CDATA[Roma]]></category>
+            <category><![CDATA[napoli]]></category>
+            <category><![CDATA[Milan]]></category>
+            <category><![CDATA[maresca]]></category>
+            <pubDate>Thu, 10 Dec 2026 11:29:38 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2024/01/31/132335764-97f18eb6-36bf-4164-b017-1ca0d73fc185.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2024/01/31/132335764-97f18eb6-36bf-4164-b017-1ca0d73fc185.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2024/01/31/132335764-97f18eb6-36bf-4164-b017-1ca0d73fc185.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Ufficiali le scelte per la quindicesima giornata del massimo campionato: tutti i dettagli&nbsp;]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Allegri esonerato dall&#39;esonero]]></title>
+            <description><![CDATA[Leggi il commento sulla posizione del tecnico del Napoli dopo la vittoria in Champions League contro il Bruges]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/10-153188613/allegri_esonerato_dall_esonero/</link>
+            <guid isPermaLink="false">sn:cds:153188613</guid>
+            <category><![CDATA[oggi]]></category>
+            <category><![CDATA[Allegri]]></category>
+            <category><![CDATA[napoli]]></category>
+            <pubDate>Thu, 10 Dec 2026 10:29:33 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/10/100045674-b8f684df-c703-4066-af9d-f02705d68ed4.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/10/100045674-b8f684df-c703-4066-af9d-f02705d68ed4.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/10/100045674-b8f684df-c703-4066-af9d-f02705d68ed4.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Leggi il commento sulla posizione del tecnico del Napoli dopo la vittoria in Champions League contro il Bruges]]></dcterms:alternative>
+            <dc:creator><![CDATA[Mimmo Carratelli]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Roma, esterno giorno]]></title>
+            <description><![CDATA[Leggi il commento sui problemi registrati dalla squadra di Gasperini in zona gol e sullo scarso contributo arrivato dalle fasce]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/10-153188131/roma_esterno_giorno/</link>
+            <guid isPermaLink="false">sn:cds:153188131</guid>
+            <category><![CDATA[oggi]]></category>
+            <category><![CDATA[Roma]]></category>
+            <category><![CDATA[Gasperini]]></category>
+            <pubDate>Thu, 10 Dec 2026 09:56:50 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/10/095313609-ed0cfba6-6d04-4077-bef2-4a86c25b3f51.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/10/095313609-ed0cfba6-6d04-4077-bef2-4a86c25b3f51.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/10/095313609-ed0cfba6-6d04-4077-bef2-4a86c25b3f51.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Leggi il commento sui problemi registrati dalla squadra di Gasperini in zona gol e sullo scarso contributo arrivato dalle fasce]]></dcterms:alternative>
+            <dc:creator><![CDATA[Mimmo Ferretti]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Frasi offensive rivolte a D&#39;Amico: 10.000 euro di ammenda per Luca Percassi]]></title>
+            <description><![CDATA[L&#39;amministratore delegato dell&#39;Atalanta aveva offeso il diesse giallorosso al termine della sfida disputata all&#39;Olimpico]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/atalanta/2026/12/10-153188135/frasi_offensive_rivolte_a_d_amico_10_000_euro_di_ammenda_per_luca_percassi/</link>
+            <guid isPermaLink="false">sn:cds:153188135</guid>
+            <category><![CDATA[Percassi]]></category>
+            <category><![CDATA[D'Amico]]></category>
+            <pubDate>Thu, 10 Dec 2026 09:54:54 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/10/095316136-267be137-2982-43bb-8c17-840259030f6f.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/10/095316136-267be137-2982-43bb-8c17-840259030f6f.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/10/095316136-267be137-2982-43bb-8c17-840259030f6f.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[L&#39;amministratore delegato dell&#39;Atalanta aveva offeso il diesse giallorosso al termine della sfida disputata all&#39;Olimpico]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[I due mestieri di Mandas]]></title>
+            <description><![CDATA[Leggi il commento sull&#39;importanza del portiere greco nell&#39;economia del gioco di Gattuso]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/10-153187722/i_due_mestieri_di_mandas/</link>
+            <guid isPermaLink="false">sn:cds:153187722</guid>
+            <category><![CDATA[oggi]]></category>
+            <category><![CDATA[Mandas]]></category>
+            <category><![CDATA[Lazio]]></category>
+            <category><![CDATA[Gattuso]]></category>
+            <pubDate>Thu, 10 Dec 2026 09:27:53 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/10/092746917-87e84a5c-85ce-4700-b9c3-b2096d3144a7.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/10/092746917-87e84a5c-85ce-4700-b9c3-b2096d3144a7.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>BARTOLETTI</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/10/092746917-87e84a5c-85ce-4700-b9c3-b2096d3144a7.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Leggi il commento sull&#39;importanza del portiere greco nell&#39;economia del gioco di Gattuso]]></dcterms:alternative>
+            <dc:creator><![CDATA[Stefano Chioffi]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Frattesi da grande: ha vissuto il derby Lazio-Roma a tutte le et&agrave;]]></title>
             <description><![CDATA[Ha iniziato a Formello, l&rsquo;adolescenza a Trigoria, poi il ritorno in biancoceleste: guider&agrave; la squadra di Gattuso da leader per difendere il primato solitario]]></description>
@@ -455,101 +549,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[La corsa alla stracittadina con la Roma parte oggi: ecco i tre punti su cui batter&agrave; l&#39;allenatore della Lazio]]></dcterms:alternative>
             <dc:creator><![CDATA[Daniele Rindone]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Belahyane, c&#39;&egrave; un conto in sospeso: &egrave; rinato nella Lazio di Gattuso]]></title>
-            <description><![CDATA[Il centrocampista marocchino &egrave; in forma e ha un precedente da dimenticare nel derby con la Roma: tutti i dettagli&nbsp;]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/09-153163761/belahyane_c_un_conto_in_sospeso_rinato_nella_lazio_di_gattuso/</link>
-            <guid isPermaLink="false">sn:cds:153163761</guid>
-            <category><![CDATA[Belahyane]]></category>
-            <category><![CDATA[Lazio]]></category>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[Gattuso]]></category>
-            <category><![CDATA[derby]]></category>
-            <pubDate>Wed, 09 Dec 2026 08:15:37 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/09/080713393-50d6cdee-7599-4413-9813-716980944e89.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/09/080713393-50d6cdee-7599-4413-9813-716980944e89.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>BARTOLETTI</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/09/080713393-50d6cdee-7599-4413-9813-716980944e89.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il centrocampista marocchino &egrave; in forma e ha un precedente da dimenticare nel derby con la Roma: tutti i dettagli&nbsp;]]></dcterms:alternative>
-            <dc:creator><![CDATA[Carlo Roscito]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Allegri vince ma il rapporto con De Laurentiis &egrave; da valutare: oggi la giornata decisiva]]></title>
-            <description><![CDATA[L&#39;allenatore azzurro rialza la testa dopo una settimana molto complicata e torna a respirare, possibili nuovi scenari. E domenica al Maradona arrivano i rossoneri di Amorim]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/09-153160386/allegri_vince_ma_il_rapporto_con_de_laurentiis_da_valutare_oggi_la_giornata_decisiva/</link>
-            <guid isPermaLink="false">sn:cds:153160386</guid>
-            <category><![CDATA[Allegri]]></category>
-            <category><![CDATA[napoli]]></category>
-            <category><![CDATA[oggi]]></category>
-            <pubDate>Wed, 09 Dec 2026 07:33:32 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/09/063151993-76c1670e-8b44-4672-bcb2-366c1b89d75c.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/09/063151993-76c1670e-8b44-4672-bcb2-366c1b89d75c.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>FOTO GIANLUCA MOSCA</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/09/063151993-76c1670e-8b44-4672-bcb2-366c1b89d75c.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[L&#39;allenatore azzurro rialza la testa dopo una settimana molto complicata e torna a respirare, possibili nuovi scenari. E domenica al Maradona arrivano i rossoneri di Amorim]]></dcterms:alternative>
-            <dc:creator><![CDATA[Fabio Mandarini]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Napoli, la risposta che serviva]]></title>
-            <description><![CDATA[Leggi il commento sulla squadra di Allegri, reduce dal successo in Champions League sul Bruges]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/09-153159909/napoli_la_risposta_che_serviva/</link>
-            <guid isPermaLink="false">sn:cds:153159909</guid>
-            <category><![CDATA[napoli]]></category>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[Champions]]></category>
-            <category><![CDATA[Allegri]]></category>
-            <pubDate>Wed, 09 Dec 2026 06:41:58 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/09/062023671-0f0a8c5f-7a32-4d0a-b53a-461711c42cbf.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/09/062023671-0f0a8c5f-7a32-4d0a-b53a-461711c42cbf.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>LAPRESSE</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/09/062023671-0f0a8c5f-7a32-4d0a-b53a-461711c42cbf.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Leggi il commento sulla squadra di Allegri, reduce dal successo in Champions League sul Bruges]]></dcterms:alternative>
-            <dc:creator><![CDATA[Pasquale Salvione]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[<p>McKennie: &quot;Juve, dobbiamo tornare a vincere. L&#39;Europa League e la Coppa Italia sono due buone opportunit&agrave;&quot;</p>
-]]></title>
-            <description><![CDATA[Le dichiarazioni del centrocampista bianconero in vista dell&#39;anno nuovo]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/12/08-153149148/mckennie_juve_dobbiamo_tornare_a_vincere_l_europa_league_e_la_coppa_italia_sono_due_buone_opportunit/</link>
-            <guid isPermaLink="false">sn:cds:153149148</guid>
-            <category><![CDATA[Juventus]]></category>
-            <category><![CDATA[mckennie]]></category>
-            <pubDate>Tue, 08 Dec 2026 19:11:44 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/08/190805810-edfc79a2-cd3b-4a2e-8b6d-201999c8abfd.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/08/190805810-edfc79a2-cd3b-4a2e-8b6d-201999c8abfd.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Juventus FC via Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/08/190805810-edfc79a2-cd3b-4a2e-8b6d-201999c8abfd.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Le dichiarazioni del centrocampista bianconero in vista dell&#39;anno nuovo]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Rodrigo Mora si tiene stretta la Roma: &quot;Sono molto contento. L&#39;interesse del Psg...&quot;]]></title>
-            <description><![CDATA[Il talento classe 2007 ha commentato cos&igrave; le voci di mercato che nei giorni scorsi lo avvicinavano al Psg di Luis Enrique]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/08-153141661/rodrigo_mora_si_tiene_stretta_la_roma_sono_molto_contento_l_interesse_del_psg_/</link>
-            <guid isPermaLink="false">sn:cds:153141661</guid>
-            <category><![CDATA[Rodrigo Mora]]></category>
-            <category><![CDATA[Roma]]></category>
-            <category><![CDATA[psg]]></category>
-            <category><![CDATA[Porto]]></category>
-            <category><![CDATA[Champions League]]></category>
-            <pubDate>Tue, 08 Dec 2026 12:21:52 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/08/121557557-3dfed5d4-ded6-4a51-8102-d72707df3bce.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/08/121557557-3dfed5d4-ded6-4a51-8102-d72707df3bce.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>BARTOLETTI</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/08/121557557-3dfed5d4-ded6-4a51-8102-d72707df3bce.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il talento classe 2007 ha commentato cos&igrave; le voci di mercato che nei giorni scorsi lo avvicinavano al Psg di Luis Enrique]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
     </channel>
 </rss>

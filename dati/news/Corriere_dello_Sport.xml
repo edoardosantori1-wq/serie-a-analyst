@@ -5,7 +5,44 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Thu, 10 Dec 2026 11:41:04 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 10 Dec 2026 13:41:05 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Il Napoli rinviato a giudizio a Roma per falso in bilancio: la posizione verr&agrave; riunita con quella di De Laurentiis e Chiavelli gi&agrave; a processo]]></title>
+            <description><![CDATA[Il gup di Roma manda a processo anche il club per le presunte plusvalenze fittizie su Manolas e Osimhen: udienza fissata al 15 aprile]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/10-153190961/il_napoli_rinviato_a_giudizio_a_roma_per_falso_in_bilancio_la_posizione_verr_riunita_con_quella_di_de_laurentiis_e_chiavell/</link>
+            <guid isPermaLink="false">sn:cds:153190961</guid>
+            <category><![CDATA[napoli]]></category>
+            <category><![CDATA[De Laurentiis]]></category>
+            <category><![CDATA[Chiavelli]]></category>
+            <pubDate>Thu, 10 Dec 2026 12:14:45 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/09/23/172822981-1d953553-2678-46bc-8493-58380279fd93.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/09/23/172822981-1d953553-2678-46bc-8493-58380279fd93.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>ANSA</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/09/23/172822981-1d953553-2678-46bc-8493-58380279fd93.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Il gup di Roma manda a processo anche il club per le presunte plusvalenze fittizie su Manolas e Osimhen: udienza fissata al 15 aprile]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[<p>Papa Leone incontra Lazio e Roma: &quot;Siate ambasciatori dello sport che unisce&quot;</p>
+]]></title>
+            <description><![CDATA[Le delegazioni dei due club in Vaticano alla vigilia del derby di campionato: &quot;Non c&#39;&egrave; vittoria senza rispetto&quot;]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/10-153190019/papa_leone_incontra_lazio_e_roma_siate_ambasciatori_dello_sport_che_unisce/</link>
+            <guid isPermaLink="false">sn:cds:153190019</guid>
+            <category><![CDATA[Lazio]]></category>
+            <category><![CDATA[Roma]]></category>
+            <category><![CDATA[Papa Leone]]></category>
+            <pubDate>Thu, 10 Dec 2026 11:55:31 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/10/114411682-c0cf9031-fbf7-42db-9c51-cd78f5e47077.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/10/114411682-c0cf9031-fbf7-42db-9c51-cd78f5e47077.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/10/114411682-c0cf9031-fbf7-42db-9c51-cd78f5e47077.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Le delegazioni dei due club in Vaticano alla vigilia del derby di campionato: &quot;Non c&#39;&egrave; vittoria senza rispetto&quot;]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[L&#39;arbitro del derby Lazio-Roma &egrave; Maresca. Marcenaro per Napoli-Milan]]></title>
             <description><![CDATA[Ufficiali le scelte per la quindicesima giornata del massimo campionato: tutti i dettagli&nbsp;]]></description>
@@ -514,41 +551,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Il discorso Champions si fa sempre pi&ugrave; complicato]]></dcterms:alternative>
             <dc:creator><![CDATA[Mimmo Ferretti]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Il rilancio nel derby]]></title>
-            <description><![CDATA[La Roma deve ritrovarsi in vista della partita contro la Lazio]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/09-153166613/il_rilancio_nel_derby/</link>
-            <guid isPermaLink="false">sn:cds:153166613</guid>
-            <pubDate>Wed, 09 Dec 2026 09:39:37 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/09/093614503-c7a19af4-ad51-4a4e-b3c6-51639f7f7029.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/09/093614503-c7a19af4-ad51-4a4e-b3c6-51639f7f7029.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>LAPRESSE</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/09/093614503-c7a19af4-ad51-4a4e-b3c6-51639f7f7029.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[La Roma deve ritrovarsi in vista della partita contro la Lazio]]></dcterms:alternative>
-            <dc:creator><![CDATA[Guido D’Ubaldo]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Gattuso, codice da derby: preparazione mentale, disciplina e piano di lavoro]]></title>
-            <description><![CDATA[La corsa alla stracittadina con la Roma parte oggi: ecco i tre punti su cui batter&agrave; l&#39;allenatore della Lazio]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/09-153163634/gattuso_codice_da_derby_preparazione_mentale_disciplina_e_piano_di_lavoro/</link>
-            <guid isPermaLink="false">sn:cds:153163634</guid>
-            <category><![CDATA[Gattuso]]></category>
-            <category><![CDATA[Lazio]]></category>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[derby]]></category>
-            <category><![CDATA[Roma]]></category>
-            <pubDate>Wed, 09 Dec 2026 08:16:01 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/09/075036796-e48d92ba-7238-4cbf-9b63-6134ac7e0244.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/09/075036796-e48d92ba-7238-4cbf-9b63-6134ac7e0244.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>BARTOLETTI</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/09/075036796-e48d92ba-7238-4cbf-9b63-6134ac7e0244.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[La corsa alla stracittadina con la Roma parte oggi: ecco i tre punti su cui batter&agrave; l&#39;allenatore della Lazio]]></dcterms:alternative>
-            <dc:creator><![CDATA[Daniele Rindone]]></dc:creator>
         </item>
     </channel>
 </rss>

@@ -5,7 +5,25 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 11 Dec 2026 11:36:54 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 11 Dec 2026 13:34:12 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[<p>Mancini salta il derby: c&#39;&egrave; lesione alla caviglia, torna nel 2027</p>
+]]></title>
+            <description><![CDATA[Il difensore si &egrave; infortunato nell&#39;allenamento&nbsp;post Champions League e non ci sar&agrave; contro Lazio e Juve]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/11-153219880/mancini_salta_il_derby_c_lesione_alla_caviglia_torna_nel_2027/</link>
+            <guid isPermaLink="false">sn:cds:153219880</guid>
+            <category><![CDATA[Mancini]]></category>
+            <category><![CDATA[Roma]]></category>
+            <pubDate>Fri, 11 Dec 2026 12:31:57 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/11/123010599-5024e5a0-dd04-4724-8204-98b70d1086cd.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/11/123010599-5024e5a0-dd04-4724-8204-98b70d1086cd.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/11/123010599-5024e5a0-dd04-4724-8204-98b70d1086cd.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Il difensore si &egrave; infortunato nell&#39;allenamento&nbsp;post Champions League e non ci sar&agrave; contro Lazio e Juve]]></dcterms:alternative>
+            <dc:creator><![CDATA[Chiara Zucchelli]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Gattuso, dalla multa per chi nominava la Roma alla concentrazione massima: cos&igrave; lo specialista sta preparando il derby]]></title>
             <description><![CDATA[Il diktat a Formello &egrave; scattato prima del match con l&#39;Atalanta: tutti i dettagli&nbsp;]]></description>
@@ -531,25 +549,6 @@
             <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/09/192705451-68afe4a5-5bd2-499c-a849-c5d10ecd6a45.jpg">
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Sospiro di sollievo per il difensore di De Rossi, che dopo alcune settimane di apprensione &egrave; finalmente sulla via della guarigione]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Taylor e Nuno Tavares tornano in gruppo: Gattuso spera nel recupero per il derby con la Roma]]></title>
-            <description><![CDATA[I due calciatori, che avevano saltato le ultime sfide, sono tornati a lavorare con i compagni e puntano alla convicazione]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/09-153176446/taylor_e_nuno_tavares_tornano_in_gruppo_gattuso_spera_nel_recupero_per_il_derby_con_la_roma/</link>
-            <guid isPermaLink="false">sn:cds:153176446</guid>
-            <category><![CDATA[azio]]></category>
-            <category><![CDATA[Nuno Tavares]]></category>
-            <category><![CDATA[Gattuso]]></category>
-            <category><![CDATA[Taylor]]></category>
-            <pubDate>Wed, 09 Dec 2026 18:01:45 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/09/175932530-aff3c3cf-312d-42c4-b8ac-1f844bc9dc21.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/09/175932530-aff3c3cf-312d-42c4-b8ac-1f844bc9dc21.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/09/175932530-aff3c3cf-312d-42c4-b8ac-1f844bc9dc21.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[I due calciatori, che avevano saltato le ultime sfide, sono tornati a lavorare con i compagni e puntano alla convicazione]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
     </channel>

@@ -1,25 +1,25 @@
 {
- "aggiornato": "2026-12-11T21:12:21+00:00",
+ "aggiornato": "2026-12-11T23:11:43+00:00",
  "totale": {
-  "giocate": 65,
-  "vinte": 26,
+  "giocate": 67,
+  "vinte": 28,
   "perse": 39,
-  "aperte": 30,
-  "hit": 0.4,
-  "unita": 6.21,
-  "roi": 0.0956
+  "aperte": 28,
+  "hit": 0.4179,
+  "unita": 7.92,
+  "roi": 0.1181
  },
  "categorie": [
   {
    "cat": "pronostico",
    "nome": "Pronostici partita",
-   "giocate": 30,
-   "vinte": 13,
+   "giocate": 31,
+   "vinte": 14,
    "perse": 17,
-   "aperte": 10,
-   "hit": 0.4333,
-   "unita": -10.37,
-   "roi": -0.3457
+   "aperte": 9,
+   "hit": 0.4516,
+   "unita": -9.87,
+   "roi": -0.3184
   },
   {
    "cat": "tripla_semplice",
@@ -68,13 +68,13 @@
   {
    "cat": "singola",
    "nome": "Singole",
-   "giocate": 12,
-   "vinte": 3,
+   "giocate": 13,
+   "vinte": 4,
    "perse": 9,
-   "aperte": 3,
-   "hit": 0.25,
-   "unita": -5.2,
-   "roi": -0.4333
+   "aperte": 2,
+   "hit": 0.3077,
+   "unita": -4.0,
+   "roi": -0.3077
   },
   {
    "cat": "value",
@@ -146,13 +146,13 @@
  "giornate": [
   {
    "giornata": 15,
-   "giocate": 0,
-   "vinte": 0,
+   "giocate": 2,
+   "vinte": 2,
    "perse": 0,
-   "aperte": 22,
-   "hit": null,
-   "unita": 0,
-   "roi": null
+   "aperte": 20,
+   "hit": 1.0,
+   "unita": 1.7,
+   "roi": 0.85
   },
   {
    "giornata": 14,
@@ -516,10 +516,10 @@
    "mercato": "O2.5",
    "quota": 1.5,
    "p": 0.7256,
-   "esito": null,
-   "profitto": null,
+   "esito": 1,
+   "profitto": 0.5,
    "inizio": "2026-12-11T19:45:00+00:00",
-   "risultato": null
+   "risultato": "2-3"
   },
   {
    "cat": "singola",
@@ -528,10 +528,10 @@
    "mercato": "O3.5",
    "quota": 2.2,
    "p": 0.5196,
-   "esito": null,
-   "profitto": null,
+   "esito": 1,
+   "profitto": 1.2,
    "inizio": "2026-12-11T19:45:00+00:00",
-   "risultato": null
+   "risultato": "2-3"
   },
   {
    "cat": "marcatore",
@@ -543,7 +543,7 @@
    "esito": null,
    "profitto": null,
    "inizio": "2026-12-11T19:45:00+00:00",
-   "risultato": null
+   "risultato": "2-3"
   },
   {
    "cat": "pronostico",

@@ -5,7 +5,44 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 11 Dec 2026 21:06:16 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 11 Dec 2026 23:03:39 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Zaniolo scoppia a piangere sotto la curva dell&#39;Udinese, poi se la prende con i compagni: &quot;Forse non hanno capito...&quot;]]></title>
+            <description><![CDATA[Nicol&ograve; gioca bene e segna contro il Frosinone, poi crolla: &quot;Il primo responsabile sono io e ci metto la faccia, ma qui c&#39;&egrave; gente che non ha capito che lottiamo per la salvezza&quot;]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/udinese/2026/12/11-153230441/zaniolo_scoppia_a_piangere_sotto_la_curva_dell_udinese_poi_se_la_prende_con_i_compagni_forse_non_hanno_capito_/</link>
+            <guid isPermaLink="false">sn:cds:153230441</guid>
+            <category><![CDATA[Zaniolo]]></category>
+            <category><![CDATA[udinesefrosinone]]></category>
+            <pubDate>Fri, 11 Dec 2026 22:51:05 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/11/224543928-82cb3c9e-a33b-4ece-a4b8-663473bb759e.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/11/224543928-82cb3c9e-a33b-4ece-a4b8-663473bb759e.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/11/224543928-82cb3c9e-a33b-4ece-a4b8-663473bb759e.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Nicol&ograve; gioca bene e segna contro il Frosinone, poi crolla: &quot;Il primo responsabile sono io e ci metto la faccia, ma qui c&#39;&egrave; gente che non ha capito che lottiamo per la salvezza&quot;]]></dcterms:alternative>
+            <dc:creator><![CDATA[Chiara Zucchelli]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Frosinone, il volo continua: colpaccio allo scadere in casa dell&#39;Udinese]]></title>
+            <description><![CDATA[Nell&#39;anticipo della 15&ordf; giornata di Serie A, rocambolesco successo per 3-2 dei ciociari, che restano al sesto posto. Friulani increduli e in piena zona retrocessione]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/11-153222992/frosinone_il_volo_continua_colpaccio_allo_scadere_in_casa_dell_udinese/</link>
+            <guid isPermaLink="false">sn:cds:153222992</guid>
+            <category><![CDATA[Frosinone]]></category>
+            <category><![CDATA[Udinese]]></category>
+            <category><![CDATA[Serie A]]></category>
+            <category><![CDATA[Tabellino]]></category>
+            <category><![CDATA[alvini]]></category>
+            <pubDate>Fri, 11 Dec 2026 21:48:22 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/11/214515220-1b3ca4d7-4bac-4b24-a362-de046a16fe64.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/11/214515220-1b3ca4d7-4bac-4b24-a362-de046a16fe64.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>Getty Images</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/11/214515220-1b3ca4d7-4bac-4b24-a362-de046a16fe64.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Nell&#39;anticipo della 15&ordf; giornata di Serie A, rocambolesco successo per 3-2 dei ciociari, che restano al sesto posto. Friulani increduli e in piena zona retrocessione]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Fabregas avverte prima di Como-Bologna: &quot;Abbiamo solo due giorni di recupero, dovremo essere bravi&quot;]]></title>
             <description><![CDATA[Il tecnico lariano elogia la prova di Siviglia contro il Betis e mette in guardia i suoi: ecco cosa ha detto]]></description>
@@ -516,43 +553,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Il presidente vuole punti e altre risposte convincenti gi&agrave; domenica contro i rossoneri. Il tecnico si riprende gli azzurri]]></dcterms:alternative>
             <dc:creator><![CDATA[Fabio Mandarini]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[L&rsquo;arbitro del derby Lazio-Roma, le indiscrezioni: chi pu&ograve; essere il direttore di gara di domenica]]></title>
-            <description><![CDATA[A dirigere la stracittadina potrebbe essere un fischietto campano: Maresca e Guida in pole]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/10-153185470/larbitro_del_derby_lazio-roma_le_indiscrezioni_chi_pu_essere_il_direttore_di_gara_di_domenica/</link>
-            <guid isPermaLink="false">sn:cds:153185470</guid>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[Lazio]]></category>
-            <category><![CDATA[Roma]]></category>
-            <category><![CDATA[Arbitro]]></category>
-            <pubDate>Thu, 10 Dec 2026 06:46:27 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/10/062752517-3f01f357-08db-4c4a-857f-0c99ba0173a8.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/10/062752517-3f01f357-08db-4c4a-857f-0c99ba0173a8.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/10/062752517-3f01f357-08db-4c4a-857f-0c99ba0173a8.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[A dirigere la stracittadina potrebbe essere un fischietto campano: Maresca e Guida in pole]]></dcterms:alternative>
-            <dc:creator><![CDATA[Edmondo Pinna]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Allegri, Ibra e il Milan: una sola verit&agrave;]]></title>
-            <description><![CDATA[Leggi il commento sul rapporto tra l&#39;attuale tecnico del Napoli e il dirigente rossonero]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/10-153185274/allegri_ibra_e_il_milan_una_sola_verit/</link>
-            <guid isPermaLink="false">sn:cds:153185274</guid>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[Ibrahimovic]]></category>
-            <category><![CDATA[Allegri]]></category>
-            <pubDate>Thu, 10 Dec 2026 06:30:30 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/10/054559274-1bab4f86-d48d-4d9a-8770-82d0c5c410e9.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/10/054559274-1bab4f86-d48d-4d9a-8770-82d0c5c410e9.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/10/054559274-1bab4f86-d48d-4d9a-8770-82d0c5c410e9.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Leggi il commento sul rapporto tra l&#39;attuale tecnico del Napoli e il dirigente rossonero]]></dcterms:alternative>
-            <dc:creator><![CDATA[Luca Serafini]]></dc:creator>
         </item>
     </channel>
 </rss>

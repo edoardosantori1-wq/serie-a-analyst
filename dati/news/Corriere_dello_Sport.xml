@@ -5,7 +5,25 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 11 Dec 2026 17:24:09 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 11 Dec 2026 19:16:22 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Fabregas avverte prima di Como-Bologna: &quot;Abbiamo solo due giorni di recupero, dovremo essere bravi&quot;]]></title>
+            <description><![CDATA[Il tecnico lariano elogia la prova di Siviglia contro il Betis e mette in guardia i suoi: ecco cosa ha detto]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/como/2026/12/11-153225120/fabregas_avverte_prima_di_como-bologna_abbiamo_solo_due_giorni_di_recupero_dovremo_essere_bravi/</link>
+            <guid isPermaLink="false">sn:cds:153225120</guid>
+            <category><![CDATA[Como]]></category>
+            <category><![CDATA[Bologna]]></category>
+            <category><![CDATA[Fabregas]]></category>
+            <pubDate>Fri, 11 Dec 2026 18:47:17 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/23/195109469-a872c442-ec7d-499f-a9d2-fcb0d041a287.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/23/195109469-a872c442-ec7d-499f-a9d2-fcb0d041a287.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>L.Canu / Ciamillo</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/23/195109469-a872c442-ec7d-499f-a9d2-fcb0d041a287.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Il tecnico lariano elogia la prova di Siviglia contro il Betis e mette in guardia i suoi: ecco cosa ha detto]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Zaccagni freme in vista del derby: &quot;Lazio-Roma sar&agrave; sempre cos&igrave;, vogliamo vincere&quot;]]></title>
             <description><![CDATA[Il capitano biancoceleste racconta le sue emozioni in vista della stracittadina di domenica: &quot;Un&#39;esperienza che auguro di vivere a tutti i giovani&quot;]]></description>
@@ -138,7 +156,7 @@
         </item>
         <item>
             <title><![CDATA[Dove vedere Udinese-Frosinone in tv? Dazn o Sky, orario]]></title>
-            <description><![CDATA[Al Bluenergy Stadium di Udine si apre la 15esima giornata del campionato di Serie A: le probabili scelte di Zanetti e Alvini]]></description>
+            <description><![CDATA[Al Bluenergy Stadium di Udine si apre la 15esima giornata del campionato di Serie A: le scelte di Zanetti e Alvini]]></description>
             <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/11-153215326/dove_vedere_udinese-frosinone_in_tv_dazn_o_sky_orario/</link>
             <guid isPermaLink="false">sn:cds:153215326</guid>
             <category><![CDATA[Serie A]]></category>
@@ -151,7 +169,7 @@
             </media:content>
             <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/11/080438386-8884d1e5-4a94-42ec-aa6c-b66ac5e7d5c4.jpg">
             </media:thumbnail>
-            <dcterms:alternative><![CDATA[Al Bluenergy Stadium di Udine si apre la 15esima giornata del campionato di Serie A: le probabili scelte di Zanetti e Alvini]]></dcterms:alternative>
+            <dcterms:alternative><![CDATA[Al Bluenergy Stadium di Udine si apre la 15esima giornata del campionato di Serie A: le scelte di Zanetti e Alvini]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
         <item>
@@ -535,24 +553,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Leggi il commento sul rapporto tra l&#39;attuale tecnico del Napoli e il dirigente rossonero]]></dcterms:alternative>
             <dc:creator><![CDATA[Luca Serafini]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Distorsione alla caviglia per Mancini: a rischio il derby con la Lazio]]></title>
-            <description><![CDATA[Il difensore si &egrave; fermato in allenamento. In caso di forfait nella stracittadina, &egrave; pronto Balerdi]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/09-153181661/distorsione_alla_caviglia_per_mancini_a_rischio_il_derby_con_la_lazio/</link>
-            <guid isPermaLink="false">sn:cds:153181661</guid>
-            <category><![CDATA[Roma]]></category>
-            <category><![CDATA[Mancini]]></category>
-            <category><![CDATA[derby]]></category>
-            <pubDate>Wed, 09 Dec 2026 20:51:15 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/09/204846859-1d7cc260-549a-446d-8d23-89d8b98227e4.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/09/204846859-1d7cc260-549a-446d-8d23-89d8b98227e4.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>BARTOLETTI</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/09/204846859-1d7cc260-549a-446d-8d23-89d8b98227e4.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il difensore si &egrave; fermato in allenamento. In caso di forfait nella stracittadina, &egrave; pronto Balerdi]]></dcterms:alternative>
-            <dc:creator><![CDATA[Giorgio Marota]]></dc:creator>
         </item>
     </channel>
 </rss>

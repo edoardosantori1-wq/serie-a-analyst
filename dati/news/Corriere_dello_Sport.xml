@@ -5,7 +5,28 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 11 Dec 2026 15:38:15 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 11 Dec 2026 17:24:09 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Zaccagni freme in vista del derby: &quot;Lazio-Roma sar&agrave; sempre cos&igrave;, vogliamo vincere&quot;]]></title>
+            <description><![CDATA[Il capitano biancoceleste racconta le sue emozioni in vista della stracittadina di domenica: &quot;Un&#39;esperienza che auguro di vivere a tutti i giovani&quot;]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/11-153221300/zaccagni_frema_in_vista_del_derby_lazio-roma_sar_sempre_cos_vogliamo_vincere/</link>
+            <guid isPermaLink="false">sn:cds:153221300</guid>
+            <category><![CDATA[zaccagni]]></category>
+            <category><![CDATA[Lazio]]></category>
+            <category><![CDATA[Roma]]></category>
+            <category><![CDATA[derby]]></category>
+            <category><![CDATA[Lazio-Roma]]></category>
+            <category><![CDATA[Serie A]]></category>
+            <pubDate>Fri, 11 Dec 2026 16:08:00 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/11/155350958-6205f446-37a7-498f-a292-a7ec625b2b95.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/11/155350958-6205f446-37a7-498f-a292-a7ec625b2b95.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/11/155350958-6205f446-37a7-498f-a292-a7ec625b2b95.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Il capitano biancoceleste racconta le sue emozioni in vista della stracittadina di domenica: &quot;Un&#39;esperienza che auguro di vivere a tutti i giovani&quot;]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[<p>Mancini salta il derby: c&#39;&egrave; lesione alla caviglia, torna nel 2027</p>
 ]]></title>
@@ -532,24 +553,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Il difensore si &egrave; fermato in allenamento. In caso di forfait nella stracittadina, &egrave; pronto Balerdi]]></dcterms:alternative>
             <dc:creator><![CDATA[Giorgio Marota]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Dal sospetto di meningite al doppio ricovero, cosa &egrave; successo a Leo Ostigard del Genoa]]></title>
-            <description><![CDATA[Sospiro di sollievo per il difensore di De Rossi, che dopo alcune settimane di apprensione &egrave; finalmente sulla via della guarigione]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/genoa/2026/12/09-153178467/dal_sospetto_di_meningite_al_doppio_ricovero_cosa_successo_a_leo_ostigard_del_genoa/</link>
-            <guid isPermaLink="false">sn:cds:153178467</guid>
-            <category><![CDATA[Genoa]]></category>
-            <category><![CDATA[Ostigard]]></category>
-            <category><![CDATA[De Rossi]]></category>
-            <pubDate>Wed, 09 Dec 2026 19:40:11 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/09/192705451-68afe4a5-5bd2-499c-a849-c5d10ecd6a45.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/09/192705451-68afe4a5-5bd2-499c-a849-c5d10ecd6a45.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/09/192705451-68afe4a5-5bd2-499c-a849-c5d10ecd6a45.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Sospiro di sollievo per il difensore di De Rossi, che dopo alcune settimane di apprensione &egrave; finalmente sulla via della guarigione]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
     </channel>
 </rss>

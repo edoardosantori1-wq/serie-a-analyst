@@ -5,7 +5,26 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 11 Dec 2026 09:47:18 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 11 Dec 2026 11:36:54 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Gattuso, dalla multa per chi nominava la Roma alla concentrazione massima: cos&igrave; lo specialista sta preparando il derby]]></title>
+            <description><![CDATA[Il diktat a Formello &egrave; scattato prima del match con l&#39;Atalanta: tutti i dettagli&nbsp;]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/11-153218022/gattuso_dalla_multa_per_chi_nominava_la_roma_alla_concentrazione_massima_cos_lo_specialista_sta_preparando_il_derby/</link>
+            <guid isPermaLink="false">sn:cds:153218022</guid>
+            <category><![CDATA[Gattuso]]></category>
+            <category><![CDATA[Roma]]></category>
+            <category><![CDATA[Lazio]]></category>
+            <category><![CDATA[derby]]></category>
+            <pubDate>Fri, 11 Dec 2026 10:58:16 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/11/104937632-e8842c39-f6b0-43d2-b3e0-1b6aa51f7ffd.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/11/104937632-e8842c39-f6b0-43d2-b3e0-1b6aa51f7ffd.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/11/104937632-e8842c39-f6b0-43d2-b3e0-1b6aa51f7ffd.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Il diktat a Formello &egrave; scattato prima del match con l&#39;Atalanta: tutti i dettagli&nbsp;]]></dcterms:alternative>
+            <dc:creator><![CDATA[Carlo Roscito ]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Cardinale su Allegri: &quot;Max &egrave; il migliore, lo amiamo&quot;]]></title>
             <description><![CDATA[Le dichiarazioni rilasciate dal numero uno di RedBird a margine della vittoria in Europa League contro il Sunderland: domenica c&#39;&egrave; Napoli-Milan]]></description>
@@ -531,27 +550,6 @@
             <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/09/175932530-aff3c3cf-312d-42c4-b8ac-1f844bc9dc21.jpg">
             </media:thumbnail>
             <dcterms:alternative><![CDATA[I due calciatori, che avevano saltato le ultime sfide, sono tornati a lavorare con i compagni e puntano alla convicazione]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Fonseca &quot;dimentica&quot; lo Sporting, la previsione sul derby &egrave; chiarissima: &quot;A fine partita la Roma sar&agrave; prima&quot;]]></title>
-            <description><![CDATA[Dopo il pari a reti inviolate in Champions League il tecnico dei portoghesi si &egrave; proiettato all&#39;attesissima sfida tra i giallorossi e la Lazio]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/09-153174258/fonseca_dimentica_lo_sporting_la_previsione_sul_derby_chiarissima_a_fine_partita_la_roma_sar_prima/</link>
-            <guid isPermaLink="false">sn:cds:153174258</guid>
-            <category><![CDATA[Fonseca]]></category>
-            <category><![CDATA[Lazio-Roma]]></category>
-            <category><![CDATA[derby]]></category>
-            <category><![CDATA[Roma]]></category>
-            <category><![CDATA[Gattuso]]></category>
-            <category><![CDATA[Gasperini]]></category>
-            <pubDate>Wed, 09 Dec 2026 16:57:46 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/09/163554795-60eda4d2-2611-4e96-8fa5-e18f36bad905.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/09/163554795-60eda4d2-2611-4e96-8fa5-e18f36bad905.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/09/163554795-60eda4d2-2611-4e96-8fa5-e18f36bad905.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Dopo il pari a reti inviolate in Champions League il tecnico dei portoghesi si &egrave; proiettato all&#39;attesissima sfida tra i giallorossi e la Lazio]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
     </channel>

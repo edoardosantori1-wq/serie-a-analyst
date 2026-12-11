@@ -1,1 +1,38 @@
-[]
+[
+ {
+  "squadra": "Fiorentina",
+  "vecchio": "Fabio Grosso",
+  "nuovo": "Paolo Vanoli",
+  "rilevato": "2026-12-11T09:52:31+00:00"
+ },
+ {
+  "squadra": "Bologna",
+  "vecchio": "Domenico Tedesco",
+  "nuovo": "Raffaele Palladino",
+  "rilevato": "2026-12-11T09:52:31+00:00"
+ },
+ {
+  "squadra": "Parma",
+  "vecchio": "Carlos Cuesta",
+  "nuovo": "Alberto Gilardino",
+  "rilevato": "2026-12-11T09:52:31+00:00"
+ },
+ {
+  "squadra": "Udinese",
+  "vecchio": "Kosta Runjaić",
+  "nuovo": "Paolo Zanetti",
+  "rilevato": "2026-12-11T09:52:31+00:00"
+ },
+ {
+  "squadra": "Venezia",
+  "vecchio": "Giovanni Stroppa",
+  "nuovo": "Davide  Nicola",
+  "rilevato": "2026-12-11T09:52:31+00:00"
+ },
+ {
+  "squadra": "Sassuolo",
+  "vecchio": "Alberto Aquilani",
+  "nuovo": "Roberto D'Aversa",
+  "rilevato": "2026-12-11T09:52:31+00:00"
+ }
+]

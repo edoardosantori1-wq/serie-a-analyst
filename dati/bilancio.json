@@ -1,10 +1,10 @@
 {
- "aggiornato": "2026-12-11T07:50:54+00:00",
+ "aggiornato": "2026-12-11T09:57:04+00:00",
  "totale": {
   "giocate": 65,
   "vinte": 26,
   "perse": 39,
-  "aperte": 8,
+  "aperte": 30,
   "hit": 0.4,
   "unita": 6.21,
   "roi": 0.0956
@@ -16,7 +16,7 @@
    "giocate": 30,
    "vinte": 13,
    "perse": 17,
-   "aperte": 0,
+   "aperte": 10,
    "hit": 0.4333,
    "unita": -10.37,
    "roi": -0.3457
@@ -27,7 +27,7 @@
    "giocate": 6,
    "vinte": 2,
    "perse": 4,
-   "aperte": 0,
+   "aperte": 2,
    "hit": 0.3333,
    "unita": -2.1,
    "roi": -0.3502
@@ -38,7 +38,7 @@
    "giocate": 6,
    "vinte": 1,
    "perse": 5,
-   "aperte": 0,
+   "aperte": 2,
    "hit": 0.1667,
    "unita": -1.35,
    "roi": -0.2257
@@ -49,7 +49,7 @@
    "giocate": 5,
    "vinte": 2,
    "perse": 3,
-   "aperte": 0,
+   "aperte": 1,
    "hit": 0.4,
    "unita": 20.39,
    "roi": 4.078
@@ -60,7 +60,7 @@
    "giocate": 4,
    "vinte": 3,
    "perse": 1,
-   "aperte": 8,
+   "aperte": 12,
    "hit": 0.75,
    "unita": 2.2,
    "roi": 0.55
@@ -71,7 +71,7 @@
    "giocate": 12,
    "vinte": 3,
    "perse": 9,
-   "aperte": 0,
+   "aperte": 3,
    "hit": 0.25,
    "unita": -5.2,
    "roi": -0.4333
@@ -145,6 +145,16 @@
  ],
  "giornate": [
   {
+   "giornata": 15,
+   "giocate": 0,
+   "vinte": 0,
+   "perse": 0,
+   "aperte": 22,
+   "hit": null,
+   "unita": 0,
+   "roi": null
+  },
+  {
    "giornata": 14,
    "giocate": 21,
    "vinte": 9,
@@ -176,6 +186,365 @@
   }
  ],
  "giocate": [
+  {
+   "cat": "pronostico",
+   "giornata": 15,
+   "desc": "Juventus-Monza",
+   "mercato": "O2.5",
+   "quota": 1.65,
+   "p": 0.6307,
+   "esito": null,
+   "profitto": null,
+   "inizio": "2026-12-14T19:45:00+00:00",
+   "risultato": null
+  },
+  {
+   "cat": "pronostico",
+   "giornata": 15,
+   "desc": "Atalanta-Genoa",
+   "mercato": "1",
+   "quota": 1.8,
+   "p": 0.5784,
+   "esito": null,
+   "profitto": null,
+   "inizio": "2026-12-14T17:30:00+00:00",
+   "risultato": null
+  },
+  {
+   "cat": "marcatore",
+   "giornata": 15,
+   "desc": "Atalanta-Genoa",
+   "mercato": "SCORER:Nikola Krstovic",
+   "quota": 1.82,
+   "p": 0.502,
+   "esito": null,
+   "profitto": null,
+   "inizio": "2026-12-14T17:30:00+00:00",
+   "risultato": null
+  },
+  {
+   "cat": "pronostico",
+   "giornata": 15,
+   "desc": "Napoli-Milan",
+   "mercato": "X2",
+   "quota": 1.6,
+   "p": 0.5943,
+   "esito": null,
+   "profitto": null,
+   "inizio": "2026-12-13T19:45:00+00:00",
+   "risultato": null
+  },
+  {
+   "cat": "tripla_semplice",
+   "giornata": 15,
+   "desc": "Tripla semplice domenica",
+   "mercato": "Lazio-Roma: O1.5 · Inter-Torino: 1 · Napoli-Milan: A_O0.5",
+   "quota": 1.83,
+   "p": null,
+   "esito": null,
+   "profitto": null,
+   "inizio": "2026-12-13T19:45:00+00:00",
+   "dettaglio": [
+    {
+     "partita": "Lazio-Roma",
+     "mercato": "O1.5",
+     "esito": null,
+     "risultato": null
+    },
+    {
+     "partita": "Inter-Torino",
+     "mercato": "1",
+     "esito": null,
+     "risultato": null
+    },
+    {
+     "partita": "Napoli-Milan",
+     "mercato": "A_O0.5",
+     "esito": null,
+     "risultato": null
+    }
+   ]
+  },
+  {
+   "cat": "tripla_aggressiva",
+   "giornata": 15,
+   "desc": "Tripla aggressiva domenica",
+   "mercato": "Lazio-Roma: C:1X + Over 1.5 · Parma-Fiorentina: C:1X + Over 1.5 · Napoli-Milan: C:X2 + Over 1.5",
+   "quota": 14.28,
+   "p": null,
+   "esito": null,
+   "profitto": null,
+   "inizio": "2026-12-13T19:45:00+00:00",
+   "dettaglio": [
+    {
+     "partita": "Lazio-Roma",
+     "mercato": "C:1X + Over 1.5",
+     "esito": null,
+     "risultato": null
+    },
+    {
+     "partita": "Parma-Fiorentina",
+     "mercato": "C:1X + Over 1.5",
+     "esito": null,
+     "risultato": null
+    },
+    {
+     "partita": "Napoli-Milan",
+     "mercato": "C:X2 + Over 1.5",
+     "esito": null,
+     "risultato": null
+    }
+   ]
+  },
+  {
+   "cat": "pronostico",
+   "giornata": 15,
+   "desc": "Parma-Fiorentina",
+   "mercato": "1X",
+   "quota": 2.3,
+   "p": 0.556,
+   "esito": null,
+   "profitto": null,
+   "inizio": "2026-12-13T17:00:00+00:00",
+   "risultato": null
+  },
+  {
+   "cat": "singola",
+   "giornata": 15,
+   "desc": "Parma-Fiorentina",
+   "mercato": "DNB1",
+   "quota": 4.1,
+   "p": 0.3924,
+   "esito": null,
+   "profitto": null,
+   "inizio": "2026-12-13T17:00:00+00:00",
+   "risultato": null
+  },
+  {
+   "cat": "tripla_media",
+   "giornata": 15,
+   "desc": "Tripla media domenica",
+   "mercato": "Lazio-Roma: 1X · Inter-Torino: O2.5 · Parma-Fiorentina: 1X",
+   "quota": 5.43,
+   "p": null,
+   "esito": null,
+   "profitto": null,
+   "inizio": "2026-12-13T17:00:00+00:00",
+   "dettaglio": [
+    {
+     "partita": "Lazio-Roma",
+     "mercato": "1X",
+     "esito": null,
+     "risultato": null
+    },
+    {
+     "partita": "Inter-Torino",
+     "mercato": "O2.5",
+     "esito": null,
+     "risultato": null
+    },
+    {
+     "partita": "Parma-Fiorentina",
+     "mercato": "1X",
+     "esito": null,
+     "risultato": null
+    }
+   ]
+  },
+  {
+   "cat": "pronostico",
+   "giornata": 15,
+   "desc": "Inter-Torino",
+   "mercato": "O2.5",
+   "quota": 1.35,
+   "p": 0.7094,
+   "esito": null,
+   "profitto": null,
+   "inizio": "2026-12-13T14:00:00+00:00",
+   "risultato": null
+  },
+  {
+   "cat": "marcatore",
+   "giornata": 15,
+   "desc": "Inter-Torino",
+   "mercato": "SCORER:Marcus Thuram",
+   "quota": 1.48,
+   "p": 0.4691,
+   "esito": null,
+   "profitto": null,
+   "inizio": "2026-12-13T14:00:00+00:00",
+   "risultato": null
+  },
+  {
+   "cat": "pronostico",
+   "giornata": 15,
+   "desc": "Lazio-Roma",
+   "mercato": "1X",
+   "quota": 1.75,
+   "p": 0.5628,
+   "esito": null,
+   "profitto": null,
+   "inizio": "2026-12-13T11:30:00+00:00",
+   "risultato": null
+  },
+  {
+   "cat": "marcatore",
+   "giornata": 15,
+   "desc": "Lazio-Roma",
+   "mercato": "SCORER:Donyell Malen",
+   "quota": 1.69,
+   "p": 0.4803,
+   "esito": null,
+   "profitto": null,
+   "inizio": "2026-12-13T11:30:00+00:00",
+   "risultato": null
+  },
+  {
+   "cat": "pronostico",
+   "giornata": 15,
+   "desc": "Como-Bologna",
+   "mercato": "A_O0.5",
+   "quota": 1.52,
+   "p": 0.6428,
+   "esito": null,
+   "profitto": null,
+   "inizio": "2026-12-12T19:45:00+00:00",
+   "risultato": null
+  },
+  {
+   "cat": "tripla_semplice",
+   "giornata": 15,
+   "desc": "Tripla semplice sabato",
+   "mercato": "Cagliari-Venezia: H_O0.5 · Lecce-Sassuolo: O1.5 · Como-Bologna: O1.5",
+   "quota": 1.91,
+   "p": null,
+   "esito": null,
+   "profitto": null,
+   "inizio": "2026-12-12T19:45:00+00:00",
+   "dettaglio": [
+    {
+     "partita": "Cagliari-Venezia",
+     "mercato": "H_O0.5",
+     "esito": null,
+     "risultato": null
+    },
+    {
+     "partita": "Lecce-Sassuolo",
+     "mercato": "O1.5",
+     "esito": null,
+     "risultato": null
+    },
+    {
+     "partita": "Como-Bologna",
+     "mercato": "O1.5",
+     "esito": null,
+     "risultato": null
+    }
+   ]
+  },
+  {
+   "cat": "tripla_media",
+   "giornata": 15,
+   "desc": "Tripla media sabato",
+   "mercato": "Cagliari-Venezia: DNB1 · Lecce-Sassuolo: 12 · Como-Bologna: X2",
+   "quota": 5.21,
+   "p": null,
+   "esito": null,
+   "profitto": null,
+   "inizio": "2026-12-12T19:45:00+00:00",
+   "dettaglio": [
+    {
+     "partita": "Cagliari-Venezia",
+     "mercato": "DNB1",
+     "esito": null,
+     "risultato": null
+    },
+    {
+     "partita": "Lecce-Sassuolo",
+     "mercato": "12",
+     "esito": null,
+     "risultato": null
+    },
+    {
+     "partita": "Como-Bologna",
+     "mercato": "X2",
+     "esito": null,
+     "risultato": null
+    }
+   ]
+  },
+  {
+   "cat": "pronostico",
+   "giornata": 15,
+   "desc": "Lecce-Sassuolo",
+   "mercato": "O2.5",
+   "quota": 1.75,
+   "p": 0.56,
+   "esito": null,
+   "profitto": null,
+   "inizio": "2026-12-12T17:00:00+00:00",
+   "risultato": null
+  },
+  {
+   "cat": "pronostico",
+   "giornata": 15,
+   "desc": "Cagliari-Venezia",
+   "mercato": "DNB1",
+   "quota": 1.78,
+   "p": 0.6676,
+   "esito": null,
+   "profitto": null,
+   "inizio": "2026-12-12T14:00:00+00:00",
+   "risultato": null
+  },
+  {
+   "cat": "singola",
+   "giornata": 15,
+   "desc": "Cagliari-Venezia",
+   "mercato": "1",
+   "quota": 2.6,
+   "p": 0.4934,
+   "esito": null,
+   "profitto": null,
+   "inizio": "2026-12-12T14:00:00+00:00",
+   "risultato": null
+  },
+  {
+   "cat": "pronostico",
+   "giornata": 15,
+   "desc": "Udinese-Frosinone",
+   "mercato": "O2.5",
+   "quota": 1.5,
+   "p": 0.7256,
+   "esito": null,
+   "profitto": null,
+   "inizio": "2026-12-11T19:45:00+00:00",
+   "risultato": null
+  },
+  {
+   "cat": "singola",
+   "giornata": 15,
+   "desc": "Udinese-Frosinone",
+   "mercato": "O3.5",
+   "quota": 2.2,
+   "p": 0.5196,
+   "esito": null,
+   "profitto": null,
+   "inizio": "2026-12-11T19:45:00+00:00",
+   "risultato": null
+  },
+  {
+   "cat": "marcatore",
+   "giornata": 15,
+   "desc": "Udinese-Frosinone",
+   "mercato": "SCORER:Antonio Raimondo",
+   "quota": 2.3,
+   "p": 0.5025,
+   "esito": null,
+   "profitto": null,
+   "inizio": "2026-12-11T19:45:00+00:00",
+   "risultato": null
+  },
   {
    "cat": "pronostico",
    "giornata": 14,

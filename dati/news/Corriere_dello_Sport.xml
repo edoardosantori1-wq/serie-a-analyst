@@ -5,7 +5,25 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 12 Dec 2026 09:19:06 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 12 Dec 2026 10:58:48 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Da Montuori a Batistuta e Nico Gonzalez: la Fiorentina balla ancora il tango con Pellegrino]]></title>
+            <description><![CDATA[L&#39;attaccante riallaccia un legame stretto da mezzo secolo tra le reti viola e i calciatori argentini]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/fiorentina/2026/12/12-153236129/da_montuori_a_batistuta_e_nico_gonzalez_la_fiorentina_balla_ancora_il_tango_con_pellegrino/</link>
+            <guid isPermaLink="false">sn:cds:153236129</guid>
+            <category><![CDATA[Fiorentina]]></category>
+            <category><![CDATA[oggi]]></category>
+            <category><![CDATA[Pellegrino]]></category>
+            <pubDate>Sat, 12 Dec 2026 09:19:02 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/12/090912346-04ae101d-40e5-4c6e-80c1-2314b72e2395.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/12/090912346-04ae101d-40e5-4c6e-80c1-2314b72e2395.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/12/090912346-04ae101d-40e5-4c6e-80c1-2314b72e2395.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[L&#39;attaccante riallaccia un legame stretto da mezzo secolo tra le reti viola e i calciatori argentini]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Milan, lo scudetto non &egrave; proibito: la serie di Amorim ha fatto ripartire il club]]></title>
             <description><![CDATA[Compresa l&rsquo;Europa, i successi sono 7 nelle ultime 8 partite. Cimque vittorie di fila in campionato. Il ruolo di Cardinale, il mercato. E il derby]]></description>
@@ -50,11 +68,11 @@
             <category><![CDATA[bisseck]]></category>
             <category><![CDATA[Inter]]></category>
             <pubDate>Sat, 12 Dec 2026 08:57:14 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/12/085507641-4128cabd-3e9b-4a13-b2ad-5552e7ed58f7.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/12/085507641-4128cabd-3e9b-4a13-b2ad-5552e7ed58f7.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Inter via Getty Images</media:credit>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/12/103719531-17209c79-6876-4b21-b147-e3298303937b.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/12/103719531-17209c79-6876-4b21-b147-e3298303937b.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
             </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/12/085507641-4128cabd-3e9b-4a13-b2ad-5552e7ed58f7.jpg">
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/12/103719531-17209c79-6876-4b21-b147-e3298303937b.jpg">
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Momenti di grande paura per il difensore nerazzurro, che&nbsp;la scorsa notte, a Milano, ha abbattuto un palo della luce con la sua auto]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
@@ -540,24 +558,6 @@
             <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/10/191930535-8ac52978-42aa-474d-8799-878fa116c888.jpg">
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Il presidente dell&#39;Inter ha parlato dopo la sconfitta in Champions League contro il Borussia Dortmund in occasione della cena di Natale del club nerazzurro]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Il Napoli rinviato a giudizio a Roma per falso in bilancio: la posizione verr&agrave; riunita con quella di De Laurentiis e Chiavelli gi&agrave; a processo]]></title>
-            <description><![CDATA[Il gup di Roma manda a processo anche il club per le presunte plusvalenze fittizie su Manolas e Osimhen: udienza fissata al 15 aprile]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/10-153190961/il_napoli_rinviato_a_giudizio_a_roma_per_falso_in_bilancio_la_posizione_verr_riunita_con_quella_di_de_laurentiis_e_chiavell/</link>
-            <guid isPermaLink="false">sn:cds:153190961</guid>
-            <category><![CDATA[napoli]]></category>
-            <category><![CDATA[De Laurentiis]]></category>
-            <category><![CDATA[Chiavelli]]></category>
-            <pubDate>Thu, 10 Dec 2026 12:14:45 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/09/23/172822981-1d953553-2678-46bc-8493-58380279fd93.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/09/23/172822981-1d953553-2678-46bc-8493-58380279fd93.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>ANSA</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/09/23/172822981-1d953553-2678-46bc-8493-58380279fd93.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il gup di Roma manda a processo anche il club per le presunte plusvalenze fittizie su Manolas e Osimhen: udienza fissata al 15 aprile]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
     </channel>

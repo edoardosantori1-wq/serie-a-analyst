@@ -1,129 +1,7 @@
 {
- "aggiornato": "2026-12-12T11:07:55+00:00",
+ "aggiornato": "2026-12-12T13:20:08+00:00",
  "giornata": 15,
  "partite": [
-  {
-   "id": 558491,
-   "inizio": "2026-12-11T19:45:00Z",
-   "casa": "Udinese",
-   "ospite": "Frosinone",
-   "stat": {
-    "corner": {
-     "etichetta": "Calci d'angolo",
-     "casa": 6.36,
-     "ospite": 7.38,
-     "totale": 13.74,
-     "linee": [
-      {
-       "linea": 7.5,
-       "p_over": 0.8739,
-       "giusta_over": 1.14,
-       "giusta_under": 7.93
-      },
-      {
-       "linea": 8.5,
-       "p_over": 0.82,
-       "giusta_over": 1.22,
-       "giusta_under": 5.56
-      },
-      {
-       "linea": 9.5,
-       "p_over": 0.7577,
-       "giusta_over": 1.32,
-       "giusta_under": 4.13
-      },
-      {
-       "linea": 10.5,
-       "p_over": 0.6892,
-       "giusta_over": 1.45,
-       "giusta_under": 3.22
-      },
-      {
-       "linea": 11.5,
-       "p_over": 0.6171,
-       "giusta_over": 1.62,
-       "giusta_under": 2.61
-      }
-     ]
-    },
-    "tiri_porta": {
-     "etichetta": "Tiri in porta",
-     "casa": 6.16,
-     "ospite": 7.15,
-     "totale": 13.31,
-     "linee": [
-      {
-       "linea": 6.5,
-       "p_over": 0.9076,
-       "giusta_over": 1.1,
-       "giusta_under": 10.82
-      },
-      {
-       "linea": 7.5,
-       "p_over": 0.8598,
-       "giusta_over": 1.16,
-       "giusta_under": 7.13
-      },
-      {
-       "linea": 8.5,
-       "p_over": 0.8018,
-       "giusta_over": 1.25,
-       "giusta_under": 5.04
-      },
-      {
-       "linea": 9.5,
-       "p_over": 0.7356,
-       "giusta_over": 1.36,
-       "giusta_under": 3.78
-      },
-      {
-       "linea": 10.5,
-       "p_over": 0.6638,
-       "giusta_over": 1.51,
-       "giusta_under": 2.97
-      }
-     ]
-    },
-    "cartellini": {
-     "etichetta": "Cartellini",
-     "casa": 1.86,
-     "ospite": 1.33,
-     "totale": 3.19,
-     "linee": [
-      {
-       "linea": 2.5,
-       "p_over": 0.5953,
-       "giusta_over": 1.68,
-       "giusta_under": 2.47
-      },
-      {
-       "linea": 3.5,
-       "p_over": 0.3913,
-       "giusta_over": 2.56,
-       "giusta_under": 1.64
-      },
-      {
-       "linea": 4.5,
-       "p_over": 0.2302,
-       "giusta_over": 4.34,
-       "giusta_under": 1.3
-      },
-      {
-       "linea": 5.5,
-       "p_over": 0.1229,
-       "giusta_over": 8.14,
-       "giusta_under": 1.14
-      },
-      {
-       "linea": 6.5,
-       "p_over": 0.0603,
-       "giusta_over": 16.57,
-       "giusta_under": 1.06
-      }
-     ]
-    }
-   }
-  },
   {
    "id": 558494,
    "inizio": "2026-12-12T14:00:00Z",
@@ -147,27 +25,27 @@
        "p_over": 0.5793,
        "giusta_over": 1.73,
        "giusta_under": 2.38,
-       "pin_over": 1.598,
+       "pin_over": 1.602,
        "pin_under": 2.31,
-       "p_pin": 0.5911
+       "p_pin": 0.5905
       },
       {
        "linea": 9.5,
        "p_over": 0.486,
        "giusta_over": 2.06,
        "giusta_under": 1.95,
-       "pin_over": 2.0,
+       "pin_over": 2.01,
        "pin_under": 1.84,
-       "p_pin": 0.4792
+       "p_pin": 0.4779
       },
       {
        "linea": 10.5,
        "p_over": 0.398,
        "giusta_over": 2.51,
        "giusta_under": 1.66,
-       "pin_over": 2.54,
-       "pin_under": 1.502,
-       "p_pin": 0.3716
+       "pin_over": 2.55,
+       "pin_under": 1.5,
+       "p_pin": 0.3704
       },
       {
        "linea": 11.5,
@@ -409,27 +287,27 @@
        "p_over": 0.5211,
        "giusta_over": 1.92,
        "giusta_under": 2.09,
-       "pin_over": 1.546,
-       "pin_under": 2.4,
-       "p_pin": 0.6082
+       "pin_over": 1.555,
+       "pin_under": 2.41,
+       "p_pin": 0.6078
       },
       {
        "linea": 9.5,
        "p_over": 0.4272,
        "giusta_over": 2.34,
        "giusta_under": 1.75,
-       "pin_over": 1.952,
-       "pin_under": 1.877,
-       "p_pin": 0.4902
+       "pin_over": 1.961,
+       "pin_under": 1.884,
+       "p_pin": 0.49
       },
       {
        "linea": 10.5,
        "p_over": 0.3418,
        "giusta_over": 2.93,
        "giusta_under": 1.52,
-       "pin_over": 2.45,
-       "pin_under": 1.523,
-       "p_pin": 0.3833
+       "pin_over": 2.47,
+       "pin_under": 1.531,
+       "p_pin": 0.3827
       },
       {
        "linea": 11.5,
@@ -550,8 +428,8 @@
        "giusta_over": 2.28,
        "giusta_under": 1.78,
        "pin_over": 1.9,
-       "pin_under": 1.925,
-       "p_pin": 0.5033
+       "pin_under": 1.934,
+       "p_pin": 0.5044
       },
       {
        "linea": 10.5,

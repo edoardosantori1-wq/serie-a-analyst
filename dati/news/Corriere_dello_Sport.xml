@@ -5,7 +5,61 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 12 Dec 2026 10:58:48 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 12 Dec 2026 13:15:25 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Sale l&rsquo;attesa per Lazio-Roma: il derby &egrave; solo su DAZN, anche in modalit&agrave; gratuita]]></title>
+            <description><![CDATA[La stracittadina della capitale in esclusiva e gratis sui canali di DAZN]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/12-153238961/sale_lattesa_per_lazio-roma_il_derby_solo_su_dazn_anche_in_modalit_gratuita/</link>
+            <guid isPermaLink="false">sn:cds:153238961</guid>
+            <pubDate>Sat, 12 Dec 2026 12:39:36 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/12/063328728-09d5d35c-a6be-49f6-8f0c-365a0a1089a2.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/12/063328728-09d5d35c-a6be-49f6-8f0c-365a0a1089a2.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>AS Roma via Getty Images</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/12/063328728-09d5d35c-a6be-49f6-8f0c-365a0a1089a2.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[La stracittadina della capitale in esclusiva e gratis sui canali di DAZN]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Gattuso LIVE, segui in diretta la conferenza dell&#39;allenatore della Lazio prima del derby]]></title>
+            <description><![CDATA[Le parole del tecnico biancoceleste in tempo reale alla vigilia della partita contro la Roma]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/12-153238702/gattuso_live_segui_in_diretta_la_conferenza_dell_allenatore_della_lazio_prima_del_derby/</link>
+            <guid isPermaLink="false">sn:cds:153238702</guid>
+            <pubDate>Sat, 12 Dec 2026 12:30:56 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/12/122005568-b78e19e0-182e-45b6-8294-29e08f643829.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/12/122005568-b78e19e0-182e-45b6-8294-29e08f643829.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/12/122005568-b78e19e0-182e-45b6-8294-29e08f643829.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Le parole del tecnico biancoceleste in tempo reale alla vigilia della partita contro la Roma]]></dcterms:alternative>
+            <dc:creator><![CDATA[Michele Marchetti]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Gasperini: &quot;Mancini sfortunato, sar&agrave; un derby speciale. La Roma non &egrave; in calo e la Lazio voglio affrontarla al meglio&quot;]]></title>
+            <description><![CDATA[<p>Le parole dell&#39;allenatore giallorosso alla vigilia della sfida con la Lazio all&#39;Olimpico. Tutti gli aggiornamenti in tempo reale</p>
+
+<p>&nbsp;</p>
+]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/12-153237722/gasperini_diretta_segui_la_conferenza_del_tecnico_della_roma_prima_del_derby_live/</link>
+            <guid isPermaLink="false">sn:cds:153237722</guid>
+            <category><![CDATA[Roma]]></category>
+            <category><![CDATA[Lazio-Roma]]></category>
+            <category><![CDATA[derby]]></category>
+            <pubDate>Sat, 12 Dec 2026 11:30:00 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/12/110309882-f564e3e0-1981-4816-99b7-bddd8c58e57e.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/12/110309882-f564e3e0-1981-4816-99b7-bddd8c58e57e.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>AS Roma via Getty Images</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/12/110309882-f564e3e0-1981-4816-99b7-bddd8c58e57e.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[<p>Le parole dell&#39;allenatore giallorosso alla vigilia della sfida con la Lazio all&#39;Olimpico. Tutti gli aggiornamenti in tempo reale</p>
+
+<p>&nbsp;</p>
+]]></dcterms:alternative>
+            <dc:creator><![CDATA[Valerio Minutiello]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Da Montuori a Batistuta e Nico Gonzalez: la Fiorentina balla ancora il tango con Pellegrino]]></title>
             <description><![CDATA[L&#39;attaccante riallaccia un legame stretto da mezzo secolo tra le reti viola e i calciatori argentini]]></description>
@@ -505,60 +559,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[A Dortmund &egrave; entrato dopo 23 minuti offrendo una prestazione di qualit&agrave; e personalit&agrave;. Ora si gioca le sue carte per restare&nbsp; &nbsp;]]></dcterms:alternative>
             <dc:creator><![CDATA[Daniele Vitiello]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[La notte di Allegri: prover&agrave; a battere il suo passato per spazzare via le tensioni con il Napoli]]></title>
-            <description><![CDATA[Una sera da romanzo al Maradona: 6 mesi dopo la brusca rottura. In Napoli-Milan c&rsquo;&egrave; tutto Max. Sei giorni fa De Laurentiis voleva rompere ma lui cerca punti e nuove certezze &nbsp;]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/11-153213428/la_notte_di_allegri_prover_a_battere_il_suo_passato_per_spazzare_via_le_tensioni_con_il_napoli/</link>
-            <guid isPermaLink="false">sn:cds:153213428</guid>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[napoli]]></category>
-            <category><![CDATA[Allegri]]></category>
-            <pubDate>Fri, 11 Dec 2026 06:59:47 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/11/063942641-c45b9270-14ba-41ce-aaae-679b9f9f1c2a.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/11/063942641-c45b9270-14ba-41ce-aaae-679b9f9f1c2a.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>LAPRESSE</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/11/063942641-c45b9270-14ba-41ce-aaae-679b9f9f1c2a.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Una sera da romanzo al Maradona: 6 mesi dopo la brusca rottura. In Napoli-Milan c&rsquo;&egrave; tutto Max. Sei giorni fa De Laurentiis voleva rompere ma lui cerca punti e nuove certezze &nbsp;]]></dcterms:alternative>
-            <dc:creator><![CDATA[Fabio Mandarini]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Malen cerca il primo gol contro la Lazio. E uno per la storia&hellip;]]></title>
-            <description><![CDATA[Il centravanti in questo campionato non ha ancora mai segnato a una big. &Egrave; a una rete dalle 28 in 32 gare di A come Manfredini]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/11-153212629/malen_cerca_il_primo_gol_contro_la_lazio_e_uno_per_la_storia/</link>
-            <guid isPermaLink="false">sn:cds:153212629</guid>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[Roma]]></category>
-            <category><![CDATA[malen]]></category>
-            <pubDate>Fri, 11 Dec 2026 06:51:05 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/11/061747676-278eaeb1-49fc-4108-968b-de77772183d7.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/11/061747676-278eaeb1-49fc-4108-968b-de77772183d7.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>AS Roma via Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/11/061747676-278eaeb1-49fc-4108-968b-de77772183d7.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il centravanti in questo campionato non ha ancora mai segnato a una big. &Egrave; a una rete dalle 28 in 32 gare di A come Manfredini]]></dcterms:alternative>
-            <dc:creator><![CDATA[Jacopo Aliprandi]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Marotta non si tiene: &quot;Siamo inca**ati, non era rigore. Rinnovi e mercato? Su Calhanoglu...&quot;]]></title>
-            <description><![CDATA[Il presidente dell&#39;Inter ha parlato dopo la sconfitta in Champions League contro il Borussia Dortmund in occasione della cena di Natale del club nerazzurro]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/inter/2026/12/10-153204386/marotta_non_si_tiene_siamo_inca_ati_non_era_rigore_rinnovi_e_mercato_su_calhanoglu_/</link>
-            <guid isPermaLink="false">sn:cds:153204386</guid>
-            <category><![CDATA[Marotta]]></category>
-            <category><![CDATA[Inter]]></category>
-            <category><![CDATA[Calciomercato]]></category>
-            <pubDate>Thu, 10 Dec 2026 19:28:26 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/10/191930535-8ac52978-42aa-474d-8799-878fa116c888.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/10/191930535-8ac52978-42aa-474d-8799-878fa116c888.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Inter via Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/10/191930535-8ac52978-42aa-474d-8799-878fa116c888.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il presidente dell&#39;Inter ha parlato dopo la sconfitta in Champions League contro il Borussia Dortmund in occasione della cena di Natale del club nerazzurro]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
     </channel>
 </rss>

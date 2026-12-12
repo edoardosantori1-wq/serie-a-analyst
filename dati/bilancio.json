@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-12T11:07:55+00:00",
+ "aggiornato": "2026-12-12T13:20:08+00:00",
  "totale": {
   "giocate": 67,
   "vinte": 28,
@@ -519,7 +519,7 @@
    "esito": 1,
    "profitto": 0.5,
    "inizio": "2026-12-11T19:45:00+00:00",
-   "risultato": null
+   "risultato": "2-3"
   },
   {
    "cat": "singola",
@@ -531,7 +531,7 @@
    "esito": 1,
    "profitto": 1.2,
    "inizio": "2026-12-11T19:45:00+00:00",
-   "risultato": null
+   "risultato": "2-3"
   },
   {
    "cat": "marcatore",
@@ -543,7 +543,7 @@
    "esito": null,
    "profitto": null,
    "inizio": "2026-12-11T19:45:00+00:00",
-   "risultato": null
+   "risultato": "2-3"
   },
   {
    "cat": "pronostico",
@@ -1746,11 +1746,11 @@
   }
  ],
  "clv": {
-  "n": 72,
+  "n": 75,
   "battute": 5,
   "pari": 48,
-  "peggiori": 19,
-  "medio": -0.0278
+  "peggiori": 22,
+  "medio": -0.0291
  },
  "clv_giornate": {
   "12": {
@@ -1775,11 +1775,11 @@
    "medio": -0.0481
   },
   "15": {
-   "n": 3,
+   "n": 6,
    "battute": 0,
    "pari": 2,
-   "peggiori": 1,
-   "medio": -0.0778
+   "peggiori": 4,
+   "medio": -0.069
   }
  }
 }

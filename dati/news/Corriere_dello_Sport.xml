@@ -5,7 +5,134 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 12 Dec 2026 07:33:23 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 12 Dec 2026 09:19:06 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Milan, lo scudetto non &egrave; proibito: la serie di Amorim ha fatto ripartire il club]]></title>
+            <description><![CDATA[Compresa l&rsquo;Europa, i successi sono 7 nelle ultime 8 partite. Cimque vittorie di fila in campionato. Il ruolo di Cardinale, il mercato. E il derby]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/milan/2026/12/12-153235952/milan_lo_scudetto_non_proibito_la_serie_di_amorim_ha_fatto_ripartire_il_club/</link>
+            <guid isPermaLink="false">sn:cds:153235952</guid>
+            <category><![CDATA[oggi]]></category>
+            <category><![CDATA[Milan]]></category>
+            <category><![CDATA[Amorim]]></category>
+            <pubDate>Sat, 12 Dec 2026 09:16:18 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/12/091453888-6b4438e9-3cf1-407c-97a0-c363e50268b6.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/12/091453888-6b4438e9-3cf1-407c-97a0-c363e50268b6.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/12/091453888-6b4438e9-3cf1-407c-97a0-c363e50268b6.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Compresa l&rsquo;Europa, i successi sono 7 nelle ultime 8 partite. Cimque vittorie di fila in campionato. Il ruolo di Cardinale, il mercato. E il derby]]></dcterms:alternative>
+            <dc:creator><![CDATA[Franco Ordine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[De Bruyne sfida ancora Amorim: tutti i precedenti tra Champions e Premier League]]></title>
+            <description><![CDATA[Quella tra Napoli e Milan sar&agrave; la quinta sfida tra il centrocampista belga e l&#39;allenatore portoghese]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/12-153235236/de_bruyne_sfida_ancora_amorim_tutti_i_precedenti_tra_champions_e_premier_league/</link>
+            <guid isPermaLink="false">sn:cds:153235236</guid>
+            <category><![CDATA[napoli]]></category>
+            <category><![CDATA[oggi]]></category>
+            <category><![CDATA[De Bruyne]]></category>
+            <pubDate>Sat, 12 Dec 2026 09:03:18 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/12/085941939-ae4bb7bf-d737-4ce7-a629-7d49a0419e1b.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/12/085941939-ae4bb7bf-d737-4ce7-a629-7d49a0419e1b.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/12/085941939-ae4bb7bf-d737-4ce7-a629-7d49a0419e1b.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Quella tra Napoli e Milan sar&agrave; la quinta sfida tra il centrocampista belga e l&#39;allenatore portoghese]]></dcterms:alternative>
+            <dc:creator><![CDATA[Davide Palliggiano]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Incidente d&#39;auto per Bisseck, perde il controllo della Lamborghini: &egrave; in ospedale]]></title>
+            <description><![CDATA[Momenti di grande paura per il difensore nerazzurro, che&nbsp;la scorsa notte, a Milano, ha abbattuto un palo della luce con la sua auto]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/inter/2026/12/12-153233543/incidente_d_auto_per_bisseck_perde_il_controllo_della_lamborghini_in_ospedale/</link>
+            <guid isPermaLink="false">sn:cds:153233543</guid>
+            <category><![CDATA[bisseck]]></category>
+            <category><![CDATA[Inter]]></category>
+            <pubDate>Sat, 12 Dec 2026 08:57:14 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/12/085507641-4128cabd-3e9b-4a13-b2ad-5552e7ed58f7.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/12/085507641-4128cabd-3e9b-4a13-b2ad-5552e7ed58f7.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>Inter via Getty Images</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/12/085507641-4128cabd-3e9b-4a13-b2ad-5552e7ed58f7.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Momenti di grande paura per il difensore nerazzurro, che&nbsp;la scorsa notte, a Milano, ha abbattuto un palo della luce con la sua auto]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[I dubbi della Lazio in difesa: Gattuso ha due contro la Roma]]></title>
+            <description><![CDATA[Nuno Tavares &egrave; recuperato, la scelta &egrave; solo tattica: Diogo Leite pu&ograve; superare Doekhi sulla destra. Taylor &egrave; pronto. Zaccagni: &laquo;&Egrave; un derby molto sentito&raquo; &nbsp;]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/12-153233538/i_dubbi_della_lazio_in_difesa_gattuso_ha_due_dubbi_contro_la_roma/</link>
+            <guid isPermaLink="false">sn:cds:153233538</guid>
+            <category><![CDATA[oggi]]></category>
+            <category><![CDATA[Lazio]]></category>
+            <category><![CDATA[Roma]]></category>
+            <category><![CDATA[Gattuso]]></category>
+            <category><![CDATA[derby]]></category>
+            <pubDate>Sat, 12 Dec 2026 08:49:21 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/12/084836335-45b5f4a1-9fa9-4b47-89d9-ce0aec2fd801.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/12/084836335-45b5f4a1-9fa9-4b47-89d9-ce0aec2fd801.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/12/084836335-45b5f4a1-9fa9-4b47-89d9-ce0aec2fd801.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Nuno Tavares &egrave; recuperato, la scelta &egrave; solo tattica: Diogo Leite pu&ograve; superare Doekhi sulla destra. Taylor &egrave; pronto. Zaccagni: &laquo;&Egrave; un derby molto sentito&raquo; &nbsp;]]></dcterms:alternative>
+            <dc:creator><![CDATA[Marco Ercole]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Dove vedere Lecce-Sassuolo in tv? Dazn o Sky, orario]]></title>
+            <description><![CDATA[Al Via del Mare la sfida del sabato sera di Serie A: le possibili scelte di Di Francesco e D&#39;Aversa]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/12-153233649/dove_vedere_lecce-sassuolo_in_tv_dazn_o_sky_orario/</link>
+            <guid isPermaLink="false">sn:cds:153233649</guid>
+            <category><![CDATA[Serie A]]></category>
+            <category><![CDATA[Lecce]]></category>
+            <category><![CDATA[Sassuolo]]></category>
+            <pubDate>Sat, 12 Dec 2026 08:47:41 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/12/084607311-5949e4fb-440e-4917-82c1-8ee3c5142eb8.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/12/084607311-5949e4fb-440e-4917-82c1-8ee3c5142eb8.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/12/084607311-5949e4fb-440e-4917-82c1-8ee3c5142eb8.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Al Via del Mare la sfida del sabato sera di Serie A: le possibili scelte di Di Francesco e D&#39;Aversa]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Dove vedere Cagliari-Venezia in tv? Dazn o Sky, orario]]></title>
+            <description><![CDATA[Scopri tutto ci&ograve; che c&#39;&egrave; da sapere sulla sfida all&#39;Unipol Domus, valida per la quindicesima giornata di Serie A: le probabili formazioni di Pisacane e Nicola]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/12-153233426/dove_vedere_cagliari-venezia_in_tv_dazn_o_sky_orario/</link>
+            <guid isPermaLink="false">sn:cds:153233426</guid>
+            <category><![CDATA[Serie A]]></category>
+            <category><![CDATA[Cagliari]]></category>
+            <category><![CDATA[Venezia]]></category>
+            <pubDate>Sat, 12 Dec 2026 08:30:56 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/12/082634130-5700e949-4f92-4769-92e6-30c072f4b349.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/12/082634130-5700e949-4f92-4769-92e6-30c072f4b349.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/12/082634130-5700e949-4f92-4769-92e6-30c072f4b349.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Scopri tutto ci&ograve; che c&#39;&egrave; da sapere sulla sfida all&#39;Unipol Domus, valida per la quindicesima giornata di Serie A: le probabili formazioni di Pisacane e Nicola]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Dove vedere Como-Bologna in tv? Dazn o Sky, orario]]></title>
+            <description><![CDATA[Al Sinigaglia la sfida del sabato sera di Serie A: le possibili scelte di Fabregas e Palladino]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/12-153233432/dove_vedere_como-bologna_in_tv_dazn_o_sky_orario/</link>
+            <guid isPermaLink="false">sn:cds:153233432</guid>
+            <category><![CDATA[Serie A]]></category>
+            <category><![CDATA[Como]]></category>
+            <category><![CDATA[Bologna]]></category>
+            <pubDate>Sat, 12 Dec 2026 08:25:03 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/12/082253608-bb89a52a-a1f3-4286-b440-1d4187dbbd56.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/12/082253608-bb89a52a-a1f3-4286-b440-1d4187dbbd56.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/12/082253608-bb89a52a-a1f3-4286-b440-1d4187dbbd56.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Al Sinigaglia la sfida del sabato sera di Serie A: le possibili scelte di Fabregas e Palladino]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Il Napoli punta su Politano contro il Milan: &egrave; l&rsquo;avversario a cui ha segnato di pi&ugrave;]]></title>
             <description><![CDATA[Sette reti ai rossoneri: gli azzurri puntano su di lui. Tre gol di fila nelle ultime tre al Maradona]]></description>
@@ -432,137 +559,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Il gup di Roma manda a processo anche il club per le presunte plusvalenze fittizie su Manolas e Osimhen: udienza fissata al 15 aprile]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[<p>Papa Leone incontra Lazio e Roma: &quot;Siate ambasciatori dello sport che unisce&quot;</p>
-]]></title>
-            <description><![CDATA[Le delegazioni dei due club in Vaticano alla vigilia del derby di campionato: &quot;Non c&#39;&egrave; vittoria senza rispetto&quot;]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/10-153190019/papa_leone_incontra_lazio_e_roma_siate_ambasciatori_dello_sport_che_unisce/</link>
-            <guid isPermaLink="false">sn:cds:153190019</guid>
-            <category><![CDATA[Lazio]]></category>
-            <category><![CDATA[Roma]]></category>
-            <category><![CDATA[Papa Leone]]></category>
-            <pubDate>Thu, 10 Dec 2026 11:55:31 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/10/114411682-c0cf9031-fbf7-42db-9c51-cd78f5e47077.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/10/114411682-c0cf9031-fbf7-42db-9c51-cd78f5e47077.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/10/114411682-c0cf9031-fbf7-42db-9c51-cd78f5e47077.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Le delegazioni dei due club in Vaticano alla vigilia del derby di campionato: &quot;Non c&#39;&egrave; vittoria senza rispetto&quot;]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[L&#39;arbitro del derby Lazio-Roma &egrave; Maresca. Marcenaro per Napoli-Milan]]></title>
-            <description><![CDATA[Ufficiali le scelte per la quindicesima giornata del massimo campionato: tutti i dettagli&nbsp;]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/10-153189394/l_arbitro_del_derby_lazio-roma_maresca_marcenaro_per_napoli-milan/</link>
-            <guid isPermaLink="false">sn:cds:153189394</guid>
-            <category><![CDATA[Serie A]]></category>
-            <category><![CDATA[Arbitri]]></category>
-            <category><![CDATA[Lazio]]></category>
-            <category><![CDATA[Roma]]></category>
-            <category><![CDATA[napoli]]></category>
-            <category><![CDATA[Milan]]></category>
-            <category><![CDATA[maresca]]></category>
-            <pubDate>Thu, 10 Dec 2026 11:29:38 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2024/01/31/132335764-97f18eb6-36bf-4164-b017-1ca0d73fc185.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2024/01/31/132335764-97f18eb6-36bf-4164-b017-1ca0d73fc185.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>LAPRESSE</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2024/01/31/132335764-97f18eb6-36bf-4164-b017-1ca0d73fc185.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Ufficiali le scelte per la quindicesima giornata del massimo campionato: tutti i dettagli&nbsp;]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Allegri esonerato dall&#39;esonero]]></title>
-            <description><![CDATA[Leggi il commento sulla posizione del tecnico del Napoli dopo la vittoria in Champions League contro il Bruges]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/10-153188613/allegri_esonerato_dall_esonero/</link>
-            <guid isPermaLink="false">sn:cds:153188613</guid>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[Allegri]]></category>
-            <category><![CDATA[napoli]]></category>
-            <pubDate>Thu, 10 Dec 2026 10:29:33 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/10/100045674-b8f684df-c703-4066-af9d-f02705d68ed4.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/10/100045674-b8f684df-c703-4066-af9d-f02705d68ed4.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>LAPRESSE</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/10/100045674-b8f684df-c703-4066-af9d-f02705d68ed4.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Leggi il commento sulla posizione del tecnico del Napoli dopo la vittoria in Champions League contro il Bruges]]></dcterms:alternative>
-            <dc:creator><![CDATA[Mimmo Carratelli]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Roma, esterno giorno]]></title>
-            <description><![CDATA[Leggi il commento sui problemi registrati dalla squadra di Gasperini in zona gol e sullo scarso contributo arrivato dalle fasce]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/10-153188131/roma_esterno_giorno/</link>
-            <guid isPermaLink="false">sn:cds:153188131</guid>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[Roma]]></category>
-            <category><![CDATA[Gasperini]]></category>
-            <pubDate>Thu, 10 Dec 2026 09:56:50 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/10/095313609-ed0cfba6-6d04-4077-bef2-4a86c25b3f51.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/10/095313609-ed0cfba6-6d04-4077-bef2-4a86c25b3f51.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>LAPRESSE</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/10/095313609-ed0cfba6-6d04-4077-bef2-4a86c25b3f51.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Leggi il commento sui problemi registrati dalla squadra di Gasperini in zona gol e sullo scarso contributo arrivato dalle fasce]]></dcterms:alternative>
-            <dc:creator><![CDATA[Mimmo Ferretti]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Frasi offensive rivolte a D&#39;Amico: 10.000 euro di ammenda per Luca Percassi]]></title>
-            <description><![CDATA[L&#39;amministratore delegato dell&#39;Atalanta aveva offeso il diesse giallorosso al termine della sfida disputata all&#39;Olimpico]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/atalanta/2026/12/10-153188135/frasi_offensive_rivolte_a_d_amico_10_000_euro_di_ammenda_per_luca_percassi/</link>
-            <guid isPermaLink="false">sn:cds:153188135</guid>
-            <category><![CDATA[Percassi]]></category>
-            <category><![CDATA[D'Amico]]></category>
-            <pubDate>Thu, 10 Dec 2026 09:54:54 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/10/095316136-267be137-2982-43bb-8c17-840259030f6f.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/10/095316136-267be137-2982-43bb-8c17-840259030f6f.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/10/095316136-267be137-2982-43bb-8c17-840259030f6f.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[L&#39;amministratore delegato dell&#39;Atalanta aveva offeso il diesse giallorosso al termine della sfida disputata all&#39;Olimpico]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[I due mestieri di Mandas]]></title>
-            <description><![CDATA[Leggi il commento sull&#39;importanza del portiere greco nell&#39;economia del gioco di Gattuso]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/10-153187722/i_due_mestieri_di_mandas/</link>
-            <guid isPermaLink="false">sn:cds:153187722</guid>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[Mandas]]></category>
-            <category><![CDATA[Lazio]]></category>
-            <category><![CDATA[Gattuso]]></category>
-            <pubDate>Thu, 10 Dec 2026 09:27:53 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/10/092746917-87e84a5c-85ce-4700-b9c3-b2096d3144a7.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/10/092746917-87e84a5c-85ce-4700-b9c3-b2096d3144a7.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>BARTOLETTI</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/10/092746917-87e84a5c-85ce-4700-b9c3-b2096d3144a7.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Leggi il commento sull&#39;importanza del portiere greco nell&#39;economia del gioco di Gattuso]]></dcterms:alternative>
-            <dc:creator><![CDATA[Stefano Chioffi]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Frattesi da grande: ha vissuto il derby Lazio-Roma a tutte le et&agrave;]]></title>
-            <description><![CDATA[Ha iniziato a Formello, l&rsquo;adolescenza a Trigoria, poi il ritorno in biancoceleste: guider&agrave; la squadra di Gattuso da leader per difendere il primato solitario]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/10-153186383/frattesi_da_grande_ha_vissuto_il_derby_lazio-roma_a_tutte_le_et/</link>
-            <guid isPermaLink="false">sn:cds:153186383</guid>
-            <category><![CDATA[frattesi]]></category>
-            <category><![CDATA[Lazio]]></category>
-            <category><![CDATA[oggi]]></category>
-            <pubDate>Thu, 10 Dec 2026 07:36:10 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/10/072704507-d4c349d4-7a65-43df-b048-dd198bf80c54.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/10/072704507-d4c349d4-7a65-43df-b048-dd198bf80c54.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/10/072704507-d4c349d4-7a65-43df-b048-dd198bf80c54.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Ha iniziato a Formello, l&rsquo;adolescenza a Trigoria, poi il ritorno in biancoceleste: guider&agrave; la squadra di Gattuso da leader per difendere il primato solitario]]></dcterms:alternative>
-            <dc:creator><![CDATA[Daniele Rindone]]></dc:creator>
         </item>
     </channel>
 </rss>

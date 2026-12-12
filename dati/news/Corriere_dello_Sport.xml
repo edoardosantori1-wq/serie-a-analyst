@@ -5,7 +5,43 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 12 Dec 2026 18:16:05 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 12 Dec 2026 21:01:05 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Lecce fischiato dai tifosi, Di Francesco risponde: &quot;Ora sono il capro espiatorio, ma ricordiamo...&quot;]]></title>
+            <description><![CDATA[Tra amarezza e orgoglio, il tecnico dei salentini ha reagito cos&igrave; alla contestazione del pubblico giallorosso dopo il ko con il Sassuolo]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lecce/2026/12/12-153249722/lecce_fischiato_dai_tifosi_di_francesco_risponde_ora_sono_il_capro_espiatorio_ma_ricordiamo_/</link>
+            <guid isPermaLink="false">sn:cds:153249722</guid>
+            <category><![CDATA[Di Francesco]]></category>
+            <category><![CDATA[Lecce]]></category>
+            <category><![CDATA[Sassuolo]]></category>
+            <pubDate>Sat, 12 Dec 2026 20:19:26 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/12/201200618-c281a546-f4d6-4d8e-b2c5-dad5aa945af3.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/12/201200618-c281a546-f4d6-4d8e-b2c5-dad5aa945af3.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>Getty Images</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/12/201200618-c281a546-f4d6-4d8e-b2c5-dad5aa945af3.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Tra amarezza e orgoglio, il tecnico dei salentini ha reagito cos&igrave; alla contestazione del pubblico giallorosso dopo il ko con il Sassuolo]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Il Sassuolo torna a vincere: a D&#39;Aversa basta Thorstvedt, Lecce ko]]></title>
+            <description><![CDATA[I neroverdi espugnano il Via del Mare grazie al centrocampista norvegese: l&#39;ultimo successo risaliva a met&agrave; settembre]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/12-153246428/il_sassuolo_torna_a_vincere_a_d_aversa_basta_thorstvedt_lecce_ko/</link>
+            <guid isPermaLink="false">sn:cds:153246428</guid>
+            <category><![CDATA[Serie A]]></category>
+            <category><![CDATA[Lecce]]></category>
+            <category><![CDATA[Sassuolo]]></category>
+            <pubDate>Sat, 12 Dec 2026 18:55:42 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/12/184652540-6aa2dfc1-0145-4e5b-8715-844033996b30.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/12/184652540-6aa2dfc1-0145-4e5b-8715-844033996b30.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>ANSA</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/12/184652540-6aa2dfc1-0145-4e5b-8715-844033996b30.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[I neroverdi espugnano il Via del Mare grazie al centrocampista norvegese: l&#39;ultimo successo risaliva a met&agrave; settembre]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Zaccagni esalta Gattuso: &quot;&Egrave; un fenomeno!&quot;. Poi svela come si sta preparando per il derby]]></title>
             <description><![CDATA[Le parole del capitano della Lazio a poche ore dal derby contro la Roma di Gasperini: i dettagli]]></description>
@@ -296,7 +332,7 @@
         </item>
         <item>
             <title><![CDATA[Dove vedere Como-Bologna in tv? Dazn o Sky, orario]]></title>
-            <description><![CDATA[Al Sinigaglia la sfida del sabato sera di Serie A: le possibili scelte di Fabregas e Palladino]]></description>
+            <description><![CDATA[Al Sinigaglia la sfida del sabato sera di Serie A: le scelte di Fabregas e Palladino]]></description>
             <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/12-153233432/dove_vedere_como-bologna_in_tv_dazn_o_sky_orario/</link>
             <guid isPermaLink="false">sn:cds:153233432</guid>
             <category><![CDATA[Serie A]]></category>
@@ -309,7 +345,7 @@
             </media:content>
             <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/12/082253608-bb89a52a-a1f3-4286-b440-1d4187dbbd56.jpg">
             </media:thumbnail>
-            <dcterms:alternative><![CDATA[Al Sinigaglia la sfida del sabato sera di Serie A: le possibili scelte di Fabregas e Palladino]]></dcterms:alternative>
+            <dcterms:alternative><![CDATA[Al Sinigaglia la sfida del sabato sera di Serie A: le scelte di Fabregas e Palladino]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
         <item>
@@ -522,41 +558,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Il diktat a Formello &egrave; scattato prima del match con l&#39;Atalanta: tutti i dettagli&nbsp;]]></dcterms:alternative>
             <dc:creator><![CDATA[Carlo Roscito ]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Cardinale su Allegri: &quot;Max &egrave; il migliore, lo amiamo&quot;]]></title>
-            <description><![CDATA[Le dichiarazioni rilasciate dal numero uno di RedBird a margine della vittoria in Europa League contro il Sunderland: domenica c&#39;&egrave; Napoli-Milan]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/milan/2026/12/11-153216038/cardinale_su_allegri_max_il_migliore_lo_amiamo/</link>
-            <guid isPermaLink="false">sn:cds:153216038</guid>
-            <category><![CDATA[cardinale]]></category>
-            <category><![CDATA[Allegri]]></category>
-            <category><![CDATA[Napoli-Milan]]></category>
-            <pubDate>Fri, 11 Dec 2026 09:19:43 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/11/090944098-44c3da9c-ff02-486e-a115-fa5fc382f0bd.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/11/090944098-44c3da9c-ff02-486e-a115-fa5fc382f0bd.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/11/090944098-44c3da9c-ff02-486e-a115-fa5fc382f0bd.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Le dichiarazioni rilasciate dal numero uno di RedBird a margine della vittoria in Europa League contro il Sunderland: domenica c&#39;&egrave; Napoli-Milan]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Operazione al tendine riuscita per Cabal: la Juve lo perde fino a marzo&nbsp;]]></title>
-            <description><![CDATA[Il colombiano ha gi&agrave; iniziato il percorso di recupero, che per&ograve; lo terr&agrave; lontano dai campi nella fase pi&ugrave; calda della stagione: i dettagli&nbsp;]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/12/11-153215747/operazione_al_tendine_riuscita_per_cabal_la_juve_lo_perde_fino_a_marzo/</link>
-            <guid isPermaLink="false">sn:cds:153215747</guid>
-            <category><![CDATA[cabal]]></category>
-            <category><![CDATA[juve]]></category>
-            <pubDate>Fri, 11 Dec 2026 08:58:03 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/11/085238799-27265db4-9760-44e1-9911-ec3eff615295.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/11/085238799-27265db4-9760-44e1-9911-ec3eff615295.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Juventus FC via Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/11/085238799-27265db4-9760-44e1-9911-ec3eff615295.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il colombiano ha gi&agrave; iniziato il percorso di recupero, che per&ograve; lo terr&agrave; lontano dai campi nella fase pi&ugrave; calda della stagione: i dettagli&nbsp;]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
     </channel>
 </rss>

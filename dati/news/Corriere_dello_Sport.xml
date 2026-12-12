@@ -5,7 +5,27 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 12 Dec 2026 21:01:05 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 12 Dec 2026 22:12:58 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Il Como batte in rimonta il Bologna: decisivi Ramon e Valle, a Palladino non basta Ferguson]]></title>
+            <description><![CDATA[La squadra di Fabregas torna alla vittoria al termine di una sfida tanto intensa quanto equilibrata: secondo ko della sua gestione tecnica per l&#39;allenatore rossobl&ugrave;]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/12-153247993/il_como_batte_in_rimonta_il_bologna_decisivi_ramon_e_valle_a_palladino_non_basta_ferguson/</link>
+            <guid isPermaLink="false">sn:cds:153247993</guid>
+            <category><![CDATA[Serie A]]></category>
+            <category><![CDATA[Como]]></category>
+            <category><![CDATA[Bologna]]></category>
+            <category><![CDATA[Fabregas]]></category>
+            <category><![CDATA[palladino]]></category>
+            <pubDate>Sat, 12 Dec 2026 21:41:53 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/12/214134137-cfe73d51-fcb5-41fc-9763-82346f823cfa.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/12/214134137-cfe73d51-fcb5-41fc-9763-82346f823cfa.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/12/214134137-cfe73d51-fcb5-41fc-9763-82346f823cfa.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[La squadra di Fabregas torna alla vittoria al termine di una sfida tanto intensa quanto equilibrata: secondo ko della sua gestione tecnica per l&#39;allenatore rossobl&ugrave;]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Lecce fischiato dai tifosi, Di Francesco risponde: &quot;Ora sono il capro espiatorio, ma ricordiamo...&quot;]]></title>
             <description><![CDATA[Tra amarezza e orgoglio, il tecnico dei salentini ha reagito cos&igrave; alla contestazione del pubblico giallorosso dopo il ko con il Sassuolo]]></description>
@@ -539,25 +559,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Il difensore si &egrave; infortunato nell&#39;allenamento&nbsp;post Champions League e non ci sar&agrave; contro Lazio e Juve]]></dcterms:alternative>
             <dc:creator><![CDATA[Chiara Zucchelli]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Gattuso, dalla multa per chi nominava la Roma alla concentrazione massima: cos&igrave; lo specialista sta preparando il derby]]></title>
-            <description><![CDATA[Il diktat a Formello &egrave; scattato prima del match con l&#39;Atalanta: tutti i dettagli&nbsp;]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/11-153218022/gattuso_dalla_multa_per_chi_nominava_la_roma_alla_concentrazione_massima_cos_lo_specialista_sta_preparando_il_derby/</link>
-            <guid isPermaLink="false">sn:cds:153218022</guid>
-            <category><![CDATA[Gattuso]]></category>
-            <category><![CDATA[Roma]]></category>
-            <category><![CDATA[Lazio]]></category>
-            <category><![CDATA[derby]]></category>
-            <pubDate>Fri, 11 Dec 2026 10:58:16 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/11/104937632-e8842c39-f6b0-43d2-b3e0-1b6aa51f7ffd.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/11/104937632-e8842c39-f6b0-43d2-b3e0-1b6aa51f7ffd.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>LAPRESSE</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/11/104937632-e8842c39-f6b0-43d2-b3e0-1b6aa51f7ffd.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il diktat a Formello &egrave; scattato prima del match con l&#39;Atalanta: tutti i dettagli&nbsp;]]></dcterms:alternative>
-            <dc:creator><![CDATA[Carlo Roscito ]]></dc:creator>
         </item>
     </channel>
 </rss>

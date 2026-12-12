@@ -1,25 +1,25 @@
 {
- "aggiornato": "2026-12-12T18:04:28+00:00",
+ "aggiornato": "2026-12-12T19:15:28+00:00",
  "totale": {
-  "giocate": 70,
+  "giocate": 71,
   "vinte": 28,
-  "perse": 41,
-  "aperte": 25,
-  "hit": 0.4058,
-  "unita": 5.92,
-  "roi": 0.0845
+  "perse": 42,
+  "aperte": 24,
+  "hit": 0.4,
+  "unita": 4.92,
+  "roi": 0.0692
  },
  "categorie": [
   {
    "cat": "pronostico",
    "nome": "Pronostici partita",
-   "giocate": 32,
+   "giocate": 33,
    "vinte": 14,
-   "perse": 17,
-   "aperte": 8,
-   "hit": 0.4516,
-   "unita": -9.87,
-   "roi": -0.3084
+   "perse": 18,
+   "aperte": 7,
+   "hit": 0.4375,
+   "unita": -10.87,
+   "roi": -0.3294
   },
   {
    "cat": "tripla_semplice",
@@ -146,13 +146,13 @@
  "giornate": [
   {
    "giornata": 15,
-   "giocate": 5,
+   "giocate": 6,
    "vinte": 2,
-   "perse": 2,
-   "aperte": 17,
-   "hit": 0.5,
-   "unita": -0.3,
-   "roi": -0.06
+   "perse": 3,
+   "aperte": 16,
+   "hit": 0.4,
+   "unita": -1.3,
+   "roi": -0.2167
   },
   {
    "giornata": 14,
@@ -431,8 +431,8 @@
     {
      "partita": "Lecce-Sassuolo",
      "mercato": "O1.5",
-     "esito": null,
-     "risultato": null
+     "esito": 0,
+     "risultato": "0-1"
     },
     {
      "partita": "Como-Bologna",
@@ -462,8 +462,8 @@
     {
      "partita": "Lecce-Sassuolo",
      "mercato": "12",
-     "esito": null,
-     "risultato": null
+     "esito": 1,
+     "risultato": "0-1"
     },
     {
      "partita": "Como-Bologna",
@@ -480,10 +480,10 @@
    "mercato": "O2.5",
    "quota": 1.75,
    "p": 0.56,
-   "esito": null,
-   "profitto": null,
+   "esito": 0,
+   "profitto": -1.0,
    "inizio": "2026-12-12T17:00:00+00:00",
-   "risultato": null
+   "risultato": "0-1"
   },
   {
    "cat": "pronostico",
@@ -1746,11 +1746,11 @@
   }
  ],
  "clv": {
-  "n": 78,
+  "n": 81,
   "battute": 5,
-  "pari": 48,
+  "pari": 51,
   "peggiori": 25,
-  "medio": -0.03
+  "medio": -0.0289
  },
  "clv_giornate": {
   "12": {
@@ -1775,11 +1775,11 @@
    "medio": -0.0481
   },
   "15": {
-   "n": 9,
+   "n": 12,
    "battute": 0,
-   "pari": 2,
+   "pari": 5,
    "peggiori": 7,
-   "medio": -0.0633
+   "medio": -0.0475
   }
  }
 }

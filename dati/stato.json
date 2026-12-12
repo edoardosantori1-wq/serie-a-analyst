@@ -3,7 +3,7 @@
  "modulo_giornata": 15,
  "striker_crediti": {
   "mese": "2026-12",
-  "usati": 218
+  "usati": 223
  },
  "uscita_giornata": 15,
  "uscita_ora": "2026-12-11T09:52:31+00:00",
@@ -101,7 +101,7 @@
   "558507": 4,
   "558501": 4,
   "558505": 4,
-  "558491": 1
+  "558491": 2
  },
  "modulo_tentativo": "2026-12-07T20:34:42.902210+00:00",
  "oddspapi_richieste": {

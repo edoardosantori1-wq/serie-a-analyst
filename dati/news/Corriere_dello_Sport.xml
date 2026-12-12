@@ -5,7 +5,25 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 12 Dec 2026 16:05:32 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 12 Dec 2026 17:57:05 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Zaccagni esalta Gattuso: &quot;&Egrave; un fenomeno!&quot;. Poi svela come si sta preparando per il derby]]></title>
+            <description><![CDATA[Le parole del capitano della Lazio a poche ore dal derby contro la Roma di Gasperini: i dettagli]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/12-153244683/zaccagni_esalta_gattuso_un_fenomeno_poi_svela_come_si_sta_preparando_per_il_derby/</link>
+            <guid isPermaLink="false">sn:cds:153244683</guid>
+            <category><![CDATA[zaccagni]]></category>
+            <category><![CDATA[Lazio]]></category>
+            <category><![CDATA[Gattuso]]></category>
+            <pubDate>Sat, 12 Dec 2026 16:28:36 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/12/161053254-cae3cca3-70ce-4e22-a133-7ea4d727ed38.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/12/161053254-cae3cca3-70ce-4e22-a133-7ea4d727ed38.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/12/161053254-cae3cca3-70ce-4e22-a133-7ea4d727ed38.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Le parole del capitano della Lazio a poche ore dal derby contro la Roma di Gasperini: i dettagli]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Cagliari e Venezia si dividono la posta in palio: solo pari all&#39;Unipol Domus, Stankovic para tutto]]></title>
             <description><![CDATA[Il sabato della 15esima giornata di Serie A si apre con lo 0-0 tra Pisacane e Nicola: decisivi gli interventi salva risultato del portiere figlio d&#39;arte]]></description>
@@ -242,7 +260,7 @@
         </item>
         <item>
             <title><![CDATA[Dove vedere Lecce-Sassuolo in tv? Dazn o Sky, orario]]></title>
-            <description><![CDATA[Al Via del Mare la sfida del sabato sera di Serie A: le possibili scelte di Di Francesco e D&#39;Aversa]]></description>
+            <description><![CDATA[Al Via del Mare la sfida del sabato sera di Serie A: le scelte ufficiali di Di Francesco e D&#39;Aversa]]></description>
             <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/12-153233649/dove_vedere_lecce-sassuolo_in_tv_dazn_o_sky_orario/</link>
             <guid isPermaLink="false">sn:cds:153233649</guid>
             <category><![CDATA[Serie A]]></category>
@@ -255,7 +273,7 @@
             </media:content>
             <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/12/084607311-5949e4fb-440e-4917-82c1-8ee3c5142eb8.jpg">
             </media:thumbnail>
-            <dcterms:alternative><![CDATA[Al Via del Mare la sfida del sabato sera di Serie A: le possibili scelte di Di Francesco e D&#39;Aversa]]></dcterms:alternative>
+            <dcterms:alternative><![CDATA[Al Via del Mare la sfida del sabato sera di Serie A: le scelte ufficiali di Di Francesco e D&#39;Aversa]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
         <item>
@@ -538,24 +556,6 @@
             <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/11/085238799-27265db4-9760-44e1-9911-ec3eff615295.jpg">
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Il colombiano ha gi&agrave; iniziato il percorso di recupero, che per&ograve; lo terr&agrave; lontano dai campi nella fase pi&ugrave; calda della stagione: i dettagli&nbsp;]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Milan, la formula per Goncalo Ramos]]></title>
-            <description><![CDATA[L&#39;impressione &egrave; che il centravanti portoghese renda di pi&ugrave; quando pu&agrave; girare senza fissa dimora]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/milan/2026/12/11-153215469/milan_la_formula_per_goncalo_ramos/</link>
-            <guid isPermaLink="false">sn:cds:153215469</guid>
-            <category><![CDATA[Milan]]></category>
-            <category><![CDATA[Ramos]]></category>
-            <category><![CDATA[oggi]]></category>
-            <pubDate>Fri, 11 Dec 2026 08:37:31 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/11/083702467-b287d52f-75ad-4412-809e-aca9edfb7734.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/11/083702467-b287d52f-75ad-4412-809e-aca9edfb7734.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>AC Milan via Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/11/083702467-b287d52f-75ad-4412-809e-aca9edfb7734.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[L&#39;impressione &egrave; che il centravanti portoghese renda di pi&ugrave; quando pu&agrave; girare senza fissa dimora]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
     </channel>

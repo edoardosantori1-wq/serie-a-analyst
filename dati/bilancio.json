@@ -1,36 +1,36 @@
 {
- "aggiornato": "2026-12-12T16:15:14+00:00",
+ "aggiornato": "2026-12-12T18:04:28+00:00",
  "totale": {
-  "giocate": 67,
+  "giocate": 70,
   "vinte": 28,
-  "perse": 39,
-  "aperte": 28,
-  "hit": 0.4179,
-  "unita": 7.92,
-  "roi": 0.1181
+  "perse": 41,
+  "aperte": 25,
+  "hit": 0.4058,
+  "unita": 5.92,
+  "roi": 0.0845
  },
  "categorie": [
   {
    "cat": "pronostico",
    "nome": "Pronostici partita",
-   "giocate": 31,
+   "giocate": 32,
    "vinte": 14,
    "perse": 17,
-   "aperte": 9,
+   "aperte": 8,
    "hit": 0.4516,
    "unita": -9.87,
-   "roi": -0.3184
+   "roi": -0.3084
   },
   {
    "cat": "tripla_semplice",
    "nome": "Triple semplici",
-   "giocate": 6,
+   "giocate": 7,
    "vinte": 2,
-   "perse": 4,
-   "aperte": 2,
-   "hit": 0.3333,
-   "unita": -2.1,
-   "roi": -0.3502
+   "perse": 5,
+   "aperte": 1,
+   "hit": 0.2857,
+   "unita": -3.1,
+   "roi": -0.443
   },
   {
    "cat": "tripla_media",
@@ -68,13 +68,13 @@
   {
    "cat": "singola",
    "nome": "Singole",
-   "giocate": 13,
+   "giocate": 14,
    "vinte": 4,
-   "perse": 9,
-   "aperte": 2,
-   "hit": 0.3077,
-   "unita": -4.0,
-   "roi": -0.3077
+   "perse": 10,
+   "aperte": 1,
+   "hit": 0.2857,
+   "unita": -5.0,
+   "roi": -0.3571
   },
   {
    "cat": "value",
@@ -146,13 +146,13 @@
  "giornate": [
   {
    "giornata": 15,
-   "giocate": 2,
+   "giocate": 5,
    "vinte": 2,
-   "perse": 0,
-   "aperte": 20,
-   "hit": 1.0,
-   "unita": 1.7,
-   "roi": 0.85
+   "perse": 2,
+   "aperte": 17,
+   "hit": 0.5,
+   "unita": -0.3,
+   "roi": -0.06
   },
   {
    "giornata": 14,
@@ -418,15 +418,15 @@
    "mercato": "Cagliari-Venezia: H_O0.5 · Lecce-Sassuolo: O1.5 · Como-Bologna: O1.5",
    "quota": 1.91,
    "p": null,
-   "esito": null,
-   "profitto": null,
+   "esito": 0,
+   "profitto": -1.0,
    "inizio": "2026-12-12T19:45:00+00:00",
    "dettaglio": [
     {
      "partita": "Cagliari-Venezia",
      "mercato": "H_O0.5",
-     "esito": null,
-     "risultato": null
+     "esito": 0,
+     "risultato": "0-0"
     },
     {
      "partita": "Lecce-Sassuolo",
@@ -456,8 +456,8 @@
     {
      "partita": "Cagliari-Venezia",
      "mercato": "DNB1",
-     "esito": null,
-     "risultato": null
+     "esito": 2,
+     "risultato": "0-0"
     },
     {
      "partita": "Lecce-Sassuolo",
@@ -492,10 +492,10 @@
    "mercato": "DNB1",
    "quota": 1.78,
    "p": 0.6676,
-   "esito": null,
-   "profitto": null,
+   "esito": 2,
+   "profitto": 0.0,
    "inizio": "2026-12-12T14:00:00+00:00",
-   "risultato": null
+   "risultato": "0-0"
   },
   {
    "cat": "singola",
@@ -504,10 +504,10 @@
    "mercato": "1",
    "quota": 2.6,
    "p": 0.4934,
-   "esito": null,
-   "profitto": null,
+   "esito": 0,
+   "profitto": -1.0,
    "inizio": "2026-12-12T14:00:00+00:00",
-   "risultato": null
+   "risultato": "0-0"
   },
   {
    "cat": "pronostico",

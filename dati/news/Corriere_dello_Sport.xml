@@ -5,7 +5,25 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 12 Dec 2026 14:59:08 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 12 Dec 2026 16:05:32 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Cagliari e Venezia si dividono la posta in palio: solo pari all&#39;Unipol Domus, Stankovic para tutto]]></title>
+            <description><![CDATA[Il sabato della 15esima giornata di Serie A si apre con lo 0-0 tra Pisacane e Nicola: decisivi gli interventi salva risultato del portiere figlio d&#39;arte]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/12-153241178/cagliari_e_venezia_si_dividono_la_posta_in_palio_solo_pari_all_unipol_domus_decisivo_stankovic/</link>
+            <guid isPermaLink="false">sn:cds:153241178</guid>
+            <category><![CDATA[Cagliari]]></category>
+            <category><![CDATA[Venezia]]></category>
+            <category><![CDATA[Serie A]]></category>
+            <pubDate>Sat, 12 Dec 2026 15:55:43 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/12/154929191-f9bc4dc9-2226-4637-844a-8559d2d39077.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/12/154929191-f9bc4dc9-2226-4637-844a-8559d2d39077.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/12/154929191-f9bc4dc9-2226-4637-844a-8559d2d39077.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Il sabato della 15esima giornata di Serie A si apre con lo 0-0 tra Pisacane e Nicola: decisivi gli interventi salva risultato del portiere figlio d&#39;arte]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[I suoi idoli, il gol al Feyenoord e la libert&agrave; in campo con Gasperini: Dybala si racconta]]></title>
             <description><![CDATA[L&#39;asso argentino della Roma ha concesso una lunga intervista al mensile &#39;France Football&#39;]]></description>
@@ -539,25 +557,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[L&#39;impressione &egrave; che il centravanti portoghese renda di pi&ugrave; quando pu&agrave; girare senza fissa dimora]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Lazio, un&rsquo;attesa lunga nove ore]]></title>
-            <description><![CDATA[L&#39;ultimo gol biancoceleste in un derby lo ha segnato Zaccagni nel 2022. Sei gare di fila senza vittoria]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/11-153215454/lazio_unattesa_lunga_nove_ore/</link>
-            <guid isPermaLink="false">sn:cds:153215454</guid>
-            <category><![CDATA[Lazio]]></category>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[Roma]]></category>
-            <category><![CDATA[Serie A]]></category>
-            <pubDate>Fri, 11 Dec 2026 08:26:19 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/11/082446706-a5289a04-2228-4c93-ac77-339af644b764.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/11/082446706-a5289a04-2228-4c93-ac77-339af644b764.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>BARTOLETTI</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/11/082446706-a5289a04-2228-4c93-ac77-339af644b764.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[L&#39;ultimo gol biancoceleste in un derby lo ha segnato Zaccagni nel 2022. Sei gare di fila senza vittoria]]></dcterms:alternative>
-            <dc:creator><![CDATA[Franco Recanatesi]]></dc:creator>
         </item>
     </channel>
 </rss>

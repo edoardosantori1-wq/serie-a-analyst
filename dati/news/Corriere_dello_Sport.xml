@@ -5,7 +5,44 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 12 Dec 2026 22:12:58 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 12 Dec 2026 23:59:17 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Fabregas orgoglioso del suo Como: &quot;Tanto cuore e tanta qualit&agrave;, davanti qualcuno moller&agrave; e non saremo noi&quot;]]></title>
+            <description><![CDATA[Il tecnico dei lariani elogia la squadra dopo la rimonta sul Bologna: &quot;Palladino &egrave; un maestro, non era facile. Non guardo alla classifica, ma al percorso, ora sotto col Milan&quot;]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/como/2026/12/12-153251286/fabregas_orgoglioso_del_suo_como_tanto_cuore_e_tanta_qualit_davanti_qualcuno_moller_e_non_saremo_noi/</link>
+            <guid isPermaLink="false">sn:cds:153251286</guid>
+            <category><![CDATA[Fabregas]]></category>
+            <category><![CDATA[Como]]></category>
+            <category><![CDATA[Bologna]]></category>
+            <category><![CDATA[Serie A]]></category>
+            <pubDate>Sat, 12 Dec 2026 22:47:45 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/12/214948877-2a836fd1-d2ae-4c90-b890-e771f304c738.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/12/214948877-2a836fd1-d2ae-4c90-b890-e771f304c738.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>Getty Images</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/12/214948877-2a836fd1-d2ae-4c90-b890-e771f304c738.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Il tecnico dei lariani elogia la squadra dopo la rimonta sul Bologna: &quot;Palladino &egrave; un maestro, non era facile. Non guardo alla classifica, ma al percorso, ora sotto col Milan&quot;]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Palladino ci crede: &quot;Bravo il Como, ma stiamo crescendo e sono orgoglioso&quot;]]></title>
+            <description><![CDATA[Le dichiarazioni rilasciate dal tecnico del Bologna a margine della sconfitta incassata al Sinigaglia contro la squadra di Fabregas]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/bologna/2026/12/12-153252682/palladino_ci_crede_bravo_il_como_ma_stiamo_crescendo_e_sono_orgoglioso/</link>
+            <guid isPermaLink="false">sn:cds:153252682</guid>
+            <category><![CDATA[palladino]]></category>
+            <category><![CDATA[Bologna]]></category>
+            <category><![CDATA[Como]]></category>
+            <pubDate>Sat, 12 Dec 2026 22:27:33 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/12/222731080-15836d30-49d9-4c64-9bab-785f030cf46e.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/12/222731080-15836d30-49d9-4c64-9bab-785f030cf46e.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/12/222731080-15836d30-49d9-4c64-9bab-785f030cf46e.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Le dichiarazioni rilasciate dal tecnico del Bologna a margine della sconfitta incassata al Sinigaglia contro la squadra di Fabregas]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Il Como batte in rimonta il Bologna: decisivi Ramon e Valle, a Palladino non basta Ferguson]]></title>
             <description><![CDATA[La squadra di Fabregas torna alla vittoria al termine di una sfida tanto intensa quanto equilibrata: secondo ko della sua gestione tecnica per l&#39;allenatore rossobl&ugrave;]]></description>
@@ -520,45 +557,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Il tecnico lariano elogia la prova di Siviglia contro il Betis e mette in guardia i suoi: ecco cosa ha detto]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Zaccagni freme in vista del derby: &quot;Lazio-Roma sar&agrave; sempre cos&igrave;, vogliamo vincere&quot;]]></title>
-            <description><![CDATA[Il capitano biancoceleste racconta le sue emozioni in vista della stracittadina di domenica: &quot;Un&#39;esperienza che auguro di vivere a tutti i giovani&quot;]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/11-153221300/zaccagni_frema_in_vista_del_derby_lazio-roma_sar_sempre_cos_vogliamo_vincere/</link>
-            <guid isPermaLink="false">sn:cds:153221300</guid>
-            <category><![CDATA[zaccagni]]></category>
-            <category><![CDATA[Lazio]]></category>
-            <category><![CDATA[Roma]]></category>
-            <category><![CDATA[derby]]></category>
-            <category><![CDATA[Lazio-Roma]]></category>
-            <category><![CDATA[Serie A]]></category>
-            <pubDate>Fri, 11 Dec 2026 16:08:00 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/11/155350958-6205f446-37a7-498f-a292-a7ec625b2b95.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/11/155350958-6205f446-37a7-498f-a292-a7ec625b2b95.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>LAPRESSE</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/11/155350958-6205f446-37a7-498f-a292-a7ec625b2b95.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il capitano biancoceleste racconta le sue emozioni in vista della stracittadina di domenica: &quot;Un&#39;esperienza che auguro di vivere a tutti i giovani&quot;]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[<p>Mancini salta il derby: c&#39;&egrave; lesione alla caviglia, torna nel 2027</p>
-]]></title>
-            <description><![CDATA[Il difensore si &egrave; infortunato nell&#39;allenamento&nbsp;post Champions League e non ci sar&agrave; contro Lazio e Juve]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/11-153219880/mancini_salta_il_derby_c_lesione_alla_caviglia_torna_nel_2027/</link>
-            <guid isPermaLink="false">sn:cds:153219880</guid>
-            <category><![CDATA[Mancini]]></category>
-            <category><![CDATA[Roma]]></category>
-            <pubDate>Fri, 11 Dec 2026 12:31:57 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/11/123010599-5024e5a0-dd04-4724-8204-98b70d1086cd.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/11/123010599-5024e5a0-dd04-4724-8204-98b70d1086cd.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>LAPRESSE</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/11/123010599-5024e5a0-dd04-4724-8204-98b70d1086cd.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il difensore si &egrave; infortunato nell&#39;allenamento&nbsp;post Champions League e non ci sar&agrave; contro Lazio e Juve]]></dcterms:alternative>
-            <dc:creator><![CDATA[Chiara Zucchelli]]></dc:creator>
         </item>
     </channel>
 </rss>

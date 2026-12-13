@@ -1,25 +1,25 @@
 {
- "aggiornato": "2026-12-13T20:59:33+00:00",
+ "aggiornato": "2026-12-13T22:10:05+00:00",
  "totale": {
-  "giocate": 80,
-  "vinte": 34,
+  "giocate": 81,
+  "vinte": 35,
   "perse": 45,
-  "aperte": 15,
-  "hit": 0.4304,
-  "unita": 12.37,
-  "roi": 0.1546
+  "aperte": 14,
+  "hit": 0.4375,
+  "unita": 12.97,
+  "roi": 0.1601
  },
  "categorie": [
   {
    "cat": "pronostico",
    "nome": "Pronostici partita",
-   "giocate": 37,
-   "vinte": 18,
+   "giocate": 38,
+   "vinte": 19,
    "perse": 18,
-   "aperte": 3,
-   "hit": 0.5,
-   "unita": -7.95,
-   "roi": -0.2149
+   "aperte": 2,
+   "hit": 0.5135,
+   "unita": -7.35,
+   "roi": -0.1934
   },
   {
    "cat": "tripla_semplice",
@@ -146,13 +146,13 @@
  "giornate": [
   {
    "giornata": 15,
-   "giocate": 15,
-   "vinte": 8,
+   "giocate": 16,
+   "vinte": 9,
    "perse": 6,
-   "aperte": 7,
-   "hit": 0.5714,
-   "unita": 6.15,
-   "roi": 0.4103
+   "aperte": 6,
+   "hit": 0.6,
+   "unita": 6.75,
+   "roi": 0.4221
   },
   {
    "giornata": 14,
@@ -229,10 +229,10 @@
    "mercato": "X2",
    "quota": 1.6,
    "p": 0.5943,
-   "esito": null,
-   "profitto": null,
+   "esito": 1,
+   "profitto": 0.6,
    "inizio": "2026-12-13T19:45:00+00:00",
-   "risultato": null
+   "risultato": "1-1"
   },
   {
    "cat": "tripla_semplice",
@@ -260,8 +260,8 @@
     {
      "partita": "Napoli-Milan",
      "mercato": "A_O0.5",
-     "esito": null,
-     "risultato": null
+     "esito": 1,
+     "risultato": "1-1"
     }
    ]
   },
@@ -291,8 +291,8 @@
     {
      "partita": "Napoli-Milan",
      "mercato": "C:X2 + Over 1.5",
-     "esito": null,
-     "risultato": null
+     "esito": 1,
+     "risultato": "1-1"
     }
    ]
   },

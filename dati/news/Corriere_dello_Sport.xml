@@ -5,7 +5,60 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 13 Dec 2026 06:04:03 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 13 Dec 2026 07:54:17 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Il derby dei miei sogni: Hermoso, in pieno recupero&nbsp;]]></title>
+            <description><![CDATA[La stracittadina vista da tifoso della Roma: una testimonianza speciale che parte da lontano...]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/13-153253550/il_derby_dei_miei_sogni_hermoso_in_pieno_recupero/</link>
+            <guid isPermaLink="false">sn:cds:153253550</guid>
+            <category><![CDATA[Roma]]></category>
+            <category><![CDATA[Lazio]]></category>
+            <category><![CDATA[derby]]></category>
+            <pubDate>Sun, 13 Dec 2026 07:13:46 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/13/065057736-7db027f3-e809-477b-ab70-366269f3e4eb.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/065057736-7db027f3-e809-477b-ab70-366269f3e4eb.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>Getty Images</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/065057736-7db027f3-e809-477b-ab70-366269f3e4eb.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[La stracittadina vista da tifoso della Roma: una testimonianza speciale che parte da lontano...]]></dcterms:alternative>
+            <dc:creator><![CDATA[Guido D'Ubaldo]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Il derby dei miei sogni: Sola, all&rsquo;incrocio dei venti]]></title>
+            <description><![CDATA[Un ultimo anno da spettatori solitari, da individui smarriti e combattuti, nel lungo e faticoso viaggio di una Lazio tra diserzione e estremo atto d&rsquo;amore. Ecco cosa mi auguro che accada prima delle 14...]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/13-153253548/il_derby_dei_miei_sogni_sola_allincrocio_dei_venti/</link>
+            <guid isPermaLink="false">sn:cds:153253548</guid>
+            <category><![CDATA[Lazio-Roma]]></category>
+            <category><![CDATA[Lazio]]></category>
+            <pubDate>Sun, 13 Dec 2026 07:13:24 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/13/064141923-dc98eed8-ea63-47a8-856c-cd9078f1b721.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/064141923-dc98eed8-ea63-47a8-856c-cd9078f1b721.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>Getty Images</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/064141923-dc98eed8-ea63-47a8-856c-cd9078f1b721.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Un ultimo anno da spettatori solitari, da individui smarriti e combattuti, nel lungo e faticoso viaggio di una Lazio tra diserzione e estremo atto d&rsquo;amore. Ecco cosa mi auguro che accada prima delle 14...]]></dcterms:alternative>
+            <dc:creator><![CDATA[Malcom Pagani ]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Lazio-Roma, show mondiale all&rsquo;Olimpico: in palio la vetta della classifica]]></title>
+            <description><![CDATA[Gattuso e Gasperini se la giocheranno a modo loro, ma con una certezza: nessuno cambier&agrave; stile e mentalit&agrave;. E sar&agrave; bellissimo cos&igrave;]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/13-153253546/lazio-roma_show_mondiale_allolimpico_in_palio_la_vetta_della_classifica/</link>
+            <guid isPermaLink="false">sn:cds:153253546</guid>
+            <category><![CDATA[Lazio]]></category>
+            <category><![CDATA[Roma]]></category>
+            <category><![CDATA[oggi]]></category>
+            <pubDate>Sun, 13 Dec 2026 07:13:06 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/13/062029886-d6ee6f6e-0f7f-45b3-839e-b8e2fa946123.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/062029886-d6ee6f6e-0f7f-45b3-839e-b8e2fa946123.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/062029886-d6ee6f6e-0f7f-45b3-839e-b8e2fa946123.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Gattuso e Gasperini se la giocheranno a modo loro, ma con una certezza: nessuno cambier&agrave; stile e mentalit&agrave;. E sar&agrave; bellissimo cos&igrave;]]></dcterms:alternative>
+            <dc:creator><![CDATA[Alberto Polverosi ]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Fabregas orgoglioso del suo Como: &quot;Tanto cuore e tanta qualit&agrave;, davanti qualcuno moller&agrave; e non saremo noi&quot;]]></title>
             <description><![CDATA[Il tecnico dei lariani elogia la squadra dopo la rimonta sul Bologna: &quot;Palladino &egrave; un maestro, non era facile. Non guardo alla classifica, ma al percorso, ora sotto col Milan&quot;]]></description>
@@ -502,61 +555,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Un centravanti tra i pi&ugrave;&nbsp; forti della nostra storia si apre come mai in passato: &quot;Ero un 10, Tommaso mi cambi&ograve; il ruolo e la carriera&quot;]]></dcterms:alternative>
             <dc:creator><![CDATA[Ivan Zazzaroni]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Zaniolo scoppia a piangere sotto la curva dell&#39;Udinese, poi se la prende con i compagni: &quot;Forse non hanno capito...&quot;]]></title>
-            <description><![CDATA[Nicol&ograve; gioca bene e segna contro il Frosinone, poi crolla: &quot;Il primo responsabile sono io e ci metto la faccia, ma qui c&#39;&egrave; gente che non ha capito che lottiamo per la salvezza&quot;]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/udinese/2026/12/11-153230441/zaniolo_scoppia_a_piangere_sotto_la_curva_dell_udinese_poi_se_la_prende_con_i_compagni_forse_non_hanno_capito_/</link>
-            <guid isPermaLink="false">sn:cds:153230441</guid>
-            <category><![CDATA[Zaniolo]]></category>
-            <category><![CDATA[udinesefrosinone]]></category>
-            <pubDate>Fri, 11 Dec 2026 22:51:05 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/11/224543928-82cb3c9e-a33b-4ece-a4b8-663473bb759e.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/11/224543928-82cb3c9e-a33b-4ece-a4b8-663473bb759e.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/11/224543928-82cb3c9e-a33b-4ece-a4b8-663473bb759e.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Nicol&ograve; gioca bene e segna contro il Frosinone, poi crolla: &quot;Il primo responsabile sono io e ci metto la faccia, ma qui c&#39;&egrave; gente che non ha capito che lottiamo per la salvezza&quot;]]></dcterms:alternative>
-            <dc:creator><![CDATA[Chiara Zucchelli]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Frosinone, il volo continua: colpaccio allo scadere in casa dell&#39;Udinese]]></title>
-            <description><![CDATA[Nell&#39;anticipo della 15&ordf; giornata di Serie A, rocambolesco successo per 3-2 dei ciociari, che restano al sesto posto. Friulani increduli e in piena zona retrocessione]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/11-153222992/frosinone_il_volo_continua_colpaccio_allo_scadere_in_casa_dell_udinese/</link>
-            <guid isPermaLink="false">sn:cds:153222992</guid>
-            <category><![CDATA[Frosinone]]></category>
-            <category><![CDATA[Udinese]]></category>
-            <category><![CDATA[Serie A]]></category>
-            <category><![CDATA[Tabellino]]></category>
-            <category><![CDATA[alvini]]></category>
-            <pubDate>Fri, 11 Dec 2026 21:48:22 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/11/214515220-1b3ca4d7-4bac-4b24-a362-de046a16fe64.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/11/214515220-1b3ca4d7-4bac-4b24-a362-de046a16fe64.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/11/214515220-1b3ca4d7-4bac-4b24-a362-de046a16fe64.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Nell&#39;anticipo della 15&ordf; giornata di Serie A, rocambolesco successo per 3-2 dei ciociari, che restano al sesto posto. Friulani increduli e in piena zona retrocessione]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Fabregas avverte prima di Como-Bologna: &quot;Abbiamo solo due giorni di recupero, dovremo essere bravi&quot;]]></title>
-            <description><![CDATA[Il tecnico lariano elogia la prova di Siviglia contro il Betis e mette in guardia i suoi: ecco cosa ha detto]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/como/2026/12/11-153225120/fabregas_avverte_prima_di_como-bologna_abbiamo_solo_due_giorni_di_recupero_dovremo_essere_bravi/</link>
-            <guid isPermaLink="false">sn:cds:153225120</guid>
-            <category><![CDATA[Como]]></category>
-            <category><![CDATA[Bologna]]></category>
-            <category><![CDATA[Fabregas]]></category>
-            <pubDate>Fri, 11 Dec 2026 18:47:17 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/23/195109469-a872c442-ec7d-499f-a9d2-fcb0d041a287.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/23/195109469-a872c442-ec7d-499f-a9d2-fcb0d041a287.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>L.Canu / Ciamillo</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/23/195109469-a872c442-ec7d-499f-a9d2-fcb0d041a287.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il tecnico lariano elogia la prova di Siviglia contro il Betis e mette in guardia i suoi: ecco cosa ha detto]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
     </channel>
 </rss>

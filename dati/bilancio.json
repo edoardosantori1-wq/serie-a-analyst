@@ -1,25 +1,25 @@
 {
- "aggiornato": "2026-12-13T19:12:44+00:00",
+ "aggiornato": "2026-12-13T20:59:33+00:00",
  "totale": {
-  "giocate": 76,
-  "vinte": 31,
-  "perse": 44,
-  "aperte": 19,
-  "hit": 0.4133,
-  "unita": 4.54,
-  "roi": 0.0597
+  "giocate": 80,
+  "vinte": 34,
+  "perse": 45,
+  "aperte": 15,
+  "hit": 0.4304,
+  "unita": 12.37,
+  "roi": 0.1546
  },
  "categorie": [
   {
    "cat": "pronostico",
    "nome": "Pronostici partita",
-   "giocate": 36,
-   "vinte": 17,
+   "giocate": 37,
+   "vinte": 18,
    "perse": 18,
-   "aperte": 4,
-   "hit": 0.4857,
-   "unita": -9.25,
-   "roi": -0.2569
+   "aperte": 3,
+   "hit": 0.5,
+   "unita": -7.95,
+   "roi": -0.2149
   },
   {
    "cat": "tripla_semplice",
@@ -35,24 +35,24 @@
   {
    "cat": "tripla_media",
    "nome": "Triple medie",
-   "giocate": 7,
-   "vinte": 1,
+   "giocate": 8,
+   "vinte": 2,
    "perse": 6,
-   "aperte": 1,
-   "hit": 0.1429,
-   "unita": -2.35,
-   "roi": -0.3363
+   "aperte": 0,
+   "hit": 0.25,
+   "unita": 2.08,
+   "roi": 0.26
   },
   {
    "cat": "tripla_aggressiva",
    "nome": "Triple aggressive",
-   "giocate": 5,
+   "giocate": 6,
    "vinte": 2,
-   "perse": 3,
-   "aperte": 1,
-   "hit": 0.4,
-   "unita": 20.39,
-   "roi": 4.078
+   "perse": 4,
+   "aperte": 0,
+   "hit": 0.3333,
+   "unita": 19.39,
+   "roi": 3.2317
   },
   {
    "cat": "marcatore",
@@ -68,13 +68,13 @@
   {
    "cat": "singola",
    "nome": "Singole",
-   "giocate": 14,
-   "vinte": 4,
+   "giocate": 15,
+   "vinte": 5,
    "perse": 10,
-   "aperte": 1,
-   "hit": 0.2857,
-   "unita": -5.0,
-   "roi": -0.3571
+   "aperte": 0,
+   "hit": 0.3333,
+   "unita": -1.9,
+   "roi": -0.1267
   },
   {
    "cat": "value",
@@ -146,13 +146,13 @@
  "giornate": [
   {
    "giornata": 15,
-   "giocate": 11,
-   "vinte": 5,
-   "perse": 5,
-   "aperte": 11,
-   "hit": 0.5,
-   "unita": -1.68,
-   "roi": -0.1527
+   "giocate": 15,
+   "vinte": 8,
+   "perse": 6,
+   "aperte": 7,
+   "hit": 0.5714,
+   "unita": 6.15,
+   "roi": 0.4103
   },
   {
    "giornata": 14,
@@ -249,13 +249,13 @@
      "partita": "Lazio-Roma",
      "mercato": "O1.5",
      "esito": 1,
-     "risultato": null
+     "risultato": "2-1"
     },
     {
      "partita": "Inter-Torino",
      "mercato": "1",
      "esito": 0,
-     "risultato": null
+     "risultato": "3-3"
     },
     {
      "partita": "Napoli-Milan",
@@ -272,21 +272,21 @@
    "mercato": "Lazio-Roma: C:1X + Over 1.5 · Parma-Fiorentina: C:1X + Over 1.5 · Napoli-Milan: C:X2 + Over 1.5",
    "quota": 14.28,
    "p": null,
-   "esito": null,
-   "profitto": null,
+   "esito": 0,
+   "profitto": -1.0,
    "inizio": "2026-12-13T19:45:00+00:00",
    "dettaglio": [
     {
      "partita": "Lazio-Roma",
      "mercato": "C:1X + Over 1.5",
      "esito": 1,
-     "risultato": null
+     "risultato": "2-1"
     },
     {
      "partita": "Parma-Fiorentina",
      "mercato": "C:1X + Over 1.5",
-     "esito": null,
-     "risultato": null
+     "esito": 0,
+     "risultato": "1-0"
     },
     {
      "partita": "Napoli-Milan",
@@ -303,10 +303,10 @@
    "mercato": "1X",
    "quota": 2.3,
    "p": 0.556,
-   "esito": null,
-   "profitto": null,
+   "esito": 1,
+   "profitto": 1.3,
    "inizio": "2026-12-13T17:00:00+00:00",
-   "risultato": null
+   "risultato": "1-0"
   },
   {
    "cat": "singola",
@@ -315,10 +315,10 @@
    "mercato": "DNB1",
    "quota": 4.1,
    "p": 0.3924,
-   "esito": null,
-   "profitto": null,
+   "esito": 1,
+   "profitto": 3.1,
    "inizio": "2026-12-13T17:00:00+00:00",
-   "risultato": null
+   "risultato": "1-0"
   },
   {
    "cat": "tripla_media",
@@ -327,27 +327,27 @@
    "mercato": "Lazio-Roma: 1X · Inter-Torino: O2.5 · Parma-Fiorentina: 1X",
    "quota": 5.43,
    "p": null,
-   "esito": null,
-   "profitto": null,
+   "esito": 1,
+   "profitto": 4.434,
    "inizio": "2026-12-13T17:00:00+00:00",
    "dettaglio": [
     {
      "partita": "Lazio-Roma",
      "mercato": "1X",
      "esito": 1,
-     "risultato": null
+     "risultato": "2-1"
     },
     {
      "partita": "Inter-Torino",
      "mercato": "O2.5",
      "esito": 1,
-     "risultato": null
+     "risultato": "3-3"
     },
     {
      "partita": "Parma-Fiorentina",
      "mercato": "1X",
-     "esito": null,
-     "risultato": null
+     "esito": 1,
+     "risultato": "1-0"
     }
    ]
   },
@@ -361,7 +361,7 @@
    "esito": 1,
    "profitto": 0.35,
    "inizio": "2026-12-13T14:00:00+00:00",
-   "risultato": null
+   "risultato": "3-3"
   },
   {
    "cat": "marcatore",
@@ -373,7 +373,7 @@
    "esito": null,
    "profitto": null,
    "inizio": "2026-12-13T14:00:00+00:00",
-   "risultato": null
+   "risultato": "3-3"
   },
   {
    "cat": "pronostico",
@@ -385,7 +385,7 @@
    "esito": 1,
    "profitto": 0.75,
    "inizio": "2026-12-13T11:30:00+00:00",
-   "risultato": null
+   "risultato": "2-1"
   },
   {
    "cat": "marcatore",
@@ -397,7 +397,7 @@
    "esito": null,
    "profitto": null,
    "inizio": "2026-12-13T11:30:00+00:00",
-   "risultato": null
+   "risultato": "2-1"
   },
   {
    "cat": "pronostico",

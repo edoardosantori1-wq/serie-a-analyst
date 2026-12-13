@@ -5,7 +5,25 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 13 Dec 2026 19:09:44 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 13 Dec 2026 20:49:41 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Vanoli dopo il ko della Fiorentina: &quot;Responsabilit&agrave; mia. Il problema riguarda l&#39;approccio&quot;]]></title>
+            <description><![CDATA[Le dichiarazioni dell&#39;allenatore dopo la sconfitta contro il Parma: &quot;Non ho ancora trovato la chiave per far capire come lottare in queste partite&quot;]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/fiorentina/2026/12/13-153282841/vanoli_dopo_il_ko_della_fiorentina_responsabilit_mia_il_problema_riguarda_l_approccio/</link>
+            <guid isPermaLink="false">sn:cds:153282841</guid>
+            <category><![CDATA[Serie A]]></category>
+            <category><![CDATA[Fiorentina]]></category>
+            <category><![CDATA[vanoli]]></category>
+            <pubDate>Sun, 13 Dec 2026 20:00:14 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/13/190409111-391ff1a7-a1b9-459f-b2f9-ef37cbead091.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/190409111-391ff1a7-a1b9-459f-b2f9-ef37cbead091.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/190409111-391ff1a7-a1b9-459f-b2f9-ef37cbead091.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Le dichiarazioni dell&#39;allenatore dopo la sconfitta contro il Parma: &quot;Non ho ancora trovato la chiave per far capire come lottare in queste partite&quot;]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Elphege segna e Daffara respinge un rigore a Mastantuono: il Parma batte la Fiorentina 1-0]]></title>
             <description><![CDATA[Gli uomini di Gilardino si impongono nello scontro salvezza. Terza sconfitta nelle ultime quattro gare per Vanoli]]></description>
@@ -527,25 +545,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Il difensore nerazzurro illeso ma escluso per la partita contro il Torino. Chivu in emergenza totale]]></dcterms:alternative>
             <dc:creator><![CDATA[Daniele Vitiello ]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Il derby dei miei sogni: Hermoso, in pieno recupero&nbsp;]]></title>
-            <description><![CDATA[La stracittadina vista da tifoso della Roma: una testimonianza speciale che parte da lontano...]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/13-153253550/il_derby_dei_miei_sogni_hermoso_in_pieno_recupero/</link>
-            <guid isPermaLink="false">sn:cds:153253550</guid>
-            <category><![CDATA[Roma]]></category>
-            <category><![CDATA[Lazio]]></category>
-            <category><![CDATA[derby]]></category>
-            <category><![CDATA[oggi]]></category>
-            <pubDate>Sun, 13 Dec 2026 07:13:46 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/13/065057736-7db027f3-e809-477b-ab70-366269f3e4eb.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/065057736-7db027f3-e809-477b-ab70-366269f3e4eb.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/065057736-7db027f3-e809-477b-ab70-366269f3e4eb.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[La stracittadina vista da tifoso della Roma: una testimonianza speciale che parte da lontano...]]></dcterms:alternative>
-            <dc:creator><![CDATA[Guido D'Ubaldo]]></dc:creator>
         </item>
     </channel>
 </rss>

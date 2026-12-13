@@ -14,6 +14,15 @@
     </image>
     <atom:link href="https://www.tuttomercatoweb.com/rss/" rel="self" type="application/rss+xml"/>
     <item>
+      <guid isPermaLink="false">https://www.tuttomercatoweb.com/altre-notizie/i-le-partite-oggi-i-programma-domenica-13-dicembre-2303215</guid>
+      <pubDate>Sun, 13 Dec 2026 04:30:53 +0100</pubDate>
+      <title>Le partite di oggi: il programma di domenica 13 dicembre</title>
+      <link>https://www.tuttomercatoweb.com/altre-notizie/i-le-partite-oggi-i-programma-domenica-13-dicembre-2303215</link>
+      <description>Domenica 13 dicembre offre un calendario particolarmente intenso, dalla prima partita delle 12:30 fino agli ultimi appuntamenti serali.</description>
+      <category>Altre Notizie</category>
+      <enclosure url="https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/1a/1adcbda8f8f7d41791179f3cf5302d37-76175-oooz0000.jpeg" length="67443" type="image/jpeg"/>
+    </item>
+    <item>
       <guid isPermaLink="false">https://www.tuttomercatoweb.com/a-tu-per-tu/alessandro-canovi-roma-felice-stupore-citta-derby-duemila-malen-zaccagni-2303224</guid>
       <pubDate>Sun, 13 Dec 2026 02:18:16 +0100</pubDate>
       <title>Alessandro Canovi: "Roma, felice stupore in città. Derby come negli anni duemila. Malen e Zaccagni..."</title>
@@ -182,15 +191,6 @@
       <description>Alex Valle, terzino sinistro del Como subentrato e decisivo per il risultato di 2-1 ai danni del Bologna, ha parlato in conferenza stampa al seguito del successo ottenuto al Sinigaglia.</description>
       <category>Serie A</category>
       <enclosure url="https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/ba/baabcfb0bd659aec109b8b34f12ed5ed-51830-oooz0000.jpeg" length="59772" type="image/jpeg"/>
-    </item>
-    <item>
-      <guid isPermaLink="false">https://www.tuttomercatoweb.com/accadde-oggi/13-dicembre-1998-batistuta-batte-juventus-colpo-testa-montero-espulso-2302051</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:33 +0100</pubDate>
-      <title>13 dicembre 1998, Batistuta batte la Juventus con un colpo di testa. Montero espulso</title>
-      <link>https://www.tuttomercatoweb.com/accadde-oggi/13-dicembre-1998-batistuta-batte-juventus-colpo-testa-montero-espulso-2302051</link>
-      <description>Il 13 dicembre del 1998, a Firenze, è in programma la sfida che tutti i tifosi gigliati attendono.</description>
-      <category>Accadde Oggi...</category>
-      <enclosure url="https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/d6/d6ff87f7104861e56792d82ede2c02e7-34696-oooz0000.jpeg" length="67278" type="image/jpeg"/>
     </item>
   </channel>
 </rss>

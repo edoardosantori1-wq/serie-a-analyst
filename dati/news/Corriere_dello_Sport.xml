@@ -5,7 +5,74 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 13 Dec 2026 13:18:45 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 13 Dec 2026 15:02:13 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Gattuso si gode la Lazio e non risponde a Gasperini sull&#39;arbitro: &quot;Se lui l&#39;ha vista in un altro modo va bene...&quot;]]></title>
+            <description><![CDATA[Le dichiarazioni del tecnico biancoceleste dopo il derby vinto per 2-1: &quot;Io e il mio staff siamo felicissimi di avere questi giocatori. Stanotte non ho dormito perch&eacute; pensavo a Malen&quot;]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/13-153268498/gattuso_si_gode_la_lazio_e_non_risponde_a_gasperini_sull_arbitro_se_lui_l_ha_vista_in_un_altro_modo_va_bene_/</link>
+            <guid isPermaLink="false">sn:cds:153268498</guid>
+            <category><![CDATA[Gattuso]]></category>
+            <category><![CDATA[Lazio]]></category>
+            <category><![CDATA[derby]]></category>
+            <pubDate>Sun, 13 Dec 2026 14:50:53 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/13/142053410-47ab36be-fbf0-4425-b06a-62a27bf666bf.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/142053410-47ab36be-fbf0-4425-b06a-62a27bf666bf.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/142053410-47ab36be-fbf0-4425-b06a-62a27bf666bf.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Le dichiarazioni del tecnico biancoceleste dopo il derby vinto per 2-1: &quot;Io e il mio staff siamo felicissimi di avere questi giocatori. Stanotte non ho dormito perch&eacute; pensavo a Malen&quot;]]></dcterms:alternative>
+            <dc:creator><![CDATA[Chiara Zucchelli]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Giornalista della Lazio ride a una domanda sull&#39;arbitro, Gasperini si imbestialisce: &quot;Ride, ride questo, devi essere educato...&quot;]]></title>
+            <description><![CDATA[Al tecnico, in conferenza, chiedono se la partita &egrave; stata falsata: cosa &egrave; successo all&#39;Olimpico]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/13-153271330/giornalista_della_lazio_ride_a_una_domanda_sull_arbitro_gasperini_si_imbestialisce_ride_ride_questo_devi_essere_educato_/</link>
+            <guid isPermaLink="false">sn:cds:153271330</guid>
+            <pubDate>Sun, 13 Dec 2026 14:27:33 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/13/142240930-b3da0bd3-0863-4b23-b424-c62591e407f7.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/142240930-b3da0bd3-0863-4b23-b424-c62591e407f7.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/142240930-b3da0bd3-0863-4b23-b424-c62591e407f7.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Al tecnico, in conferenza, chiedono se la partita &egrave; stata falsata: cosa &egrave; successo all&#39;Olimpico]]></dcterms:alternative>
+            <dc:creator><![CDATA[Chiara Zucchelli]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Tifosi della Roma furiosi sui social con Maresca per la trattenuta su Malen: &quot;Questo non &egrave; rigore?&quot;]]></title>
+            <description><![CDATA[L&#39;episodio all&#39;85&#39; del derby con i biancocelesti avanti 2-1: Belahyane tiene in area l&#39;attaccante olandese, ma l&#39;arbitro lascia correre]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/13-153269825/tifosi_della_roma_furiosi_sui_social_con_maresca_per_la_trattenuta_su_malen_questo_non_rigore_/</link>
+            <guid isPermaLink="false">sn:cds:153269825</guid>
+            <category><![CDATA[Roma]]></category>
+            <category><![CDATA[malen]]></category>
+            <category><![CDATA[trattenuta]]></category>
+            <category><![CDATA[derby]]></category>
+            <pubDate>Sun, 13 Dec 2026 14:15:50 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/13/140828852-1f37ce6d-ccae-41dd-8aa9-76fc5ae2fa3c.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/140828852-1f37ce6d-ccae-41dd-8aa9-76fc5ae2fa3c.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/140828852-1f37ce6d-ccae-41dd-8aa9-76fc5ae2fa3c.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[L&#39;episodio all&#39;85&#39; del derby con i biancocelesti avanti 2-1: Belahyane tiene in area l&#39;attaccante olandese, ma l&#39;arbitro lascia correre]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Gasperini fuori di s&eacute;, si scaglia contro Maresca e gli arbitri: &quot;Una roba inaccettabile, facessero un altro mestiere&quot;]]></title>
+            <description><![CDATA[Tutte le parole dell&#39;allenatore della Roma dopo il derby perso 2-1]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/13-153268685/gasperini_fuori_di_s_si_scaglia_contro_maresca_e_gli_arbitri_una_roba_inaccettabile_facessero_un_altro_mestiere/</link>
+            <guid isPermaLink="false">sn:cds:153268685</guid>
+            <pubDate>Sun, 13 Dec 2026 14:03:33 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/13/135937489-991e68e2-a0ed-47ef-af65-590b325df542.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/135937489-991e68e2-a0ed-47ef-af65-590b325df542.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/135937489-991e68e2-a0ed-47ef-af65-590b325df542.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Tutte le parole dell&#39;allenatore della Roma dopo il derby perso 2-1]]></dcterms:alternative>
+            <dc:creator><![CDATA[Chiara Zucchelli]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Allegri recupera Alisson e Lobotka per il Milan: la lista convocati del Napoli]]></title>
             <description><![CDATA[Il tecnico azzurro ha diramato la lista dei giocatori per il big match del Maradona: ecco la lista]]></description>
@@ -94,9 +161,8 @@
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
         <item>
-            <title><![CDATA[<p>Lazio-Roma diretta Serie A: segui il derby tra Gattuso e Gasperini, partita e risultato LIVE</p>
-]]></title>
-            <description><![CDATA[<p>Tutto pronto per la stracittadina della Capitale tra biancocelesti e giallorossi per lo scontro in vetta alla classifica: la cronaca in tempo reale</p>
+            <title><![CDATA[Delirio Lazio, Gattuso si prende il derby e sale a +6 in classifica! Noslin e Zaccagni affossano la Roma]]></title>
+            <description><![CDATA[<p>La stracittadina della Capitale &egrave; biancoceleste e finisce 2-1. Il pari momentaneo di Malen, il gol annullato a Soul&eacute; e Gasperini espulso: tutta la cronaca del match</p>
 ]]></description>
             <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/13-153257049/lazio-roma_diretta_serie_a_segui_il_derby_tra_gattuso_e_gasperini_partita_e_risultato_live/</link>
             <guid isPermaLink="false">sn:cds:153257049</guid>
@@ -105,13 +171,13 @@
             <category><![CDATA[Roma]]></category>
             <category><![CDATA[Lazio]]></category>
             <pubDate>Sun, 13 Dec 2026 09:24:24 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/13/121440365-7afa5744-6896-4637-ba9d-384721851f61.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/121440365-7afa5744-6896-4637-ba9d-384721851f61.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/13/133327351-acaaacd4-205b-4315-85b6-43246447b498.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/133327351-acaaacd4-205b-4315-85b6-43246447b498.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
                 <media:credit>Getty Images</media:credit>
             </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/121440365-7afa5744-6896-4637-ba9d-384721851f61.jpg">
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/133327351-acaaacd4-205b-4315-85b6-43246447b498.jpg">
             </media:thumbnail>
-            <dcterms:alternative><![CDATA[<p>Tutto pronto per la stracittadina della Capitale tra biancocelesti e giallorossi per lo scontro in vetta alla classifica: la cronaca in tempo reale</p>
+            <dcterms:alternative><![CDATA[<p>La stracittadina della Capitale &egrave; biancoceleste e finisce 2-1. Il pari momentaneo di Malen, il gol annullato a Soul&eacute; e Gasperini espulso: tutta la cronaca del match</p>
 ]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
@@ -477,78 +543,6 @@
             <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/12/201200618-c281a546-f4d6-4d8e-b2c5-dad5aa945af3.jpg">
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Tra amarezza e orgoglio, il tecnico dei salentini ha reagito cos&igrave; alla contestazione del pubblico giallorosso dopo il ko con il Sassuolo]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Il Sassuolo torna a vincere: a D&#39;Aversa basta Thorstvedt, Lecce ko]]></title>
-            <description><![CDATA[I neroverdi espugnano il Via del Mare grazie al centrocampista norvegese: l&#39;ultimo successo risaliva a met&agrave; settembre]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/12-153246428/il_sassuolo_torna_a_vincere_a_d_aversa_basta_thorstvedt_lecce_ko/</link>
-            <guid isPermaLink="false">sn:cds:153246428</guid>
-            <category><![CDATA[Serie A]]></category>
-            <category><![CDATA[Lecce]]></category>
-            <category><![CDATA[Sassuolo]]></category>
-            <pubDate>Sat, 12 Dec 2026 18:55:42 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/12/184652540-6aa2dfc1-0145-4e5b-8715-844033996b30.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/12/184652540-6aa2dfc1-0145-4e5b-8715-844033996b30.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>ANSA</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/12/184652540-6aa2dfc1-0145-4e5b-8715-844033996b30.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[I neroverdi espugnano il Via del Mare grazie al centrocampista norvegese: l&#39;ultimo successo risaliva a met&agrave; settembre]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Zaccagni esalta Gattuso: &quot;&Egrave; un fenomeno!&quot;. Poi svela come si sta preparando per il derby]]></title>
-            <description><![CDATA[Le parole del capitano della Lazio a poche ore dal derby contro la Roma di Gasperini: i dettagli]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/12-153244683/zaccagni_esalta_gattuso_un_fenomeno_poi_svela_come_si_sta_preparando_per_il_derby/</link>
-            <guid isPermaLink="false">sn:cds:153244683</guid>
-            <category><![CDATA[zaccagni]]></category>
-            <category><![CDATA[Lazio]]></category>
-            <category><![CDATA[Gattuso]]></category>
-            <pubDate>Sat, 12 Dec 2026 16:28:36 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/12/161053254-cae3cca3-70ce-4e22-a133-7ea4d727ed38.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/12/161053254-cae3cca3-70ce-4e22-a133-7ea4d727ed38.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/12/161053254-cae3cca3-70ce-4e22-a133-7ea4d727ed38.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Le parole del capitano della Lazio a poche ore dal derby contro la Roma di Gasperini: i dettagli]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Cagliari e Venezia si dividono la posta in palio: solo pari all&#39;Unipol Domus, Stankovic para tutto]]></title>
-            <description><![CDATA[Il sabato della 15esima giornata di Serie A si apre con lo 0-0 tra Pisacane e Nicola: decisivi gli interventi salva risultato del portiere figlio d&#39;arte]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/12-153241178/cagliari_e_venezia_si_dividono_la_posta_in_palio_solo_pari_all_unipol_domus_decisivo_stankovic/</link>
-            <guid isPermaLink="false">sn:cds:153241178</guid>
-            <category><![CDATA[Cagliari]]></category>
-            <category><![CDATA[Venezia]]></category>
-            <category><![CDATA[Serie A]]></category>
-            <pubDate>Sat, 12 Dec 2026 15:55:43 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/12/154929191-f9bc4dc9-2226-4637-844a-8559d2d39077.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/12/154929191-f9bc4dc9-2226-4637-844a-8559d2d39077.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/12/154929191-f9bc4dc9-2226-4637-844a-8559d2d39077.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il sabato della 15esima giornata di Serie A si apre con lo 0-0 tra Pisacane e Nicola: decisivi gli interventi salva risultato del portiere figlio d&#39;arte]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[I suoi idoli, il gol al Feyenoord e la libert&agrave; in campo con Gasperini: Dybala si racconta]]></title>
-            <description><![CDATA[L&#39;asso argentino della Roma ha concesso una lunga intervista al mensile &#39;France Football&#39;]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/12-153241914/i_suoi_idoli_il_gol_al_feyenoord_e_la_libert_in_campo_con_gasperini_dybala_si_racconta/</link>
-            <guid isPermaLink="false">sn:cds:153241914</guid>
-            <category><![CDATA[Dybala]]></category>
-            <category><![CDATA[Gasperini]]></category>
-            <category><![CDATA[Roma]]></category>
-            <pubDate>Sat, 12 Dec 2026 14:32:27 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/12/141702672-d3491f32-5323-457b-bd6d-8a25770cabbb.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/12/141702672-d3491f32-5323-457b-bd6d-8a25770cabbb.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/12/141702672-d3491f32-5323-457b-bd6d-8a25770cabbb.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[L&#39;asso argentino della Roma ha concesso una lunga intervista al mensile &#39;France Football&#39;]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
     </channel>

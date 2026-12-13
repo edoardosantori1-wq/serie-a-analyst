@@ -1,25 +1,25 @@
 {
- "aggiornato": "2026-12-13T13:23:52+00:00",
+ "aggiornato": "2026-12-13T15:10:17+00:00",
  "totale": {
-  "giocate": 73,
-  "vinte": 29,
+  "giocate": 74,
+  "vinte": 30,
   "perse": 43,
-  "aperte": 22,
-  "hit": 0.4028,
-  "unita": 4.44,
-  "roi": 0.0608
+  "aperte": 21,
+  "hit": 0.411,
+  "unita": 5.19,
+  "roi": 0.0701
  },
  "categorie": [
   {
    "cat": "pronostico",
    "nome": "Pronostici partita",
-   "giocate": 34,
-   "vinte": 15,
+   "giocate": 35,
+   "vinte": 16,
    "perse": 18,
-   "aperte": 6,
-   "hit": 0.4545,
-   "unita": -10.35,
-   "roi": -0.3044
+   "aperte": 5,
+   "hit": 0.4706,
+   "unita": -9.6,
+   "roi": -0.2743
   },
   {
    "cat": "tripla_semplice",
@@ -146,13 +146,13 @@
  "giornate": [
   {
    "giornata": 15,
-   "giocate": 8,
-   "vinte": 3,
+   "giocate": 9,
+   "vinte": 4,
    "perse": 4,
-   "aperte": 14,
-   "hit": 0.4286,
-   "unita": -1.78,
-   "roi": -0.2225
+   "aperte": 13,
+   "hit": 0.5,
+   "unita": -1.03,
+   "roi": -0.1144
   },
   {
    "giornata": 14,
@@ -248,8 +248,8 @@
     {
      "partita": "Lazio-Roma",
      "mercato": "O1.5",
-     "esito": null,
-     "risultato": null
+     "esito": 1,
+     "risultato": "2-1"
     },
     {
      "partita": "Inter-Torino",
@@ -279,8 +279,8 @@
     {
      "partita": "Lazio-Roma",
      "mercato": "C:1X + Over 1.5",
-     "esito": null,
-     "risultato": null
+     "esito": 1,
+     "risultato": "2-1"
     },
     {
      "partita": "Parma-Fiorentina",
@@ -334,8 +334,8 @@
     {
      "partita": "Lazio-Roma",
      "mercato": "1X",
-     "esito": null,
-     "risultato": null
+     "esito": 1,
+     "risultato": "2-1"
     },
     {
      "partita": "Inter-Torino",
@@ -382,10 +382,10 @@
    "mercato": "1X",
    "quota": 1.75,
    "p": 0.5628,
-   "esito": null,
-   "profitto": null,
+   "esito": 1,
+   "profitto": 0.75,
    "inizio": "2026-12-13T11:30:00+00:00",
-   "risultato": null
+   "risultato": "2-1"
   },
   {
    "cat": "marcatore",
@@ -397,7 +397,7 @@
    "esito": null,
    "profitto": null,
    "inizio": "2026-12-13T11:30:00+00:00",
-   "risultato": null
+   "risultato": "2-1"
   },
   {
    "cat": "pronostico",

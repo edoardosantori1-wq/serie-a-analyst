@@ -5,7 +5,69 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 13 Dec 2026 15:02:13 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 13 Dec 2026 17:10:59 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[<p>L&rsquo;Inter si ferma con il Torino: 3-3 grazie a Lautaro, Lazio a +5</p>
+]]></title>
+            <description><![CDATA[<p>Partita spettacolare al Meazza, con i granata avanti per tre volte. La doppietta dell&#39;attaccante argentino evita la sconfitta all&#39;Inter, che perde terreno dalla vetta</p>
+]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/13-153257050/linter_si_ferma_con_il_torino_3-3_grazie_a_lautaro_lazio_a_5/</link>
+            <guid isPermaLink="false">sn:cds:153257050</guid>
+            <category><![CDATA[Inter]]></category>
+            <category><![CDATA[Torino]]></category>
+            <category><![CDATA[Serie A]]></category>
+            <pubDate>Sun, 13 Dec 2026 16:45:01 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/13/164447480-c486eda2-c084-41fd-89e5-a6e2660880b3.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/164447480-c486eda2-c084-41fd-89e5-a6e2660880b3.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>APS</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/164447480-c486eda2-c084-41fd-89e5-a6e2660880b3.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[<p>Partita spettacolare al Meazza, con i granata avanti per tre volte. La doppietta dell&#39;attaccante argentino evita la sconfitta all&#39;Inter, che perde terreno dalla vetta</p>
+]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Napoli, il tecnico del Psv svela: &quot;Ho gi&agrave; parlato con De Bruyne...&quot;]]></title>
+            <description><![CDATA[L&#39;allenatore del club olandese ha ammesso di aver gi&agrave; sentito con il centrocampista belga: &quot;Mi sembra del tutto normale&hellip;&rdquo;]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/13-153276053/napoli_il_tecnico_del_psv_svela_ho_gi_parlato_con_de_bruyne_/</link>
+            <guid isPermaLink="false">sn:cds:153276053</guid>
+            <category><![CDATA[De Bruyne]]></category>
+            <category><![CDATA[PSV]]></category>
+            <category><![CDATA[napoli]]></category>
+            <category><![CDATA[Calciomercato]]></category>
+            <pubDate>Sun, 13 Dec 2026 16:04:27 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/13/155236047-ef43bf76-9f6f-4693-a2b3-01da121ee407.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/155236047-ef43bf76-9f6f-4693-a2b3-01da121ee407.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/155236047-ef43bf76-9f6f-4693-a2b3-01da121ee407.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[L&#39;allenatore del club olandese ha ammesso di aver gi&agrave; sentito con il centrocampista belga: &quot;Mi sembra del tutto normale&hellip;&rdquo;]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Da Kon&eacute; a Floriani: le esultanze &#39;gemelle&#39; dopo il derby, ma a parti invertite]]></title>
+            <description><![CDATA[Nel settembre del 2025 l&#39;iconica immagine del centrocampista della Roma, che sventolava la maglia sotto la Sud. Quindici mesi dopo &egrave; il giovane della Lazio a replicare il gesto sotto la Nord]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/13-153274552/da_kon_a_floriani_le_esultanze_gemelle_dopo_il_derby_ma_a_parti_invertite/</link>
+            <guid isPermaLink="false">sn:cds:153274552</guid>
+            <category><![CDATA[Serie A]]></category>
+            <category><![CDATA[Lazio-Roma]]></category>
+            <category><![CDATA[derby]]></category>
+            <category><![CDATA[Lazio]]></category>
+            <category><![CDATA[Roma]]></category>
+            <category><![CDATA[floriani mussolini]]></category>
+            <category><![CDATA[Konè]]></category>
+            <pubDate>Sun, 13 Dec 2026 15:37:39 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/13/152329120-55b3c6cd-f14b-497e-827a-24d5dfd10966.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/152329120-55b3c6cd-f14b-497e-827a-24d5dfd10966.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/152329120-55b3c6cd-f14b-497e-827a-24d5dfd10966.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Nel settembre del 2025 l&#39;iconica immagine del centrocampista della Roma, che sventolava la maglia sotto la Sud. Quindici mesi dopo &egrave; il giovane della Lazio a replicare il gesto sotto la Nord]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Gattuso si gode la Lazio e non risponde a Gasperini sull&#39;arbitro: &quot;Se lui l&#39;ha vista in un altro modo va bene...&quot;]]></title>
             <description><![CDATA[Le dichiarazioni del tecnico biancoceleste dopo il derby vinto per 2-1: &quot;Io e il mio staff siamo felicissimi di avere questi giocatori. Stanotte non ho dormito perch&eacute; pensavo a Malen&quot;]]></description>
@@ -144,7 +206,7 @@
         </item>
         <item>
             <title><![CDATA[Dove vedere Parma-Fiorentina in tv? Dazn o Sky, orario]]></title>
-            <description><![CDATA[Scopri tutto ci&ograve; che c&#39;&egrave; da sapere sulla sfida del &quot;Tardini&quot;: le probabili scelte di Gilardino e Vanoli]]></description>
+            <description><![CDATA[Scopri tutto ci&ograve; che c&#39;&egrave; da sapere sulla sfida del &quot;Tardini&quot;: le scelte di Gilardino e Vanoli]]></description>
             <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/13-153256950/dove_vedere_parma-fiorentina_in_tv_dazn_o_sky_orario/</link>
             <guid isPermaLink="false">sn:cds:153256950</guid>
             <category><![CDATA[Serie A]]></category>
@@ -157,7 +219,7 @@
             </media:content>
             <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/091432648-5e1e2b9a-c3d3-4114-aa76-e6aa63a51f14.jpg">
             </media:thumbnail>
-            <dcterms:alternative><![CDATA[Scopri tutto ci&ograve; che c&#39;&egrave; da sapere sulla sfida del &quot;Tardini&quot;: le probabili scelte di Gilardino e Vanoli]]></dcterms:alternative>
+            <dcterms:alternative><![CDATA[Scopri tutto ci&ograve; che c&#39;&egrave; da sapere sulla sfida del &quot;Tardini&quot;: le scelte di Gilardino e Vanoli]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
         <item>
@@ -487,62 +549,6 @@
             <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/12/214948877-2a836fd1-d2ae-4c90-b890-e771f304c738.jpg">
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Il tecnico dei lariani elogia la squadra dopo la rimonta sul Bologna: &quot;Palladino &egrave; un maestro, non era facile. Non guardo alla classifica, ma al percorso, ora sotto col Milan&quot;]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Palladino ci crede: &quot;Bravo il Como, ma stiamo crescendo e sono orgoglioso&quot;]]></title>
-            <description><![CDATA[Le dichiarazioni rilasciate dal tecnico del Bologna a margine della sconfitta incassata al Sinigaglia contro la squadra di Fabregas]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/bologna/2026/12/12-153252682/palladino_ci_crede_bravo_il_como_ma_stiamo_crescendo_e_sono_orgoglioso/</link>
-            <guid isPermaLink="false">sn:cds:153252682</guid>
-            <category><![CDATA[palladino]]></category>
-            <category><![CDATA[Bologna]]></category>
-            <category><![CDATA[Como]]></category>
-            <pubDate>Sat, 12 Dec 2026 22:27:33 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/12/222731080-15836d30-49d9-4c64-9bab-785f030cf46e.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/12/222731080-15836d30-49d9-4c64-9bab-785f030cf46e.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/12/222731080-15836d30-49d9-4c64-9bab-785f030cf46e.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Le dichiarazioni rilasciate dal tecnico del Bologna a margine della sconfitta incassata al Sinigaglia contro la squadra di Fabregas]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Il Como batte in rimonta il Bologna: decisivi Ramon e Valle, a Palladino non basta Ferguson]]></title>
-            <description><![CDATA[La squadra di Fabregas torna alla vittoria al termine di una sfida tanto intensa quanto equilibrata: secondo ko della sua gestione tecnica per l&#39;allenatore rossobl&ugrave;]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/12-153247993/il_como_batte_in_rimonta_il_bologna_decisivi_ramon_e_valle_a_palladino_non_basta_ferguson/</link>
-            <guid isPermaLink="false">sn:cds:153247993</guid>
-            <category><![CDATA[Serie A]]></category>
-            <category><![CDATA[Como]]></category>
-            <category><![CDATA[Bologna]]></category>
-            <category><![CDATA[Fabregas]]></category>
-            <category><![CDATA[palladino]]></category>
-            <pubDate>Sat, 12 Dec 2026 21:41:53 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/12/214134137-cfe73d51-fcb5-41fc-9763-82346f823cfa.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/12/214134137-cfe73d51-fcb5-41fc-9763-82346f823cfa.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>LAPRESSE</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/12/214134137-cfe73d51-fcb5-41fc-9763-82346f823cfa.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[La squadra di Fabregas torna alla vittoria al termine di una sfida tanto intensa quanto equilibrata: secondo ko della sua gestione tecnica per l&#39;allenatore rossobl&ugrave;]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Lecce fischiato dai tifosi, Di Francesco risponde: &quot;Ora sono il capro espiatorio, ma ricordiamo...&quot;]]></title>
-            <description><![CDATA[Tra amarezza e orgoglio, il tecnico dei salentini ha reagito cos&igrave; alla contestazione del pubblico giallorosso dopo il ko con il Sassuolo]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lecce/2026/12/12-153249722/lecce_fischiato_dai_tifosi_di_francesco_risponde_ora_sono_il_capro_espiatorio_ma_ricordiamo_/</link>
-            <guid isPermaLink="false">sn:cds:153249722</guid>
-            <category><![CDATA[Di Francesco]]></category>
-            <category><![CDATA[Lecce]]></category>
-            <category><![CDATA[Sassuolo]]></category>
-            <pubDate>Sat, 12 Dec 2026 20:19:26 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/12/201200618-c281a546-f4d6-4d8e-b2c5-dad5aa945af3.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/12/201200618-c281a546-f4d6-4d8e-b2c5-dad5aa945af3.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/12/201200618-c281a546-f4d6-4d8e-b2c5-dad5aa945af3.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Tra amarezza e orgoglio, il tecnico dei salentini ha reagito cos&igrave; alla contestazione del pubblico giallorosso dopo il ko con il Sassuolo]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
     </channel>

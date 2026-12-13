@@ -1,36 +1,36 @@
 {
- "aggiornato": "2026-12-13T15:10:17+00:00",
+ "aggiornato": "2026-12-13T17:12:42+00:00",
  "totale": {
-  "giocate": 74,
-  "vinte": 30,
-  "perse": 43,
-  "aperte": 21,
-  "hit": 0.411,
-  "unita": 5.19,
-  "roi": 0.0701
+  "giocate": 76,
+  "vinte": 31,
+  "perse": 44,
+  "aperte": 19,
+  "hit": 0.4133,
+  "unita": 4.54,
+  "roi": 0.0597
  },
  "categorie": [
   {
    "cat": "pronostico",
    "nome": "Pronostici partita",
-   "giocate": 35,
-   "vinte": 16,
+   "giocate": 36,
+   "vinte": 17,
    "perse": 18,
-   "aperte": 5,
-   "hit": 0.4706,
-   "unita": -9.6,
-   "roi": -0.2743
+   "aperte": 4,
+   "hit": 0.4857,
+   "unita": -9.25,
+   "roi": -0.2569
   },
   {
    "cat": "tripla_semplice",
    "nome": "Triple semplici",
-   "giocate": 7,
+   "giocate": 8,
    "vinte": 2,
-   "perse": 5,
-   "aperte": 1,
-   "hit": 0.2857,
-   "unita": -3.1,
-   "roi": -0.443
+   "perse": 6,
+   "aperte": 0,
+   "hit": 0.25,
+   "unita": -4.1,
+   "roi": -0.5126
   },
   {
    "cat": "tripla_media",
@@ -146,13 +146,13 @@
  "giornate": [
   {
    "giornata": 15,
-   "giocate": 9,
-   "vinte": 4,
-   "perse": 4,
-   "aperte": 13,
+   "giocate": 11,
+   "vinte": 5,
+   "perse": 5,
+   "aperte": 11,
    "hit": 0.5,
-   "unita": -1.03,
-   "roi": -0.1144
+   "unita": -1.68,
+   "roi": -0.1527
   },
   {
    "giornata": 14,
@@ -241,8 +241,8 @@
    "mercato": "Lazio-Roma: O1.5 · Inter-Torino: 1 · Napoli-Milan: A_O0.5",
    "quota": 1.83,
    "p": null,
-   "esito": null,
-   "profitto": null,
+   "esito": 0,
+   "profitto": -1.0,
    "inizio": "2026-12-13T19:45:00+00:00",
    "dettaglio": [
     {
@@ -254,8 +254,8 @@
     {
      "partita": "Inter-Torino",
      "mercato": "1",
-     "esito": null,
-     "risultato": null
+     "esito": 0,
+     "risultato": "3-3"
     },
     {
      "partita": "Napoli-Milan",
@@ -340,8 +340,8 @@
     {
      "partita": "Inter-Torino",
      "mercato": "O2.5",
-     "esito": null,
-     "risultato": null
+     "esito": 1,
+     "risultato": "3-3"
     },
     {
      "partita": "Parma-Fiorentina",
@@ -358,10 +358,10 @@
    "mercato": "O2.5",
    "quota": 1.35,
    "p": 0.7094,
-   "esito": null,
-   "profitto": null,
+   "esito": 1,
+   "profitto": 0.35,
    "inizio": "2026-12-13T14:00:00+00:00",
-   "risultato": null
+   "risultato": "3-3"
   },
   {
    "cat": "marcatore",
@@ -373,7 +373,7 @@
    "esito": null,
    "profitto": null,
    "inizio": "2026-12-13T14:00:00+00:00",
-   "risultato": null
+   "risultato": "3-3"
   },
   {
    "cat": "pronostico",

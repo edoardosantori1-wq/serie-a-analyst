@@ -5,7 +5,57 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 13 Dec 2026 17:10:59 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 13 Dec 2026 19:09:44 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Elphege segna e Daffara respinge un rigore a Mastantuono: il Parma batte la Fiorentina 1-0]]></title>
+            <description><![CDATA[Gli uomini di Gilardino si impongono nello scontro salvezza. Terza sconfitta nelle ultime quattro gare per Vanoli]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/13-153280559/elphege_segna_e_daffara_respinge_un_rigore_a_mastantuono_il_parma_batte_la_fiorentina_1-0/</link>
+            <guid isPermaLink="false">sn:cds:153280559</guid>
+            <category><![CDATA[Parma-Fiorentina]]></category>
+            <category><![CDATA[elphege]]></category>
+            <category><![CDATA[Mastantuono]]></category>
+            <pubDate>Sun, 13 Dec 2026 18:57:36 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/13/184845434-3c249e6a-0b3d-425d-9dd9-5ac36858f0cf.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/184845434-3c249e6a-0b3d-425d-9dd9-5ac36858f0cf.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>Getty Images</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/184845434-3c249e6a-0b3d-425d-9dd9-5ac36858f0cf.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Gli uomini di Gilardino si impongono nello scontro salvezza. Terza sconfitta nelle ultime quattro gare per Vanoli]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[De Laurentiis e il progetto del nuovo stadio: &quot;O m&#39;accatto il Maradona o c&#39;&egrave; il progetto Q8&quot;]]></title>
+            <description><![CDATA[Il presidente azzurro apre a due soluzioni per l&#39;impianto di propriet&agrave;, ma pone una condizione: &quot;Voglio essere io il capo progetto&quot;]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/13-153281541/de_laurentiis_e_il_progetto_del_nuovo_stadio_o_m_accatto_il_maradona_o_c_il_progetto_q8/</link>
+            <guid isPermaLink="false">sn:cds:153281541</guid>
+            <category><![CDATA[napoli]]></category>
+            <category><![CDATA[De Laurentiis]]></category>
+            <pubDate>Sun, 13 Dec 2026 18:47:59 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/09/23/172822981-1d953553-2678-46bc-8493-58380279fd93.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/09/23/172822981-1d953553-2678-46bc-8493-58380279fd93.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>ANSA</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/09/23/172822981-1d953553-2678-46bc-8493-58380279fd93.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Il presidente azzurro apre a due soluzioni per l&#39;impianto di propriet&agrave;, ma pone una condizione: &quot;Voglio essere io il capo progetto&quot;]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Napoli-Milan diretta Serie A: segui la sfida tra Allegri e Amorim live]]></title>
+            <description><![CDATA[Gli azzurri a caccia di punti per dare continuit&agrave; alla vittoria in Champions, mentre i rossoneri puntano al sorpasso sull&#39;Inter in classifica. Segui tutti gli aggiornamenti]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/13-153278897/napoli-milan_diretta_serie_a_segui_la_sfida_tra_allegri_e_amorim_live/</link>
+            <guid isPermaLink="false">sn:cds:153278897</guid>
+            <pubDate>Sun, 13 Dec 2026 18:30:25 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/13/171709938-09970b69-8249-4231-aca4-3ab2e8905d06.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/171709938-09970b69-8249-4231-aca4-3ab2e8905d06.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/171709938-09970b69-8249-4231-aca4-3ab2e8905d06.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Gli azzurri a caccia di punti per dare continuit&agrave; alla vittoria in Champions, mentre i rossoneri puntano al sorpasso sull&#39;Inter in classifica. Segui tutti gli aggiornamenti]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[<p>L&rsquo;Inter si ferma con il Torino: 3-3 grazie a Lautaro, Lazio a +5</p>
 ]]></title>
@@ -245,7 +295,7 @@
         </item>
         <item>
             <title><![CDATA[Dove vedere Napoli-Milan in tv? Dazn o Sky, orario]]></title>
-            <description><![CDATA[Big match allo stadio Maradona, dove la squadra di Allegri ospita l&#39;undici allenato da Amorim: le probabili formazioni]]></description>
+            <description><![CDATA[Big match allo stadio Maradona, dove la squadra di Allegri ospita l&#39;undici allenato da Amorim: le formazioni ufficiali]]></description>
             <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/13-153256945/dove_vedere_napoli-milan_in_tv_dazn_o_sky_orario/</link>
             <guid isPermaLink="false">sn:cds:153256945</guid>
             <category><![CDATA[Serie A]]></category>
@@ -260,7 +310,7 @@
             </media:content>
             <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/085838116-b7f2128d-7508-436e-8579-426e480b4a5d.jpg">
             </media:thumbnail>
-            <dcterms:alternative><![CDATA[Big match allo stadio Maradona, dove la squadra di Allegri ospita l&#39;undici allenato da Amorim: le probabili formazioni]]></dcterms:alternative>
+            <dcterms:alternative><![CDATA[Big match allo stadio Maradona, dove la squadra di Allegri ospita l&#39;undici allenato da Amorim: le formazioni ufficiali]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
         <item>
@@ -496,60 +546,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[La stracittadina vista da tifoso della Roma: una testimonianza speciale che parte da lontano...]]></dcterms:alternative>
             <dc:creator><![CDATA[Guido D'Ubaldo]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Il derby dei miei sogni: sola, all&rsquo;incrocio dei venti]]></title>
-            <description><![CDATA[Un ultimo anno da spettatori solitari, da individui smarriti e combattuti, nel lungo e faticoso viaggio di una Lazio tra diserzione e estremo atto d&rsquo;amore. Ecco cosa mi auguro che accada prima delle 14...]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/13-153253548/il_derby_dei_miei_sogni_sola_allincrocio_dei_venti/</link>
-            <guid isPermaLink="false">sn:cds:153253548</guid>
-            <category><![CDATA[Lazio-Roma]]></category>
-            <category><![CDATA[Lazio]]></category>
-            <pubDate>Sun, 13 Dec 2026 07:13:24 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/13/064141923-dc98eed8-ea63-47a8-856c-cd9078f1b721.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/064141923-dc98eed8-ea63-47a8-856c-cd9078f1b721.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/064141923-dc98eed8-ea63-47a8-856c-cd9078f1b721.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Un ultimo anno da spettatori solitari, da individui smarriti e combattuti, nel lungo e faticoso viaggio di una Lazio tra diserzione e estremo atto d&rsquo;amore. Ecco cosa mi auguro che accada prima delle 14...]]></dcterms:alternative>
-            <dc:creator><![CDATA[Malcom Pagani ]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Lazio-Roma, show mondiale all&rsquo;Olimpico: in palio la vetta della classifica]]></title>
-            <description><![CDATA[Gattuso e Gasperini se la giocheranno a modo loro, ma con una certezza: nessuno cambier&agrave; stile e mentalit&agrave;. E sar&agrave; bellissimo cos&igrave;]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/13-153253546/lazio-roma_show_mondiale_allolimpico_in_palio_la_vetta_della_classifica/</link>
-            <guid isPermaLink="false">sn:cds:153253546</guid>
-            <category><![CDATA[Lazio]]></category>
-            <category><![CDATA[Roma]]></category>
-            <category><![CDATA[oggi]]></category>
-            <pubDate>Sun, 13 Dec 2026 07:13:06 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/13/062029886-d6ee6f6e-0f7f-45b3-839e-b8e2fa946123.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/062029886-d6ee6f6e-0f7f-45b3-839e-b8e2fa946123.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/062029886-d6ee6f6e-0f7f-45b3-839e-b8e2fa946123.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Gattuso e Gasperini se la giocheranno a modo loro, ma con una certezza: nessuno cambier&agrave; stile e mentalit&agrave;. E sar&agrave; bellissimo cos&igrave;]]></dcterms:alternative>
-            <dc:creator><![CDATA[Alberto Polverosi ]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Fabregas orgoglioso del suo Como: &quot;Tanto cuore e tanta qualit&agrave;, davanti qualcuno moller&agrave; e non saremo noi&quot;]]></title>
-            <description><![CDATA[Il tecnico dei lariani elogia la squadra dopo la rimonta sul Bologna: &quot;Palladino &egrave; un maestro, non era facile. Non guardo alla classifica, ma al percorso, ora sotto col Milan&quot;]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/como/2026/12/12-153251286/fabregas_orgoglioso_del_suo_como_tanto_cuore_e_tanta_qualit_davanti_qualcuno_moller_e_non_saremo_noi/</link>
-            <guid isPermaLink="false">sn:cds:153251286</guid>
-            <category><![CDATA[Fabregas]]></category>
-            <category><![CDATA[Como]]></category>
-            <category><![CDATA[Bologna]]></category>
-            <category><![CDATA[Serie A]]></category>
-            <pubDate>Sat, 12 Dec 2026 22:47:45 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/12/214948877-2a836fd1-d2ae-4c90-b890-e771f304c738.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/12/214948877-2a836fd1-d2ae-4c90-b890-e771f304c738.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/12/214948877-2a836fd1-d2ae-4c90-b890-e771f304c738.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il tecnico dei lariani elogia la squadra dopo la rimonta sul Bologna: &quot;Palladino &egrave; un maestro, non era facile. Non guardo alla classifica, ma al percorso, ora sotto col Milan&quot;]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
     </channel>
 </rss>

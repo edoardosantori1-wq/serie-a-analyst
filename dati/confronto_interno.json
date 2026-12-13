@@ -1,28 +1,28 @@
 {
  "1x2": {
-  "previsioni": 78,
+  "previsioni": 72,
   "logloss": {
-   "ai": 0.6198,
-   "pinnacle": 0.6023
+   "ai": 0.5934,
+   "pinnacle": 0.5716
   },
   "brier": {
-   "ai": 0.2128,
-   "pinnacle": 0.2049
+   "ai": 0.2015,
+   "pinnacle": 0.1918
   },
   "piu_precisa": "Pinnacle"
  },
  "gol": {
-  "previsioni": 51,
+  "previsioni": 47,
   "logloss": {
-   "ai": 0.6745,
-   "pinnacle": 0.6609
+   "ai": 0.6895,
+   "pinnacle": 0.6746
   },
   "brier": {
-   "ai": 0.2416,
-   "pinnacle": 0.2346
+   "ai": 0.2489,
+   "pinnacle": 0.2412
   },
   "piu_precisa": "Pinnacle"
  },
- "partite": 26,
- "aggiornato": "2026-12-13T17:12:43+00:00"
+ "partite": 24,
+ "aggiornato": "2026-12-13T19:12:44+00:00"
 }

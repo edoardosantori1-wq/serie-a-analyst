@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-13T17:12:42+00:00",
+ "aggiornato": "2026-12-13T19:12:44+00:00",
  "totale": {
   "giocate": 76,
   "vinte": 31,
@@ -249,13 +249,13 @@
      "partita": "Lazio-Roma",
      "mercato": "O1.5",
      "esito": 1,
-     "risultato": "2-1"
+     "risultato": null
     },
     {
      "partita": "Inter-Torino",
      "mercato": "1",
      "esito": 0,
-     "risultato": "3-3"
+     "risultato": null
     },
     {
      "partita": "Napoli-Milan",
@@ -280,7 +280,7 @@
      "partita": "Lazio-Roma",
      "mercato": "C:1X + Over 1.5",
      "esito": 1,
-     "risultato": "2-1"
+     "risultato": null
     },
     {
      "partita": "Parma-Fiorentina",
@@ -335,13 +335,13 @@
      "partita": "Lazio-Roma",
      "mercato": "1X",
      "esito": 1,
-     "risultato": "2-1"
+     "risultato": null
     },
     {
      "partita": "Inter-Torino",
      "mercato": "O2.5",
      "esito": 1,
-     "risultato": "3-3"
+     "risultato": null
     },
     {
      "partita": "Parma-Fiorentina",
@@ -361,7 +361,7 @@
    "esito": 1,
    "profitto": 0.35,
    "inizio": "2026-12-13T14:00:00+00:00",
-   "risultato": "3-3"
+   "risultato": null
   },
   {
    "cat": "marcatore",
@@ -373,7 +373,7 @@
    "esito": null,
    "profitto": null,
    "inizio": "2026-12-13T14:00:00+00:00",
-   "risultato": "3-3"
+   "risultato": null
   },
   {
    "cat": "pronostico",
@@ -385,7 +385,7 @@
    "esito": 1,
    "profitto": 0.75,
    "inizio": "2026-12-13T11:30:00+00:00",
-   "risultato": "2-1"
+   "risultato": null
   },
   {
    "cat": "marcatore",
@@ -397,7 +397,7 @@
    "esito": null,
    "profitto": null,
    "inizio": "2026-12-13T11:30:00+00:00",
-   "risultato": "2-1"
+   "risultato": null
   },
   {
    "cat": "pronostico",
@@ -1746,11 +1746,11 @@
   }
  ],
  "clv": {
-  "n": 84,
-  "battute": 5,
+  "n": 86,
+  "battute": 7,
   "pari": 51,
   "peggiori": 28,
-  "medio": -0.0315
+  "medio": -0.0302
  },
  "clv_giornate": {
   "12": {
@@ -1775,11 +1775,11 @@
    "medio": -0.0481
   },
   "15": {
-   "n": 15,
-   "battute": 0,
+   "n": 17,
+   "battute": 2,
    "pari": 5,
    "peggiori": 10,
-   "medio": -0.0585
+   "medio": -0.0486
   }
  }
 }

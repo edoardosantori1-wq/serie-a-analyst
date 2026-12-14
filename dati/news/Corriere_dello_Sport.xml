@@ -5,7 +5,28 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Mon, 14 Dec 2026 14:56:48 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 14 Dec 2026 16:39:00 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[<p>Roma, ansia per Molina. Domani la risonanza, ma la Juve &egrave; lontana</p>
+]]></title>
+            <description><![CDATA[<p>Attesi gli esami per il risentimento muscolare al flessore destro. Ghilardi si scalda per la fascia</p>
+]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/14-153303814/roma_ansia_per_molina_domani_la_risonanza_ma_la_juve_lontana/</link>
+            <guid isPermaLink="false">sn:cds:153303814</guid>
+            <category><![CDATA[Roma]]></category>
+            <category><![CDATA[Infortunio]]></category>
+            <category><![CDATA[molina]]></category>
+            <pubDate>Mon, 14 Dec 2026 16:37:36 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/14/163457423-0bbeb548-9cbf-421d-9e84-af11f631ec22.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/14/163457423-0bbeb548-9cbf-421d-9e84-af11f631ec22.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>AS Roma via Getty Images</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/14/163457423-0bbeb548-9cbf-421d-9e84-af11f631ec22.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[<p>Attesi gli esami per il risentimento muscolare al flessore destro. Ghilardi si scalda per la fascia</p>
+]]></dcterms:alternative>
+            <dc:creator><![CDATA[Jacopo Aliprandi]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[<p>Malen, il messaggio ai romanisti: &quot;Fa male, ma la fede...&quot;</p>
 ]]></title>
@@ -525,24 +546,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Nel settembre del 2025 l&#39;iconica immagine del centrocampista della Roma, che sventolava la maglia sotto la Sud. Quindici mesi dopo &egrave; il giovane della Lazio a replicare il gesto sotto la Nord]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Gattuso si gode la Lazio e non risponde a Gasperini sull&#39;arbitro: &quot;Se lui l&#39;ha vista in un altro modo va bene...&quot;]]></title>
-            <description><![CDATA[Le dichiarazioni del tecnico biancoceleste dopo il derby vinto per 2-1: &quot;Io e il mio staff siamo felicissimi di avere questi giocatori. Stanotte non ho dormito perch&eacute; pensavo a Malen&quot;]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/13-153268498/gattuso_si_gode_la_lazio_e_non_risponde_a_gasperini_sull_arbitro_se_lui_l_ha_vista_in_un_altro_modo_va_bene_/</link>
-            <guid isPermaLink="false">sn:cds:153268498</guid>
-            <category><![CDATA[Gattuso]]></category>
-            <category><![CDATA[Lazio]]></category>
-            <category><![CDATA[derby]]></category>
-            <pubDate>Sun, 13 Dec 2026 14:50:53 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/13/142053410-47ab36be-fbf0-4425-b06a-62a27bf666bf.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/142053410-47ab36be-fbf0-4425-b06a-62a27bf666bf.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/142053410-47ab36be-fbf0-4425-b06a-62a27bf666bf.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Le dichiarazioni del tecnico biancoceleste dopo il derby vinto per 2-1: &quot;Io e il mio staff siamo felicissimi di avere questi giocatori. Stanotte non ho dormito perch&eacute; pensavo a Malen&quot;]]></dcterms:alternative>
-            <dc:creator><![CDATA[Chiara Zucchelli]]></dc:creator>
         </item>
     </channel>
 </rss>

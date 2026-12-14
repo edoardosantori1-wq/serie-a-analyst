@@ -5,7 +5,75 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Mon, 14 Dec 2026 05:50:37 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 14 Dec 2026 08:12:45 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Mastantuono, la toppa &egrave; peggio del buco]]></title>
+            <description><![CDATA[Non solo il rigore fallito ma anche la ribattuta sparata alle stelle: Franco continua a essere troppo altalenante]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/fiorentina/2026/12/14-153290939/mastantuono_la_toppa_peggio_del_buco/</link>
+            <guid isPermaLink="false">sn:cds:153290939</guid>
+            <category><![CDATA[Mastantuono]]></category>
+            <category><![CDATA[Fiorentina]]></category>
+            <pubDate>Mon, 14 Dec 2026 08:10:04 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/14/080043816-5460c84e-3bb1-42f3-8767-a4c6a93abd0d.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/14/080043816-5460c84e-3bb1-42f3-8767-a4c6a93abd0d.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>Getty Images</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/14/080043816-5460c84e-3bb1-42f3-8767-a4c6a93abd0d.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Non solo il rigore fallito ma anche la ribattuta sparata alle stelle: Franco continua a essere troppo altalenante]]></dcterms:alternative>
+            <dc:creator><![CDATA[Niccolò Santi ]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Juve, Yildiz convocato: &egrave; finito l&rsquo;incubo]]></title>
+            <description><![CDATA[Il numero 10 della vicinissimo al rientro: un asso in pi&ugrave; per Spalletti]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/12/14-153290838/juve_yildiz_convocato_finito_lincubo/</link>
+            <guid isPermaLink="false">sn:cds:153290838</guid>
+            <category><![CDATA[Yildiz]]></category>
+            <category><![CDATA[Juventus]]></category>
+            <pubDate>Mon, 14 Dec 2026 08:02:46 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/14/074940535-9a9bbbd6-9904-4167-be9e-3bae985c596b.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/14/074940535-9a9bbbd6-9904-4167-be9e-3bae985c596b.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>Juventus FC via Getty Images</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/14/074940535-9a9bbbd6-9904-4167-be9e-3bae985c596b.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Il numero 10 della vicinissimo al rientro: un asso in pi&ugrave; per Spalletti]]></dcterms:alternative>
+            <dc:creator><![CDATA[Fabrizio Patania ]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Regali alla Lazio]]></title>
+            <description><![CDATA[Leggi il commento ai risultati dell&#39;ultima giornata di campionato]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/14-153288845/regali_alla_lazio/</link>
+            <guid isPermaLink="false">sn:cds:153288845</guid>
+            <category><![CDATA[Lazio]]></category>
+            <category><![CDATA[Serie A]]></category>
+            <pubDate>Mon, 14 Dec 2026 06:52:27 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/14/063551333-fbe6fd78-ef17-4af9-a79e-a1a5a1f6404c.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/14/063551333-fbe6fd78-ef17-4af9-a79e-a1a5a1f6404c.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/14/063551333-fbe6fd78-ef17-4af9-a79e-a1a5a1f6404c.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Leggi il commento ai risultati dell&#39;ultima giornata di campionato]]></dcterms:alternative>
+            <dc:creator><![CDATA[Alberto Polverosi]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Napoli, segnali di crescita]]></title>
+            <description><![CDATA[Leggi il commento alla prova degli azzurri contro il Milan]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/14-153288843/napoli_segnali_di_crescita/</link>
+            <guid isPermaLink="false">sn:cds:153288843</guid>
+            <category><![CDATA[napoli]]></category>
+            <category><![CDATA[Allegri]]></category>
+            <pubDate>Mon, 14 Dec 2026 06:49:26 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/14/062809303-d3bbfab8-11ac-488b-a868-0b1ed9977b6b.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/14/062809303-d3bbfab8-11ac-488b-a868-0b1ed9977b6b.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>FOTO GIANLUCA MOSCA</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/14/062809303-d3bbfab8-11ac-488b-a868-0b1ed9977b6b.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Leggi il commento alla prova degli azzurri contro il Milan]]></dcterms:alternative>
+            <dc:creator><![CDATA[Pasquale Salvione]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Napoli Basket, tifosi speciali al Maradona da&nbsp;Petrucelli a Brown]]></title>
             <description><![CDATA[Spesso i calciatori azzurri assistono alle partite dei ragazzi di Repesa al palazzetto e ieri per la sfida al Milan &egrave; stata ricambiata la visita di cortesia]]></description>
@@ -469,79 +537,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Diramato l&#39;elenco dei calciatori a disposizione del tecnico biancoceleste per l&#39;attesissima stracittadina odierna: fischio d&#39;inizio alle ore 12:30 all&#39;Olimpico]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Moviola Lecce-Sassuolo: Mariani decide bene, no rigore Maleh-Idzes]]></title>
-            <description><![CDATA[L&#39;analisi di tutti gli episodi arbitrali della sfida valida per la quindicesima giornata di Serie A]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/13-153255823/moviola_lecce-sassuolo_mariani_decide_bene_no_rigore_maleh-idzes/</link>
-            <guid isPermaLink="false">sn:cds:153255823</guid>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[Lecce]]></category>
-            <category><![CDATA[Sassuolo]]></category>
-            <category><![CDATA[Serie A]]></category>
-            <pubDate>Sun, 13 Dec 2026 08:34:13 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/13/083351632-99f006e2-f0e5-47da-96d8-990eceb83094.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/083351632-99f006e2-f0e5-47da-96d8-990eceb83094.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>LAPRESSE</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/083351632-99f006e2-f0e5-47da-96d8-990eceb83094.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[L&#39;analisi di tutti gli episodi arbitrali della sfida valida per la quindicesima giornata di Serie A]]></dcterms:alternative>
-            <dc:creator><![CDATA[Edmondo Pinna]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Milan, Modric nel tempio di Diego]]></title>
-            <description><![CDATA[Nell&rsquo;unico precedente (aprile scorso) ha incassato una sconfitta: stavolta vuole il massimo per allungare la serie positiva dei rossoneri]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/milan/2026/12/13-153255422/milan_modric_nel_tempio_di_diego/</link>
-            <guid isPermaLink="false">sn:cds:153255422</guid>
-            <category><![CDATA[Modric]]></category>
-            <category><![CDATA[Milan]]></category>
-            <category><![CDATA[oggi]]></category>
-            <pubDate>Sun, 13 Dec 2026 08:30:57 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/13/080448825-b478f826-6a53-47f0-9218-fe90f1167265.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/080448825-b478f826-6a53-47f0-9218-fe90f1167265.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>AC Milan via Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/080448825-b478f826-6a53-47f0-9218-fe90f1167265.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Nell&rsquo;unico precedente (aprile scorso) ha incassato una sconfitta: stavolta vuole il massimo per allungare la serie positiva dei rossoneri]]></dcterms:alternative>
-            <dc:creator><![CDATA[Antonio Vitiello]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Jimenez gonfia i muscoli: la Fiorentina lo riscatter&agrave; per 20 milioni]]></title>
-            <description><![CDATA[Alex &egrave; il presente e il futuro del club viola: uno degli acquisti estivi pi&ugrave; azzeccati &nbsp;]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/fiorentina/2026/12/13-153255428/jimenez_gonfia_i_muscoli_la_fiorentina_lo_riscatter_per_20_milioni/</link>
-            <guid isPermaLink="false">sn:cds:153255428</guid>
-            <category><![CDATA[Jimenez]]></category>
-            <category><![CDATA[Fiorentina]]></category>
-            <category><![CDATA[oggi]]></category>
-            <pubDate>Sun, 13 Dec 2026 08:27:34 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/13/082052278-e8216774-820c-4179-a7a0-0736539f4818.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/082052278-e8216774-820c-4179-a7a0-0736539f4818.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>ANSA</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/082052278-e8216774-820c-4179-a7a0-0736539f4818.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Alex &egrave; il presente e il futuro del club viola: uno degli acquisti estivi pi&ugrave; azzeccati &nbsp;]]></dcterms:alternative>
-            <dc:creator><![CDATA[Francesco Gensini]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Miro Klose ospite d&#39;onore per il derby: l&#39;emozione dei tifosi della Lazio]]></title>
-            <description><![CDATA[Sar&agrave; un Olimpico da 64.000 spettatori, oltre 40.000 i tifosi biancocelesti, tra cui ci sar&agrave; anche l&#39;ex bomber tedesco]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/13-153255418/miro_klose_ospite_d_onore_in_curva_nord_per_il_derby_l_emozione_dei_tifosi_della_lazio/</link>
-            <guid isPermaLink="false">sn:cds:153255418</guid>
-            <category><![CDATA[klose]]></category>
-            <category><![CDATA[Lazio]]></category>
-            <category><![CDATA[derby]]></category>
-            <pubDate>Sun, 13 Dec 2026 08:18:17 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/13/081512144-0f1e70e2-a706-4244-8997-8bef53e70ea5.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/081512144-0f1e70e2-a706-4244-8997-8bef53e70ea5.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>LAPRESSE</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/081512144-0f1e70e2-a706-4244-8997-8bef53e70ea5.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Sar&agrave; un Olimpico da 64.000 spettatori, oltre 40.000 i tifosi biancocelesti, tra cui ci sar&agrave; anche l&#39;ex bomber tedesco]]></dcterms:alternative>
-            <dc:creator><![CDATA[Marco Ercole ]]></dc:creator>
         </item>
     </channel>
 </rss>

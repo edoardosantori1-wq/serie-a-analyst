@@ -5,7 +5,56 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 13 Dec 2026 22:00:58 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 13 Dec 2026 23:58:03 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Napoli Basket, tifosi speciali al Maradona da&nbsp;Petrucelli a Brown]]></title>
+            <description><![CDATA[Spesso i calciatori azzurri assistono alle partite dei ragazzi di Repesa al palazzetto e ieri per la sfida al Milan &egrave; stata ricambiata la visita di cortesia]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/13-153288804/napoli_basket_tifosi_speciali_al_maradona_da_petrucelli_a_brown/</link>
+            <guid isPermaLink="false">sn:cds:153288804</guid>
+            <pubDate>Sun, 13 Dec 2026 23:24:35 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/13/232144960-020a3549-1d41-4e40-b676-dc9bf2718410.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/232144960-020a3549-1d41-4e40-b676-dc9bf2718410.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/232144960-020a3549-1d41-4e40-b676-dc9bf2718410.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Spesso i calciatori azzurri assistono alle partite dei ragazzi di Repesa al palazzetto e ieri per la sfida al Milan &egrave; stata ricambiata la visita di cortesia]]></dcterms:alternative>
+            <dc:creator><![CDATA[Fabio Mandarini]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Allegri si arrabbia per la lunga attesa e abbandona il collegamento in diretta tv: le urla fuori onda mentre parla Amorim]]></title>
+            <description><![CDATA[Il tecnico del Napoli si &egrave; infuriato nel post partita di Napoli-Milan e non ha concesso l&#39;intervista a Dazn: &quot;Ho aspettato 16 minuti, &egrave; una questione di rispetto&quot;. Diletta Leotta: &quot;Non mi era mai successo&quot;]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/13-153287753/allegri_si_arrabbia_per_la_lunga_attesa_e_abbandona_il_collegamento_in_diretta_tv_le_urla_fuori_onda_mentre_parla_amorim/</link>
+            <guid isPermaLink="false">sn:cds:153287753</guid>
+            <category><![CDATA[napoli]]></category>
+            <pubDate>Sun, 13 Dec 2026 22:27:47 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/13/223856735-95ec835d-e305-41ef-9be5-4148b0f22b5f.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/223856735-95ec835d-e305-41ef-9be5-4148b0f22b5f.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/223856735-95ec835d-e305-41ef-9be5-4148b0f22b5f.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Il tecnico del Napoli si &egrave; infuriato nel post partita di Napoli-Milan e non ha concesso l&#39;intervista a Dazn: &quot;Ho aspettato 16 minuti, &egrave; una questione di rispetto&quot;. Diletta Leotta: &quot;Non mi era mai successo&quot;]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Amorim dopo il pareggio contro il Napoli: &quot;Se il Milan vuole salire di livello deve vincere queste partite&quot;]]></title>
+            <description><![CDATA[L&#39;allenatore rossonero: &quot;Il campionato italiano non me lo aspettavo cos&igrave;.&nbsp;La sensazione &egrave; che la classifica possa sempre cambiare rapidamente&quot;&nbsp;]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/milan/2026/12/13-153287071/amorim_dopo_il_pareggio_contro_il_napoli_se_il_milan_vuole_salire_di_livello_deve_vincere_queste_partite/</link>
+            <guid isPermaLink="false">sn:cds:153287071</guid>
+            <category><![CDATA[Milan]]></category>
+            <category><![CDATA[Amorim]]></category>
+            <category><![CDATA[napoli]]></category>
+            <pubDate>Sun, 13 Dec 2026 22:13:36 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/13/214435095-d63af31b-8b74-487b-b64c-7e6a8b3d04ac.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/214435095-d63af31b-8b74-487b-b64c-7e6a8b3d04ac.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/214435095-d63af31b-8b74-487b-b64c-7e6a8b3d04ac.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[L&#39;allenatore rossonero: &quot;Il campionato italiano non me lo aspettavo cos&igrave;.&nbsp;La sensazione &egrave; che la classifica possa sempre cambiare rapidamente&quot;&nbsp;]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[<p>Rissa nel finale davanti alla panchina del Napoli: espulso Magnanelli, l&#39;assistente di Allegri. Ecco cosa &egrave; successo</p>
 ]]></title>
@@ -114,7 +163,7 @@
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
         <item>
-            <title><![CDATA[Napoli-Milan diretta Serie A: McTominay risponde a Pulisic]]></title>
+            <title><![CDATA[Napoli-Milan finisce pari: McTominay risponde a Pulisic]]></title>
             <description><![CDATA[Succede tutto nella ripresa: sblocca un gol dello statunitense, poi ci pensa il solito scozzese ad evitare la sconfitta agli azzurri]]></description>
             <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/13-153278897/napoli-milan_diretta_serie_a_segui_la_sfida_tra_allegri_e_amorim_live/</link>
             <guid isPermaLink="false">sn:cds:153278897</guid>
@@ -493,61 +542,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Sar&agrave; un Olimpico da 64.000 spettatori, oltre 40.000 i tifosi biancocelesti, tra cui ci sar&agrave; anche l&#39;ex bomber tedesco]]></dcterms:alternative>
             <dc:creator><![CDATA[Marco Ercole ]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Napoli, la vittoria si chiama De Bruyne]]></title>
-            <description><![CDATA[Il centrocampista belga prover&agrave; a prendersi la scena contro il Milan nella supersfida con l&#39;amico Modric]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/13-153255323/napoli_la_vittoria_si_chiama_de_bruyne/</link>
-            <guid isPermaLink="false">sn:cds:153255323</guid>
-            <category><![CDATA[napoli]]></category>
-            <category><![CDATA[De Bruyne]]></category>
-            <category><![CDATA[oggi]]></category>
-            <pubDate>Sun, 13 Dec 2026 08:16:44 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/13/080801491-eb93d0de-c3b6-453c-ad6b-01f60e76b75f.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/080801491-eb93d0de-c3b6-453c-ad6b-01f60e76b75f.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>LAPRESSE</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/080801491-eb93d0de-c3b6-453c-ad6b-01f60e76b75f.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il centrocampista belga prover&agrave; a prendersi la scena contro il Milan nella supersfida con l&#39;amico Modric]]></dcterms:alternative>
-            <dc:creator><![CDATA[Davide Palliggiano]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Roma, i convocati di Gasperini per il derby con la Lazio]]></title>
-            <description><![CDATA[L&#39;elenco diramato dal club giallorosso a poche ore dall&#39;attesissimo lunch match della 15esima giornata di Serie A]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/13-153255321/roma_i_convocati_di_gasperini_per_il_derby_con_la_lazio/</link>
-            <guid isPermaLink="false">sn:cds:153255321</guid>
-            <category><![CDATA[Roma]]></category>
-            <category><![CDATA[Gasperini]]></category>
-            <category><![CDATA[Lazio-Roma]]></category>
-            <pubDate>Sun, 13 Dec 2026 08:14:45 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/13/081437295-b345cf32-ac14-417f-8879-3d82617ef50b.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/081437295-b345cf32-ac14-417f-8879-3d82617ef50b.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>ANSA</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/081437295-b345cf32-ac14-417f-8879-3d82617ef50b.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[L&#39;elenco diramato dal club giallorosso a poche ore dall&#39;attesissimo lunch match della 15esima giornata di Serie A]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Moviola Cagliari-Venezia: non c&rsquo;&egrave; rigore su Maldini]]></title>
-            <description><![CDATA[L&#39;analisi di tutti gli episodi arbitrali della sfida valida per la quindicesima giornata di Serie A]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/13-153255318/moviola_cagliari-venezia_non_c_rigore_su_maldini/</link>
-            <guid isPermaLink="false">sn:cds:153255318</guid>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[Cagliari]]></category>
-            <category><![CDATA[Venezia]]></category>
-            <category><![CDATA[Serie A]]></category>
-            <pubDate>Sun, 13 Dec 2026 08:01:59 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/13/081901977-553f1461-fabb-4da1-b020-1cbe2e768fbf.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/081901977-553f1461-fabb-4da1-b020-1cbe2e768fbf.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>LAPRESSE</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/081901977-553f1461-fabb-4da1-b020-1cbe2e768fbf.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[L&#39;analisi di tutti gli episodi arbitrali della sfida valida per la quindicesima giornata di Serie A]]></dcterms:alternative>
-            <dc:creator><![CDATA[Edmondo Pinna]]></dc:creator>
         </item>
     </channel>
 </rss>

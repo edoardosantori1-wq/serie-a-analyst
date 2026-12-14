@@ -5,7 +5,28 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Mon, 14 Dec 2026 16:39:00 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 14 Dec 2026 18:20:15 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Diletta Leotta replica ad Allegri: &quot;Poco spiritoso, capisco la tensione, ma serve rispetto&quot;]]></title>
+            <description><![CDATA[La conduttrice di Dazn torna sul rifiuto del tecnico del Napoli di rispondere alle domande nel dopo-partita con il Milan per l&#39;eccessiva attesa]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/14-153305371/diletta_leotta_replica_ad_allegri_poco_spiritoso_capisco_la_tensione_ma_serve_rispetto/</link>
+            <guid isPermaLink="false">sn:cds:153305371</guid>
+            <category><![CDATA[Serie A]]></category>
+            <category><![CDATA[napoli]]></category>
+            <category><![CDATA[Milan]]></category>
+            <category><![CDATA[Napoli-Milan]]></category>
+            <category><![CDATA[Allegri]]></category>
+            <category><![CDATA[Diletta Leotta]]></category>
+            <pubDate>Mon, 14 Dec 2026 18:08:34 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/14/175706347-bb963ecb-9157-40c7-aa00-71722f537e8f.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/14/175706347-bb963ecb-9157-40c7-aa00-71722f537e8f.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/14/175706347-bb963ecb-9157-40c7-aa00-71722f537e8f.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[La conduttrice di Dazn torna sul rifiuto del tecnico del Napoli di rispondere alle domande nel dopo-partita con il Milan per l&#39;eccessiva attesa]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[<p>Roma, ansia per Molina. Domani la risonanza, ma la Juve &egrave; lontana</p>
 ]]></title>
@@ -47,7 +68,7 @@
         </item>
         <item>
             <title><![CDATA[Juve, Yildiz torna tra i convocati per il Monza a pi&ugrave; di tre mesi dal grave infortunio]]></title>
-            <description><![CDATA[Il classe 2005 &egrave; nuovamente a disposizione di Spalletti dopo il grave infortunio: la sua ultima partita risale alla prima giornata di Serie A contro il Frosinone]]></description>
+            <description><![CDATA[Il classe 2005 &egrave; nuovamente a disposizione di Spalletti dopo il problema al piede sinistro: la sua ultima partita risale alla prima giornata di Serie A contro il Frosinone]]></description>
             <link>https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/12/14-153298130/juve_yildiz_torna_tra_i_convocati_per_il_monza_a_pi_di_tre_mesi_dal_grave_infortunio/</link>
             <guid isPermaLink="false">sn:cds:153298130</guid>
             <category><![CDATA[Juventus]]></category>
@@ -59,7 +80,7 @@
             </media:content>
             <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/14/124852475-de86d298-e5d1-4a75-8937-67d96f4b2dba.jpg">
             </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il classe 2005 &egrave; nuovamente a disposizione di Spalletti dopo il grave infortunio: la sua ultima partita risale alla prima giornata di Serie A contro il Frosinone]]></dcterms:alternative>
+            <dcterms:alternative><![CDATA[Il classe 2005 &egrave; nuovamente a disposizione di Spalletti dopo il problema al piede sinistro: la sua ultima partita risale alla prima giornata di Serie A contro il Frosinone]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
         <item>
@@ -212,7 +233,7 @@
         </item>
         <item>
             <title><![CDATA[Dove vedere Atalanta-Genoa in tv? Dazn o Sky, orario]]></title>
-            <description><![CDATA[Scopri tutto ci&ograve; che c&#39;&egrave; da sapere sulla sfida della New Balance Arena: le possibili scelte di Sarri e De Rossi]]></description>
+            <description><![CDATA[Scopri tutto ci&ograve; che c&#39;&egrave; da sapere sulla sfida della New Balance Arena: le scelte di Sarri e De Rossi]]></description>
             <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/14-153291804/dove_vedere_atalanta-genoa_in_tv_dazn_o_sky_orario/</link>
             <guid isPermaLink="false">sn:cds:153291804</guid>
             <category><![CDATA[Serie A]]></category>
@@ -225,7 +246,7 @@
             </media:content>
             <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/14/083201697-d51d4e5a-b8c7-4856-99e7-df135fd9fdba.jpg">
             </media:thumbnail>
-            <dcterms:alternative><![CDATA[Scopri tutto ci&ograve; che c&#39;&egrave; da sapere sulla sfida della New Balance Arena: le possibili scelte di Sarri e De Rossi]]></dcterms:alternative>
+            <dcterms:alternative><![CDATA[Scopri tutto ci&ograve; che c&#39;&egrave; da sapere sulla sfida della New Balance Arena: le scelte di Sarri e De Rossi]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
         <item>
@@ -523,28 +544,6 @@
             <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/155236047-ef43bf76-9f6f-4693-a2b3-01da121ee407.jpg">
             </media:thumbnail>
             <dcterms:alternative><![CDATA[L&#39;allenatore del club olandese ha ammesso di aver gi&agrave; sentito con il centrocampista belga: &quot;Mi sembra del tutto normale&hellip;&rdquo;]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Da Kon&eacute; a Floriani: le esultanze &#39;gemelle&#39; dopo il derby, ma a parti invertite]]></title>
-            <description><![CDATA[Nel settembre del 2025 l&#39;iconica immagine del centrocampista della Roma, che sventolava la maglia sotto la Sud. Quindici mesi dopo &egrave; il giovane della Lazio a replicare il gesto sotto la Nord]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/13-153274552/da_kon_a_floriani_le_esultanze_gemelle_dopo_il_derby_ma_a_parti_invertite/</link>
-            <guid isPermaLink="false">sn:cds:153274552</guid>
-            <category><![CDATA[Serie A]]></category>
-            <category><![CDATA[Lazio-Roma]]></category>
-            <category><![CDATA[derby]]></category>
-            <category><![CDATA[Lazio]]></category>
-            <category><![CDATA[Roma]]></category>
-            <category><![CDATA[floriani mussolini]]></category>
-            <category><![CDATA[Konè]]></category>
-            <pubDate>Sun, 13 Dec 2026 15:37:39 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/13/152329120-55b3c6cd-f14b-497e-827a-24d5dfd10966.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/152329120-55b3c6cd-f14b-497e-827a-24d5dfd10966.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/152329120-55b3c6cd-f14b-497e-827a-24d5dfd10966.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Nel settembre del 2025 l&#39;iconica immagine del centrocampista della Roma, che sventolava la maglia sotto la Sud. Quindici mesi dopo &egrave; il giovane della Lazio a replicare il gesto sotto la Nord]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
     </channel>

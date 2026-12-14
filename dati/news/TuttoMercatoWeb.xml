@@ -14,6 +14,15 @@
     </image>
     <atom:link href="https://www.tuttomercatoweb.com/rss/" rel="self" type="application/rss+xml"/>
     <item>
+      <guid isPermaLink="false">https://www.tuttomercatoweb.com/altre-notizie/i-le-partite-oggi-i-programma-lunedi-14-dicembre-2303396</guid>
+      <pubDate>Mon, 14 Dec 2026 04:30:53 +0100</pubDate>
+      <title>Le partite di oggi: il programma di lunedì 14 dicembre</title>
+      <link>https://www.tuttomercatoweb.com/altre-notizie/i-le-partite-oggi-i-programma-lunedi-14-dicembre-2303396</link>
+      <description>Il calendario di domani, lunedì 14 dicembre, propone diversi appuntamenti tra i principali campionati europei e le varie categorie italiane.</description>
+      <category>Altre Notizie</category>
+      <enclosure url="https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/d9/d9c0d1cc1ec8fd0bd68cb12d160b3f9d-61766-oooz0000.jpeg" length="70285" type="image/jpeg"/>
+    </item>
+    <item>
       <guid isPermaLink="false">https://www.tuttomercatoweb.com/serie-a/calciomercato-stop-indiscrezioni-trattative-retroscena-13-dicembre-2303579</guid>
       <pubDate>Mon, 14 Dec 2026 01:00:00 +0100</pubDate>
       <title>Calciomercato no stop - Indiscrezioni, trattative e retroscena del 13 dicembre</title>
@@ -181,15 +190,6 @@
       <description>Il 14 dicembre del 2006, all'Abbé Deschamps di Auxerre, è in programma la Coppa UEFA.</description>
       <category>Accadde Oggi...</category>
       <enclosure url="https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/ed/ed459cc2e45a22c73f5d666dbed7c2bf-79530-oooz0000.jpeg" length="154018" type="image/jpeg"/>
-    </item>
-    <item>
-      <guid isPermaLink="false">https://www.tuttomercatoweb.com/serie-a/parma-daffara-se-giochiamo-dura-tutti-rigore-parato-sogno-2303485</guid>
-      <pubDate>Sun, 13 Dec 2026 23:59:15 +0100</pubDate>
-      <title>Parma, Daffara: "Se giochiamo così diventa dura per tutti. Rigore parato? È un sogno"</title>
-      <link>https://www.tuttomercatoweb.com/serie-a/parma-daffara-se-giochiamo-dura-tutti-rigore-parato-sogno-2303485</link>
-      <description>Premiato come MVP al termine del successo del Parma per 1-0 contro la Fiorentina, il portiere dei padroni di casa Giovanni Daffara è intervenuto al termine del match ai microfoni di Sky Sport.</description>
-      <category>Serie A</category>
-      <enclosure url="https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/46/4645bc9c2a0459293dd310565e851779-89846-oooz0000.jpeg" length="71407" type="image/jpeg"/>
     </item>
   </channel>
 </rss>

@@ -5,7 +5,25 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Mon, 14 Dec 2026 10:52:52 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 14 Dec 2026 12:37:49 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[La Roma non ci sta: vicinanza a Gasp e nuovo confronto con gli arbitri]]></title>
+            <description><![CDATA[Giallorossi furiosi per gli errori di Maresca nel derby: la dirigenza vuole altre spiegazioni sull&rsquo;accaduto]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/14-153296758/la_roma_non_ci_sta_vicinanza_a_gasp_e_nuovo_confronto_con_gli_arbitri/</link>
+            <guid isPermaLink="false">sn:cds:153296758</guid>
+            <category><![CDATA[Roma]]></category>
+            <category><![CDATA[Gasperini]]></category>
+            <category><![CDATA[oggi]]></category>
+            <pubDate>Mon, 14 Dec 2026 11:33:32 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/14/112146047-7a5c53b5-3714-441f-a187-3ec2c7eebbda.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/14/112146047-7a5c53b5-3714-441f-a187-3ec2c7eebbda.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/14/112146047-7a5c53b5-3714-441f-a187-3ec2c7eebbda.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Giallorossi furiosi per gli errori di Maresca nel derby: la dirigenza vuole altre spiegazioni sull&rsquo;accaduto]]></dcterms:alternative>
+            <dc:creator><![CDATA[Jacopo Aliprandi]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Bologna, Ferguson out e il dilemma di Palladino]]></title>
             <description><![CDATA[Attesa per il responso dopo l&#39;infortunio di Como. Oggi gli esami strumentali per lo scozzese]]></description>
@@ -524,21 +542,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[L&#39;episodio all&#39;85&#39; del derby con i biancocelesti avanti 2-1: Belahyane tiene in area l&#39;attaccante olandese, ma l&#39;arbitro lascia correre]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Gasperini fuori di s&eacute;, si scaglia contro Maresca e gli arbitri: &quot;Una roba inaccettabile, facessero un altro mestiere&quot;]]></title>
-            <description><![CDATA[Tutte le parole dell&#39;allenatore della Roma dopo il derby perso 2-1]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/13-153268685/gasperini_fuori_di_s_si_scaglia_contro_maresca_e_gli_arbitri_una_roba_inaccettabile_facessero_un_altro_mestiere/</link>
-            <guid isPermaLink="false">sn:cds:153268685</guid>
-            <pubDate>Sun, 13 Dec 2026 14:03:33 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/13/135937489-991e68e2-a0ed-47ef-af65-590b325df542.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/135937489-991e68e2-a0ed-47ef-af65-590b325df542.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/135937489-991e68e2-a0ed-47ef-af65-590b325df542.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Tutte le parole dell&#39;allenatore della Roma dopo il derby perso 2-1]]></dcterms:alternative>
-            <dc:creator><![CDATA[Chiara Zucchelli]]></dc:creator>
         </item>
     </channel>
 </rss>

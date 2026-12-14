@@ -5,7 +5,42 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Mon, 14 Dec 2026 20:20:00 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 14 Dec 2026 21:59:16 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Tifosi della Juve furiosi dopo il ko contro il Monza: Spalletti e la squadra, nessuno viene risparmiato]]></title>
+            <description><![CDATA[Dopo il 2-1 subito in rimonta allo Stadium, i bianconeri vanno sotto la curva e vengono accolti dai fischi. Sui social la contestazione continua]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/12/14-153314604/tifosi_della_juve_furiosi_dopo_il_ko_contro_il_monza_spalletti_e_la_squadra_nessuno_viene_risparmiato/</link>
+            <guid isPermaLink="false">sn:cds:153314604</guid>
+            <category><![CDATA[juve]]></category>
+            <category><![CDATA[Spalletti]]></category>
+            <pubDate>Mon, 14 Dec 2026 21:58:19 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/14/213501869-4a505788-3c86-4076-952b-a85c8c11d621.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/14/213501869-4a505788-3c86-4076-952b-a85c8c11d621.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/14/213501869-4a505788-3c86-4076-952b-a85c8c11d621.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Dopo il 2-1 subito in rimonta allo Stadium, i bianconeri vanno sotto la curva e vengono accolti dai fischi. Sui social la contestazione continua]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Ferlaino in ospedale dopo una caduta: l&#39;ex presidente del Napoli operato al femore]]></title>
+            <description><![CDATA[Intervento chirurgico al Cardarelli per l&#39;ex dirigente azzurro, alla guida del club ai tempi di Maradona e oggi 95enne: i dettagli]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/14-153312231/ferlaino_in_ospedale_dopo_una_caduta_l_ex_presidente_del_napoli_operato_al_femore/</link>
+            <guid isPermaLink="false">sn:cds:153312231</guid>
+            <category><![CDATA[napoli]]></category>
+            <category><![CDATA[Ferlaino]]></category>
+            <category><![CDATA[Maradona]]></category>
+            <pubDate>Mon, 14 Dec 2026 21:19:40 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/14/211351053-973d23c2-c2d6-4fbf-80b8-288d7aca4956.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/14/211351053-973d23c2-c2d6-4fbf-80b8-288d7aca4956.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>ANSA</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/14/211351053-973d23c2-c2d6-4fbf-80b8-288d7aca4956.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Intervento chirurgico al Cardarelli per l&#39;ex dirigente azzurro, alla guida del club ai tempi di Maradona e oggi 95enne: i dettagli]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Tris Atalanta con Elmas, Krstovic e Scamacca: 3-0 al Genoa di De Rossi, Sarri aggancia il Bologna]]></title>
             <description><![CDATA[Nel posticipo della 15&ordf; giornata di Serie A successo casalingo della Dea, che allunga la striscia positiva e sale all&#39;ottavo posto in classifica: i dettagli]]></description>
@@ -48,8 +83,8 @@
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
         <item>
-            <title><![CDATA[Juve-Monza diretta Serie A: segui il posticipo del luned&igrave; tra Spalletti e Juric LIVE]]></title>
-            <description><![CDATA[Allo Stadium si chiude la 15esima giornata: bianconeri in cerca di punti per l&#39;Europa, aggiornamenti in tempo reale]]></description>
+            <title><![CDATA[Juve-Monza diretta Serie A: decide un&#39;autorete di Gatti. Le reazioni LIVE]]></title>
+            <description><![CDATA[Allo Stadium si chiude con la vittoria in rimonta dei biancorossi di Juric sui bianconeri di Spalletti la quindicesima giornata di campionato: sblocca Woltemade, pareggia Tour&eacute;, prima dell&#39;episodio che sancisce il blitz dei brianzoli]]></description>
             <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/14-153306042/juve-monza_diretta_serie_a_segui_il_posticipo_del_luned_tra_spalletti_e_juric_live/</link>
             <guid isPermaLink="false">sn:cds:153306042</guid>
             <category><![CDATA[liveblog]]></category>
@@ -57,13 +92,13 @@
             <category><![CDATA[juve]]></category>
             <category><![CDATA[Monza]]></category>
             <pubDate>Mon, 14 Dec 2026 18:45:11 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/14/181933286-569cd924-d72e-4d5c-9866-3a03416549a2.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/14/181933286-569cd924-d72e-4d5c-9866-3a03416549a2.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/14/213501869-4a505788-3c86-4076-952b-a85c8c11d621.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/14/213501869-4a505788-3c86-4076-952b-a85c8c11d621.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
                 <media:credit>LAPRESSE</media:credit>
             </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/14/181933286-569cd924-d72e-4d5c-9866-3a03416549a2.jpg">
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/14/213501869-4a505788-3c86-4076-952b-a85c8c11d621.jpg">
             </media:thumbnail>
-            <dcterms:alternative><![CDATA[Allo Stadium si chiude la 15esima giornata: bianconeri in cerca di punti per l&#39;Europa, aggiornamenti in tempo reale]]></dcterms:alternative>
+            <dcterms:alternative><![CDATA[Allo Stadium si chiude con la vittoria in rimonta dei biancorossi di Juric sui bianconeri di Spalletti la quindicesima giornata di campionato: sblocca Woltemade, pareggia Tour&eacute;, prima dell&#39;episodio che sancisce il blitz dei brianzoli]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
         <item>
@@ -514,41 +549,6 @@
             <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/190409111-391ff1a7-a1b9-459f-b2f9-ef37cbead091.jpg">
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Le dichiarazioni dell&#39;allenatore dopo la sconfitta contro il Parma: &quot;Non ho ancora trovato la chiave per far capire come lottare in queste partite&quot;]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Elphege segna e Daffara respinge un rigore a Mastantuono: il Parma batte la Fiorentina 1-0]]></title>
-            <description><![CDATA[Gli uomini di Gilardino si impongono nello scontro salvezza. Terza sconfitta nelle ultime quattro gare per Vanoli]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/13-153280559/elphege_segna_e_daffara_respinge_un_rigore_a_mastantuono_il_parma_batte_la_fiorentina_1-0/</link>
-            <guid isPermaLink="false">sn:cds:153280559</guid>
-            <category><![CDATA[Parma-Fiorentina]]></category>
-            <category><![CDATA[elphege]]></category>
-            <category><![CDATA[Mastantuono]]></category>
-            <pubDate>Sun, 13 Dec 2026 18:57:36 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/13/184845434-3c249e6a-0b3d-425d-9dd9-5ac36858f0cf.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/184845434-3c249e6a-0b3d-425d-9dd9-5ac36858f0cf.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/184845434-3c249e6a-0b3d-425d-9dd9-5ac36858f0cf.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Gli uomini di Gilardino si impongono nello scontro salvezza. Terza sconfitta nelle ultime quattro gare per Vanoli]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[De Laurentiis e il progetto del nuovo stadio: &quot;O m&#39;accatto il Maradona o c&#39;&egrave; il progetto Q8&quot;]]></title>
-            <description><![CDATA[Il presidente azzurro apre a due soluzioni per l&#39;impianto di propriet&agrave;, ma pone una condizione: &quot;Voglio essere io il capo progetto&quot;]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/13-153281541/de_laurentiis_e_il_progetto_del_nuovo_stadio_o_m_accatto_il_maradona_o_c_il_progetto_q8/</link>
-            <guid isPermaLink="false">sn:cds:153281541</guid>
-            <category><![CDATA[napoli]]></category>
-            <category><![CDATA[De Laurentiis]]></category>
-            <pubDate>Sun, 13 Dec 2026 18:47:59 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/09/23/172822981-1d953553-2678-46bc-8493-58380279fd93.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/09/23/172822981-1d953553-2678-46bc-8493-58380279fd93.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>ANSA</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/09/23/172822981-1d953553-2678-46bc-8493-58380279fd93.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il presidente azzurro apre a due soluzioni per l&#39;impianto di propriet&agrave;, ma pone una condizione: &quot;Voglio essere io il capo progetto&quot;]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
     </channel>

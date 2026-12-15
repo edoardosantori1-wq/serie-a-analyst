@@ -5,7 +5,27 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Tue, 15 Dec 2026 08:53:25 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 15 Dec 2026 10:38:15 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Gon&ccedil;alo Ramos e Lautaro, gol agli antipodi]]></title>
+            <description><![CDATA[Milan e Inter appese ai rispettivi centravanti: il portoghese resta lontano anni luce dai numeri del capitano nerazzurro]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/15-153319794/gonalo_ramos_e_lautaro_gol_agli_antipodi/</link>
+            <guid isPermaLink="false">sn:cds:153319794</guid>
+            <category><![CDATA[oggi]]></category>
+            <category><![CDATA[Gonçalo Ramos]]></category>
+            <category><![CDATA[Lautaro Martinez]]></category>
+            <category><![CDATA[Milan]]></category>
+            <category><![CDATA[Inter]]></category>
+            <pubDate>Tue, 15 Dec 2026 09:13:21 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/15/091243850-746ab249-04f3-467f-9c0b-d9f664f384fe.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/15/091243850-746ab249-04f3-467f-9c0b-d9f664f384fe.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/15/091243850-746ab249-04f3-467f-9c0b-d9f664f384fe.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Milan e Inter appese ai rispettivi centravanti: il portoghese resta lontano anni luce dai numeri del capitano nerazzurro]]></dcterms:alternative>
+            <dc:creator><![CDATA[Luca Serafini]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Senza nascondersi]]></title>
             <description><![CDATA[Leggi il commento sullo straordinario momento della Lazio di Gattuso, ora a +5 sul secondo posto dopo la vittoria nel derby con la Roma]]></description>
@@ -544,25 +564,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[L&#39;ex designatore sullo sfogo dell&#39;allenatore della Roma dopo il derby: &quot;Su alcune cose ha ragione, su altre no&quot;]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Il compito di Gasperini]]></title>
-            <description><![CDATA[La Roma non vince da tre partite, nelle quali ha segnato un solo gol: un problema c&#39;&egrave;, e pure serio]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/14-153292246/il_compito_di_gasperini/</link>
-            <guid isPermaLink="false">sn:cds:153292246</guid>
-            <category><![CDATA[Roma]]></category>
-            <category><![CDATA[Gasperini]]></category>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[Serie A]]></category>
-            <pubDate>Mon, 14 Dec 2026 08:58:36 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/13/210144703-318be7fc-7053-4142-b502-2726af257374.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/210144703-318be7fc-7053-4142-b502-2726af257374.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>ANSA</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/210144703-318be7fc-7053-4142-b502-2726af257374.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[La Roma non vince da tre partite, nelle quali ha segnato un solo gol: un problema c&#39;&egrave;, e pure serio]]></dcterms:alternative>
-            <dc:creator><![CDATA[Mimmo Ferretti]]></dc:creator>
         </item>
     </channel>
 </rss>

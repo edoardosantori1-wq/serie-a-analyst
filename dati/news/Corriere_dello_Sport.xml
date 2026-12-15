@@ -5,9 +5,26 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Tue, 15 Dec 2026 14:45:34 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 15 Dec 2026 16:34:07 GMT</lastBuildDate>
         <item>
-            <title><![CDATA[Derby della Capitale da recurd su Dazn: 1,9 milioni di spettatori per la sfida al vertice]]></title>
+            <title><![CDATA[Roma, lesione per Molina: salta la Juventus e non solo]]></title>
+            <description><![CDATA[Per l&rsquo;argentino lesione di grado I del capolungo del bicipite femorale destro]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/15-153327514/roma_lesione_per_molina_salta_la_juventus_e_non_solo/</link>
+            <guid isPermaLink="false">sn:cds:153327514</guid>
+            <category><![CDATA[molina]]></category>
+            <category><![CDATA[Roma]]></category>
+            <pubDate>Tue, 15 Dec 2026 16:25:29 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/15/162825699-e3306915-dfc6-4276-ac68-2743b4c4503f.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/15/162825699-e3306915-dfc6-4276-ac68-2743b4c4503f.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>AS Roma via Getty Images</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/15/162825699-e3306915-dfc6-4276-ac68-2743b4c4503f.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Per l&rsquo;argentino lesione di grado I del capolungo del bicipite femorale destro]]></dcterms:alternative>
+            <dc:creator><![CDATA[Jacopo Aliprandi]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Derby della Capitale da record su Dazn: 1,9 milioni di spettatori per la sfida al vertice]]></title>
             <description><![CDATA[Record di ascolti anche per l&#39;intera giornata che raccoglie quasi 7,2 milioni di pubblico, terza migliore giornata di sempre su DAZN dalla stagione 22/23]]></description>
             <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/15-153325527/derby_della_capitale_da_recurd_su_dazn_1_9_milioni_di_spettatori_per_la_sfida_al_vertice/</link>
             <guid isPermaLink="false">sn:cds:153325527</guid>
@@ -553,23 +570,6 @@
             <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/14/134300271-4d6dd082-2c69-4bb4-8c29-3ba52f4dd9a9.jpg">
             </media:thumbnail>
             <dcterms:alternative><![CDATA[L&#39;attaccante olandese si &egrave; affidato a Instagram per parlare dopo il derby]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Juve, Yildiz torna tra i convocati per il Monza a pi&ugrave; di tre mesi dal grave infortunio]]></title>
-            <description><![CDATA[Il classe 2005 &egrave; nuovamente a disposizione di Spalletti dopo il problema al piede sinistro: la sua ultima partita risale alla prima giornata di Serie A contro il Frosinone]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/12/14-153298130/juve_yildiz_torna_tra_i_convocati_per_il_monza_a_pi_di_tre_mesi_dal_grave_infortunio/</link>
-            <guid isPermaLink="false">sn:cds:153298130</guid>
-            <category><![CDATA[Juventus]]></category>
-            <category><![CDATA[Yildiz]]></category>
-            <pubDate>Mon, 14 Dec 2026 12:48:55 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/14/124852475-de86d298-e5d1-4a75-8937-67d96f4b2dba.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/14/124852475-de86d298-e5d1-4a75-8937-67d96f4b2dba.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Juventus FC via Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/14/124852475-de86d298-e5d1-4a75-8937-67d96f4b2dba.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il classe 2005 &egrave; nuovamente a disposizione di Spalletti dopo il problema al piede sinistro: la sua ultima partita risale alla prima giornata di Serie A contro il Frosinone]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
     </channel>

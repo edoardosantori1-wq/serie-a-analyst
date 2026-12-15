@@ -5,7 +5,46 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Tue, 15 Dec 2026 04:33:16 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 15 Dec 2026 06:39:30 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Giudice sportivo, cosa rischia Gasperini dopo l&#39;espulsione nel derby e che far&agrave; la Roma]]></title>
+            <description><![CDATA[Attesa la decisione in giornata: potrebbero pesare le parole pronunciate dal tecnico prima del cartellino rosso]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/15-153316908/giudice_sportivo_cosa_rischia_gasperini_dopo_l_espulsione_nel_derby_e_che_far_la_roma/</link>
+            <guid isPermaLink="false">sn:cds:153316908</guid>
+            <category><![CDATA[oggi]]></category>
+            <category><![CDATA[Roma]]></category>
+            <category><![CDATA[Gasperini]]></category>
+            <category><![CDATA[Giudice sportivo]]></category>
+            <category><![CDATA[squalifica]]></category>
+            <pubDate>Tue, 15 Dec 2026 06:27:39 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/15/062810427-7cb26dbf-a1e6-4177-85d4-bb1676e32afe.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/15/062810427-7cb26dbf-a1e6-4177-85d4-bb1676e32afe.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>ANSA</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/15/062810427-7cb26dbf-a1e6-4177-85d4-bb1676e32afe.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Attesa la decisione in giornata: potrebbero pesare le parole pronunciate dal tecnico prima del cartellino rosso]]></dcterms:alternative>
+            <dc:creator><![CDATA[Jacopo Aliprandi]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Dal pranzo segreto alla musica in tv fino a quella promessa alla squadra&hellip; le mosse di Gattuso che hanno deciso il derby]]></title>
+            <description><![CDATA[La strategia mentale avviata due settimane prima della sfida con la Roma: tutti i segreti per la vittoria]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/15-153316805/dal_pranzo_segreto_alla_musica_in_tv_fino_a_quella_promessa_alla_squadra_le_mosse_di_gattuso_che_hanno_deciso_il_derby/</link>
+            <guid isPermaLink="false">sn:cds:153316805</guid>
+            <category><![CDATA[oggi]]></category>
+            <category><![CDATA[Lazio]]></category>
+            <category><![CDATA[Gattuso]]></category>
+            <category><![CDATA[derby]]></category>
+            <pubDate>Tue, 15 Dec 2026 06:26:22 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/15/061358925-9445359d-3040-46d2-bd81-ce95909266ff.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/15/061358925-9445359d-3040-46d2-bd81-ce95909266ff.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>ANSA</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/15/061358925-9445359d-3040-46d2-bd81-ce95909266ff.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[La strategia mentale avviata due settimane prima della sfida con la Roma: tutti i segreti per la vittoria]]></dcterms:alternative>
+            <dc:creator><![CDATA[Daniele Rindone]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Spalletti deluso: &quot;Occasione persa, siamo stati molli ed &egrave; difficile dare spiegazioni&quot;]]></title>
             <description><![CDATA[Il tecnico amareggiato dopo il ko incassato in casa dalla sua Juve contro il Monza nel posticipo della 15&ordf; giornata di Serie A: cos&#39;ha detto]]></description>
@@ -515,43 +554,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[L&#39;allenatore rossonero: &quot;Il campionato italiano non me lo aspettavo cos&igrave;.&nbsp;La sensazione &egrave; che la classifica possa sempre cambiare rapidamente&quot;&nbsp;]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[<p>Rissa nel finale davanti alla panchina del Napoli: espulso Magnanelli, l&#39;assistente di Allegri. Ecco cosa &egrave; successo</p>
-]]></title>
-            <description><![CDATA[Tensione nel finale della partita del Maradona: protagonista Gon&ccedil;alo Ramos e l&#39;ex Sassuolo]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/13-153287182/rissa_nel_finale_davanti_alla_panchina_del_napoli_espulso_magnanelli_l_assistente_di_allegri_ecco_cosa_successo/</link>
-            <guid isPermaLink="false">sn:cds:153287182</guid>
-            <category><![CDATA[Serie A]]></category>
-            <category><![CDATA[napoli]]></category>
-            <category><![CDATA[Milan]]></category>
-            <pubDate>Sun, 13 Dec 2026 21:59:44 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/13/215314966-4743b270-c946-45ad-934b-f5b1ab33764e.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/215314966-4743b270-c946-45ad-934b-f5b1ab33764e.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/215314966-4743b270-c946-45ad-934b-f5b1ab33764e.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Tensione nel finale della partita del Maradona: protagonista Gon&ccedil;alo Ramos e l&#39;ex Sassuolo]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Da Ultimo in Curva Sud ai complimenti di Gattuso a Malen fino a Zaccagni e Chiara Nasti fermati...: tutti i retroscena del derby di Roma]]></title>
-            <description><![CDATA[Quello che non avete visto quando Maresca ha fischiato la fine della sfida tra Gattuso e Gasperini]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/13-153286675/da_ultimo_in_curva_sud_ai_complimenti_di_gattuso_a_malen_fino_a_zaccagni_e_chiara_nasti_fermati_tutti_i_retroscena_del_d/</link>
-            <guid isPermaLink="false">sn:cds:153286675</guid>
-            <category><![CDATA[lazioroma]]></category>
-            <category><![CDATA[Ultimo]]></category>
-            <category><![CDATA[Gattuso]]></category>
-            <pubDate>Sun, 13 Dec 2026 21:39:16 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/13/213803470-8ea38ff9-c1f7-480e-81f4-b00c47ef7076.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/213803470-8ea38ff9-c1f7-480e-81f4-b00c47ef7076.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/213803470-8ea38ff9-c1f7-480e-81f4-b00c47ef7076.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Quello che non avete visto quando Maresca ha fischiato la fine della sfida tra Gattuso e Gasperini]]></dcterms:alternative>
-            <dc:creator><![CDATA[Chiara Zucchelli]]></dc:creator>
         </item>
     </channel>
 </rss>

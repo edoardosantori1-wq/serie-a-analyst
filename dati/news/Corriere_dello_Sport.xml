@@ -5,7 +5,68 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Tue, 15 Dec 2026 12:27:16 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 15 Dec 2026 14:45:34 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Derby della Capitale da recurd su Dazn: 1,9 milioni di spettatori per la sfida al vertice]]></title>
+            <description><![CDATA[Record di ascolti anche per l&#39;intera giornata che raccoglie quasi 7,2 milioni di pubblico, terza migliore giornata di sempre su DAZN dalla stagione 22/23]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/15-153325527/derby_della_capitale_da_recurd_su_dazn_1_9_milioni_di_spettatori_per_la_sfida_al_vertice/</link>
+            <guid isPermaLink="false">sn:cds:153325527</guid>
+            <category><![CDATA[derby]]></category>
+            <category><![CDATA[Roma]]></category>
+            <pubDate>Tue, 15 Dec 2026 14:31:24 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/15/143044800-b706d202-efb6-4eed-aea7-9a9af4ff64fd.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/15/143044800-b706d202-efb6-4eed-aea7-9a9af4ff64fd.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>BARTOLETTI</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/15/143044800-b706d202-efb6-4eed-aea7-9a9af4ff64fd.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Record di ascolti anche per l&#39;intera giornata che raccoglie quasi 7,2 milioni di pubblico, terza migliore giornata di sempre su DAZN dalla stagione 22/23]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Napoli, brutte notizie per Allegri: Beukema si ferma un mese, Fiorentina a rischio per De Bruyne]]></title>
+            <description><![CDATA[Il difensore e il trequartista sono rimasti vittima di infortuni in occasione del match di campionato al Maradona contro il Milan]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/15-153325333/napoli_brutte_notizie_per_allegri_beukema_si_ferma_un_mese_fiorentina_a_rischio_per_de_bruyne/</link>
+            <guid isPermaLink="false">sn:cds:153325333</guid>
+            <category><![CDATA[Beukema]]></category>
+            <category><![CDATA[De Bruyne]]></category>
+            <category><![CDATA[Napoli-Fiorentina]]></category>
+            <category><![CDATA[Infortuni Beukema e De Bruyne]]></category>
+            <pubDate>Tue, 15 Dec 2026 14:24:26 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/15/142235982-18ff580f-bf84-41bc-ad29-a2da30c80421.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/15/142235982-18ff580f-bf84-41bc-ad29-a2da30c80421.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/15/142235982-18ff580f-bf84-41bc-ad29-a2da30c80421.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Il difensore e il trequartista sono rimasti vittima di infortuni in occasione del match di campionato al Maradona contro il Milan]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[<p>Roma, Rensch torna parzialmente in gruppo: resta l&rsquo;emergenza sulle fasce</p>
+]]></title>
+            <description><![CDATA[<p>L&rsquo;olandese in campo con la squadra nella parte atletica. Nel pomeriggio gli esami a Molina</p>
+]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/15-153324573/roma_rensch_torna_parzialmente_in_gruppo_resta_lemergenza_sulle_fasce/</link>
+            <guid isPermaLink="false">sn:cds:153324573</guid>
+            <category><![CDATA[Roma]]></category>
+            <category><![CDATA[Serie A]]></category>
+            <category><![CDATA[Gasperini]]></category>
+            <category><![CDATA[rensch]]></category>
+            <category><![CDATA[molina]]></category>
+            <category><![CDATA[Roma-Juve]]></category>
+            <category><![CDATA[Juventus]]></category>
+            <pubDate>Tue, 15 Dec 2026 13:32:06 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/15/132723794-cd0f2bec-92b7-4f1a-b293-dd9aeae61fdd.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/15/132723794-cd0f2bec-92b7-4f1a-b293-dd9aeae61fdd.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>AS Roma via Getty Images</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/15/132723794-cd0f2bec-92b7-4f1a-b293-dd9aeae61fdd.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[<p>L&rsquo;olandese in campo con la squadra nella parte atletica. Nel pomeriggio gli esami a Molina</p>
+]]></dcterms:alternative>
+            <dc:creator><![CDATA[Jacopo Aliprandi]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Stangata Gasperini, due giornate di squalifica: la decisione del Giudice Sportivo dopo il derby]]></title>
             <description><![CDATA[Ecco la sanzione inflitta al tecnico della Roma a margine dell&#39;espulsione incassata per le proteste dopo l&#39;annullamento del gol di Soul&eacute; contro la Lazio]]></description>
@@ -510,60 +571,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Il classe 2005 &egrave; nuovamente a disposizione di Spalletti dopo il problema al piede sinistro: la sua ultima partita risale alla prima giornata di Serie A contro il Frosinone]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[La Roma non ci sta: vicinanza a Gasp e nuovo confronto con gli arbitri]]></title>
-            <description><![CDATA[Giallorossi furiosi per gli errori di Maresca nel derby: la dirigenza vuole altre spiegazioni sull&rsquo;accaduto]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/14-153296758/la_roma_non_ci_sta_vicinanza_a_gasp_e_nuovo_confronto_con_gli_arbitri/</link>
-            <guid isPermaLink="false">sn:cds:153296758</guid>
-            <category><![CDATA[Roma]]></category>
-            <category><![CDATA[Gasperini]]></category>
-            <category><![CDATA[oggi]]></category>
-            <pubDate>Mon, 14 Dec 2026 11:33:32 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/14/112146047-7a5c53b5-3714-441f-a187-3ec2c7eebbda.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/14/112146047-7a5c53b5-3714-441f-a187-3ec2c7eebbda.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/14/112146047-7a5c53b5-3714-441f-a187-3ec2c7eebbda.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Giallorossi furiosi per gli errori di Maresca nel derby: la dirigenza vuole altre spiegazioni sull&rsquo;accaduto]]></dcterms:alternative>
-            <dc:creator><![CDATA[Jacopo Aliprandi]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Bologna, Ferguson out e il dilemma di Palladino]]></title>
-            <description><![CDATA[Attesa per il responso dopo l&#39;infortunio di Como. Oggi gli esami strumentali per lo scozzese]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/bologna/2026/12/14-153295703/bologna_ferguson_out_e_il_dilemma_di_palladino/</link>
-            <guid isPermaLink="false">sn:cds:153295703</guid>
-            <category><![CDATA[Bologna]]></category>
-            <category><![CDATA[Serie A]]></category>
-            <category><![CDATA[oggi]]></category>
-            <pubDate>Mon, 14 Dec 2026 10:39:49 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/14/102453711-dc5cfd1d-f469-4faf-be58-26aa4374af47.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/14/102453711-dc5cfd1d-f469-4faf-be58-26aa4374af47.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>LAPRESSE</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/14/102453711-dc5cfd1d-f469-4faf-be58-26aa4374af47.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Attesa per il responso dopo l&#39;infortunio di Como. Oggi gli esami strumentali per lo scozzese]]></dcterms:alternative>
-            <dc:creator><![CDATA[Dario Cervellati]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Bologna, da Tahirovic a Bondo e Delorge: continua la caccia a un mediano]]></title>
-            <description><![CDATA[In vista del mercato la prima necessit&agrave; &egrave; un centrocampista pronto da subito. Anche Cataldi nella lista]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/bologna/2026/12/14-153295516/bologna_da_tahirovic_a_bondo_e_delorge_continua_la_caccia_a_un_mediano/</link>
-            <guid isPermaLink="false">sn:cds:153295516</guid>
-            <category><![CDATA[Bologna]]></category>
-            <category><![CDATA[Serie A]]></category>
-            <category><![CDATA[oggi]]></category>
-            <pubDate>Mon, 14 Dec 2026 10:23:24 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/14/102318210-bd9a2520-3a6c-4e4d-bc79-599070e8928e.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/14/102318210-bd9a2520-3a6c-4e4d-bc79-599070e8928e.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/14/102318210-bd9a2520-3a6c-4e4d-bc79-599070e8928e.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[In vista del mercato la prima necessit&agrave; &egrave; un centrocampista pronto da subito. Anche Cataldi nella lista]]></dcterms:alternative>
-            <dc:creator><![CDATA[Claudio Beneforti]]></dc:creator>
         </item>
     </channel>
 </rss>

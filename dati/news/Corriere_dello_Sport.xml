@@ -5,7 +5,188 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Tue, 15 Dec 2026 06:39:30 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 15 Dec 2026 08:53:25 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Senza nascondersi]]></title>
+            <description><![CDATA[Leggi il commento sullo straordinario momento della Lazio di Gattuso, ora a +5 sul secondo posto dopo la vittoria nel derby con la Roma]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/15-153319401/senza_nascondersi/</link>
+            <guid isPermaLink="false">sn:cds:153319401</guid>
+            <category><![CDATA[oggi]]></category>
+            <category><![CDATA[Lazio]]></category>
+            <category><![CDATA[Gattuso]]></category>
+            <pubDate>Tue, 15 Dec 2026 08:49:53 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/15/084947462-316b7a82-045f-421b-8ab7-a9296bbb72c5.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/15/084947462-316b7a82-045f-421b-8ab7-a9296bbb72c5.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>ANSA</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/15/084947462-316b7a82-045f-421b-8ab7-a9296bbb72c5.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Leggi il commento sullo straordinario momento della Lazio di Gattuso, ora a +5 sul secondo posto dopo la vittoria nel derby con la Roma]]></dcterms:alternative>
+            <dc:creator><![CDATA[Franco Recanatesi]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Ballando al buio]]></title>
+            <description><![CDATA[Leggi il commento sulla pesante sconfitta incassata dalla Juve di Spalletti contro il Monza di Juric]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/12/15-153319199/ballando_al_buio/</link>
+            <guid isPermaLink="false">sn:cds:153319199</guid>
+            <category><![CDATA[oggi]]></category>
+            <category><![CDATA[juve]]></category>
+            <category><![CDATA[Spalletti]]></category>
+            <pubDate>Tue, 15 Dec 2026 08:40:30 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/15/083603239-ccff0f22-f03c-4189-ae85-9dbec6f874d7.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/15/083603239-ccff0f22-f03c-4189-ae85-9dbec6f874d7.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/15/083603239-ccff0f22-f03c-4189-ae85-9dbec6f874d7.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Leggi il commento sulla pesante sconfitta incassata dalla Juve di Spalletti contro il Monza di Juric]]></dcterms:alternative>
+            <dc:creator><![CDATA[Vittorio Oreggia]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Errori e gioco effettivo: la Roma si schiera con Gasperini, pronto un confronto con i vertici arbitrali]]></title>
+            <description><![CDATA[Il club protesta per le decisioni arbitrali nel derby e si schiera compatto con il suo allenatore. E sabato arriva la Juve dell&#39;ex Spalletti]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/15-153319095/errori_e_gioco_effettivo_la_roma_si_schiera_con_gasperini_pronto_un_confronto_con_i_vertici_arbitrali/</link>
+            <guid isPermaLink="false">sn:cds:153319095</guid>
+            <category><![CDATA[oggi]]></category>
+            <category><![CDATA[Roma]]></category>
+            <category><![CDATA[Gasperini]]></category>
+            <category><![CDATA[Aia]]></category>
+            <category><![CDATA[arbitro maresca]]></category>
+            <pubDate>Tue, 15 Dec 2026 08:32:47 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/15/082408183-32c306d9-a821-4725-8320-640948da5882.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/15/082408183-32c306d9-a821-4725-8320-640948da5882.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>BARTOLETTI</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/15/082408183-32c306d9-a821-4725-8320-640948da5882.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Il club protesta per le decisioni arbitrali nel derby e si schiera compatto con il suo allenatore. E sabato arriva la Juve dell&#39;ex Spalletti]]></dcterms:alternative>
+            <dc:creator><![CDATA[Jacopo Aliprandi]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Fiorentina, ora o mai pi&ugrave;: Vanoli a colloquio con la squadra e poi con la dirigenza]]></title>
+            <description><![CDATA[Salvo disastri, l&#39;allenatore rester&agrave; sulla panchina viola almeno fino alla partita con il Bologna di domenica prossima]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/fiorentina/2026/12/15-153318890/fiorentina_ora_o_mai_pi_vanoli_a_colloquio_con_la_squadra_e_poi_con_la_dirigenza/</link>
+            <guid isPermaLink="false">sn:cds:153318890</guid>
+            <category><![CDATA[vanoli]]></category>
+            <category><![CDATA[Fiorentina]]></category>
+            <category><![CDATA[Paratici]]></category>
+            <pubDate>Tue, 15 Dec 2026 08:29:13 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/15/081502241-19645d0d-d2a8-4bc4-b420-5e50b63b10c8.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/15/081502241-19645d0d-d2a8-4bc4-b420-5e50b63b10c8.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>Getty Images</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/15/081502241-19645d0d-d2a8-4bc4-b420-5e50b63b10c8.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Salvo disastri, l&#39;allenatore rester&agrave; sulla panchina viola almeno fino alla partita con il Bologna di domenica prossima]]></dcterms:alternative>
+            <dc:creator><![CDATA[Francesco Gensini]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Fiorentina, preoccupante mediocrit&agrave;]]></title>
+            <description><![CDATA[Leggi il commento sul momento della squadra di Vanoli]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/fiorentina/2026/12/15-153318994/fiorentina_preoccupante_mediocrit/</link>
+            <guid isPermaLink="false">sn:cds:153318994</guid>
+            <category><![CDATA[oggi]]></category>
+            <category><![CDATA[Fiorentina]]></category>
+            <pubDate>Tue, 15 Dec 2026 08:28:52 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/15/081756771-bcfe5e25-e05d-4b06-a061-88c1702e7f5d.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/15/081756771-bcfe5e25-e05d-4b06-a061-88c1702e7f5d.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/15/081756771-bcfe5e25-e05d-4b06-a061-88c1702e7f5d.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Leggi il commento sul momento della squadra di Vanoli]]></dcterms:alternative>
+            <dc:creator><![CDATA[Alberto Polverosi]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Roma-Juve, che storia&nbsp;]]></title>
+            <description><![CDATA[Leggi il commento sulla prossima partita che si giocher&agrave; all&#39;Olimpico&nbsp;]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/15-153318988/roma-juve_che_storia/</link>
+            <guid isPermaLink="false">sn:cds:153318988</guid>
+            <category><![CDATA[oggi]]></category>
+            <category><![CDATA[Roma]]></category>
+            <category><![CDATA[juve]]></category>
+            <pubDate>Tue, 15 Dec 2026 08:18:14 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/15/081956652-aa3a78be-440f-47d3-9653-8b19aa5ce3e4.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/15/081956652-aa3a78be-440f-47d3-9653-8b19aa5ce3e4.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>ANSA</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/15/081956652-aa3a78be-440f-47d3-9653-8b19aa5ce3e4.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Leggi il commento sulla prossima partita che si giocher&agrave; all&#39;Olimpico&nbsp;]]></dcterms:alternative>
+            <dc:creator><![CDATA[Roberto Beccantini]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Roma, &egrave; il momento delle scelte]]></title>
+            <description><![CDATA[Leggi il commento sulla squadra di Gasperini, reduce dalla sconfitta nel derby]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/15-153318887/roma_il_momento_delle_scelte/</link>
+            <guid isPermaLink="false">sn:cds:153318887</guid>
+            <category><![CDATA[oggi]]></category>
+            <category><![CDATA[Roma]]></category>
+            <pubDate>Tue, 15 Dec 2026 08:11:06 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/15/080632685-cf6a2a4c-f294-4751-8719-fcba96dbaba2.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/15/080632685-cf6a2a4c-f294-4751-8719-fcba96dbaba2.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>BARTOLETTI</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/15/080632685-cf6a2a4c-f294-4751-8719-fcba96dbaba2.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Leggi il commento sulla squadra di Gasperini, reduce dalla sconfitta nel derby]]></dcterms:alternative>
+            <dc:creator><![CDATA[Mimmo Ferretti ]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Gon&ccedil;alo Ramos in crisi di prestazioni: sui giudizi anche il macigno dei 74 milioni investiti]]></title>
+            <description><![CDATA[<p>Solo 5 gol in rossonero per l&#39;attaccante preso dal Psg ma Amorim lo aspetta: &quot;Deve avere fiducia&quot;&nbsp;&nbsp;</p>
+]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/milan/2026/12/15-153317998/gonalo_ramos_in_crisi_di_prestazioni_sui_giudizi_anche_il_macigno_dei_74_milioni_investiti/</link>
+            <guid isPermaLink="false">sn:cds:153317998</guid>
+            <category><![CDATA[oggi]]></category>
+            <category><![CDATA[Milan]]></category>
+            <category><![CDATA[Gonçalo Ramos]]></category>
+            <pubDate>Tue, 15 Dec 2026 07:37:09 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/15/073705757-5e1336a0-ab2a-41ef-b4ec-35dee5a052d3.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/15/073705757-5e1336a0-ab2a-41ef-b4ec-35dee5a052d3.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>AC Milan via Getty Images</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/15/073705757-5e1336a0-ab2a-41ef-b4ec-35dee5a052d3.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[<p>Solo 5 gol in rossonero per l&#39;attaccante preso dal Psg ma Amorim lo aspetta: &quot;Deve avere fiducia&quot;&nbsp;&nbsp;</p>
+]]></dcterms:alternative>
+            <dc:creator><![CDATA[Antonello Gioia]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Uno in pi&ugrave;]]></title>
+            <description><![CDATA[Leggi il commento sul momento dell&#39;Inter di Chivu]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/inter/2026/12/15-153317799/uno_in_pi/</link>
+            <guid isPermaLink="false">sn:cds:153317799</guid>
+            <category><![CDATA[oggi]]></category>
+            <category><![CDATA[Inter]]></category>
+            <pubDate>Tue, 15 Dec 2026 07:19:26 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/15/071739436-24697da6-d590-4e8c-b76b-2142c082694b.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/15/071739436-24697da6-d590-4e8c-b76b-2142c082694b.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>Getty Images</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/15/071739436-24697da6-d590-4e8c-b76b-2142c082694b.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Leggi il commento sul momento dell&#39;Inter di Chivu]]></dcterms:alternative>
+            <dc:creator><![CDATA[Ettore Intorcia]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Inter, ecco i problemi che vanno risolti: tocca a Chivu]]></title>
+            <description><![CDATA[Gli sbandamenti difensivi, la questione di Martinez e i comportamenti di Bisseck: il tecnico deve intervenire]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/inter/2026/12/15-153317577/inter_ecco_i_problemi_che_vanno_risolti_tocca_a_chivu/</link>
+            <guid isPermaLink="false">sn:cds:153317577</guid>
+            <category><![CDATA[oggi]]></category>
+            <category><![CDATA[Inter]]></category>
+            <category><![CDATA[Chivu]]></category>
+            <pubDate>Tue, 15 Dec 2026 07:19:12 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/15/071503384-3abcb97d-1410-4348-bb06-d8198cfeb97c.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/15/071503384-3abcb97d-1410-4348-bb06-d8198cfeb97c.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/15/071503384-3abcb97d-1410-4348-bb06-d8198cfeb97c.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Gli sbandamenti difensivi, la questione di Martinez e i comportamenti di Bisseck: il tecnico deve intervenire]]></dcterms:alternative>
+            <dc:creator><![CDATA[Pietro Guadagno]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Giudice sportivo, cosa rischia Gasperini dopo l&#39;espulsione nel derby e che far&agrave; la Roma]]></title>
             <description><![CDATA[Attesa la decisione in giornata: potrebbero pesare le parole pronunciate dal tecnico prima del cartellino rosso]]></description>
@@ -382,178 +563,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[La Roma non vince da tre partite, nelle quali ha segnato un solo gol: un problema c&#39;&egrave;, e pure serio]]></dcterms:alternative>
             <dc:creator><![CDATA[Mimmo Ferretti]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[La seriet&agrave; di Gattuso]]></title>
-            <description><![CDATA[Schemi e regole, sentimento e contenuti, equilibrio e razionalit&agrave;: nella Lazio, non pi&ugrave; una sorpresa, ha insegnato il valore della condivisione e del divertimento]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/14-153292134/la_seriet_di_gattuso/</link>
-            <guid isPermaLink="false">sn:cds:153292134</guid>
-            <category><![CDATA[Serie A]]></category>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[Lazio]]></category>
-            <category><![CDATA[Gattuso]]></category>
-            <pubDate>Mon, 14 Dec 2026 08:48:24 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/14/083940448-41263b92-4926-4916-a884-32984900884f.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/14/083940448-41263b92-4926-4916-a884-32984900884f.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/14/083940448-41263b92-4926-4916-a884-32984900884f.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Schemi e regole, sentimento e contenuti, equilibrio e razionalit&agrave;: nella Lazio, non pi&ugrave; una sorpresa, ha insegnato il valore della condivisione e del divertimento]]></dcterms:alternative>
-            <dc:creator><![CDATA[Stefano Chioffi]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Dove vedere Atalanta-Genoa in tv? Dazn o Sky, orario]]></title>
-            <description><![CDATA[Scopri tutto ci&ograve; che c&#39;&egrave; da sapere sulla sfida della New Balance Arena: le scelte di Sarri e De Rossi]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/14-153291804/dove_vedere_atalanta-genoa_in_tv_dazn_o_sky_orario/</link>
-            <guid isPermaLink="false">sn:cds:153291804</guid>
-            <category><![CDATA[Serie A]]></category>
-            <category><![CDATA[atalanta]]></category>
-            <category><![CDATA[Genoa]]></category>
-            <pubDate>Mon, 14 Dec 2026 08:34:42 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/14/083201697-d51d4e5a-b8c7-4856-99e7-df135fd9fdba.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/14/083201697-d51d4e5a-b8c7-4856-99e7-df135fd9fdba.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/14/083201697-d51d4e5a-b8c7-4856-99e7-df135fd9fdba.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Scopri tutto ci&ograve; che c&#39;&egrave; da sapere sulla sfida della New Balance Arena: le scelte di Sarri e De Rossi]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Dove vedere Juve-Monza in tv? Dazn o Sky, orario]]></title>
-            <description><![CDATA[Scopri tutto ci&ograve; che c&#39;&egrave; da sapere sulla sfida dell&#39;Allianz Stadium di Torino: le scelte ufficiali di Spalletti e Juric]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/14-153291227/dove_vedere_juve-monza_in_tv_dazn_o_sky_orario/</link>
-            <guid isPermaLink="false">sn:cds:153291227</guid>
-            <category><![CDATA[Serie A]]></category>
-            <category><![CDATA[juve]]></category>
-            <category><![CDATA[Monza]]></category>
-            <pubDate>Mon, 14 Dec 2026 08:20:34 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/14/081553360-b9af2679-2006-4e19-b8a5-64beffd17a82.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/14/081553360-b9af2679-2006-4e19-b8a5-64beffd17a82.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/14/081553360-b9af2679-2006-4e19-b8a5-64beffd17a82.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Scopri tutto ci&ograve; che c&#39;&egrave; da sapere sulla sfida dell&#39;Allianz Stadium di Torino: le scelte ufficiali di Spalletti e Juric]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Mastantuono, la toppa &egrave; peggio del buco]]></title>
-            <description><![CDATA[Non solo il rigore fallito ma anche la ribattuta sparata alle stelle: Franco continua a essere troppo altalenante]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/fiorentina/2026/12/14-153290939/mastantuono_la_toppa_peggio_del_buco/</link>
-            <guid isPermaLink="false">sn:cds:153290939</guid>
-            <category><![CDATA[Mastantuono]]></category>
-            <category><![CDATA[Fiorentina]]></category>
-            <pubDate>Mon, 14 Dec 2026 08:10:04 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/14/080043816-5460c84e-3bb1-42f3-8767-a4c6a93abd0d.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/14/080043816-5460c84e-3bb1-42f3-8767-a4c6a93abd0d.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/14/080043816-5460c84e-3bb1-42f3-8767-a4c6a93abd0d.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Non solo il rigore fallito ma anche la ribattuta sparata alle stelle: Franco continua a essere troppo altalenante]]></dcterms:alternative>
-            <dc:creator><![CDATA[Niccolò Santi ]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Juve, Yildiz convocato: &egrave; finito l&rsquo;incubo]]></title>
-            <description><![CDATA[Il numero 10 della vicinissimo al rientro: un asso in pi&ugrave; per Spalletti]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/12/14-153290838/juve_yildiz_convocato_finito_lincubo/</link>
-            <guid isPermaLink="false">sn:cds:153290838</guid>
-            <category><![CDATA[Yildiz]]></category>
-            <category><![CDATA[Juventus]]></category>
-            <pubDate>Mon, 14 Dec 2026 08:02:46 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/14/074940535-9a9bbbd6-9904-4167-be9e-3bae985c596b.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/14/074940535-9a9bbbd6-9904-4167-be9e-3bae985c596b.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Juventus FC via Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/14/074940535-9a9bbbd6-9904-4167-be9e-3bae985c596b.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il numero 10 della vicinissimo al rientro: un asso in pi&ugrave; per Spalletti]]></dcterms:alternative>
-            <dc:creator><![CDATA[Fabrizio Patania ]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Regali alla Lazio]]></title>
-            <description><![CDATA[Leggi il commento ai risultati dell&#39;ultima giornata di campionato]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/14-153288845/regali_alla_lazio/</link>
-            <guid isPermaLink="false">sn:cds:153288845</guid>
-            <category><![CDATA[Lazio]]></category>
-            <category><![CDATA[Serie A]]></category>
-            <pubDate>Mon, 14 Dec 2026 06:52:27 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/14/063551333-fbe6fd78-ef17-4af9-a79e-a1a5a1f6404c.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/14/063551333-fbe6fd78-ef17-4af9-a79e-a1a5a1f6404c.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>LAPRESSE</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/14/063551333-fbe6fd78-ef17-4af9-a79e-a1a5a1f6404c.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Leggi il commento ai risultati dell&#39;ultima giornata di campionato]]></dcterms:alternative>
-            <dc:creator><![CDATA[Alberto Polverosi]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Napoli, segnali di crescita]]></title>
-            <description><![CDATA[Leggi il commento alla prova degli azzurri contro il Milan]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/14-153288843/napoli_segnali_di_crescita/</link>
-            <guid isPermaLink="false">sn:cds:153288843</guid>
-            <category><![CDATA[napoli]]></category>
-            <category><![CDATA[Allegri]]></category>
-            <pubDate>Mon, 14 Dec 2026 06:49:26 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/14/062809303-d3bbfab8-11ac-488b-a868-0b1ed9977b6b.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/14/062809303-d3bbfab8-11ac-488b-a868-0b1ed9977b6b.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>FOTO GIANLUCA MOSCA</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/14/062809303-d3bbfab8-11ac-488b-a868-0b1ed9977b6b.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Leggi il commento alla prova degli azzurri contro il Milan]]></dcterms:alternative>
-            <dc:creator><![CDATA[Pasquale Salvione]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Napoli Basket, tifosi speciali al Maradona da&nbsp;Petrucelli a Brown]]></title>
-            <description><![CDATA[Spesso i calciatori azzurri assistono alle partite dei ragazzi di Repesa al palazzetto e ieri per la sfida al Milan &egrave; stata ricambiata la visita di cortesia]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/13-153288804/napoli_basket_tifosi_speciali_al_maradona_da_petrucelli_a_brown/</link>
-            <guid isPermaLink="false">sn:cds:153288804</guid>
-            <pubDate>Sun, 13 Dec 2026 23:24:35 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/13/232144960-020a3549-1d41-4e40-b676-dc9bf2718410.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/232144960-020a3549-1d41-4e40-b676-dc9bf2718410.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/232144960-020a3549-1d41-4e40-b676-dc9bf2718410.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Spesso i calciatori azzurri assistono alle partite dei ragazzi di Repesa al palazzetto e ieri per la sfida al Milan &egrave; stata ricambiata la visita di cortesia]]></dcterms:alternative>
-            <dc:creator><![CDATA[Fabio Mandarini]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Allegri si arrabbia per la lunga attesa e abbandona il collegamento in diretta tv: le urla fuori onda mentre parla Amorim]]></title>
-            <description><![CDATA[Il tecnico del Napoli si &egrave; infuriato nel post partita di Napoli-Milan e non ha concesso l&#39;intervista a Dazn: &quot;Ho aspettato 16 minuti, &egrave; una questione di rispetto&quot;. Diletta Leotta: &quot;Non mi era mai successo&quot;]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/13-153287753/allegri_si_arrabbia_per_la_lunga_attesa_e_abbandona_il_collegamento_in_diretta_tv_le_urla_fuori_onda_mentre_parla_amorim/</link>
-            <guid isPermaLink="false">sn:cds:153287753</guid>
-            <category><![CDATA[napoli]]></category>
-            <pubDate>Sun, 13 Dec 2026 22:27:47 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/13/223856735-95ec835d-e305-41ef-9be5-4148b0f22b5f.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/223856735-95ec835d-e305-41ef-9be5-4148b0f22b5f.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/223856735-95ec835d-e305-41ef-9be5-4148b0f22b5f.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il tecnico del Napoli si &egrave; infuriato nel post partita di Napoli-Milan e non ha concesso l&#39;intervista a Dazn: &quot;Ho aspettato 16 minuti, &egrave; una questione di rispetto&quot;. Diletta Leotta: &quot;Non mi era mai successo&quot;]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Amorim dopo il pareggio contro il Napoli: &quot;Se il Milan vuole salire di livello deve vincere queste partite&quot;]]></title>
-            <description><![CDATA[L&#39;allenatore rossonero: &quot;Il campionato italiano non me lo aspettavo cos&igrave;.&nbsp;La sensazione &egrave; che la classifica possa sempre cambiare rapidamente&quot;&nbsp;]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/milan/2026/12/13-153287071/amorim_dopo_il_pareggio_contro_il_napoli_se_il_milan_vuole_salire_di_livello_deve_vincere_queste_partite/</link>
-            <guid isPermaLink="false">sn:cds:153287071</guid>
-            <category><![CDATA[Milan]]></category>
-            <category><![CDATA[Amorim]]></category>
-            <category><![CDATA[napoli]]></category>
-            <pubDate>Sun, 13 Dec 2026 22:13:36 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/13/214435095-d63af31b-8b74-487b-b64c-7e6a8b3d04ac.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/214435095-d63af31b-8b74-487b-b64c-7e6a8b3d04ac.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>LAPRESSE</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/214435095-d63af31b-8b74-487b-b64c-7e6a8b3d04ac.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[L&#39;allenatore rossonero: &quot;Il campionato italiano non me lo aspettavo cos&igrave;.&nbsp;La sensazione &egrave; che la classifica possa sempre cambiare rapidamente&quot;&nbsp;]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
     </channel>
 </rss>

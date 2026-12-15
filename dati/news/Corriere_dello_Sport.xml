@@ -5,7 +5,22 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Tue, 15 Dec 2026 18:21:44 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 15 Dec 2026 20:17:02 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Lazio, senti Giannichedda: &quot;Gattuso &egrave; il condottiero giusto&quot;]]></title>
+            <description><![CDATA[L&#39;ex biancoceleste, in coppia con Liverani vince la&nbsp;Black Duck Cup di Padel: tutte le sue parole]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/15-153329402/lazio_senti_giannichedda_gattuso_il_condottiero_giusto/</link>
+            <guid isPermaLink="false">sn:cds:153329402</guid>
+            <pubDate>Tue, 15 Dec 2026 19:34:36 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/15/193259801-6736c54e-e060-468e-b35c-3eb25c435572.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/15/193259801-6736c54e-e060-468e-b35c-3eb25c435572.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/15/193259801-6736c54e-e060-468e-b35c-3eb25c435572.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[L&#39;ex biancoceleste, in coppia con Liverani vince la&nbsp;Black Duck Cup di Padel: tutte le sue parole]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Roma, lesione per Molina: salta la Juventus e non solo]]></title>
             <description><![CDATA[Per l&rsquo;argentino lesione di grado I del capolungo del bicipite femorale destro]]></description>
@@ -553,24 +568,6 @@
             <dcterms:alternative><![CDATA[<p>Attesi gli esami per il risentimento muscolare al flessore destro. Ghilardi si scalda per la fascia</p>
 ]]></dcterms:alternative>
             <dc:creator><![CDATA[Jacopo Aliprandi]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[<p>Malen, il messaggio ai romanisti: &quot;Fa male, ma la fede...&quot;</p>
-]]></title>
-            <description><![CDATA[L&#39;attaccante olandese si &egrave; affidato a Instagram per parlare dopo il derby]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/14-153299745/malen_il_messaggio_ai_romanisti_fa_male_ma_la_fede_/</link>
-            <guid isPermaLink="false">sn:cds:153299745</guid>
-            <category><![CDATA[Roma]]></category>
-            <category><![CDATA[malen]]></category>
-            <pubDate>Mon, 14 Dec 2026 13:44:57 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/14/134300271-4d6dd082-2c69-4bb4-8c29-3ba52f4dd9a9.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/14/134300271-4d6dd082-2c69-4bb4-8c29-3ba52f4dd9a9.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>AS Roma via Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/14/134300271-4d6dd082-2c69-4bb4-8c29-3ba52f4dd9a9.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[L&#39;attaccante olandese si &egrave; affidato a Instagram per parlare dopo il derby]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
     </channel>
 </rss>

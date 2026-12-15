@@ -5,7 +5,63 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Tue, 15 Dec 2026 10:38:15 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 15 Dec 2026 12:27:16 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Stangata Gasperini, due giornate di squalifica: la decisione del Giudice Sportivo dopo il derby]]></title>
+            <description><![CDATA[Ecco la sanzione inflitta al tecnico della Roma a margine dell&#39;espulsione incassata per le proteste dopo l&#39;annullamento del gol di Soul&eacute; contro la Lazio]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/15-153320656/stangata_gasperini_due_giornate_di_squalifica_la_decisione_del_giudice_sportivo_dopo_il_derby/</link>
+            <guid isPermaLink="false">sn:cds:153320656</guid>
+            <category><![CDATA[Roma]]></category>
+            <category><![CDATA[Gasperini]]></category>
+            <category><![CDATA[Giudice sportivo]]></category>
+            <pubDate>Tue, 15 Dec 2026 12:14:11 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/15/102842983-2d2799e5-e37e-4391-8748-0cdaa0be2090.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/15/102842983-2d2799e5-e37e-4391-8748-0cdaa0be2090.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>Getty Images</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/15/102842983-2d2799e5-e37e-4391-8748-0cdaa0be2090.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Ecco la sanzione inflitta al tecnico della Roma a margine dell&#39;espulsione incassata per le proteste dopo l&#39;annullamento del gol di Soul&eacute; contro la Lazio]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Maldini, Nesta e Tassotti entrano nella Hall of Fame del Milan: il comunicato ufficiale]]></title>
+            <description><![CDATA[La terza edizione della Hall of Fame, targata Emirates, celebra i grandi difensori della storia rossonera]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/milan/2026/12/15-153321356/maldini_nesta_e_tassotti_entrano_nella_hall_of_fame_del_milan_il_comunicato_ufficiale/</link>
+            <guid isPermaLink="false">sn:cds:153321356</guid>
+            <category><![CDATA[Milan]]></category>
+            <category><![CDATA[Maldini]]></category>
+            <category><![CDATA[Nesta]]></category>
+            <category><![CDATA[Tassotti]]></category>
+            <category><![CDATA[Hall of Fame Milan]]></category>
+            <pubDate>Tue, 15 Dec 2026 11:12:01 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/15/110628591-00cc4100-72a9-47ac-8ac2-8fe46fe69cec.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/15/110628591-00cc4100-72a9-47ac-8ac2-8fe46fe69cec.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/15/110628591-00cc4100-72a9-47ac-8ac2-8fe46fe69cec.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[La terza edizione della Hall of Fame, targata Emirates, celebra i grandi difensori della storia rossonera]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[La Lazio ritrova Marusic ma perde&nbsp;Pedraza: le condizioni prima della sfida contro il&nbsp;Frosinone]]></title>
+            <description><![CDATA[Il montenegrino in panchina, un recupero prezioso per Rino. Stop per il terzino spagnolo che si sottoporr&agrave; ad accertamenti. Oggi tutti a Formello per preparare la sfida di venerd&igrave; a Frosinone]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/15-153320653/la_lazio_ritrova_marusic_ma_perde_pedraza_le_condizioni_prima_della_sfida_contro_il_frosinone/</link>
+            <guid isPermaLink="false">sn:cds:153320653</guid>
+            <category><![CDATA[Lazio]]></category>
+            <category><![CDATA[marusic]]></category>
+            <category><![CDATA[Gattuso]]></category>
+            <pubDate>Tue, 15 Dec 2026 10:38:46 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/15/103842257-284971da-1ea8-4566-86de-700451db3bd5.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/15/103842257-284971da-1ea8-4566-86de-700451db3bd5.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/15/103842257-284971da-1ea8-4566-86de-700451db3bd5.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Il montenegrino in panchina, un recupero prezioso per Rino. Stop per il terzino spagnolo che si sottoporr&agrave; ad accertamenti. Oggi tutti a Formello per preparare la sfida di venerd&igrave; a Frosinone]]></dcterms:alternative>
+            <dc:creator><![CDATA[Carlo Roscito ]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Gon&ccedil;alo Ramos e Lautaro, gol agli antipodi]]></title>
             <description><![CDATA[Milan e Inter appese ai rispettivi centravanti: il portoghese resta lontano anni luce dai numeri del capitano nerazzurro]]></description>
@@ -508,62 +564,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[In vista del mercato la prima necessit&agrave; &egrave; un centrocampista pronto da subito. Anche Cataldi nella lista]]></dcterms:alternative>
             <dc:creator><![CDATA[Claudio Beneforti]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Woltemade contro Varela: Spalletti vuole altri gol e inquadra la Roma]]></title>
-            <description><![CDATA[La Juve deve accorciare le distanze da Gasperini e risolvere il dilemma centravanti]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/12/14-153294481/woltemade_contro_varela_spalletti_vuole_altri_gol_e_inquadra_la_roma/</link>
-            <guid isPermaLink="false">sn:cds:153294481</guid>
-            <category><![CDATA[Serie A]]></category>
-            <category><![CDATA[juve]]></category>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[woltemade]]></category>
-            <pubDate>Mon, 14 Dec 2026 09:57:08 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/14/095630655-aa7df4ef-6049-44ee-ab10-798211a88ff4.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/14/095630655-aa7df4ef-6049-44ee-ab10-798211a88ff4.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Juventus FC via Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/14/095630655-aa7df4ef-6049-44ee-ab10-798211a88ff4.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[La Juve deve accorciare le distanze da Gasperini e risolvere il dilemma centravanti]]></dcterms:alternative>
-            <dc:creator><![CDATA[Fabrizio Patania]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Ma quando crescete?]]></title>
-            <description><![CDATA[La Fiorentina &egrave; ancora nelmezzo a un&#39;angosciante altalena: la squadra &egrave; sempre pi&ugrave; nei guai]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/fiorentina/2026/12/14-153292342/ma_quando_crescete_/</link>
-            <guid isPermaLink="false">sn:cds:153292342</guid>
-            <category><![CDATA[Fiorentina]]></category>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[Serie A]]></category>
-            <pubDate>Mon, 14 Dec 2026 09:42:20 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/14/090039130-083b6c62-6e00-4be2-af86-5c15f09c20c1.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/14/090039130-083b6c62-6e00-4be2-af86-5c15f09c20c1.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/14/090039130-083b6c62-6e00-4be2-af86-5c15f09c20c1.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[La Fiorentina &egrave; ancora nelmezzo a un&#39;angosciante altalena: la squadra &egrave; sempre pi&ugrave; nei guai]]></dcterms:alternative>
-            <dc:creator><![CDATA[Alessandro Mita]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Rocchi dice la sua sul gol di Soul&eacute;, poi a Gasperini: &quot;Sarei pi&ugrave; arrabbiato per il rigore su Malen&quot;]]></title>
-            <description><![CDATA[L&#39;ex designatore sullo sfogo dell&#39;allenatore della Roma dopo il derby: &quot;Su alcune cose ha ragione, su altre no&quot;]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/14-153292904/rocchi_dice_la_sua_sul_gol_di_soul_poi_a_gasperini_sarei_pi_arrabbiato_per_il_rigore_su_malen/</link>
-            <guid isPermaLink="false">sn:cds:153292904</guid>
-            <category><![CDATA[Rocchi]]></category>
-            <category><![CDATA[Roma]]></category>
-            <category><![CDATA[Gasperini]]></category>
-            <category><![CDATA[malen]]></category>
-            <pubDate>Mon, 14 Dec 2026 09:19:36 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/14/090647507-13cd607f-62ce-49fc-96d8-80d46acdfcfe.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/14/090647507-13cd607f-62ce-49fc-96d8-80d46acdfcfe.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/14/090647507-13cd607f-62ce-49fc-96d8-80d46acdfcfe.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[L&#39;ex designatore sullo sfogo dell&#39;allenatore della Roma dopo il derby: &quot;Su alcune cose ha ragione, su altre no&quot;]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
     </channel>
 </rss>

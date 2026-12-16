@@ -5,7 +5,42 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 16 Dec 2026 05:39:07 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 16 Dec 2026 06:50:03 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Allegri cerca il riscatto con la Fiorentina, &egrave; disgelo con De Laurentiis: contatto per il mercato]]></title>
+            <description><![CDATA[Vertice a Roma tra il presidente e Manna. Il tecnico in collegamento: dopo Bruges e Milan serve un colpo in quella Coppa Italia dove ha stabilito un record]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/16-153334232/allegri_cerca_il_riscatto_con_la_fiorentina_disgelo_con_de_laurentiis_contatto_per_il_mercato/</link>
+            <guid isPermaLink="false">sn:cds:153334232</guid>
+            <category><![CDATA[oggi]]></category>
+            <category><![CDATA[napoli]]></category>
+            <category><![CDATA[Allegri]]></category>
+            <pubDate>Wed, 16 Dec 2026 06:49:36 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/16/054324037-cca5572c-8e81-4002-9690-851f1f9de2d1.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/16/054324037-cca5572c-8e81-4002-9690-851f1f9de2d1.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/16/054324037-cca5572c-8e81-4002-9690-851f1f9de2d1.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Vertice a Roma tra il presidente e Manna. Il tecnico in collegamento: dopo Bruges e Milan serve un colpo in quella Coppa Italia dove ha stabilito un record]]></dcterms:alternative>
+            <dc:creator><![CDATA[Fabio Mandarini]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Il progressivo declino della Juventus: Signoricidio]]></title>
+            <description><![CDATA[Leggi il commento del direttore del Corriere dello Sport-Stadio&nbsp;]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/12/16-153334230/il_progressivo_declino_della_juventus_signoricidio/</link>
+            <guid isPermaLink="false">sn:cds:153334230</guid>
+            <category><![CDATA[oggi]]></category>
+            <category><![CDATA[juve]]></category>
+            <pubDate>Wed, 16 Dec 2026 06:44:12 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/16/064356148-db05a9af-bd48-48fe-918a-baa62392b415.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/16/064356148-db05a9af-bd48-48fe-918a-baa62392b415.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>ANSA</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/16/064356148-db05a9af-bd48-48fe-918a-baa62392b415.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Leggi il commento del direttore del Corriere dello Sport-Stadio&nbsp;]]></dcterms:alternative>
+            <dc:creator><![CDATA[Ivan Zazzaroni]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Lazio, senti Giannichedda: &quot;Gattuso &egrave; il condottiero giusto&quot;]]></title>
             <description><![CDATA[L&#39;ex biancoceleste, in coppia con Liverani vince la&nbsp;Black Duck Cup di Padel: tutte le sue parole]]></description>
@@ -526,48 +561,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Si chiude con la vittoria in rimonta dei biancorossi di Juric la quindicesima giornata di Serie A: pareggia Tour&eacute;, decide un&#39;autorete di Gatti]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Diletta Leotta replica ad Allegri: &quot;Poco spiritoso, capisco la tensione, ma serve rispetto&quot;]]></title>
-            <description><![CDATA[La conduttrice di Dazn torna sul rifiuto del tecnico del Napoli di rispondere alle domande nel dopo-partita con il Milan per l&#39;eccessiva attesa]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/14-153305371/diletta_leotta_replica_ad_allegri_poco_spiritoso_capisco_la_tensione_ma_serve_rispetto/</link>
-            <guid isPermaLink="false">sn:cds:153305371</guid>
-            <category><![CDATA[Serie A]]></category>
-            <category><![CDATA[napoli]]></category>
-            <category><![CDATA[Milan]]></category>
-            <category><![CDATA[Napoli-Milan]]></category>
-            <category><![CDATA[Allegri]]></category>
-            <category><![CDATA[Diletta Leotta]]></category>
-            <pubDate>Mon, 14 Dec 2026 18:08:34 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/14/175706347-bb963ecb-9157-40c7-aa00-71722f537e8f.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/14/175706347-bb963ecb-9157-40c7-aa00-71722f537e8f.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/14/175706347-bb963ecb-9157-40c7-aa00-71722f537e8f.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[La conduttrice di Dazn torna sul rifiuto del tecnico del Napoli di rispondere alle domande nel dopo-partita con il Milan per l&#39;eccessiva attesa]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[<p>Roma, ansia per Molina. Domani la risonanza, ma la Juve &egrave; lontana</p>
-]]></title>
-            <description><![CDATA[<p>Attesi gli esami per il risentimento muscolare al flessore destro. Ghilardi si scalda per la fascia</p>
-]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/14-153303814/roma_ansia_per_molina_domani_la_risonanza_ma_la_juve_lontana/</link>
-            <guid isPermaLink="false">sn:cds:153303814</guid>
-            <category><![CDATA[Roma]]></category>
-            <category><![CDATA[Infortunio]]></category>
-            <category><![CDATA[molina]]></category>
-            <pubDate>Mon, 14 Dec 2026 16:37:36 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/14/163457423-0bbeb548-9cbf-421d-9e84-af11f631ec22.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/14/163457423-0bbeb548-9cbf-421d-9e84-af11f631ec22.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>AS Roma via Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/14/163457423-0bbeb548-9cbf-421d-9e84-af11f631ec22.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[<p>Attesi gli esami per il risentimento muscolare al flessore destro. Ghilardi si scalda per la fascia</p>
-]]></dcterms:alternative>
-            <dc:creator><![CDATA[Jacopo Aliprandi]]></dc:creator>
         </item>
     </channel>
 </rss>

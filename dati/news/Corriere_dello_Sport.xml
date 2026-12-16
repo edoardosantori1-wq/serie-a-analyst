@@ -5,7 +5,24 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 16 Dec 2026 15:35:04 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 16 Dec 2026 16:37:09 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Napoli, perch&eacute; Ranieri sarebbe l&#39;uomo giusto al momento giusto]]></title>
+            <description><![CDATA[Con la dignit&agrave; che gli &egrave; propria, Sir Claudio si &egrave; dimesso da dt della Nazionale dopo la mancata elezione di Malag&ograve; in Figc. Il valore assoluto, l&#39;autorevolezza, l&#39;enorme esperienza di Sir Claudio risulterebbero preziosi per uscire dalla crisi, qualunque ruolo egli dovesse ricoprire]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/16-153346497/napoli_perch_ranieri_sarebbe_l_uomo_giusto_al_momento_giusto/</link>
+            <guid isPermaLink="false">sn:cds:153346497</guid>
+            <category><![CDATA[Ranieri]]></category>
+            <category><![CDATA[napoli]]></category>
+            <pubDate>Wed, 16 Dec 2026 16:31:33 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/16/162658177-bd430ba3-df33-407a-9aa2-9493ebc7548d.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/16/162658177-bd430ba3-df33-407a-9aa2-9493ebc7548d.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/16/162658177-bd430ba3-df33-407a-9aa2-9493ebc7548d.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Con la dignit&agrave; che gli &egrave; propria, Sir Claudio si &egrave; dimesso da dt della Nazionale dopo la mancata elezione di Malag&ograve; in Figc. Il valore assoluto, l&#39;autorevolezza, l&#39;enorme esperienza di Sir Claudio risulterebbero preziosi per uscire dalla crisi, qualunque ruolo egli dovesse ricoprire]]></dcterms:alternative>
+            <dc:creator><![CDATA[Xavier Jacobelli]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Juve, Cangini nuovo capo degli osservatori: il comunicato ufficiale]]></title>
             <description><![CDATA[Un uomo di fiducia dell&#39;Ad Carnevali entra nell&#39;organigramma bianconero]]></description>
@@ -531,26 +548,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Il montenegrino in panchina, un recupero prezioso per Rino. Stop per il terzino spagnolo che si sottoporr&agrave; ad accertamenti. Oggi tutti a Formello per preparare la sfida di venerd&igrave; a Frosinone]]></dcterms:alternative>
             <dc:creator><![CDATA[Carlo Roscito ]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Gon&ccedil;alo Ramos e Lautaro, gol agli antipodi]]></title>
-            <description><![CDATA[Milan e Inter appese ai rispettivi centravanti: il portoghese resta lontano anni luce dai numeri del capitano nerazzurro]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/15-153319794/gonalo_ramos_e_lautaro_gol_agli_antipodi/</link>
-            <guid isPermaLink="false">sn:cds:153319794</guid>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[Gonçalo Ramos]]></category>
-            <category><![CDATA[Lautaro Martinez]]></category>
-            <category><![CDATA[Milan]]></category>
-            <category><![CDATA[Inter]]></category>
-            <pubDate>Tue, 15 Dec 2026 09:13:21 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/15/091243850-746ab249-04f3-467f-9c0b-d9f664f384fe.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/15/091243850-746ab249-04f3-467f-9c0b-d9f664f384fe.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/15/091243850-746ab249-04f3-467f-9c0b-d9f664f384fe.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Milan e Inter appese ai rispettivi centravanti: il portoghese resta lontano anni luce dai numeri del capitano nerazzurro]]></dcterms:alternative>
-            <dc:creator><![CDATA[Luca Serafini]]></dc:creator>
         </item>
     </channel>
 </rss>

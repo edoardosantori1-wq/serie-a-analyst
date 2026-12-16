@@ -14,6 +14,15 @@
     </image>
     <atom:link href="https://www.tuttomercatoweb.com/rss/" rel="self" type="application/rss+xml"/>
     <item>
+      <guid isPermaLink="false">https://www.tuttomercatoweb.com/altre-notizie/i-le-partite-oggi-i-programma-mercoledi-16-dicembre-2304157</guid>
+      <pubDate>Wed, 16 Dec 2026 04:30:00 +0100</pubDate>
+      <title>Le partite di oggi: il programma di mercoledì 16 dicembre</title>
+      <link>https://www.tuttomercatoweb.com/altre-notizie/i-le-partite-oggi-i-programma-mercoledi-16-dicembre-2304157</link>
+      <description>Non mancano gli appuntamenti con il calcio nella giornata odierna, mercoledì 16 dicembre 2026.</description>
+      <category>Altre Notizie</category>
+      <enclosure url="https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/20/2064dd2c7274aa246033bfed6d9b315d-33436-oooz0000.jpeg" length="116087" type="image/jpeg"/>
+    </item>
+    <item>
       <guid isPermaLink="false">https://www.tuttomercatoweb.com/serie-a/cagliari-passa-americani-conclusa-cessione-giulini-annuncio-2304265</guid>
       <pubDate>Wed, 16 Dec 2026 01:07:20 +0100</pubDate>
       <title>Il Cagliari passa agli americani. Conclusa la cessione da Giulini, a ore l'annuncio</title>
@@ -182,15 +191,6 @@
       <link>https://www.tuttomercatoweb.com/serie-a/agente-icardi-serie-priorita-contatto-estate-lazio-2304133</link>
       <description>L'agente Letterio Pino, segretario generale dell'AIACS, associazione di categoria al pari di IAFA, ha parlato dall'evento dell'Assemblea Nazionale Agenti Calcio tenutosi al salone d'onore del CONI.</description>
       <category>Serie A</category>
-    </item>
-    <item>
-      <guid isPermaLink="false">https://www.tuttomercatoweb.com/serie-b/gabrielloni-ho-scelto-palermo-sapendo-inzaghi-potuto-migliorarmi-2304244</guid>
-      <pubDate>Wed, 16 Dec 2026 00:04:00 +0100</pubDate>
-      <title>Gabrielloni: "Ho scelto Palermo sapendo che Inzaghi avrebbe potuto migliorarmi"</title>
-      <link>https://www.tuttomercatoweb.com/serie-b/gabrielloni-ho-scelto-palermo-sapendo-inzaghi-potuto-migliorarmi-2304244</link>
-      <description>Nel corso della conferenza stampa dopo il match contro il Bologna, l'attaccante del Palermo Alessandro Gabrielloni ha parlato di Pippo Inzaghi: "Sapevamo che il Bologna giocava ad uomo ed il mister ci ha chiesto di muoverci molto senza dare punti di riferimento....</description>
-      <category>Serie B</category>
-      <enclosure url="https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/4e/4e52cf14d4f0ccd1926981a5acb352ec-62505-oooz0000.jpeg" length="53747" type="image/jpeg"/>
     </item>
   </channel>
 </rss>

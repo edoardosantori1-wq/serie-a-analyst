@@ -5,7 +5,56 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 16 Dec 2026 11:47:31 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 16 Dec 2026 12:45:29 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[De Laurentiis ha incontrato Ranieri: offerto un ruolo per il Napoli]]></title>
+            <description><![CDATA[Il presidente del club azzurro si &egrave; visto a Roma con l&#39;ex direttore tecnico della Nazionale e ex presidente del Club Italia]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/16-153343123/de_laurentiis_ha_incontrato_ranieri_offerto_un_ruolo_per_il_napoli/</link>
+            <guid isPermaLink="false">sn:cds:153343123</guid>
+            <pubDate>Wed, 16 Dec 2026 12:38:26 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/16/123716385-e07bd12c-5ddb-4344-b44c-120180ec6939.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/16/123716385-e07bd12c-5ddb-4344-b44c-120180ec6939.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>FOTO MOSCA</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/16/123716385-e07bd12c-5ddb-4344-b44c-120180ec6939.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Il presidente del club azzurro si &egrave; visto a Roma con l&#39;ex direttore tecnico della Nazionale e ex presidente del Club Italia]]></dcterms:alternative>
+            <dc:creator><![CDATA[Fabio Mandarini]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Gli arbitri della Serie A: Sozza per Frosinone-Lazio, Colombo dirige Roma-Juve]]></title>
+            <description><![CDATA[Ufficializzati i direttori di gara della 16&ordf; giornata di campionato: Mariano per Atalanta-Napoli]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/16-153342060/gli_arbitri_della_serie_a_sozza_per_frosinone-lazio_colombo_dirige_roma-juve/</link>
+            <guid isPermaLink="false">sn:cds:153342060</guid>
+            <category><![CDATA[Arbitri]]></category>
+            <pubDate>Wed, 16 Dec 2026 12:00:53 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/16/120042763-5c035893-0d48-4993-9d09-d7bb7248f702.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/16/120042763-5c035893-0d48-4993-9d09-d7bb7248f702.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>Bartoletti</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/16/120042763-5c035893-0d48-4993-9d09-d7bb7248f702.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Ufficializzati i direttori di gara della 16&ordf; giornata di campionato: Mariano per Atalanta-Napoli]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Sarri: &quot;L&#39;Atalanta ora &egrave; pi&ugrave; mia. Scamacca? Si &egrave; sbloccato, non mi occupo di mercato&quot;]]></title>
+            <description><![CDATA[Le parole dell&#39;allenatore alla vigilia della sfida di Conference League contro il&nbsp;Mj&auml;llby]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/atalanta/2026/12/16-153342058/sarri_l_atalanta_ora_pi_mia_scamacca_si_sbloccato_non_mi_occupo_di_mercato/</link>
+            <guid isPermaLink="false">sn:cds:153342058</guid>
+            <category><![CDATA[atalanta]]></category>
+            <category><![CDATA[Conference League]]></category>
+            <category><![CDATA[Sarri]]></category>
+            <pubDate>Wed, 16 Dec 2026 11:54:29 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/16/115425658-0f3f1471-d936-4615-8e05-b62399a819e9.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/16/115425658-0f3f1471-d936-4615-8e05-b62399a819e9.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>ANSA</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/16/115425658-0f3f1471-d936-4615-8e05-b62399a819e9.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Le parole dell&#39;allenatore alla vigilia della sfida di Conference League contro il&nbsp;Mj&auml;llby]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Conte: &quot;Juve squadra del cuore, mi ha cambiato la vita&quot;]]></title>
             <description><![CDATA[L&#39;allenatore pugliese lancia messaggi di amore verso i bianconeri proprio mentre Spalletti &egrave; in bilico]]></description>
@@ -502,59 +551,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Il club protesta per le decisioni arbitrali nel derby e si schiera compatto con il suo allenatore. E sabato arriva la Juve dell&#39;ex Spalletti]]></dcterms:alternative>
             <dc:creator><![CDATA[Jacopo Aliprandi]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Fiorentina, ora o mai pi&ugrave;: Vanoli a colloquio con la squadra e poi con la dirigenza]]></title>
-            <description><![CDATA[Salvo disastri, l&#39;allenatore rester&agrave; sulla panchina viola almeno fino alla partita con il Bologna di domenica prossima]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/fiorentina/2026/12/15-153318890/fiorentina_ora_o_mai_pi_vanoli_a_colloquio_con_la_squadra_e_poi_con_la_dirigenza/</link>
-            <guid isPermaLink="false">sn:cds:153318890</guid>
-            <category><![CDATA[vanoli]]></category>
-            <category><![CDATA[Fiorentina]]></category>
-            <category><![CDATA[Paratici]]></category>
-            <pubDate>Tue, 15 Dec 2026 08:29:13 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/15/081502241-19645d0d-d2a8-4bc4-b420-5e50b63b10c8.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/15/081502241-19645d0d-d2a8-4bc4-b420-5e50b63b10c8.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/15/081502241-19645d0d-d2a8-4bc4-b420-5e50b63b10c8.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Salvo disastri, l&#39;allenatore rester&agrave; sulla panchina viola almeno fino alla partita con il Bologna di domenica prossima]]></dcterms:alternative>
-            <dc:creator><![CDATA[Francesco Gensini]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Fiorentina, preoccupante mediocrit&agrave;]]></title>
-            <description><![CDATA[Leggi il commento sul momento della squadra di Vanoli]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/fiorentina/2026/12/15-153318994/fiorentina_preoccupante_mediocrit/</link>
-            <guid isPermaLink="false">sn:cds:153318994</guid>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[Fiorentina]]></category>
-            <pubDate>Tue, 15 Dec 2026 08:28:52 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/15/081756771-bcfe5e25-e05d-4b06-a061-88c1702e7f5d.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/15/081756771-bcfe5e25-e05d-4b06-a061-88c1702e7f5d.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>LAPRESSE</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/15/081756771-bcfe5e25-e05d-4b06-a061-88c1702e7f5d.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Leggi il commento sul momento della squadra di Vanoli]]></dcterms:alternative>
-            <dc:creator><![CDATA[Alberto Polverosi]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Roma-Juve, che storia&nbsp;]]></title>
-            <description><![CDATA[Leggi il commento sulla prossima partita che si giocher&agrave; all&#39;Olimpico&nbsp;]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/15-153318988/roma-juve_che_storia/</link>
-            <guid isPermaLink="false">sn:cds:153318988</guid>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[Roma]]></category>
-            <category><![CDATA[juve]]></category>
-            <pubDate>Tue, 15 Dec 2026 08:18:14 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/15/081956652-aa3a78be-440f-47d3-9653-8b19aa5ce3e4.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/15/081956652-aa3a78be-440f-47d3-9653-8b19aa5ce3e4.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>ANSA</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/15/081956652-aa3a78be-440f-47d3-9653-8b19aa5ce3e4.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Leggi il commento sulla prossima partita che si giocher&agrave; all&#39;Olimpico&nbsp;]]></dcterms:alternative>
-            <dc:creator><![CDATA[Roberto Beccantini]]></dc:creator>
         </item>
     </channel>
 </rss>

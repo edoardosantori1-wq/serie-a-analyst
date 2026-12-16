@@ -5,12 +5,33 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 16 Dec 2026 12:45:29 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 16 Dec 2026 13:51:45 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Napoli, De Bruyne non convocato: salta la Fiorentina in Coppa Italia]]></title>
+            <description><![CDATA[Il trauma distorsivo-contusivo rimediato contro il Milan lo esclude dagli ottavi: Allegri sceglie 22 uomini per la sfida del Maradona]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/16-153344061/napoli_de_bruyne_non_convocato_salta_la_fiorentina_in_coppa_italia_i_convocati/</link>
+            <guid isPermaLink="false">sn:cds:153344061</guid>
+            <category><![CDATA[napoli]]></category>
+            <category><![CDATA[Fiorentina]]></category>
+            <category><![CDATA[De Bruyne]]></category>
+            <pubDate>Wed, 16 Dec 2026 13:25:04 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/16/132458965-8f67e656-2f53-4cc2-848e-91e2b4082698.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/16/132458965-8f67e656-2f53-4cc2-848e-91e2b4082698.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>FOTO GIANLUCA MOSCA</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/16/132458965-8f67e656-2f53-4cc2-848e-91e2b4082698.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Il trauma distorsivo-contusivo rimediato contro il Milan lo esclude dagli ottavi: Allegri sceglie 22 uomini per la sfida del Maradona]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[De Laurentiis ha incontrato Ranieri: offerto un ruolo per il Napoli]]></title>
             <description><![CDATA[Il presidente del club azzurro si &egrave; visto a Roma con l&#39;ex direttore tecnico della Nazionale e ex presidente del Club Italia]]></description>
             <link>https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/16-153343123/de_laurentiis_ha_incontrato_ranieri_offerto_un_ruolo_per_il_napoli/</link>
             <guid isPermaLink="false">sn:cds:153343123</guid>
+            <category><![CDATA[napoli]]></category>
+            <category><![CDATA[De Laurentiis]]></category>
+            <category><![CDATA[Ranieri]]></category>
             <pubDate>Wed, 16 Dec 2026 12:38:26 GMT</pubDate>
             <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/16/123716385-e07bd12c-5ddb-4344-b44c-120180ec6939.jpg" length="0" type="image/jpeg"/>
             <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/16/123716385-e07bd12c-5ddb-4344-b44c-120180ec6939.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
@@ -23,7 +44,7 @@
         </item>
         <item>
             <title><![CDATA[Gli arbitri della Serie A: Sozza per Frosinone-Lazio, Colombo dirige Roma-Juve]]></title>
-            <description><![CDATA[Ufficializzati i direttori di gara della 16&ordf; giornata di campionato: Mariano per Atalanta-Napoli]]></description>
+            <description><![CDATA[Ufficializzati i direttori di gara della 16&ordf; giornata di campionato: Mariani per Atalanta-Napoli]]></description>
             <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/16-153342060/gli_arbitri_della_serie_a_sozza_per_frosinone-lazio_colombo_dirige_roma-juve/</link>
             <guid isPermaLink="false">sn:cds:153342060</guid>
             <category><![CDATA[Arbitri]]></category>
@@ -34,7 +55,7 @@
             </media:content>
             <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/16/120042763-5c035893-0d48-4993-9d09-d7bb7248f702.jpg">
             </media:thumbnail>
-            <dcterms:alternative><![CDATA[Ufficializzati i direttori di gara della 16&ordf; giornata di campionato: Mariano per Atalanta-Napoli]]></dcterms:alternative>
+            <dcterms:alternative><![CDATA[Ufficializzati i direttori di gara della 16&ordf; giornata di campionato: Mariani per Atalanta-Napoli]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
         <item>
@@ -531,26 +552,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Leggi il commento sulla pesante sconfitta incassata dalla Juve di Spalletti contro il Monza di Juric]]></dcterms:alternative>
             <dc:creator><![CDATA[Vittorio Oreggia]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Errori e gioco effettivo: la Roma si schiera con Gasperini, pronto un confronto con i vertici arbitrali]]></title>
-            <description><![CDATA[Il club protesta per le decisioni arbitrali nel derby e si schiera compatto con il suo allenatore. E sabato arriva la Juve dell&#39;ex Spalletti]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/15-153319095/errori_e_gioco_effettivo_la_roma_si_schiera_con_gasperini_pronto_un_confronto_con_i_vertici_arbitrali/</link>
-            <guid isPermaLink="false">sn:cds:153319095</guid>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[Roma]]></category>
-            <category><![CDATA[Gasperini]]></category>
-            <category><![CDATA[Aia]]></category>
-            <category><![CDATA[arbitro maresca]]></category>
-            <pubDate>Tue, 15 Dec 2026 08:32:47 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/15/082408183-32c306d9-a821-4725-8320-640948da5882.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/15/082408183-32c306d9-a821-4725-8320-640948da5882.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>BARTOLETTI</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/15/082408183-32c306d9-a821-4725-8320-640948da5882.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il club protesta per le decisioni arbitrali nel derby e si schiera compatto con il suo allenatore. E sabato arriva la Juve dell&#39;ex Spalletti]]></dcterms:alternative>
-            <dc:creator><![CDATA[Jacopo Aliprandi]]></dc:creator>
         </item>
     </channel>
 </rss>

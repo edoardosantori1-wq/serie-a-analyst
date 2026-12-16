@@ -5,7 +5,25 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 16 Dec 2026 08:54:15 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 16 Dec 2026 09:47:09 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Orsolini in ospedale per accertamenti: problemi dopo una rovesciata in Bologna-Palermo]]></title>
+            <description><![CDATA[L&#39;esterno rossobl&ugrave; ha subito un duro impatto con il suolo nel corso della sfida di Coppa Italia]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/bologna/2026/12/16-153338681/orsolini_in_ospedale_per_accertamenti_problemi_dopo_una_rovesciata_in_bologna-palermo/</link>
+            <guid isPermaLink="false">sn:cds:153338681</guid>
+            <category><![CDATA[coppa italia]]></category>
+            <category><![CDATA[Bologna]]></category>
+            <category><![CDATA[Orsolini]]></category>
+            <pubDate>Wed, 16 Dec 2026 08:58:38 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/16/085440237-988be60f-ab56-43b6-8955-db789ff4066c.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/16/085440237-988be60f-ab56-43b6-8955-db789ff4066c.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>Getty Images</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/16/085440237-988be60f-ab56-43b6-8955-db789ff4066c.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[L&#39;esterno rossobl&ugrave; ha subito un duro impatto con il suolo nel corso della sfida di Coppa Italia]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Il Napoli dipende da McTominay per i gol: il dato che spiega tutto]]></title>
             <description><![CDATA[Lo scozzese nei fatti &egrave; l&#39;attaccante pi&ugrave; pericoloso della squadra di Allegri: un quarto del bottino &egrave; suo]]></description>
@@ -536,26 +554,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Gli sbandamenti difensivi, la questione di Martinez e i comportamenti di Bisseck: il tecnico deve intervenire]]></dcterms:alternative>
             <dc:creator><![CDATA[Pietro Guadagno]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Giudice sportivo, cosa rischia Gasperini dopo l&#39;espulsione nel derby e che far&agrave; la Roma]]></title>
-            <description><![CDATA[Attesa la decisione in giornata: potrebbero pesare le parole pronunciate dal tecnico prima del cartellino rosso]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/15-153316908/giudice_sportivo_cosa_rischia_gasperini_dopo_l_espulsione_nel_derby_e_che_far_la_roma/</link>
-            <guid isPermaLink="false">sn:cds:153316908</guid>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[Roma]]></category>
-            <category><![CDATA[Gasperini]]></category>
-            <category><![CDATA[Giudice sportivo]]></category>
-            <category><![CDATA[squalifica]]></category>
-            <pubDate>Tue, 15 Dec 2026 06:27:39 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/15/062810427-7cb26dbf-a1e6-4177-85d4-bb1676e32afe.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/15/062810427-7cb26dbf-a1e6-4177-85d4-bb1676e32afe.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>ANSA</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/15/062810427-7cb26dbf-a1e6-4177-85d4-bb1676e32afe.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Attesa la decisione in giornata: potrebbero pesare le parole pronunciate dal tecnico prima del cartellino rosso]]></dcterms:alternative>
-            <dc:creator><![CDATA[Jacopo Aliprandi]]></dc:creator>
         </item>
     </channel>
 </rss>

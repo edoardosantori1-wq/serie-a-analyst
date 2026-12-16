@@ -14,6 +14,23 @@
     </image>
     <atom:link href="https://www.tuttomercatoweb.com/rss/" rel="self" type="application/rss+xml"/>
     <item>
+      <guid isPermaLink="false">https://www.tuttomercatoweb.com/altre-notizie/i-oggi-tv-i-coppa-italia-vedere-napoli-fiorentina-2304152</guid>
+      <pubDate>Wed, 16 Dec 2026 05:30:41 +0100</pubDate>
+      <title>Oggi in TV, Coppa Italia: dove vedere Napoli-Fiorentina</title>
+      <link>https://www.tuttomercatoweb.com/altre-notizie/i-oggi-tv-i-coppa-italia-vedere-napoli-fiorentina-2304152</link>
+      <description>Continuano le gare di Coppa Italia, questa sera alle 21.</description>
+      <category>Altre Notizie</category>
+      <enclosure url="https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/67/67737370246e7f1a150f0c4bd06ea0c7-08668-oooz0000.jpeg" length="59766" type="image/jpeg"/>
+    </item>
+    <item>
+      <guid isPermaLink="false">https://www.tuttomercatoweb.com/nato-oggi/francesco-ciccio-graziani-bomber-1982-agroppi-costrinse-riportare-porsche-2303684</guid>
+      <pubDate>Wed, 16 Dec 2026 05:00:01 +0100</pubDate>
+      <title>Francesco "Ciccio" Graziani, bomber 1982. Agroppi lo costrinse a riportare una Porsche</title>
+      <link>https://www.tuttomercatoweb.com/nato-oggi/francesco-ciccio-graziani-bomber-1982-agroppi-costrinse-riportare-porsche-2303684</link>
+      <description>Dal tetto del Mondo al Cervia.</description>
+      <category>Nato Oggi...</category>
+    </item>
+    <item>
       <guid isPermaLink="false">https://www.tuttomercatoweb.com/altre-notizie/i-le-partite-oggi-i-programma-mercoledi-16-dicembre-2304157</guid>
       <pubDate>Wed, 16 Dec 2026 04:30:00 +0100</pubDate>
       <title>Le partite di oggi: il programma di mercoledì 16 dicembre</title>
@@ -174,23 +191,6 @@
       <description>La seconda puntata del nostro lungo viaggio dedicato ai giocatori 'Fuori Mercato' del Podcast di Tuttomercatoweb.</description>
       <category>Podcast TMW</category>
       <enclosure url="https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/f6/f61090c59142ee59afdcc0a95d7fa763-49398-oooz0000.jpeg" length="111661" type="image/jpeg"/>
-    </item>
-    <item>
-      <guid isPermaLink="false">https://www.tuttomercatoweb.com/calcio-estero/lo-davvero-hara-maschera-indossata-giocatori-hull-city-2304210</guid>
-      <pubDate>Wed, 16 Dec 2026 00:12:00 +0100</pubDate>
-      <title>"Lo hanno fatto davvero?": O'Hara e la sua maschera indossata dai giocatori dell'Hull City</title>
-      <link>https://www.tuttomercatoweb.com/calcio-estero/lo-davvero-hara-maschera-indossata-giocatori-hull-city-2304210</link>
-      <description>I giocatori dell'Hull City Matt Crooks e Oli McBurnie hanno festeggiato i rispettivi gol contro il Tottenham all'MKM Stadium indossando maschere con il volto dell'ex centrocampista degli Spurs e opinionista di TalkSPORT, Jamie O'Hara, tirate fuori dai...</description>
-      <category>Calcio estero</category>
-      <enclosure url="https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/b2/b2c24d8a51b3eddb29fed1dc63bfdc6f-04349-oooz0000.jpeg" length="100808" type="image/jpeg"/>
-    </item>
-    <item>
-      <guid isPermaLink="false">https://www.tuttomercatoweb.com/serie-a/agente-icardi-serie-priorita-contatto-estate-lazio-2304133</guid>
-      <pubDate>Wed, 16 Dec 2026 00:08:00 +0100</pubDate>
-      <title>L'agente di Icardi: "L'Italia è la priorità, siamo stati in contatto tutta l'estate con la Lazio"</title>
-      <link>https://www.tuttomercatoweb.com/serie-a/agente-icardi-serie-priorita-contatto-estate-lazio-2304133</link>
-      <description>L'agente Letterio Pino, segretario generale dell'AIACS, associazione di categoria al pari di IAFA, ha parlato dall'evento dell'Assemblea Nazionale Agenti Calcio tenutosi al salone d'onore del CONI.</description>
-      <category>Serie A</category>
     </item>
   </channel>
 </rss>

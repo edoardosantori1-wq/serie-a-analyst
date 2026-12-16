@@ -5,7 +5,43 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 16 Dec 2026 10:50:06 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 16 Dec 2026 11:47:31 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Conte: &quot;Juve squadra del cuore, mi ha cambiato la vita&quot;]]></title>
+            <description><![CDATA[L&#39;allenatore pugliese lancia messaggi di amore verso i bianconeri proprio mentre Spalletti &egrave; in bilico]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/12/16-153341695/conte_juve_squadra_del_cuore_mi_ha_cambiato_la_vita/</link>
+            <guid isPermaLink="false">sn:cds:153341695</guid>
+            <category><![CDATA[Conte]]></category>
+            <category><![CDATA[Juventus]]></category>
+            <category><![CDATA[Torino]]></category>
+            <pubDate>Wed, 16 Dec 2026 11:32:49 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/16/112346072-6dc4f8a1-643b-4424-a9ec-d9f9dd57ebf3.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/16/112346072-6dc4f8a1-643b-4424-a9ec-d9f9dd57ebf3.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/16/112346072-6dc4f8a1-643b-4424-a9ec-d9f9dd57ebf3.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[L&#39;allenatore pugliese lancia messaggi di amore verso i bianconeri proprio mentre Spalletti &egrave; in bilico]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Juve confusa e infelice]]></title>
+            <description><![CDATA[I bianconeri mettono tristezza. Riconosci le maglie a strisce, ma non i giocatori]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/12/16-153341126/juve_confusa_e_infelice/</link>
+            <guid isPermaLink="false">sn:cds:153341126</guid>
+            <category><![CDATA[juve]]></category>
+            <category><![CDATA[oggi]]></category>
+            <category><![CDATA[Spalletti]]></category>
+            <pubDate>Wed, 16 Dec 2026 10:51:03 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/16/064356148-db05a9af-bd48-48fe-918a-baa62392b415.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/16/064356148-db05a9af-bd48-48fe-918a-baa62392b415.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>ANSA</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/16/064356148-db05a9af-bd48-48fe-918a-baa62392b415.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[I bianconeri mettono tristezza. Riconosci le maglie a strisce, ma non i giocatori]]></dcterms:alternative>
+            <dc:creator><![CDATA[Alberto Polverosi]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[L&rsquo;analisi severa di Koopmeiners: &ldquo;Non abbiamo giocato da squadra&rdquo;]]></title>
             <description><![CDATA[Dopo la sconfitta contro il Monza l&#39;olandese non fa sconti a nessuno: &quot;Probemi iniziati dopo il primo tempo&quot;]]></description>
@@ -519,43 +555,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Leggi il commento sulla prossima partita che si giocher&agrave; all&#39;Olimpico&nbsp;]]></dcterms:alternative>
             <dc:creator><![CDATA[Roberto Beccantini]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Roma, &egrave; il momento delle scelte]]></title>
-            <description><![CDATA[Leggi il commento sulla squadra di Gasperini, reduce dalla sconfitta nel derby]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/15-153318887/roma_il_momento_delle_scelte/</link>
-            <guid isPermaLink="false">sn:cds:153318887</guid>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[Roma]]></category>
-            <pubDate>Tue, 15 Dec 2026 08:11:06 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/15/080632685-cf6a2a4c-f294-4751-8719-fcba96dbaba2.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/15/080632685-cf6a2a4c-f294-4751-8719-fcba96dbaba2.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>BARTOLETTI</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/15/080632685-cf6a2a4c-f294-4751-8719-fcba96dbaba2.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Leggi il commento sulla squadra di Gasperini, reduce dalla sconfitta nel derby]]></dcterms:alternative>
-            <dc:creator><![CDATA[Mimmo Ferretti ]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Gon&ccedil;alo Ramos in crisi di prestazioni: sui giudizi anche il macigno dei 74 milioni investiti]]></title>
-            <description><![CDATA[<p>Solo 5 gol in rossonero per l&#39;attaccante preso dal Psg ma Amorim lo aspetta: &quot;Deve avere fiducia&quot;&nbsp;&nbsp;</p>
-]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/milan/2026/12/15-153317998/gonalo_ramos_in_crisi_di_prestazioni_sui_giudizi_anche_il_macigno_dei_74_milioni_investiti/</link>
-            <guid isPermaLink="false">sn:cds:153317998</guid>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[Milan]]></category>
-            <category><![CDATA[Gonçalo Ramos]]></category>
-            <pubDate>Tue, 15 Dec 2026 07:37:09 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/15/073705757-5e1336a0-ab2a-41ef-b4ec-35dee5a052d3.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/15/073705757-5e1336a0-ab2a-41ef-b4ec-35dee5a052d3.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>AC Milan via Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/15/073705757-5e1336a0-ab2a-41ef-b4ec-35dee5a052d3.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[<p>Solo 5 gol in rossonero per l&#39;attaccante preso dal Psg ma Amorim lo aspetta: &quot;Deve avere fiducia&quot;&nbsp;&nbsp;</p>
-]]></dcterms:alternative>
-            <dc:creator><![CDATA[Antonello Gioia]]></dc:creator>
         </item>
     </channel>
 </rss>

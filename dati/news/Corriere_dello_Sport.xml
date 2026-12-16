@@ -5,7 +5,25 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 16 Dec 2026 07:49:21 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 16 Dec 2026 08:54:15 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Il Napoli dipende da McTominay per i gol: il dato che spiega tutto]]></title>
+            <description><![CDATA[Lo scozzese nei fatti &egrave; l&#39;attaccante pi&ugrave; pericoloso della squadra di Allegri: un quarto del bottino &egrave; suo]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/16-153336134/il_napoli_dipende_da_mctominay_per_i_gol_il_dato_che_spiega_tutto/</link>
+            <guid isPermaLink="false">sn:cds:153336134</guid>
+            <category><![CDATA[oggi]]></category>
+            <category><![CDATA[McTominay]]></category>
+            <category><![CDATA[napoli]]></category>
+            <pubDate>Wed, 16 Dec 2026 07:55:29 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/16/074534161-929bb1e4-c46d-4969-81ed-bc54ebe3704f.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/16/074534161-929bb1e4-c46d-4969-81ed-bc54ebe3704f.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/16/074534161-929bb1e4-c46d-4969-81ed-bc54ebe3704f.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Lo scozzese nei fatti &egrave; l&#39;attaccante pi&ugrave; pericoloso della squadra di Allegri: un quarto del bottino &egrave; suo]]></dcterms:alternative>
+            <dc:creator><![CDATA[Fabio Tarantino]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[La Lazio riconosce un bonus ai giocatori per la vittoria contro la Roma]]></title>
             <description><![CDATA[Il club premier&agrave; i calciatori per il successo nel derby e il tavolo per altre gratificazioni resta aperto. Gattuso offrir&agrave; una festa per l&rsquo;arrivo a 40 punti &nbsp;]]></description>
@@ -86,6 +104,8 @@
             <guid isPermaLink="false">sn:cds:153335173</guid>
             <category><![CDATA[Giulini]]></category>
             <category><![CDATA[Americani]]></category>
+            <category><![CDATA[gupta]]></category>
+            <category><![CDATA[fiori]]></category>
             <pubDate>Wed, 16 Dec 2026 07:15:04 GMT</pubDate>
             <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/16/071035333-aa52f8cb-90cb-4d2a-a2c1-ed6d9b083d96.jpg" length="0" type="image/jpeg"/>
             <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/16/071035333-aa52f8cb-90cb-4d2a-a2c1-ed6d9b083d96.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
@@ -536,25 +556,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Attesa la decisione in giornata: potrebbero pesare le parole pronunciate dal tecnico prima del cartellino rosso]]></dcterms:alternative>
             <dc:creator><![CDATA[Jacopo Aliprandi]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Dal pranzo segreto alla musica in tv fino a quella promessa alla squadra&hellip; le mosse di Gattuso che hanno deciso il derby]]></title>
-            <description><![CDATA[La strategia mentale avviata due settimane prima della sfida con la Roma: tutti i segreti per la vittoria]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/15-153316805/dal_pranzo_segreto_alla_musica_in_tv_fino_a_quella_promessa_alla_squadra_le_mosse_di_gattuso_che_hanno_deciso_il_derby/</link>
-            <guid isPermaLink="false">sn:cds:153316805</guid>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[Lazio]]></category>
-            <category><![CDATA[Gattuso]]></category>
-            <category><![CDATA[derby]]></category>
-            <pubDate>Tue, 15 Dec 2026 06:26:22 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/15/061358925-9445359d-3040-46d2-bd81-ce95909266ff.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/15/061358925-9445359d-3040-46d2-bd81-ce95909266ff.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>ANSA</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/15/061358925-9445359d-3040-46d2-bd81-ce95909266ff.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[La strategia mentale avviata due settimane prima della sfida con la Roma: tutti i segreti per la vittoria]]></dcterms:alternative>
-            <dc:creator><![CDATA[Daniele Rindone]]></dc:creator>
         </item>
     </channel>
 </rss>

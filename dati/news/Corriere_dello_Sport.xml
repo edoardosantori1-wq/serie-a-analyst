@@ -5,7 +5,42 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 16 Dec 2026 13:51:45 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 16 Dec 2026 14:43:06 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Carnevali nomina Davide Cangini nuovo capo degli osservatori della Juve]]></title>
+            <description><![CDATA[Ufficiale: un uomo di fiducia dell&#39;Ad entra nell&#39;organigramma bianconero&nbsp;&nbsp;]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/12/16-153345027/canevali_nomina_davide_cangini_nuovo_capo_degli_osservatori_della_juve/</link>
+            <guid isPermaLink="false">sn:cds:153345027</guid>
+            <category><![CDATA[Davide Cangini]]></category>
+            <category><![CDATA[juve]]></category>
+            <pubDate>Wed, 16 Dec 2026 14:41:23 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/16/143801530-f6d8ff02-0b9c-47b9-997a-be004e91fb9b.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/16/143801530-f6d8ff02-0b9c-47b9-997a-be004e91fb9b.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/16/143801530-f6d8ff02-0b9c-47b9-997a-be004e91fb9b.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Ufficiale: un uomo di fiducia dell&#39;Ad entra nell&#39;organigramma bianconero&nbsp;&nbsp;]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Lazio, Nuno Tavares e Zaccagni da valutare]]></title>
+            <description><![CDATA[Dubbi sui dui biancocelesti verso Frosinone. Noslin rivela: &quot;C&#39;era il Feyenoord, Gattuso mi ha trattenuto&quot;]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/16-153344841/lazio_nuno_tavares_e_zaccagni_da_valutare/</link>
+            <guid isPermaLink="false">sn:cds:153344841</guid>
+            <category><![CDATA[Lazio]]></category>
+            <category><![CDATA[zaccagni]]></category>
+            <category><![CDATA[Tavares]]></category>
+            <pubDate>Wed, 16 Dec 2026 14:15:18 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/16/141149121-889fdb59-9f57-4734-89a4-982eeb7134ab.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/16/141149121-889fdb59-9f57-4734-89a4-982eeb7134ab.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>BARTOLETTI</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/16/141149121-889fdb59-9f57-4734-89a4-982eeb7134ab.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Dubbi sui dui biancocelesti verso Frosinone. Noslin rivela: &quot;C&#39;era il Feyenoord, Gattuso mi ha trattenuto&quot;]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Napoli, De Bruyne non convocato: salta la Fiorentina in Coppa Italia]]></title>
             <description><![CDATA[Il trauma distorsivo-contusivo rimediato contro il Milan lo esclude dagli ottavi: Allegri sceglie 22 uomini per la sfida del Maradona]]></description>
@@ -516,42 +551,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Milan e Inter appese ai rispettivi centravanti: il portoghese resta lontano anni luce dai numeri del capitano nerazzurro]]></dcterms:alternative>
             <dc:creator><![CDATA[Luca Serafini]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Senza nascondersi]]></title>
-            <description><![CDATA[Leggi il commento sullo straordinario momento della Lazio di Gattuso, ora a +5 sul secondo posto dopo la vittoria nel derby con la Roma]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/15-153319401/senza_nascondersi/</link>
-            <guid isPermaLink="false">sn:cds:153319401</guid>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[Lazio]]></category>
-            <category><![CDATA[Gattuso]]></category>
-            <pubDate>Tue, 15 Dec 2026 08:49:53 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/15/084947462-316b7a82-045f-421b-8ab7-a9296bbb72c5.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/15/084947462-316b7a82-045f-421b-8ab7-a9296bbb72c5.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>ANSA</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/15/084947462-316b7a82-045f-421b-8ab7-a9296bbb72c5.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Leggi il commento sullo straordinario momento della Lazio di Gattuso, ora a +5 sul secondo posto dopo la vittoria nel derby con la Roma]]></dcterms:alternative>
-            <dc:creator><![CDATA[Franco Recanatesi]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Ballando al buio]]></title>
-            <description><![CDATA[Leggi il commento sulla pesante sconfitta incassata dalla Juve di Spalletti contro il Monza di Juric]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/12/15-153319199/ballando_al_buio/</link>
-            <guid isPermaLink="false">sn:cds:153319199</guid>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[juve]]></category>
-            <category><![CDATA[Spalletti]]></category>
-            <pubDate>Tue, 15 Dec 2026 08:40:30 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/15/083603239-ccff0f22-f03c-4189-ae85-9dbec6f874d7.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/15/083603239-ccff0f22-f03c-4189-ae85-9dbec6f874d7.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>LAPRESSE</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/15/083603239-ccff0f22-f03c-4189-ae85-9dbec6f874d7.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Leggi il commento sulla pesante sconfitta incassata dalla Juve di Spalletti contro il Monza di Juric]]></dcterms:alternative>
-            <dc:creator><![CDATA[Vittorio Oreggia]]></dc:creator>
         </item>
     </channel>
 </rss>

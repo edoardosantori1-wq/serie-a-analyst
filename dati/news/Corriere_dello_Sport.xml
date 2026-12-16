@@ -5,7 +5,44 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 16 Dec 2026 09:47:09 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 16 Dec 2026 10:50:06 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[L&rsquo;analisi severa di Koopmeiners: &ldquo;Non abbiamo giocato da squadra&rdquo;]]></title>
+            <description><![CDATA[Dopo la sconfitta contro il Monza l&#39;olandese non fa sconti a nessuno: &quot;Probemi iniziati dopo il primo tempo&quot;]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/12/16-153340572/lanalisi_severa_di_koopmeiners_non_abbiamo_giocato_da_squadra/</link>
+            <guid isPermaLink="false">sn:cds:153340572</guid>
+            <category><![CDATA[juve]]></category>
+            <category><![CDATA[koopmeiners]]></category>
+            <category><![CDATA[oggi]]></category>
+            <category><![CDATA[Serie A]]></category>
+            <pubDate>Wed, 16 Dec 2026 10:35:00 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/16/102934993-f2b73fa4-9db1-41d8-9aa3-3776c4b65c44.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/16/102934993-f2b73fa4-9db1-41d8-9aa3-3776c4b65c44.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>Juventus FC via Getty Images</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/16/102934993-f2b73fa4-9db1-41d8-9aa3-3776c4b65c44.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Dopo la sconfitta contro il Monza l&#39;olandese non fa sconti a nessuno: &quot;Probemi iniziati dopo il primo tempo&quot;]]></dcterms:alternative>
+            <dc:creator><![CDATA[Filippo Bonsignore]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Vanoli, il destino in due partite: la Fiorentina non fa calcoli]]></title>
+            <description><![CDATA[Una sola risposta: il campo. Napoli e Bologna: il colpo decisivo o la spinta per cominciare la risalita]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/fiorentina/2026/12/16-153340360/vanoli_il_destino_in_due_partite_la_fiorentina_non_fa_calcoli/</link>
+            <guid isPermaLink="false">sn:cds:153340360</guid>
+            <category><![CDATA[Fiorentina]]></category>
+            <category><![CDATA[vanoli]]></category>
+            <category><![CDATA[oggi]]></category>
+            <pubDate>Wed, 16 Dec 2026 10:22:06 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/16/102052174-5daa17f6-d0be-4caa-a9b7-16073321010a.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/16/102052174-5daa17f6-d0be-4caa-a9b7-16073321010a.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/16/102052174-5daa17f6-d0be-4caa-a9b7-16073321010a.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Una sola risposta: il campo. Napoli e Bologna: il colpo decisivo o la spinta per cominciare la risalita]]></dcterms:alternative>
+            <dc:creator><![CDATA[Francesco Gensini]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Orsolini in ospedale per accertamenti: problemi dopo una rovesciata in Bologna-Palermo]]></title>
             <description><![CDATA[L&#39;esterno rossobl&ugrave; ha subito un duro impatto con il suolo nel corso della sfida di Coppa Italia]]></description>
@@ -519,41 +556,6 @@
             <dcterms:alternative><![CDATA[<p>Solo 5 gol in rossonero per l&#39;attaccante preso dal Psg ma Amorim lo aspetta: &quot;Deve avere fiducia&quot;&nbsp;&nbsp;</p>
 ]]></dcterms:alternative>
             <dc:creator><![CDATA[Antonello Gioia]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Uno in pi&ugrave;]]></title>
-            <description><![CDATA[Leggi il commento sul momento dell&#39;Inter di Chivu]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/inter/2026/12/15-153317799/uno_in_pi/</link>
-            <guid isPermaLink="false">sn:cds:153317799</guid>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[Inter]]></category>
-            <pubDate>Tue, 15 Dec 2026 07:19:26 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/15/071739436-24697da6-d590-4e8c-b76b-2142c082694b.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/15/071739436-24697da6-d590-4e8c-b76b-2142c082694b.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/15/071739436-24697da6-d590-4e8c-b76b-2142c082694b.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Leggi il commento sul momento dell&#39;Inter di Chivu]]></dcterms:alternative>
-            <dc:creator><![CDATA[Ettore Intorcia]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Inter, ecco i problemi che vanno risolti: tocca a Chivu]]></title>
-            <description><![CDATA[Gli sbandamenti difensivi, la questione di Martinez e i comportamenti di Bisseck: il tecnico deve intervenire]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/inter/2026/12/15-153317577/inter_ecco_i_problemi_che_vanno_risolti_tocca_a_chivu/</link>
-            <guid isPermaLink="false">sn:cds:153317577</guid>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[Inter]]></category>
-            <category><![CDATA[Chivu]]></category>
-            <pubDate>Tue, 15 Dec 2026 07:19:12 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/15/071503384-3abcb97d-1410-4348-bb06-d8198cfeb97c.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/15/071503384-3abcb97d-1410-4348-bb06-d8198cfeb97c.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>LAPRESSE</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/15/071503384-3abcb97d-1410-4348-bb06-d8198cfeb97c.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Gli sbandamenti difensivi, la questione di Martinez e i comportamenti di Bisseck: il tecnico deve intervenire]]></dcterms:alternative>
-            <dc:creator><![CDATA[Pietro Guadagno]]></dc:creator>
         </item>
     </channel>
 </rss>

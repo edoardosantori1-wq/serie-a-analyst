@@ -5,7 +5,44 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Thu, 17 Dec 2026 08:53:16 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 09:47:03 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Il Cagliari nel futuro: via all&rsquo;era americana, Giulini resta nel Cda]]></title>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/cagliari/2026/12/17-153359157/il_cagliari_nel_futuro_via_allera_americana_giulini_resta_nel_cda/</link>
+            <guid isPermaLink="false">sn:cds:153359157</guid>
+            <category><![CDATA[oggi]]></category>
+            <category><![CDATA[Giulini]]></category>
+            <category><![CDATA[Cagliari]]></category>
+            <category><![CDATA[gupta]]></category>
+            <pubDate>Thu, 17 Dec 2026 09:29:15 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/17/092241683-7fdc1264-4ce5-4d7f-80e1-fdd9b161a48f.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/17/092241683-7fdc1264-4ce5-4d7f-80e1-fdd9b161a48f.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/17/092241683-7fdc1264-4ce5-4d7f-80e1-fdd9b161a48f.jpg">
+            </media:thumbnail>
+            <dcterms:alternative/>
+            <dc:creator><![CDATA[Ivan Paone]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Le scuse di Viery a McTominay dopo la maxi rissa: &quot;Quello che &egrave; successo rimane sul campo&quot;]]></title>
+            <description><![CDATA[Dopo il post social del centrocampista scozzese, arriva anche il messaggio del difensore viola nel day after di Napoli-Fiorentina]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/fiorentina/2026/12/17-153358204/le_scuse_di_viery_a_mctominay_dopo_la_maxi_rissa_quello_che_successo_rimane_sul_campo/</link>
+            <guid isPermaLink="false">sn:cds:153358204</guid>
+            <category><![CDATA[Viery]]></category>
+            <category><![CDATA[McTominay]]></category>
+            <category><![CDATA[Napoli-Fiorentina]]></category>
+            <category><![CDATA[coppa italia]]></category>
+            <pubDate>Thu, 17 Dec 2026 09:04:37 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/17/084035372-72de90f7-9ff5-4c43-80db-95e1c91e59ec.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/17/084035372-72de90f7-9ff5-4c43-80db-95e1c91e59ec.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/17/084035372-72de90f7-9ff5-4c43-80db-95e1c91e59ec.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Dopo il post social del centrocampista scozzese, arriva anche il messaggio del difensore viola nel day after di Napoli-Fiorentina]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Napoli ad altissima tensione: fischi e cori contro. All&rsquo;ultimo rigore Allegri &egrave; gi&agrave; via]]></title>
             <description><![CDATA[La delusione del tecnico degli azzurri: &quot;Ci sono annate cos&igrave; purtroppo. Tocca a noi rovesciarle&quot;]]></description>
@@ -509,42 +546,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Dopo oltre dodici anni cambia la guida del club rossobl&ugrave;: &quot;Grazie Casteddu, per sempre&quot;]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[L&rsquo;addio a Mihajlovic 4 anni fa: Sinisa &egrave; rimasto un po&rsquo; di tutti]]></title>
-            <description><![CDATA[Il 16 dicembre del 2022 il mondo del calcio piangeva la scomparsa di una bandiera, amata e rispettata da tutti]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/16-153334241/laddio_a_mihajlovic_4_anni_fa_sinisa_rimasto_un_po_di_tutti/</link>
-            <guid isPermaLink="false">sn:cds:153334241</guid>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[Sinisa Mihajlovic]]></category>
-            <pubDate>Wed, 16 Dec 2026 06:59:52 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/16/061542126-69cdecc3-17f4-4d11-833b-1dd8288a33ed.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/16/061542126-69cdecc3-17f4-4d11-833b-1dd8288a33ed.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>LAPRESSE</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/16/061542126-69cdecc3-17f4-4d11-833b-1dd8288a33ed.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il 16 dicembre del 2022 il mondo del calcio piangeva la scomparsa di una bandiera, amata e rispettata da tutti]]></dcterms:alternative>
-            <dc:creator><![CDATA[Cristiano Gatti]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[La Roma allo specchio: Gasperini riflette, dai nodi alle soluzioni]]></title>
-            <description><![CDATA[Giallorossi al lavoro dopo le due sconfitte con Bologna e Lazio: il tecnico studia nuove soluzioni e rilancia]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/16-153334233/la_roma_allo_specchio_gasperini_riflette_dai_nodi_alle_soluzioni/</link>
-            <guid isPermaLink="false">sn:cds:153334233</guid>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[Roma]]></category>
-            <category><![CDATA[Gasperini]]></category>
-            <category><![CDATA[Soulé]]></category>
-            <pubDate>Wed, 16 Dec 2026 06:53:49 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/16/060858671-933e15ae-62f0-4be4-be4f-77cda67cfb14.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/16/060858671-933e15ae-62f0-4be4-be4f-77cda67cfb14.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/16/060858671-933e15ae-62f0-4be4-be4f-77cda67cfb14.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Giallorossi al lavoro dopo le due sconfitte con Bologna e Lazio: il tecnico studia nuove soluzioni e rilancia]]></dcterms:alternative>
-            <dc:creator><![CDATA[Aliprandi-Marota]]></dc:creator>
         </item>
     </channel>
 </rss>

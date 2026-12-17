@@ -5,7 +5,24 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Thu, 17 Dec 2026 10:40:48 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 11:35:09 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Conte torna a Napoli: &quot;Nasco tifoso della Juve, qui due anni intensi. Che soddisfazione vincere con una squadra del Sud&quot;]]></title>
+            <description><![CDATA[Le parole del tecnico campione d&#39;Italia con gli azzurri: &quot;Tornare qui dopo cinque mesi &egrave; emozionante&quot;]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/17-153360760/conte_due_anni_intensi_a_napoli_primo_allenatore_del_sud_a_vincere_con_una_squadra_del_sud/</link>
+            <guid isPermaLink="false">sn:cds:153360760</guid>
+            <category><![CDATA[Antonio Conte]]></category>
+            <category><![CDATA[napoli]]></category>
+            <pubDate>Thu, 17 Dec 2026 10:48:22 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/17/104644843-9a2e533b-468e-4ad8-9b57-450158a44612.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/17/104644843-9a2e533b-468e-4ad8-9b57-450158a44612.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/17/104644843-9a2e533b-468e-4ad8-9b57-450158a44612.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Le parole del tecnico campione d&#39;Italia con gli azzurri: &quot;Tornare qui dopo cinque mesi &egrave; emozionante&quot;]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Lo studio: il gioco in Serie A &egrave; pi&ugrave; fluido che in Premier]]></title>
             <description><![CDATA[Uno studio del Cies mette insieme la durata media delle azioni, il tempo necessario per la ripresa dopo ogni interruzione e il numero di falli: qualcosa &egrave; cambiato, la palla corre]]></description>
@@ -525,26 +542,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Il centrocampista nerazzurro e il futuro: il nuovo accordo, le cifre fisse e i bonus]]></dcterms:alternative>
             <dc:creator><![CDATA[Pietro Guadagno]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[L&rsquo;erede di Dumfries all&rsquo;Inter ancora non c&rsquo;&egrave;. E Luis Henrique &egrave; ai margini]]></title>
-            <description><![CDATA[A destra continua l&rsquo;alternanza tra Diouf e Spence: il brasiliano invece potrebbe essere ceduto a gennaio]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/inter/2026/12/16-153335179/lerede_di_dumfries_allinter_ancora_non_c_e_luis_henrique_ai_margini/</link>
-            <guid isPermaLink="false">sn:cds:153335179</guid>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[dumfries]]></category>
-            <category><![CDATA[luis henrique]]></category>
-            <category><![CDATA[Diouf]]></category>
-            <category><![CDATA[Spence]]></category>
-            <pubDate>Wed, 16 Dec 2026 07:33:38 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/16/071756204-38f91a90-1359-4e52-ad52-e34e7de5b46d.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/16/071756204-38f91a90-1359-4e52-ad52-e34e7de5b46d.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>L.Canu - Ciamillo</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/16/071756204-38f91a90-1359-4e52-ad52-e34e7de5b46d.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[A destra continua l&rsquo;alternanza tra Diouf e Spence: il brasiliano invece potrebbe essere ceduto a gennaio]]></dcterms:alternative>
-            <dc:creator><![CDATA[Giorgio Coluccia]]></dc:creator>
         </item>
     </channel>
 </rss>

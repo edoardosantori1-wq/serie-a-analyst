@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-11T09:56:39+00:00",
+ "generato": "2026-12-17T22:50:30+00:00",
  "stagioni": [
   "2122",
   "2223",
@@ -36,16 +36,16 @@
   }
  },
  "verifica_stagione_corrente": {
-  "partite": 99,
+  "partite": 109,
   "logloss_1x2": {
-   "modello": 0.9338,
-   "mercato": 0.9154,
-   "finale": 0.9154
+   "modello": 0.9584,
+   "mercato": 0.9453,
+   "finale": 0.9453
   },
   "logloss_gol": {
-   "modello": 0.6744,
-   "mercato": 0.674,
-   "finale": 0.674
+   "modello": 0.6667,
+   "mercato": 0.6678,
+   "finale": 0.6678
   }
  },
  "roi_verifica": {

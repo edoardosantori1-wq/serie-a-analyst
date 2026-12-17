@@ -5,7 +5,43 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Thu, 17 Dec 2026 09:47:03 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 10:40:48 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Lo studio: il gioco in Serie A &egrave; pi&ugrave; fluido che in Premier]]></title>
+            <description><![CDATA[Uno studio del Cies mette insieme la durata media delle azioni, il tempo necessario per la ripresa dopo ogni interruzione e il numero di falli: qualcosa &egrave; cambiato, la palla corre]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/17-153359931/lo_studio_il_gioco_in_serie_a_pi_fluido_che_in_premier/</link>
+            <guid isPermaLink="false">sn:cds:153359931</guid>
+            <category><![CDATA[oggi]]></category>
+            <category><![CDATA[Serie A]]></category>
+            <category><![CDATA[Premier League]]></category>
+            <pubDate>Thu, 17 Dec 2026 10:16:03 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/17/100801283-904cbbc2-71d8-4e77-b327-2962099586a6.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/17/100801283-904cbbc2-71d8-4e77-b327-2962099586a6.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/17/100801283-904cbbc2-71d8-4e77-b327-2962099586a6.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Uno studio del Cies mette insieme la durata media delle azioni, il tempo necessario per la ripresa dopo ogni interruzione e il numero di falli: qualcosa &egrave; cambiato, la palla corre]]></dcterms:alternative>
+            <dc:creator><![CDATA[Simone Ziantona]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[La grande paura di Orsolini: cosa &egrave; successo dopo la rovesciata e il dolore]]></title>
+            <description><![CDATA[La rovesciata, la caduta e il colpo all&rsquo;emitorace. Dimesso dal Maggiore rester&agrave; in clinica due giorni: il ricovero, i controlli e i rischi scongiurati]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/bologna/2026/12/17-153359556/la_grande_paura_di_orsolini_cosa_successo_dopo_la_rovesciata_e_il_dolore/</link>
+            <guid isPermaLink="false">sn:cds:153359556</guid>
+            <category><![CDATA[oggi]]></category>
+            <category><![CDATA[Orsolini]]></category>
+            <category><![CDATA[Bologna]]></category>
+            <pubDate>Thu, 17 Dec 2026 10:01:59 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/17/095703325-a85a10e9-1fe9-4ac8-b7b3-c2d44d638a1f.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/17/095703325-a85a10e9-1fe9-4ac8-b7b3-c2d44d638a1f.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/17/095703325-a85a10e9-1fe9-4ac8-b7b3-c2d44d638a1f.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[La rovesciata, la caduta e il colpo all&rsquo;emitorace. Dimesso dal Maggiore rester&agrave; in clinica due giorni: il ricovero, i controlli e i rischi scongiurati]]></dcterms:alternative>
+            <dc:creator><![CDATA[Claudio Beneforti]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Il Cagliari nel futuro: via all&rsquo;era americana, Giulini resta nel Cda]]></title>
             <link>https://www.corrieredellosport.it/news/calcio/serie-a/cagliari/2026/12/17-153359157/il_cagliari_nel_futuro_via_allera_americana_giulini_resta_nel_cda/</link>
@@ -509,43 +545,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[A destra continua l&rsquo;alternanza tra Diouf e Spence: il brasiliano invece potrebbe essere ceduto a gennaio]]></dcterms:alternative>
             <dc:creator><![CDATA[Giorgio Coluccia]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Spalletti a Roma per non crollare, la Juve per ora lo protegge]]></title>
-            <description><![CDATA[Il passo indietro con il Monza rischia di trasformare in un&rsquo;agonia il campionato. Serve stabilit&agrave; ma anche la dirigenza &egrave; sotto esame &nbsp;]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/12/16-153334242/spalletti_a_roma_per_non_crollare_la_juve_per_ora_lo_protegge/</link>
-            <guid isPermaLink="false">sn:cds:153334242</guid>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[juve]]></category>
-            <category><![CDATA[Spalletti]]></category>
-            <pubDate>Wed, 16 Dec 2026 07:17:47 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/16/062715530-b69b3e23-41dc-471d-a461-e7d8de6f50b6.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/16/062715530-b69b3e23-41dc-471d-a461-e7d8de6f50b6.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>LAPRESSE</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/16/062715530-b69b3e23-41dc-471d-a461-e7d8de6f50b6.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il passo indietro con il Monza rischia di trasformare in un&rsquo;agonia il campionato. Serve stabilit&agrave; ma anche la dirigenza &egrave; sotto esame &nbsp;]]></dcterms:alternative>
-            <dc:creator><![CDATA[Fabrizio Patania]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Cagliari, il presidente Giulini lascia la societ&agrave;: l&#39;annuncio nella notte]]></title>
-            <description><![CDATA[Dopo oltre dodici anni cambia la guida del club rossobl&ugrave;: &quot;Grazie Casteddu, per sempre&quot;]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/cagliari/2026/12/16-153335173/cagliari_il_presidente_giulini_lascia_la_societ_l_annuncio_nella_notte/</link>
-            <guid isPermaLink="false">sn:cds:153335173</guid>
-            <category><![CDATA[Giulini]]></category>
-            <category><![CDATA[Americani]]></category>
-            <category><![CDATA[gupta]]></category>
-            <category><![CDATA[fiori]]></category>
-            <pubDate>Wed, 16 Dec 2026 07:15:04 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/16/071035333-aa52f8cb-90cb-4d2a-a2c1-ed6d9b083d96.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/16/071035333-aa52f8cb-90cb-4d2a-a2c1-ed6d9b083d96.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>LAPRESSE</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/16/071035333-aa52f8cb-90cb-4d2a-a2c1-ed6d9b083d96.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Dopo oltre dodici anni cambia la guida del club rossobl&ugrave;: &quot;Grazie Casteddu, per sempre&quot;]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
     </channel>
 </rss>

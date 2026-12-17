@@ -5,7 +5,65 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Thu, 17 Dec 2026 17:45:28 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 21:57:57 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Cardinale: &quot;Nel 2027 vorrei Scudetto ed Europa League&quot;. Amorim: &quot;Un regalo? Rabiot&quot;]]></title>
+            <description><![CDATA[Il proprietario del Milan e il tecnico hanno parlato a margine della festa di Natale rossonera: cos&#39;hanno detto]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/milan/2026/12/17-153367902/cardinale_nel_2027_vorrei_scudetto_ed_europa_league_amorim_un_regalo_rabiot/</link>
+            <guid isPermaLink="false">sn:cds:153367902</guid>
+            <category><![CDATA[Milan]]></category>
+            <category><![CDATA[cardinale]]></category>
+            <category><![CDATA[Amorim]]></category>
+            <category><![CDATA[Rabiot]]></category>
+            <category><![CDATA[Scudetto]]></category>
+            <category><![CDATA[Europa League]]></category>
+            <pubDate>Thu, 17 Dec 2026 20:40:54 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/17/203447476-7515f435-4515-4061-90b6-fbf922c48051.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/17/203447476-7515f435-4515-4061-90b6-fbf922c48051.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/17/203447476-7515f435-4515-4061-90b6-fbf922c48051.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Il proprietario del Milan e il tecnico hanno parlato a margine della festa di Natale rossonera: cos&#39;hanno detto]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Cos&#39;&egrave; lo Snus bianco, l&#39;oggetto sul tavolo alla cena della Lazio. A cosa serve e perch&eacute; &egrave; cos&igrave; usato]]></title>
+            <description><![CDATA[Dalla festa di Zaccagni dopo il derby agli spogliatoi d&#39;Europa: l&#39;abitudine dei calciatori per scaricare la tensione]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/17-153366419/cos_lo_snus_bianco_l_oggetto_sul_tavolo_alla_cena_della_lazio_a_cosa_serve_e_perch_cos_usato/</link>
+            <guid isPermaLink="false">sn:cds:153366419</guid>
+            <category><![CDATA[Lazio]]></category>
+            <category><![CDATA[zaccagni]]></category>
+            <category><![CDATA[Snus bianco]]></category>
+            <pubDate>Thu, 17 Dec 2026 18:12:33 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/17/180657027-bec4efb4-53ad-47ee-b471-2cb9ed3cb25d.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/17/180657027-bec4efb4-53ad-47ee-b471-2cb9ed3cb25d.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/17/180657027-bec4efb4-53ad-47ee-b471-2cb9ed3cb25d.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Dalla festa di Zaccagni dopo il derby agli spogliatoi d&#39;Europa: l&#39;abitudine dei calciatori per scaricare la tensione]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Il Napoli in ritiro: la decisione di De Laurentiis prima dell&#39;Atalanta]]></title>
+            <description><![CDATA[Dopo l&#39;eliminazione contro la Fiorentina negli ottavi di Coppa Italia, il presidente ha scelto di isolare la squadra in vista della trasferta di Bergamo: i dettagli]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/17-153366204/il_napoli_in_ritiro_la_decisione_di_de_laurentiis_prima_dell_atalanta/</link>
+            <guid isPermaLink="false">sn:cds:153366204</guid>
+            <category><![CDATA[napoli]]></category>
+            <category><![CDATA[Allegri]]></category>
+            <category><![CDATA[De Laurentiis]]></category>
+            <category><![CDATA[atalanta]]></category>
+            <pubDate>Thu, 17 Dec 2026 17:47:45 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/17/174737060-b26189b5-9838-4358-b468-25f1dbaeaf9b.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/17/174737060-b26189b5-9838-4358-b468-25f1dbaeaf9b.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>FOTO  MOSCA</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/17/174737060-b26189b5-9838-4358-b468-25f1dbaeaf9b.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Dopo l&#39;eliminazione contro la Fiorentina negli ottavi di Coppa Italia, il presidente ha scelto di isolare la squadra in vista della trasferta di Bergamo: i dettagli]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[L&#39;accusa a Ince: &quot;Ha aggredito un agente di polizia&quot;]]></title>
             <description><![CDATA[Notte movimentata per l&#39;ex centrocampista dell&#39;Inter: fermato dopo una corsa ad alta velocit&agrave;, comparir&agrave; in tribunale a febbraio]]></description>
@@ -491,60 +549,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Ufficializzati i direttori di gara della 16&ordf; giornata di campionato: Mariani per Atalanta-Napoli]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Sarri: &quot;L&#39;Atalanta ora &egrave; pi&ugrave; mia. Scamacca? Si &egrave; sbloccato, non mi occupo di mercato&quot;]]></title>
-            <description><![CDATA[Le parole dell&#39;allenatore alla vigilia della sfida di Conference League contro il&nbsp;Mj&auml;llby]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/atalanta/2026/12/16-153342058/sarri_l_atalanta_ora_pi_mia_scamacca_si_sbloccato_non_mi_occupo_di_mercato/</link>
-            <guid isPermaLink="false">sn:cds:153342058</guid>
-            <category><![CDATA[atalanta]]></category>
-            <category><![CDATA[Conference League]]></category>
-            <category><![CDATA[Sarri]]></category>
-            <pubDate>Wed, 16 Dec 2026 11:54:29 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/16/115425658-0f3f1471-d936-4615-8e05-b62399a819e9.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/16/115425658-0f3f1471-d936-4615-8e05-b62399a819e9.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>ANSA</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/16/115425658-0f3f1471-d936-4615-8e05-b62399a819e9.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Le parole dell&#39;allenatore alla vigilia della sfida di Conference League contro il&nbsp;Mj&auml;llby]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Conte: &quot;Juve squadra del cuore, mi ha cambiato la vita&quot;]]></title>
-            <description><![CDATA[L&#39;allenatore pugliese lancia messaggi di amore verso i bianconeri proprio mentre Spalletti &egrave; in bilico]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/12/16-153341695/conte_juve_squadra_del_cuore_mi_ha_cambiato_la_vita/</link>
-            <guid isPermaLink="false">sn:cds:153341695</guid>
-            <category><![CDATA[Conte]]></category>
-            <category><![CDATA[Juventus]]></category>
-            <category><![CDATA[Torino]]></category>
-            <pubDate>Wed, 16 Dec 2026 11:32:49 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/16/112346072-6dc4f8a1-643b-4424-a9ec-d9f9dd57ebf3.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/16/112346072-6dc4f8a1-643b-4424-a9ec-d9f9dd57ebf3.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>LAPRESSE</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/16/112346072-6dc4f8a1-643b-4424-a9ec-d9f9dd57ebf3.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[L&#39;allenatore pugliese lancia messaggi di amore verso i bianconeri proprio mentre Spalletti &egrave; in bilico]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Juve confusa e infelice]]></title>
-            <description><![CDATA[I bianconeri mettono tristezza. Riconosci le maglie a strisce, ma non i giocatori]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/12/16-153341126/juve_confusa_e_infelice/</link>
-            <guid isPermaLink="false">sn:cds:153341126</guid>
-            <category><![CDATA[juve]]></category>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[Spalletti]]></category>
-            <pubDate>Wed, 16 Dec 2026 10:51:03 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/16/064356148-db05a9af-bd48-48fe-918a-baa62392b415.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/16/064356148-db05a9af-bd48-48fe-918a-baa62392b415.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>ANSA</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/16/064356148-db05a9af-bd48-48fe-918a-baa62392b415.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[I bianconeri mettono tristezza. Riconosci le maglie a strisce, ma non i giocatori]]></dcterms:alternative>
-            <dc:creator><![CDATA[Alberto Polverosi]]></dc:creator>
         </item>
     </channel>
 </rss>

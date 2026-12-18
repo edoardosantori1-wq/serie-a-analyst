@@ -1,25 +1,25 @@
 {
- "aggiornato": "2026-12-18T14:57:07+00:00",
+ "aggiornato": "2026-12-18T19:41:50+00:00",
  "totale": {
-  "giocate": 83,
+  "giocate": 84,
   "vinte": 37,
-  "perse": 45,
-  "aperte": 36,
-  "hit": 0.4512,
-  "unita": 14.42,
-  "roi": 0.1737
+  "perse": 46,
+  "aperte": 35,
+  "hit": 0.4458,
+  "unita": 13.42,
+  "roi": 0.1598
  },
  "categorie": [
   {
    "cat": "pronostico",
    "nome": "Pronostici partita",
-   "giocate": 40,
+   "giocate": 41,
    "vinte": 21,
-   "perse": 18,
-   "aperte": 10,
-   "hit": 0.5385,
-   "unita": -5.9,
-   "roi": -0.1475
+   "perse": 19,
+   "aperte": 9,
+   "hit": 0.525,
+   "unita": -6.9,
+   "roi": -0.1683
   },
   {
    "cat": "tripla_semplice",
@@ -146,13 +146,13 @@
  "giornate": [
   {
    "giornata": 16,
-   "giocate": 0,
+   "giocate": 1,
    "vinte": 0,
-   "perse": 0,
-   "aperte": 24,
-   "hit": null,
-   "unita": 0,
-   "roi": null
+   "perse": 1,
+   "aperte": 23,
+   "hit": 0.0,
+   "unita": -1.0,
+   "roi": -1.0
   },
   {
    "giornata": 15,
@@ -581,10 +581,10 @@
    "mercato": "1X",
    "quota": 1.72,
    "p": 0.5657,
-   "esito": null,
-   "profitto": null,
+   "esito": 0,
+   "profitto": -1.0,
    "inizio": "2026-12-18T17:30:00+00:00",
-   "risultato": null
+   "risultato": "2-6"
   },
   {
    "cat": "marcatore",
@@ -596,7 +596,7 @@
    "esito": null,
    "profitto": null,
    "inizio": "2026-12-18T17:30:00+00:00",
-   "risultato": null
+   "risultato": "2-6"
   },
   {
    "cat": "pronostico",

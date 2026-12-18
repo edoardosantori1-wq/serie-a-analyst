@@ -1,25 +1,25 @@
 {
- "aggiornato": "2026-12-18T19:41:50+00:00",
+ "aggiornato": "2026-12-18T23:36:16+00:00",
  "totale": {
-  "giocate": 84,
-  "vinte": 37,
-  "perse": 46,
-  "aperte": 35,
-  "hit": 0.4458,
-  "unita": 13.42,
-  "roi": 0.1598
+  "giocate": 87,
+  "vinte": 39,
+  "perse": 47,
+  "aperte": 32,
+  "hit": 0.4535,
+  "unita": 14.64,
+  "roi": 0.1683
  },
  "categorie": [
   {
    "cat": "pronostico",
    "nome": "Pronostici partita",
-   "giocate": 41,
+   "giocate": 42,
    "vinte": 21,
-   "perse": 19,
-   "aperte": 9,
-   "hit": 0.525,
-   "unita": -6.9,
-   "roi": -0.1683
+   "perse": 20,
+   "aperte": 8,
+   "hit": 0.5122,
+   "unita": -7.9,
+   "roi": -0.1881
   },
   {
    "cat": "tripla_semplice",
@@ -57,13 +57,13 @@
   {
    "cat": "marcatore",
    "nome": "Marcatori",
-   "giocate": 4,
-   "vinte": 3,
+   "giocate": 6,
+   "vinte": 5,
    "perse": 1,
-   "aperte": 16,
-   "hit": 0.75,
-   "unita": 2.2,
-   "roi": 0.55
+   "aperte": 14,
+   "hit": 0.8333,
+   "unita": 4.42,
+   "roi": 0.7367
   },
   {
    "cat": "singola",
@@ -146,13 +146,13 @@
  "giornate": [
   {
    "giornata": 16,
-   "giocate": 1,
-   "vinte": 0,
-   "perse": 1,
-   "aperte": 23,
-   "hit": 0.0,
-   "unita": -1.0,
-   "roi": -1.0
+   "giocate": 4,
+   "vinte": 2,
+   "perse": 2,
+   "aperte": 20,
+   "hit": 0.5,
+   "unita": 0.22,
+   "roi": 0.055
   },
   {
    "giornata": 15,
@@ -557,10 +557,10 @@
    "mercato": "U3.5",
    "quota": 1.67,
    "p": 0.5725,
-   "esito": null,
-   "profitto": null,
+   "esito": 0,
+   "profitto": -1.0,
    "inizio": "2026-12-18T19:45:00+00:00",
-   "risultato": null
+   "risultato": "1-5"
   },
   {
    "cat": "marcatore",
@@ -569,10 +569,10 @@
    "mercato": "SCORER:Marcus Thuram",
    "quota": 1.57,
    "p": 0.4453,
-   "esito": null,
-   "profitto": null,
+   "esito": 1,
+   "profitto": 0.57,
    "inizio": "2026-12-18T19:45:00+00:00",
-   "risultato": null
+   "risultato": "1-5"
   },
   {
    "cat": "pronostico",
@@ -593,8 +593,8 @@
    "mercato": "SCORER:Mattia Zaccagni",
    "quota": 2.65,
    "p": 0.4566,
-   "esito": null,
-   "profitto": null,
+   "esito": 1,
+   "profitto": 1.65,
    "inizio": "2026-12-18T17:30:00+00:00",
    "risultato": "2-6"
   },

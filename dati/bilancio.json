@@ -1,25 +1,25 @@
 {
- "aggiornato": "2026-12-19T15:50:31+00:00",
+ "aggiornato": "2026-12-19T19:45:25+00:00",
  "totale": {
-  "giocate": 87,
-  "vinte": 39,
-  "perse": 47,
-  "aperte": 32,
-  "hit": 0.4535,
-  "unita": 14.64,
-  "roi": 0.1683
+  "giocate": 91,
+  "vinte": 41,
+  "perse": 49,
+  "aperte": 28,
+  "hit": 0.4556,
+  "unita": 13.44,
+  "roi": 0.1477
  },
  "categorie": [
   {
    "cat": "pronostico",
    "nome": "Pronostici partita",
-   "giocate": 42,
-   "vinte": 21,
+   "giocate": 44,
+   "vinte": 23,
    "perse": 20,
-   "aperte": 8,
-   "hit": 0.5122,
-   "unita": -7.9,
-   "roi": -0.1881
+   "aperte": 6,
+   "hit": 0.5349,
+   "unita": -7.1,
+   "roi": -0.1614
   },
   {
    "cat": "tripla_semplice",
@@ -35,24 +35,24 @@
   {
    "cat": "tripla_media",
    "nome": "Triple medie",
-   "giocate": 8,
+   "giocate": 9,
    "vinte": 2,
-   "perse": 6,
-   "aperte": 2,
-   "hit": 0.25,
-   "unita": 2.08,
-   "roi": 0.26
+   "perse": 7,
+   "aperte": 1,
+   "hit": 0.2222,
+   "unita": 1.08,
+   "roi": 0.12
   },
   {
    "cat": "tripla_aggressiva",
    "nome": "Triple aggressive",
-   "giocate": 6,
+   "giocate": 7,
    "vinte": 2,
-   "perse": 4,
-   "aperte": 2,
-   "hit": 0.3333,
-   "unita": 19.39,
-   "roi": 3.2317
+   "perse": 5,
+   "aperte": 1,
+   "hit": 0.2857,
+   "unita": 18.39,
+   "roi": 2.6271
   },
   {
    "cat": "marcatore",
@@ -146,13 +146,13 @@
  "giornate": [
   {
    "giornata": 16,
-   "giocate": 4,
-   "vinte": 2,
-   "perse": 2,
-   "aperte": 20,
+   "giocate": 8,
+   "vinte": 4,
+   "perse": 4,
+   "aperte": 16,
    "hit": 0.5,
-   "unita": 0.22,
-   "roi": 0.055
+   "unita": -0.98,
+   "roi": -0.1225
   },
   {
    "giornata": 15,
@@ -447,14 +447,14 @@
     {
      "partita": "Sassuolo-Parma",
      "mercato": "O1.5",
-     "esito": null,
-     "risultato": null
+     "esito": 1,
+     "risultato": "4-1"
     },
     {
      "partita": "Milan-Como",
      "mercato": "O1.5",
-     "esito": null,
-     "risultato": null
+     "esito": 1,
+     "risultato": "1-1"
     },
     {
      "partita": "Roma-Juventus",
@@ -471,21 +471,21 @@
    "mercato": "Sassuolo-Parma: X2 · Milan-Como: DNB1 · Roma-Juventus: U3.5",
    "quota": 4.81,
    "p": null,
-   "esito": null,
-   "profitto": null,
+   "esito": 0,
+   "profitto": -1.0,
    "inizio": "2026-12-19T19:45:00+00:00",
    "dettaglio": [
     {
      "partita": "Sassuolo-Parma",
      "mercato": "X2",
-     "esito": null,
-     "risultato": null
+     "esito": 0,
+     "risultato": "4-1"
     },
     {
      "partita": "Milan-Como",
      "mercato": "DNB1",
-     "esito": null,
-     "risultato": null
+     "esito": 2,
+     "risultato": "1-1"
     },
     {
      "partita": "Roma-Juventus",
@@ -502,21 +502,21 @@
    "mercato": "Sassuolo-Parma: C:X2 + Over 1.5 · Milan-Como: C:1 + Over 1.5 · Roma-Juventus: C:1X + Under 3.5",
    "quota": 14.49,
    "p": null,
-   "esito": null,
-   "profitto": null,
+   "esito": 0,
+   "profitto": -1.0,
    "inizio": "2026-12-19T19:45:00+00:00",
    "dettaglio": [
     {
      "partita": "Sassuolo-Parma",
      "mercato": "C:X2 + Over 1.5",
-     "esito": null,
-     "risultato": null
+     "esito": 0,
+     "risultato": "4-1"
     },
     {
      "partita": "Milan-Como",
      "mercato": "C:1 + Over 1.5",
-     "esito": null,
-     "risultato": null
+     "esito": 0,
+     "risultato": "1-1"
     },
     {
      "partita": "Roma-Juventus",
@@ -533,10 +533,10 @@
    "mercato": "1X",
    "quota": 1.45,
    "p": 0.6546,
-   "esito": null,
-   "profitto": null,
+   "esito": 1,
+   "profitto": 0.45,
    "inizio": "2026-12-19T17:00:00+00:00",
-   "risultato": null
+   "risultato": "1-1"
   },
   {
    "cat": "pronostico",
@@ -545,10 +545,10 @@
    "mercato": "A_O0.5",
    "quota": 1.35,
    "p": 0.7057,
-   "esito": null,
-   "profitto": null,
+   "esito": 1,
+   "profitto": 0.35,
    "inizio": "2026-12-19T14:00:00+00:00",
-   "risultato": null
+   "risultato": "4-1"
   },
   {
    "cat": "pronostico",

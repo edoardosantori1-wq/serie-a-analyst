@@ -5,7 +5,59 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 19 Dec 2026 10:30:23 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 19 Dec 2026 15:44:47 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[<p>Di Francesco e il Lecce si salutano: arrivano le dimissioni. Pronto Liverani</p>
+]]></title>
+            <description><![CDATA[La sconfitta con i nerazzurri ha segnato la fine del rapporto tra il tecnico e il club giallorosso: l&#39;ex Ternana, gi&agrave; in Salento tra il 2017 e 2020, in pole per sostituirlo]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lecce/2026/12/19-153401434/di_francesco_e_il_lecce_si_salutano_arrivano_le_dimissioni_pronto_liverani/</link>
+            <guid isPermaLink="false">sn:cds:153401434</guid>
+            <category><![CDATA[Di Francesco]]></category>
+            <category><![CDATA[Lecce]]></category>
+            <pubDate>Sat, 19 Dec 2026 12:02:11 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/19/112313467-47e72cf0-e89e-4149-9a4f-fb12e43c1c81.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/19/112313467-47e72cf0-e89e-4149-9a4f-fb12e43c1c81.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>Getty Images</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/19/112313467-47e72cf0-e89e-4149-9a4f-fb12e43c1c81.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[La sconfitta con i nerazzurri ha segnato la fine del rapporto tra il tecnico e il club giallorosso: l&#39;ex Ternana, gi&agrave; in Salento tra il 2017 e 2020, in pole per sostituirlo]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Hermoso, sospiro di sollievo per la Roma di Gasperini: il difensore convocato per la partita con la Juve]]></title>
+            <description><![CDATA[Lo spagnolo recupera in tempo e torna a disposizione per la prossima sfida di campionato. Torna anche Rensch dopo un mese e mezzo]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/19-153401334/hermoso_sospiro_di_sollievo_per_la_roma_di_gasperini_il_difensore_convocato_per_la_partita_con_la_juve/</link>
+            <guid isPermaLink="false">sn:cds:153401334</guid>
+            <category><![CDATA[Roma]]></category>
+            <category><![CDATA[Hermoso]]></category>
+            <pubDate>Sat, 19 Dec 2026 11:32:56 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/19/113306683-79769e19-a329-411b-93ed-fdceb6cc2c67.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/19/113306683-79769e19-a329-411b-93ed-fdceb6cc2c67.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>BARTOLETTI</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/19/113306683-79769e19-a329-411b-93ed-fdceb6cc2c67.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Lo spagnolo recupera in tempo e torna a disposizione per la prossima sfida di campionato. Torna anche Rensch dopo un mese e mezzo]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[La Lazio festeggia Jacopo Landi: &quot;Il nostro campione del Mondo&quot;]]></title>
+            <description><![CDATA[Il gioiellino della Nazionale Under 17, abbracciato da Gattuso e portato in trionfo dai suoi compagni di squadra]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/19-153401132/la_lazio_festeggia_jacopo_landi_il_nosro_campione_del_mondo/</link>
+            <guid isPermaLink="false">sn:cds:153401132</guid>
+            <category><![CDATA[Lazio]]></category>
+            <category><![CDATA[Landi]]></category>
+            <pubDate>Sat, 19 Dec 2026 11:10:11 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/19/110816932-cc632795-6e0b-4a20-8c70-105e5d12efcc.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/19/110816932-cc632795-6e0b-4a20-8c70-105e5d12efcc.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/19/110816932-cc632795-6e0b-4a20-8c70-105e5d12efcc.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Il gioiellino della Nazionale Under 17, abbracciato da Gattuso e portato in trionfo dai suoi compagni di squadra]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Chivu esplode durante Lecce-Inter: tutti i motivi di quello sfogo rabbioso a bordocampo]]></title>
             <description><![CDATA[Nervosismo alle stelle per l&#39;allenatore nerazzurro nei minuti finali della partita allo stadio &#39;Via del Mare&#39;: cosa &egrave; successo]]></description>
@@ -115,7 +167,7 @@
         </item>
         <item>
             <title><![CDATA[Dove vedere Sassuolo-Parma in tv? Dazn o Sky, orario]]></title>
-            <description><![CDATA[Scopri tutto ci&ograve; che c&#39;&egrave; da sapere sulla sfida del Mapei Stadium: le possibili scelte di D&#39;Aversa e Gilardino]]></description>
+            <description><![CDATA[Scopri tutto ci&ograve; che c&#39;&egrave; da sapere sulla sfida del Mapei Stadium: le scelte ufficiali di D&#39;Aversa e Gilardino]]></description>
             <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/19-153399083/dove_vedere_sassuolo-parma_in_tv_dazn_o_sky_orario/</link>
             <guid isPermaLink="false">sn:cds:153399083</guid>
             <category><![CDATA[Serie A]]></category>
@@ -128,7 +180,7 @@
             </media:content>
             <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/19/083626170-40a7d76b-e49b-4fcf-8ec1-a680e7535af0.jpg">
             </media:thumbnail>
-            <dcterms:alternative><![CDATA[Scopri tutto ci&ograve; che c&#39;&egrave; da sapere sulla sfida del Mapei Stadium: le possibili scelte di D&#39;Aversa e Gilardino]]></dcterms:alternative>
+            <dcterms:alternative><![CDATA[Scopri tutto ci&ograve; che c&#39;&egrave; da sapere sulla sfida del Mapei Stadium: le scelte ufficiali di D&#39;Aversa e Gilardino]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
         <item>
@@ -508,59 +560,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[L&#39;allenatore del Grifone ha parlato in conferenza stampa in vista della partita di domenica contro l&#39;Udinese]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Valdepenas, l&#39;infortunio &egrave; serio: la Fiorentina punta a scongiurare l&#39;intervento]]></title>
-            <description><![CDATA[Il club viola fa il punto sulle condizioni dello spagnolo, che contro il Cagliari ha rimediato una lesione muscolare importante: lo stop non sar&agrave; breve]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/fiorentina/2026/12/18-153382334/valdepenas_l_infortunio_serio_la_fiorentina_punta_a_scongiurare_l_intervento/</link>
-            <guid isPermaLink="false">sn:cds:153382334</guid>
-            <category><![CDATA[Fiorentina]]></category>
-            <category><![CDATA[Valdepenas]]></category>
-            <category><![CDATA[vanoli]]></category>
-            <pubDate>Fri, 18 Dec 2026 15:13:36 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/18/150341151-14d4b74f-aa08-472f-881e-ae5f7d084031.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/18/150341151-14d4b74f-aa08-472f-881e-ae5f7d084031.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>ANSA</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/18/150341151-14d4b74f-aa08-472f-881e-ae5f7d084031.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il club viola fa il punto sulle condizioni dello spagnolo, che contro il Cagliari ha rimediato una lesione muscolare importante: lo stop non sar&agrave; breve]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Kolo Muani sfida la Roma: &quot;Che occasione! Juve, col Monza un grande errore&quot;]]></title>
-            <description><![CDATA[L&#39;attaccante ha scontato le due giornate di squalifica dopo l&#39;espulsione a Como ed &egrave; pronto a scendere in campo all&#39;Olimpico contro i giallorossi]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/12/18-153382327/kolo_muani_sfida_la_roma_che_occasione_juve_col_monza_un_grande_errore/</link>
-            <guid isPermaLink="false">sn:cds:153382327</guid>
-            <category><![CDATA[Kolo Muani]]></category>
-            <category><![CDATA[juve]]></category>
-            <category><![CDATA[Roma-Juve]]></category>
-            <pubDate>Fri, 18 Dec 2026 15:12:48 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/18/150200613-641b54a8-aa41-4fa0-8d46-7f0fa34a6c1f.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/18/150200613-641b54a8-aa41-4fa0-8d46-7f0fa34a6c1f.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>LAPRESSE</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/18/150200613-641b54a8-aa41-4fa0-8d46-7f0fa34a6c1f.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[L&#39;attaccante ha scontato le due giornate di squalifica dopo l&#39;espulsione a Como ed &egrave; pronto a scendere in campo all&#39;Olimpico contro i giallorossi]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Gasperini ancora furioso per il derby: &quot;Quello che &egrave; successo non &egrave; normale, regolamento stravolto: dir&ograve; ai miei giocatori che certe cose sono permesse&quot;]]></title>
-            <description><![CDATA[Il tecnico della Roma alla vigilia della partita con la Juve: &quot;Potrei fare ricorso per la squalifica, ma non lo far&ograve;. Se vanno bene le trattenute in area, le provocazioni al pubblico e agli avversari, andr&ograve; in tribuna&quot;]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/18-153379467/gasperini_ancora_furioso_per_il_derby_quello_che_successo_non_normale_regolamento_stravolto_dir_ai_miei_giocatori_che_c/</link>
-            <guid isPermaLink="false">sn:cds:153379467</guid>
-            <category><![CDATA[Roma-Juve]]></category>
-            <category><![CDATA[Gasperini]]></category>
-            <pubDate>Fri, 18 Dec 2026 12:49:28 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/18/121804185-93aa6aa0-7f1f-4791-bb4e-a2f79f35098e.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/18/121804185-93aa6aa0-7f1f-4791-bb4e-a2f79f35098e.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>AS Roma via Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/18/121804185-93aa6aa0-7f1f-4791-bb4e-a2f79f35098e.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il tecnico della Roma alla vigilia della partita con la Juve: &quot;Potrei fare ricorso per la squalifica, ma non lo far&ograve;. Se vanno bene le trattenute in area, le provocazioni al pubblico e agli avversari, andr&ograve; in tribuna&quot;]]></dcterms:alternative>
-            <dc:creator><![CDATA[Valerio Minutiello]]></dc:creator>
         </item>
     </channel>
 </rss>

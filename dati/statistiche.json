@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-19T04:57:34+00:00",
+ "aggiornato": "2026-12-19T10:40:15+00:00",
  "giornata": 16,
  "partite": [
   {
@@ -25,27 +25,27 @@
        "p_over": 0.5798,
        "giusta_over": 1.72,
        "giusta_under": 2.38,
-       "pin_over": 1.571,
-       "pin_under": 2.34,
-       "p_pin": 0.5983
+       "pin_over": 1.51,
+       "pin_under": 2.52,
+       "p_pin": 0.6253
       },
       {
        "linea": 9.5,
        "p_over": 0.4868,
        "giusta_over": 2.05,
        "giusta_under": 1.95,
-       "pin_over": 1.99,
-       "pin_under": 1.84,
-       "p_pin": 0.4804
+       "pin_over": 1.862,
+       "pin_under": 1.98,
+       "p_pin": 0.5154
       },
       {
        "linea": 10.5,
        "p_over": 0.3992,
        "giusta_over": 2.5,
        "giusta_under": 1.66,
-       "pin_over": 2.47,
-       "pin_under": 1.515,
-       "p_pin": 0.3802
+       "pin_over": 2.33,
+       "pin_under": 1.591,
+       "p_pin": 0.4058
       },
       {
        "linea": 11.5,
@@ -149,25 +149,28 @@
        "linea": 7.5,
        "p_over": 0.5244,
        "giusta_over": 1.91,
-       "giusta_under": 2.1
+       "giusta_under": 2.1,
+       "pin_over": 1.473,
+       "pin_under": 2.62,
+       "p_pin": 0.6401
       },
       {
        "linea": 8.5,
        "p_over": 0.4211,
        "giusta_over": 2.37,
        "giusta_under": 1.73,
-       "pin_over": 1.787,
-       "pin_under": 2.02,
-       "p_pin": 0.5306
+       "pin_over": 1.854,
+       "pin_under": 1.99,
+       "p_pin": 0.5177
       },
       {
        "linea": 9.5,
        "p_over": 0.3281,
        "giusta_over": 3.05,
        "giusta_under": 1.49,
-       "pin_over": 2.27,
-       "pin_under": 1.625,
-       "p_pin": 0.4172
+       "pin_over": 2.33,
+       "pin_under": 1.595,
+       "p_pin": 0.4064
       },
       {
        "linea": 10.5,
@@ -431,8 +434,8 @@
        "giusta_over": 2.84,
        "giusta_under": 1.54,
        "pin_over": 2.37,
-       "pin_under": 1.558,
-       "p_pin": 0.3966
+       "pin_under": 1.561,
+       "p_pin": 0.3971
       },
       {
        "linea": 11.5,

@@ -5,7 +5,167 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 19 Dec 2026 19:39:14 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 19 Dec 2026 22:53:50 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Spalletti spiega: &quot;Ecco come abbiamo reagito dopo il Monza&quot;. E sulla Roma...]]></title>
+            <description><![CDATA[Le parole del tecnico della Juve al termine della sfida di Serie A vinta 3-0 all&#39;Olimpico contro i giallorossi: cos&#39;ha detto]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/12/19-153420072/spalletti_spiega_ecco_come_abbiamo_reagito_dopo_il_monza_e_sulla_roma_/</link>
+            <guid isPermaLink="false">sn:cds:153420072</guid>
+            <category><![CDATA[Spalletti]]></category>
+            <category><![CDATA[juve]]></category>
+            <category><![CDATA[Roma]]></category>
+            <category><![CDATA[Serie A]]></category>
+            <category><![CDATA[Kolo Muani]]></category>
+            <category><![CDATA[woltemade]]></category>
+            <pubDate>Sat, 19 Dec 2026 22:41:04 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/19/223743906-72463a38-f5c6-4a7d-b0bb-bfba54f65ee5.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/19/223743906-72463a38-f5c6-4a7d-b0bb-bfba54f65ee5.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/19/223743906-72463a38-f5c6-4a7d-b0bb-bfba54f65ee5.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Le parole del tecnico della Juve al termine della sfida di Serie A vinta 3-0 all&#39;Olimpico contro i giallorossi: cos&#39;ha detto]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Gritti dopo il crollo contro la Juve: &quot;Siamo perplessi dall&#39;aver perso solidit&agrave; difensiva&quot;]]></title>
+            <description><![CDATA[Le dichiarazioni rilasciate dal vice allenatore della Roma a margine della sconfitta incassata contro la squadra di Spalletti all&#39;Olimpico]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/19-153408444/gritti_dopo_il_crollo_contro_la_juve_siamo_perplessi_dall_aver_perso_solidit_difensiva/</link>
+            <guid isPermaLink="false">sn:cds:153408444</guid>
+            <category><![CDATA[Tullio Gritti]]></category>
+            <category><![CDATA[Roma]]></category>
+            <category><![CDATA[juve]]></category>
+            <pubDate>Sat, 19 Dec 2026 22:35:42 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/19/222820220-2637c5f3-cff5-4e85-a5ab-2906561221b0.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/19/222820220-2637c5f3-cff5-4e85-a5ab-2906561221b0.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/19/222820220-2637c5f3-cff5-4e85-a5ab-2906561221b0.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Le dichiarazioni rilasciate dal vice allenatore della Roma a margine della sconfitta incassata contro la squadra di Spalletti all&#39;Olimpico]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[La Roma chiude il 2026 tra i fischi dell&#39;Olimpico: cosa &egrave; successo con i tifosi dopo la sfida contro la Juve]]></title>
+            <description><![CDATA[I tifosi giallorossi non hanno nascosto tutto il proprio disappunto dopo la sconfitta per 3-0 in casa contro i bianconeri]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/19-153420168/la_roma_chiude_il_2026_tra_i_fischi_dell_olimpico_cosa_successo_con_i_tifosi_dopo_la_sfida_contro_la_juve/</link>
+            <guid isPermaLink="false">sn:cds:153420168</guid>
+            <category><![CDATA[Roma]]></category>
+            <category><![CDATA[juve]]></category>
+            <category><![CDATA[Serie A]]></category>
+            <pubDate>Sat, 19 Dec 2026 22:06:36 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/19/220131279-f079402a-023d-4200-9904-9eaad38df4f5.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/19/220131279-f079402a-023d-4200-9904-9eaad38df4f5.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/19/220131279-f079402a-023d-4200-9904-9eaad38df4f5.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[I tifosi giallorossi non hanno nascosto tutto il proprio disappunto dopo la sconfitta per 3-0 in casa contro i bianconeri]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Gila, stagione finita: Milan in emergenza, il comunicato dopo il grave infortunio]]></title>
+            <description><![CDATA[Lungo stop per l&#39;ex difensore della Lazio, che chiude anzitempo il suo campionato in maglia rossonera]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/milan/2026/12/19-153416948/gila_stagione_finita_milan_in_emergenza_il_comunicato_dopo_il_grave_infortunio/</link>
+            <guid isPermaLink="false">sn:cds:153416948</guid>
+            <category><![CDATA[gila]]></category>
+            <category><![CDATA[Milan]]></category>
+            <category><![CDATA[Amorim]]></category>
+            <pubDate>Sat, 19 Dec 2026 20:35:40 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/19/203501325-b97f3d32-a885-4eb2-9a4a-fd79f6034a8e.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/19/203501325-b97f3d32-a885-4eb2-9a4a-fd79f6034a8e.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/19/203501325-b97f3d32-a885-4eb2-9a4a-fd79f6034a8e.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Lungo stop per l&#39;ex difensore della Lazio, che chiude anzitempo il suo campionato in maglia rossonera]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Cardinale rilancia per lo scudetto, ma frena sul mercato del Milan: &quot;Non &egrave; un obbligo&quot;]]></title>
+            <description><![CDATA[Amareggiato per il pari con il Como e per il grave infortunio di Gila, il patron rossonero applaude per&ograve; la squadra, mentre Amorim parla di &quot;due punti persi&quot;: i dettagli]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/milan/2026/12/19-153413090/cardinale_rilancia_per_lo_scudetto_ma_frena_sul_mercato_del_milan_non_un_obbligo/</link>
+            <guid isPermaLink="false">sn:cds:153413090</guid>
+            <category><![CDATA[cardinale]]></category>
+            <category><![CDATA[Amorim]]></category>
+            <category><![CDATA[gila]]></category>
+            <category><![CDATA[Milan]]></category>
+            <category><![CDATA[Como]]></category>
+            <category><![CDATA[Serie A]]></category>
+            <category><![CDATA[Calciomercato]]></category>
+            <category><![CDATA[Pulisic]]></category>
+            <category><![CDATA[Musah]]></category>
+            <pubDate>Sat, 19 Dec 2026 20:14:18 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/19/200132951-dac4d073-358d-463a-b086-5d00bec30da8.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/19/200132951-dac4d073-358d-463a-b086-5d00bec30da8.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>Getty Images</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/19/200132951-dac4d073-358d-463a-b086-5d00bec30da8.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Amareggiato per il pari con il Como e per il grave infortunio di Gila, il patron rossonero applaude per&ograve; la squadra, mentre Amorim parla di &quot;due punti persi&quot;: i dettagli]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Fabregas sconsolato per l&#39;infortunio di Gila: &quot;Lo volevo gi&agrave; due anni fa, vedere queste cose fa male&quot;]]></title>
+            <description><![CDATA[Le parole dell&#39;allenatore spagnolo dopo il pareggio del Como a San Siro contro il Milan nella sedicesima giornata di Serie A]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/como/2026/12/19-153407781/fabregas_sconsolato_per_l_infortunio_di_gila_lo_volevo_gi_due_anni_fa_vedere_queste_cose_fa_male/</link>
+            <guid isPermaLink="false">sn:cds:153407781</guid>
+            <category><![CDATA[Fabregas]]></category>
+            <category><![CDATA[Como]]></category>
+            <pubDate>Sat, 19 Dec 2026 19:58:12 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/19/195758659-8559dc9b-b309-4b93-bd93-c8b12c33dc36.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/19/195758659-8559dc9b-b309-4b93-bd93-c8b12c33dc36.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/19/195758659-8559dc9b-b309-4b93-bd93-c8b12c33dc36.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Le parole dell&#39;allenatore spagnolo dopo il pareggio del Como a San Siro contro il Milan nella sedicesima giornata di Serie A]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[<p>Roma, l&rsquo;Olimpico esplode per Gasp. Fischi assordanti per Spalletti</p>
+]]></title>
+            <description><![CDATA[<p>Grandi applausi e il coro per il tecnico giallorosso squalificato</p>
+]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/19-153414118/roma_lolimpico_esplode_per_gasp_fischi_assordanti_per_spalletti/</link>
+            <guid isPermaLink="false">sn:cds:153414118</guid>
+            <category><![CDATA[Spalletti]]></category>
+            <category><![CDATA[Gasperini]]></category>
+            <category><![CDATA[Roma]]></category>
+            <category><![CDATA[Juventus]]></category>
+            <pubDate>Sat, 19 Dec 2026 19:49:13 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/19/194803158-abe9be76-24a9-4070-9d95-f96f13037fd1.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/19/194803158-abe9be76-24a9-4070-9d95-f96f13037fd1.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>Juventus FC via Getty Images</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/19/194803158-abe9be76-24a9-4070-9d95-f96f13037fd1.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[<p>Grandi applausi e il coro per il tecnico giallorosso squalificato</p>
+]]></dcterms:alternative>
+            <dc:creator><![CDATA[Jacopo Aliprandi]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Maignan punta il dito contro Marinelli per l&#39;infortunio di Gila: &quot;Non sarebbe successo se...&quot;]]></title>
+            <description><![CDATA[Il portiere e capitano del Milan duro con il direttore di gara dopo l&#39;1-1 con il Como, in cui il difensore rossonero &egrave; uscito in barella: cos&#39;ha detto]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/milan/2026/12/19-153413653/maignan_punta_il_dito_contro_marinelli_per_l_infortunio_di_gila_non_sarebbe_successo_se_/</link>
+            <guid isPermaLink="false">sn:cds:153413653</guid>
+            <category><![CDATA[Maignan]]></category>
+            <category><![CDATA[gila]]></category>
+            <category><![CDATA[Milan]]></category>
+            <category><![CDATA[Marinelli]]></category>
+            <category><![CDATA[Como]]></category>
+            <category><![CDATA[Serie A]]></category>
+            <category><![CDATA[Arbitri]]></category>
+            <pubDate>Sat, 19 Dec 2026 19:45:54 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/19/193641089-bf18aa4b-7bb0-4d87-8e2d-60ca96827157.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/19/193641089-bf18aa4b-7bb0-4d87-8e2d-60ca96827157.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/19/193641089-bf18aa4b-7bb0-4d87-8e2d-60ca96827157.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Il portiere e capitano del Milan duro con il direttore di gara dopo l&#39;1-1 con il Como, in cui il difensore rossonero &egrave; uscito in barella: cos&#39;ha detto]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Carnevali conferma la fiducia a Spalletti prima di Roma-Juve: &quot;Mai messo in discussione&quot;]]></title>
             <description><![CDATA[Le dichiarazioni rilasciate dall&#39;amministratore delegato bianconero nel pregara dell&#39;Olimpico]]></description>
@@ -64,21 +224,21 @@
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
         <item>
-            <title><![CDATA[Roma-Juve diretta Serie A: segui il big match all&#39;Olimpico tra Spalletti e Gasperini LIVE]]></title>
-            <description><![CDATA[Sabato sera infuocato nella Capitale per il posticipo del sabato della 16&ordf; giornata di campionato: partita e risultato in tempo reale]]></description>
+            <title><![CDATA[La Roma crolla contro la Juve: Kolo Muani, Woltemade e Conceicao salvano Spalletti&nbsp;]]></title>
+            <description><![CDATA[Il big match nella Capitale, per il posticipo del sabato della 16&ordf; giornata di campionato, va ai bianconeri che salgono cos&igrave; al sesto posto. I giallorossi si fermano a -9 dalla Lazio capolista]]></description>
             <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/19-153405545/roma-juve_diretta_serie_a_segui_il_big_match_all_olimpico_tra_spalletti_e_gasperini_live/</link>
             <guid isPermaLink="false">sn:cds:153405545</guid>
             <category><![CDATA[Roma]]></category>
             <category><![CDATA[juve]]></category>
             <category><![CDATA[Serie A]]></category>
             <pubDate>Sat, 19 Dec 2026 18:30:00 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/19/152225243-e5840805-04c9-4cf3-8220-bc6cf4f3151a.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/19/152225243-e5840805-04c9-4cf3-8220-bc6cf4f3151a.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>LAPRESSE</media:credit>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/19/203833499-6665d45c-ecda-42e7-93bd-d37cd2193c71.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/19/203833499-6665d45c-ecda-42e7-93bd-d37cd2193c71.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>AS Roma via Getty Images</media:credit>
             </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/19/152225243-e5840805-04c9-4cf3-8220-bc6cf4f3151a.jpg">
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/19/203833499-6665d45c-ecda-42e7-93bd-d37cd2193c71.jpg">
             </media:thumbnail>
-            <dcterms:alternative><![CDATA[Sabato sera infuocato nella Capitale per il posticipo del sabato della 16&ordf; giornata di campionato: partita e risultato in tempo reale]]></dcterms:alternative>
+            <dcterms:alternative><![CDATA[Il big match nella Capitale, per il posticipo del sabato della 16&ordf; giornata di campionato, va ai bianconeri che salgono cos&igrave; al sesto posto. I giallorossi si fermano a -9 dalla Lazio capolista]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
         <item>
@@ -403,166 +563,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Torna nel suo vecchio stadio con la Juve e deve blindare la panchina: dopo Napoli non &egrave; pi&ugrave; riapparsa la scintilla del tecnico]]></dcterms:alternative>
             <dc:creator><![CDATA[Massimiliano Gallo]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Moviola Lecce-Inter: tutto facile per Sacchi, ok il giallo a Chivu]]></title>
-            <description><![CDATA[Gli episodi pi&ugrave; discussi della sfida tra i giallorossi di Di Francesco e i nerazzurri]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/19-153397053/moviola_lecce-inter_tutto_facile_per_sacchi_ok_il_giallo_a_chivu/</link>
-            <guid isPermaLink="false">sn:cds:153397053</guid>
-            <category><![CDATA[Inter]]></category>
-            <category><![CDATA[Lecce]]></category>
-            <category><![CDATA[Moviola]]></category>
-            <category><![CDATA[oggi]]></category>
-            <pubDate>Sat, 19 Dec 2026 06:52:48 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/19/064312225-65668132-845e-4f70-8ad0-e3d1e55d1a28.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/19/064312225-65668132-845e-4f70-8ad0-e3d1e55d1a28.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/19/064312225-65668132-845e-4f70-8ad0-e3d1e55d1a28.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Gli episodi pi&ugrave; discussi della sfida tra i giallorossi di Di Francesco e i nerazzurri]]></dcterms:alternative>
-            <dc:creator><![CDATA[Dario Cervellati]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Gattuso da quota 100]]></title>
-            <description><![CDATA[Leggi il commento del direttore del Corriere dello Sport-Stadio]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/19-153396956/gattuso_da_quota_10/</link>
-            <guid isPermaLink="false">sn:cds:153396956</guid>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[Lazio]]></category>
-            <category><![CDATA[Gattuso]]></category>
-            <pubDate>Sat, 19 Dec 2026 06:48:29 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/18/201531108-d8751bd6-5377-45cd-8bc1-9aca5ac23259.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/18/201531108-d8751bd6-5377-45cd-8bc1-9aca5ac23259.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>LAPRESSE</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/18/201531108-d8751bd6-5377-45cd-8bc1-9aca5ac23259.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Leggi il commento del direttore del Corriere dello Sport-Stadio]]></dcterms:alternative>
-            <dc:creator><![CDATA[Ivan Zazzaroni]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Moviola Frosinone-Lazio: Sozza si perde il rigore, fallo su Tavares]]></title>
-            <description><![CDATA[Gli episodi pi&ugrave; discussi della sfida tra gli uomini di Alvini e i biancocelesti di Gattuso]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/19-153396957/moviola_frosinone-lazio_sozza_si_perde_il_rigore_fallo_su_tavares/</link>
-            <guid isPermaLink="false">sn:cds:153396957</guid>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[Moviola]]></category>
-            <category><![CDATA[Lazio]]></category>
-            <category><![CDATA[Frosinone]]></category>
-            <pubDate>Sat, 19 Dec 2026 06:47:50 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/19/063658712-8a38e4ec-a9d7-4315-8cfc-fe31ad1eb1e9.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/19/063658712-8a38e4ec-a9d7-4315-8cfc-fe31ad1eb1e9.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/19/063658712-8a38e4ec-a9d7-4315-8cfc-fe31ad1eb1e9.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Gli episodi pi&ugrave; discussi della sfida tra gli uomini di Alvini e i biancocelesti di Gattuso]]></dcterms:alternative>
-            <dc:creator><![CDATA[Dario Cervellati]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Chivu: &quot;La Lazio &egrave; la favorita per lo scudetto, l&#39;Inter insegue. Oggi contava solo vincere&quot;]]></title>
-            <description><![CDATA[Il tecnico nerazzurro si sbilancia sulla squadra di Gattuso: &quot;Dimostra ogni domenica di essere la candidata numero uno&quot;]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/inter/2026/12/18-153393764/chivu_la_lazio_la_favorita_per_lo_scudetto_l_inter_insegue_oggi_contava_solo_vincere/</link>
-            <guid isPermaLink="false">sn:cds:153393764</guid>
-            <category><![CDATA[Chivu]]></category>
-            <category><![CDATA[Inter]]></category>
-            <pubDate>Fri, 18 Dec 2026 22:37:29 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/18/212735742-4f50d3be-61e8-4b45-b353-520aab4b36b2.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/18/212735742-4f50d3be-61e8-4b45-b353-520aab4b36b2.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>LAPRESSE</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/18/212735742-4f50d3be-61e8-4b45-b353-520aab4b36b2.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il tecnico nerazzurro si sbilancia sulla squadra di Gattuso: &quot;Dimostra ogni domenica di essere la candidata numero uno&quot;]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[<p>La rabbia dei tifosi della Roma: protesta sotto la sede AIA, Maresca, Lotito e Galliani nel mirino</p>
-]]></title>
-            <description><![CDATA[Non si esaurisce il malcontento dei sostenitori giallorossi, che dopo la sconfitta nel derby ne hanno per tutti, a &#39;suon di striscioni&#39;]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/18-153394738/la_rabbia_dei_tifosi_della_roma_protesta_sotto_la_sede_aia_maresca_lotito_e_galliani_nel_mirino/</link>
-            <guid isPermaLink="false">sn:cds:153394738</guid>
-            <category><![CDATA[Roma]]></category>
-            <category><![CDATA[Serie A]]></category>
-            <category><![CDATA[derby]]></category>
-            <category><![CDATA[Lazio]]></category>
-            <category><![CDATA[tifosi]]></category>
-            <category><![CDATA[Aia]]></category>
-            <category><![CDATA[Galliani]]></category>
-            <category><![CDATA[Lotito]]></category>
-            <category><![CDATA[maresca]]></category>
-            <category><![CDATA[Gasperini]]></category>
-            <pubDate>Fri, 18 Dec 2026 22:04:13 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/18/214548310-52971461-f881-423d-bd0b-5326d97c5f34.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/18/214548310-52971461-f881-423d-bd0b-5326d97c5f34.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/18/214548310-52971461-f881-423d-bd0b-5326d97c5f34.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Non si esaurisce il malcontento dei sostenitori giallorossi, che dopo la sconfitta nel derby ne hanno per tutti, a &#39;suon di striscioni&#39;]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[<p>Lazio campione d&#39;inverno se...: tutte le combinazioni per i biancocelesti di Gattuso</p>
-]]></title>
-            <description><![CDATA[La capolista della Serie A &egrave; padrona del proprio destino nella corsa al primato di met&agrave; stagione: nella storia un solo precedente, quello di Maestrelli]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/18-153387214/lazio_campione_d_inverno_se_tutte_le_combinazioni_per_i_biancocelesti_di_gattuso/</link>
-            <guid isPermaLink="false">sn:cds:153387214</guid>
-            <category><![CDATA[Serie A]]></category>
-            <category><![CDATA[Lazio]]></category>
-            <category><![CDATA[Inter]]></category>
-            <category><![CDATA[Milan]]></category>
-            <category><![CDATA[Scudetto]]></category>
-            <category><![CDATA[Campione d'inverno]]></category>
-            <category><![CDATA[Maestrelli]]></category>
-            <pubDate>Fri, 18 Dec 2026 21:47:41 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/18/210248500-55240057-beda-4b45-a103-04aa4b5c368e.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/18/210248500-55240057-beda-4b45-a103-04aa4b5c368e.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>LAPRESSE</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/18/210248500-55240057-beda-4b45-a103-04aa4b5c368e.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[La capolista della Serie A &egrave; padrona del proprio destino nella corsa al primato di met&agrave; stagione: nella storia un solo precedente, quello di Maestrelli]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[L&#39;Inter risponde subito alla Lazio. Pio Esposito, doppio Barella, Thuram e Bonny: Lecce travolto e contestato]]></title>
-            <description><![CDATA[Provedel attento, Dimarco ispirato, Lautaro assist-man: i nerazzurri salgono a quota 48 gol in campionato]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/inter/2026/12/18-153389378/l_inter_risponde_subito_alla_lazio_pio_esposito_doppio_rovella_thuram_e_bonny_lecce_travolto_e_contestato/</link>
-            <guid isPermaLink="false">sn:cds:153389378</guid>
-            <category><![CDATA[barella]]></category>
-            <category><![CDATA[Pio Esposito]]></category>
-            <category><![CDATA[Thuram]]></category>
-            <category><![CDATA[bonny]]></category>
-            <category><![CDATA[Geubbels]]></category>
-            <pubDate>Fri, 18 Dec 2026 21:46:27 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/18/214524326-d36e0b22-bf68-4286-b16a-ef99db57db53.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/18/214524326-d36e0b22-bf68-4286-b16a-ef99db57db53.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>ANSA</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/18/214524326-d36e0b22-bf68-4286-b16a-ef99db57db53.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Provedel attento, Dimarco ispirato, Lautaro assist-man: i nerazzurri salgono a quota 48 gol in campionato]]></dcterms:alternative>
-            <dc:creator><![CDATA[Michele Marchetti]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Il cane della salvezza diventa sognatore: la foto di Frattesi e la risposta in diretta di Gattuso]]></title>
-            <description><![CDATA[Il centrocampista della Lazio aggiorna il countdown e la didascalia social e il tecnico ci scherza su]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/18-153392780/il_cane_della_salvezza_diventa_sognatore_la_foto_di_frattesi_e_la_risposta_in_diretta_di_gattuso/</link>
-            <guid isPermaLink="false">sn:cds:153392780</guid>
-            <category><![CDATA[frattesi]]></category>
-            <category><![CDATA[Gattuso]]></category>
-            <category><![CDATA[Lazio]]></category>
-            <pubDate>Fri, 18 Dec 2026 21:02:31 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/18/204717323-228f3ad0-ddf6-4b89-a759-24eae756a5d1.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/18/204717323-228f3ad0-ddf6-4b89-a759-24eae756a5d1.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/18/204717323-228f3ad0-ddf6-4b89-a759-24eae756a5d1.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il centrocampista della Lazio aggiorna il countdown e la didascalia social e il tecnico ci scherza su]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
     </channel>
 </rss>

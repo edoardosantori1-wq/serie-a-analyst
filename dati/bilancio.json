@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-19T19:45:25+00:00",
+ "aggiornato": "2026-12-19T22:57:18+00:00",
  "totale": {
   "giocate": 91,
   "vinte": 41,
@@ -448,13 +448,13 @@
      "partita": "Sassuolo-Parma",
      "mercato": "O1.5",
      "esito": 1,
-     "risultato": "4-1"
+     "risultato": null
     },
     {
      "partita": "Milan-Como",
      "mercato": "O1.5",
      "esito": 1,
-     "risultato": "1-1"
+     "risultato": null
     },
     {
      "partita": "Roma-Juventus",
@@ -479,13 +479,13 @@
      "partita": "Sassuolo-Parma",
      "mercato": "X2",
      "esito": 0,
-     "risultato": "4-1"
+     "risultato": null
     },
     {
      "partita": "Milan-Como",
      "mercato": "DNB1",
      "esito": 2,
-     "risultato": "1-1"
+     "risultato": null
     },
     {
      "partita": "Roma-Juventus",
@@ -510,13 +510,13 @@
      "partita": "Sassuolo-Parma",
      "mercato": "C:X2 + Over 1.5",
      "esito": 0,
-     "risultato": "4-1"
+     "risultato": null
     },
     {
      "partita": "Milan-Como",
      "mercato": "C:1 + Over 1.5",
      "esito": 0,
-     "risultato": "1-1"
+     "risultato": null
     },
     {
      "partita": "Roma-Juventus",
@@ -536,7 +536,7 @@
    "esito": 1,
    "profitto": 0.45,
    "inizio": "2026-12-19T17:00:00+00:00",
-   "risultato": "1-1"
+   "risultato": null
   },
   {
    "cat": "pronostico",
@@ -548,7 +548,7 @@
    "esito": 1,
    "profitto": 0.35,
    "inizio": "2026-12-19T14:00:00+00:00",
-   "risultato": "4-1"
+   "risultato": null
   },
   {
    "cat": "pronostico",

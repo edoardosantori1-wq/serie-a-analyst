@@ -1,25 +1,25 @@
 {
- "aggiornato": "2026-12-20T19:15:40+00:00",
+ "aggiornato": "2026-12-20T23:25:36+00:00",
  "totale": {
-  "giocate": 104,
+  "giocate": 107,
   "vinte": 48,
-  "perse": 55,
-  "aperte": 15,
-  "hit": 0.466,
-  "unita": 16.06,
-  "roi": 0.1545
+  "perse": 58,
+  "aperte": 12,
+  "hit": 0.4528,
+  "unita": 13.06,
+  "roi": 0.1221
  },
  "categorie": [
   {
    "cat": "pronostico",
    "nome": "Pronostici partita",
-   "giocate": 49,
+   "giocate": 50,
    "vinte": 26,
-   "perse": 22,
-   "aperte": 1,
-   "hit": 0.5417,
-   "unita": -6.93,
-   "roi": -0.1414
+   "perse": 23,
+   "aperte": 0,
+   "hit": 0.5306,
+   "unita": -7.93,
+   "roi": -0.1586
   },
   {
    "cat": "tripla_semplice",
@@ -35,13 +35,13 @@
   {
    "cat": "tripla_media",
    "nome": "Triple medie",
-   "giocate": 9,
+   "giocate": 10,
    "vinte": 2,
-   "perse": 7,
-   "aperte": 1,
-   "hit": 0.2222,
-   "unita": 1.08,
-   "roi": 0.12
+   "perse": 8,
+   "aperte": 0,
+   "hit": 0.2,
+   "unita": 0.08,
+   "roi": 0.008
   },
   {
    "cat": "tripla_aggressiva",
@@ -68,13 +68,13 @@
   {
    "cat": "singola",
    "nome": "Singole",
-   "giocate": 18,
+   "giocate": 19,
    "vinte": 7,
-   "perse": 11,
-   "aperte": 1,
-   "hit": 0.3889,
-   "unita": 1.45,
-   "roi": 0.0806
+   "perse": 12,
+   "aperte": 0,
+   "hit": 0.3684,
+   "unita": 0.45,
+   "roi": 0.0237
   },
   {
    "cat": "value",
@@ -146,13 +146,13 @@
  "giornate": [
   {
    "giornata": 16,
-   "giocate": 21,
+   "giocate": 24,
    "vinte": 11,
-   "perse": 10,
-   "aperte": 3,
-   "hit": 0.5238,
-   "unita": 1.64,
-   "roi": 0.0783
+   "perse": 13,
+   "aperte": 0,
+   "hit": 0.4583,
+   "unita": -1.36,
+   "roi": -0.0565
   },
   {
    "giornata": 15,
@@ -203,10 +203,10 @@
    "mercato": "U3.5",
    "quota": 1.68,
    "p": 0.6542,
-   "esito": null,
-   "profitto": null,
+   "esito": 0,
+   "profitto": -1.0,
    "inizio": "2026-12-20T19:45:00+00:00",
-   "risultato": null
+   "risultato": "2-2"
   },
   {
    "cat": "singola",
@@ -215,10 +215,10 @@
    "mercato": "U2.5",
    "quota": 2.75,
    "p": 0.4302,
-   "esito": null,
-   "profitto": null,
+   "esito": 0,
+   "profitto": -1.0,
    "inizio": "2026-12-20T19:45:00+00:00",
-   "risultato": null
+   "risultato": "2-2"
   },
   {
    "cat": "tripla_media",
@@ -227,8 +227,8 @@
    "mercato": "Venezia-Monza: DNB2 · Genoa-Udinese: O1.5 · Atalanta-Napoli: U3.5",
    "quota": 5.13,
    "p": null,
-   "esito": null,
-   "profitto": null,
+   "esito": 0,
+   "profitto": -1.0,
    "inizio": "2026-12-20T19:45:00+00:00",
    "dettaglio": [
     {
@@ -246,8 +246,8 @@
     {
      "partita": "Atalanta-Napoli",
      "mercato": "U3.5",
-     "esito": null,
-     "risultato": null
+     "esito": 0,
+     "risultato": "2-2"
     }
    ]
   },

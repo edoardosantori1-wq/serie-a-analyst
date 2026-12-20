@@ -1,36 +1,36 @@
 {
- "aggiornato": "2026-12-20T14:24:16+00:00",
+ "aggiornato": "2026-12-20T19:15:40+00:00",
  "totale": {
-  "giocate": 96,
-  "vinte": 45,
-  "perse": 50,
-  "aperte": 23,
-  "hit": 0.4737,
-  "unita": 16.52,
-  "roi": 0.1721
+  "giocate": 104,
+  "vinte": 48,
+  "perse": 55,
+  "aperte": 15,
+  "hit": 0.466,
+  "unita": 16.06,
+  "roi": 0.1545
  },
  "categorie": [
   {
    "cat": "pronostico",
    "nome": "Pronostici partita",
-   "giocate": 46,
-   "vinte": 25,
-   "perse": 20,
-   "aperte": 4,
-   "hit": 0.5556,
-   "unita": -6.08,
-   "roi": -0.1322
+   "giocate": 49,
+   "vinte": 26,
+   "perse": 22,
+   "aperte": 1,
+   "hit": 0.5417,
+   "unita": -6.93,
+   "roi": -0.1414
   },
   {
    "cat": "tripla_semplice",
    "nome": "Triple semplici",
-   "giocate": 9,
+   "giocate": 10,
    "vinte": 3,
-   "perse": 6,
-   "aperte": 1,
-   "hit": 0.3333,
-   "unita": -3.29,
-   "roi": -0.3651
+   "perse": 7,
+   "aperte": 0,
+   "hit": 0.3,
+   "unita": -4.29,
+   "roi": -0.4286
   },
   {
    "cat": "tripla_media",
@@ -46,35 +46,35 @@
   {
    "cat": "tripla_aggressiva",
    "nome": "Triple aggressive",
-   "giocate": 7,
+   "giocate": 8,
    "vinte": 2,
-   "perse": 5,
-   "aperte": 1,
-   "hit": 0.2857,
-   "unita": 18.39,
-   "roi": 2.6271
+   "perse": 6,
+   "aperte": 0,
+   "hit": 0.25,
+   "unita": 17.39,
+   "roi": 2.1738
   },
   {
    "cat": "marcatore",
    "nome": "Marcatori",
-   "giocate": 7,
-   "vinte": 5,
+   "giocate": 8,
+   "vinte": 6,
    "perse": 2,
-   "aperte": 13,
-   "hit": 0.7143,
-   "unita": 3.42,
-   "roi": 0.4886
+   "aperte": 12,
+   "hit": 0.75,
+   "unita": 4.71,
+   "roi": 0.5887
   },
   {
    "cat": "singola",
    "nome": "Singole",
-   "giocate": 16,
-   "vinte": 6,
-   "perse": 10,
-   "aperte": 3,
-   "hit": 0.375,
-   "unita": 0.35,
-   "roi": 0.0219
+   "giocate": 18,
+   "vinte": 7,
+   "perse": 11,
+   "aperte": 1,
+   "hit": 0.3889,
+   "unita": 1.45,
+   "roi": 0.0806
   },
   {
    "cat": "value",
@@ -146,13 +146,13 @@
  "giornate": [
   {
    "giornata": 16,
-   "giocate": 13,
-   "vinte": 8,
-   "perse": 5,
-   "aperte": 11,
-   "hit": 0.6154,
-   "unita": 2.1,
-   "roi": 0.1619
+   "giocate": 21,
+   "vinte": 11,
+   "perse": 10,
+   "aperte": 3,
+   "hit": 0.5238,
+   "unita": 1.64,
+   "roi": 0.0783
   },
   {
    "giornata": 15,
@@ -234,14 +234,14 @@
     {
      "partita": "Venezia-Monza",
      "mercato": "DNB2",
-     "esito": null,
-     "risultato": null
+     "esito": 1,
+     "risultato": "1-2"
     },
     {
      "partita": "Genoa-Udinese",
      "mercato": "O1.5",
-     "esito": null,
-     "risultato": null
+     "esito": 1,
+     "risultato": "0-2"
     },
     {
      "partita": "Atalanta-Napoli",
@@ -258,10 +258,10 @@
    "mercato": "GG",
    "quota": 1.97,
    "p": 0.5555,
-   "esito": null,
-   "profitto": null,
+   "esito": 0,
+   "profitto": -1.0,
    "inizio": "2026-12-20T17:00:00+00:00",
-   "risultato": null
+   "risultato": "0-2"
   },
   {
    "cat": "singola",
@@ -270,10 +270,10 @@
    "mercato": "O2.5",
    "quota": 2.35,
    "p": 0.5086,
-   "esito": null,
-   "profitto": null,
+   "esito": 0,
+   "profitto": -1.0,
    "inizio": "2026-12-20T17:00:00+00:00",
-   "risultato": null
+   "risultato": "0-2"
   },
   {
    "cat": "tripla_semplice",
@@ -282,8 +282,8 @@
    "mercato": "Fiorentina-Bologna: O1.5 · Venezia-Monza: O1.5 · Genoa-Udinese: H_O0.5",
    "quota": 1.98,
    "p": null,
-   "esito": null,
-   "profitto": null,
+   "esito": 0,
+   "profitto": -1.0,
    "inizio": "2026-12-20T17:00:00+00:00",
    "dettaglio": [
     {
@@ -295,14 +295,14 @@
     {
      "partita": "Venezia-Monza",
      "mercato": "O1.5",
-     "esito": null,
-     "risultato": null
+     "esito": 1,
+     "risultato": "1-2"
     },
     {
      "partita": "Genoa-Udinese",
      "mercato": "H_O0.5",
-     "esito": null,
-     "risultato": null
+     "esito": 0,
+     "risultato": "0-2"
     }
    ]
   },
@@ -313,8 +313,8 @@
    "mercato": "Fiorentina-Bologna: C:X2 + Over 1.5 · Venezia-Monza: C:X2 + Over 2.5 · Genoa-Udinese: C:1X + Over 1.5",
    "quota": 14.31,
    "p": null,
-   "esito": null,
-   "profitto": null,
+   "esito": 0,
+   "profitto": -1.0,
    "inizio": "2026-12-20T17:00:00+00:00",
    "dettaglio": [
     {
@@ -326,14 +326,14 @@
     {
      "partita": "Venezia-Monza",
      "mercato": "C:X2 + Over 2.5",
-     "esito": null,
-     "risultato": null
+     "esito": 1,
+     "risultato": "1-2"
     },
     {
      "partita": "Genoa-Udinese",
      "mercato": "C:1X + Over 1.5",
-     "esito": null,
-     "risultato": null
+     "esito": 0,
+     "risultato": "0-2"
     }
    ]
   },
@@ -344,10 +344,10 @@
    "mercato": "O1.5",
    "quota": 1.33,
    "p": 0.7579,
-   "esito": null,
-   "profitto": null,
+   "esito": 0,
+   "profitto": -1.0,
    "inizio": "2026-12-20T14:00:00+00:00",
-   "risultato": null
+   "risultato": "1-0"
   },
   {
    "cat": "pronostico",
@@ -356,10 +356,10 @@
    "mercato": "DNB2",
    "quota": 2.15,
    "p": 0.5706,
-   "esito": null,
-   "profitto": null,
+   "esito": 1,
+   "profitto": 1.15,
    "inizio": "2026-12-20T14:00:00+00:00",
-   "risultato": null
+   "risultato": "1-2"
   },
   {
    "cat": "singola",
@@ -368,10 +368,10 @@
    "mercato": "2",
    "quota": 3.1,
    "p": 0.4219,
-   "esito": null,
-   "profitto": null,
+   "esito": 1,
+   "profitto": 2.1,
    "inizio": "2026-12-20T14:00:00+00:00",
-   "risultato": null
+   "risultato": "1-2"
   },
   {
    "cat": "marcatore",
@@ -380,10 +380,10 @@
    "mercato": "SCORER:Gustavo Varela",
    "quota": 2.29,
    "p": 0.4637,
-   "esito": null,
-   "profitto": null,
+   "esito": 1,
+   "profitto": 1.29,
    "inizio": "2026-12-20T14:00:00+00:00",
-   "risultato": null
+   "risultato": "1-2"
   },
   {
    "cat": "pronostico",
@@ -2158,11 +2158,11 @@
   }
  ],
  "clv": {
-  "n": 91,
+  "n": 93,
   "battute": 9,
   "pari": 52,
-  "peggiori": 30,
-  "medio": -0.0302
+  "peggiori": 32,
+  "medio": -0.0304
  },
  "clv_giornate": {
   "12": {
@@ -2194,11 +2194,11 @@
    "medio": -0.053
   },
   "16": {
-   "n": 3,
+   "n": 5,
    "battute": 1,
    "pari": 1,
-   "peggiori": 1,
-   "medio": 0.0077
+   "peggiori": 3,
+   "medio": -0.0104
   }
  }
 }

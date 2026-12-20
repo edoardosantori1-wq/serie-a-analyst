@@ -5,7 +5,263 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 20 Dec 2026 07:54:14 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 20 Dec 2026 14:14:51 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[I tifosi della Fiorentina infuriati per il ko con il Bologna: curva svuotata e contestazione]]></title>
+            <description><![CDATA[Esplode la rabbia del pubblico viola, esasperato dall&#39;ennesima sconfitta: nel mirino per la prima volta anche il tecnico Vanoli]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/fiorentina/2026/12/20-153437666/i_tifosi_della_fiorentina_infuriati_per_il_ko_con_il_bologna_curva_svuotata_e_contestazione/</link>
+            <guid isPermaLink="false">sn:cds:153437666</guid>
+            <category><![CDATA[Serie A]]></category>
+            <category><![CDATA[Fiorentina]]></category>
+            <category><![CDATA[Bologna]]></category>
+            <category><![CDATA[vanoli]]></category>
+            <category><![CDATA[contestazione]]></category>
+            <category><![CDATA[Franchi]]></category>
+            <category><![CDATA[Paratici]]></category>
+            <pubDate>Sun, 20 Dec 2026 14:03:49 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/20/140337345-11fe663e-9e29-449b-9a99-d16e0f17346d.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/20/140337345-11fe663e-9e29-449b-9a99-d16e0f17346d.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/20/140337345-11fe663e-9e29-449b-9a99-d16e0f17346d.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Esplode la rabbia del pubblico viola, esasperato dall&#39;ennesima sconfitta: nel mirino per la prima volta anche il tecnico Vanoli]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Bologna show al Franchi: 3-1 in rimonta alla Fiorentina, Palladino piega Vanoli]]></title>
+            <description><![CDATA[La domenica della 16esima giornata si apre con il blitz rossobl&ugrave; a Firenze: viola avanti con Pellegrino e in dieci a inizio ripresa per il doppio giallo a Oulai. Gli ospiti mettono la freccia con Darmian, l&#39;ex Piccoli e Odgaard]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/20-153430764/bologna_show_al_franchi_3-1_in_rimonta_alla_fiorentina_palladino_piega_vanoli/</link>
+            <guid isPermaLink="false">sn:cds:153430764</guid>
+            <category><![CDATA[Serie A]]></category>
+            <category><![CDATA[Fiorentina]]></category>
+            <category><![CDATA[Bologna]]></category>
+            <pubDate>Sun, 20 Dec 2026 13:48:38 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/20/133330196-d026430b-079f-4875-802a-13dcea13d154.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/20/133330196-d026430b-079f-4875-802a-13dcea13d154.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/20/133330196-d026430b-079f-4875-802a-13dcea13d154.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[La domenica della 16esima giornata si apre con il blitz rossobl&ugrave; a Firenze: viola avanti con Pellegrino e in dieci a inizio ripresa per il doppio giallo a Oulai. Gli ospiti mettono la freccia con Darmian, l&#39;ex Piccoli e Odgaard]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Di Francesco, ufficiale l&#39;addio al Lecce: separazione consensuale, ora tocca a Liverani]]></title>
+            <description><![CDATA[Si dividono le strade del club salentino e dell&#39;ex allenatore di Roma e Sampdoria: sciolte le riserve per il futuro]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lecce/2026/12/20-153437062/di_francesco_ufficiale_l_addio_al_lecce_separazione_consensuale_ora_tocca_a_liverani/</link>
+            <guid isPermaLink="false">sn:cds:153437062</guid>
+            <category><![CDATA[Di Francesco]]></category>
+            <category><![CDATA[Lecce]]></category>
+            <category><![CDATA[liverani]]></category>
+            <pubDate>Sun, 20 Dec 2026 13:41:00 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/12/201200618-c281a546-f4d6-4d8e-b2c5-dad5aa945af3.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/12/201200618-c281a546-f4d6-4d8e-b2c5-dad5aa945af3.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>Getty Images</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/12/201200618-c281a546-f4d6-4d8e-b2c5-dad5aa945af3.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Si dividono le strade del club salentino e dell&#39;ex allenatore di Roma e Sampdoria: sciolte le riserve per il futuro]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Il messaggio di Pellegrini dopo la sconfitta con la Juve: &quot;Noi e voi dalla stessa parte&quot;]]></title>
+            <description><![CDATA[Nelle sue Instagram Stories, il centrocampista della Roma ha deciso di lanciare un segnale ad ambiente e spogliatoio: i giallorossi sono ancora in corsa in tutte le competizioni]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/20-153432603/il_messaggio_di_pellegrini_dopo_la_sconfitta_con_la_juve_noi_e_voi_dalla_stessa_parte/</link>
+            <guid isPermaLink="false">sn:cds:153432603</guid>
+            <category><![CDATA[Lorenzo Pellegrini]]></category>
+            <category><![CDATA[Roma]]></category>
+            <category><![CDATA[Gasperini]]></category>
+            <pubDate>Sun, 20 Dec 2026 12:09:00 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/20/115838999-6db63c70-f190-4158-bd87-b8c5a767ca16.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/20/115838999-6db63c70-f190-4158-bd87-b8c5a767ca16.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/20/115838999-6db63c70-f190-4158-bd87-b8c5a767ca16.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Nelle sue Instagram Stories, il centrocampista della Roma ha deciso di lanciare un segnale ad ambiente e spogliatoio: i giallorossi sono ancora in corsa in tutte le competizioni]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[<p>Caqueret minacciato di morte dopo il fallo su Gila. Fabregas replica a Maignan: &quot;Se ha detto quelle cose...&quot;</p>
+]]></title>
+            <description><![CDATA[Tantissimi tifosi del Milan hanno invaso il profilo social del centrocampista del Como per insultarlo e minacciarlo]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/como/2026/12/20-153432316/caqueret_minacciato_di_morte_dopo_il_fallo_su_gila_fabregas_replica_a_maignan_se_ha_detto_quelle_cose_/</link>
+            <guid isPermaLink="false">sn:cds:153432316</guid>
+            <category><![CDATA[Caqueret]]></category>
+            <category><![CDATA[gila]]></category>
+            <category><![CDATA[Milan-Como]]></category>
+            <pubDate>Sun, 20 Dec 2026 12:05:54 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/20/120336898-95345571-e8b6-49de-894e-80ddde115c9e.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/20/120336898-95345571-e8b6-49de-894e-80ddde115c9e.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/20/120336898-95345571-e8b6-49de-894e-80ddde115c9e.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Tantissimi tifosi del Milan hanno invaso il profilo social del centrocampista del Como per insultarlo e minacciarlo]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Serie A, boom di ascolti per Roma-Juve su Sky e NOW: oltre un milione di spettatori]]></title>
+            <description><![CDATA[Il big match dell&#39;Olimpico ha registrato oltre 1 milione e 66 mila spettatori medi, con il 6,2% di share e quasi 2 milioni di spettatori unici. Ottimi numeri anche per il postpartita di Sky Saturday Night, seguito da oltre 291 mila spettatori medi.]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/20-153431929/serie_a_boom_di_ascolti_per_roma-juve_su_sky_e_now_oltre_un_milione_di_spettatori/</link>
+            <guid isPermaLink="false">sn:cds:153431929</guid>
+            <pubDate>Sun, 20 Dec 2026 11:41:54 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/20/114002728-d937e5b7-7bcf-4868-8990-51cb4fbcd7a3.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/20/114002728-d937e5b7-7bcf-4868-8990-51cb4fbcd7a3.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/20/114002728-d937e5b7-7bcf-4868-8990-51cb4fbcd7a3.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Il big match dell&#39;Olimpico ha registrato oltre 1 milione e 66 mila spettatori medi, con il 6,2% di share e quasi 2 milioni di spettatori unici. Ottimi numeri anche per il postpartita di Sky Saturday Night, seguito da oltre 291 mila spettatori medi.]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Dove vedere Venezia-Monza in tv? Dazn o Sky, orario]]></title>
+            <description><![CDATA[Scopri tutto ci&ograve; che c&#39;&egrave; da sapere sulla sfida allo stadio Penzo, valida per la sedicesima giornata di Serie A: le formazioni ufficiali di Nicola e Juric]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/20-153428371/dove_vedere_venezia-monza_in_tv_dazn_o_sky_orario/</link>
+            <guid isPermaLink="false">sn:cds:153428371</guid>
+            <category><![CDATA[Serie A]]></category>
+            <category><![CDATA[Venezia]]></category>
+            <category><![CDATA[Monza]]></category>
+            <pubDate>Sun, 20 Dec 2026 09:26:52 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/20/125635908-66bc350c-c68a-4a94-b649-2e5a5a34f4ed.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/20/125635908-66bc350c-c68a-4a94-b649-2e5a5a34f4ed.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/20/125635908-66bc350c-c68a-4a94-b649-2e5a5a34f4ed.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Scopri tutto ci&ograve; che c&#39;&egrave; da sapere sulla sfida allo stadio Penzo, valida per la sedicesima giornata di Serie A: le formazioni ufficiali di Nicola e Juric]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Dove vedere Torino-Cagliari in tv? Dazn o Sky, orario]]></title>
+            <description><![CDATA[Scopri tutto ci&ograve; che c&#39;&egrave; da sapere sulla sfida allo stadio Olimpico Grande Torino, valida per la sedicesima giornata di Serie A: le probabili formazioni di Abate e Pisacane]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/20-153428094/dove_vedere_torino-cagliari_in_tv_dazn_o_sky_orario/</link>
+            <guid isPermaLink="false">sn:cds:153428094</guid>
+            <category><![CDATA[Serie A]]></category>
+            <category><![CDATA[Torino]]></category>
+            <category><![CDATA[Cagliari]]></category>
+            <pubDate>Sun, 20 Dec 2026 09:02:10 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/20/090132610-33a84436-522b-48c4-b887-041060128801.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/20/090132610-33a84436-522b-48c4-b887-041060128801.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/20/090132610-33a84436-522b-48c4-b887-041060128801.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Scopri tutto ci&ograve; che c&#39;&egrave; da sapere sulla sfida allo stadio Olimpico Grande Torino, valida per la sedicesima giornata di Serie A: le probabili formazioni di Abate e Pisacane]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Dove vedere Genoa-Udinese in tv? Dazn o Sky, orario]]></title>
+            <description><![CDATA[Al Ferraris va in scena il match della 16esima giornata del campionato di Serie A: le probabili scelte di De Rossi e Zanetti]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/20-153428001/dove_vedere_genoa-udinese_in_tv_dazn_o_sky_orario/</link>
+            <guid isPermaLink="false">sn:cds:153428001</guid>
+            <category><![CDATA[Genoa]]></category>
+            <category><![CDATA[Udinese]]></category>
+            <category><![CDATA[Serie A]]></category>
+            <pubDate>Sun, 20 Dec 2026 08:50:02 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/20/084914943-2cb53450-e620-468e-9979-c56da449ed0e.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/20/084914943-2cb53450-e620-468e-9979-c56da449ed0e.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>Getty Images</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/20/084914943-2cb53450-e620-468e-9979-c56da449ed0e.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Al Ferraris va in scena il match della 16esima giornata del campionato di Serie A: le probabili scelte di De Rossi e Zanetti]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Roma e Juve, due squadre mai viste cos&igrave;]]></title>
+            <description><![CDATA[All&#39;Olimpico Spalletti travolge Gasperini: bianconeri feroci, giallorossi frastornati e ancora scottati dal derby. E la Lazio vola a +9]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/20-153427322/roma_e_juve_due_squadre_mai_viste_cos/</link>
+            <guid isPermaLink="false">sn:cds:153427322</guid>
+            <category><![CDATA[Roma]]></category>
+            <category><![CDATA[juve]]></category>
+            <category><![CDATA[Serie A]]></category>
+            <category><![CDATA[oggi]]></category>
+            <pubDate>Sun, 20 Dec 2026 08:36:06 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/20/083513319-ef019744-663c-4ac4-b468-298f502aeed5.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/20/083513319-ef019744-663c-4ac4-b468-298f502aeed5.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>BARTOLETTI</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/20/083513319-ef019744-663c-4ac4-b468-298f502aeed5.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[All&#39;Olimpico Spalletti travolge Gasperini: bianconeri feroci, giallorossi frastornati e ancora scottati dal derby. E la Lazio vola a +9]]></dcterms:alternative>
+            <dc:creator><![CDATA[Alberto Polverosi]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Milan, quei numeri non tornano]]></title>
+            <description><![CDATA[Leggi il commento sui rossoneri dopo il pari a San Siro contro il Como nella serata del grave infortunio per Gila]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/milan/2026/12/20-153427053/milan_quei_numeri_non_tornano/</link>
+            <guid isPermaLink="false">sn:cds:153427053</guid>
+            <category><![CDATA[oggi]]></category>
+            <category><![CDATA[Milan]]></category>
+            <category><![CDATA[Amorim]]></category>
+            <category><![CDATA[gila]]></category>
+            <pubDate>Sun, 20 Dec 2026 08:35:39 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/20/083520244-bea9b635-0449-4e1d-aa94-7270503ff150.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/20/083520244-bea9b635-0449-4e1d-aa94-7270503ff150.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/20/083520244-bea9b635-0449-4e1d-aa94-7270503ff150.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Leggi il commento sui rossoneri dopo il pari a San Siro contro il Como nella serata del grave infortunio per Gila]]></dcterms:alternative>
+            <dc:creator><![CDATA[Franco Ordine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Roma, gli scontri diretti diventano un caso: i big match ormai sono una sentenza]]></title>
+            <description><![CDATA[Spalletti ingabbia i giallorossi con la marcatura a uomo: terzo ko di fila, Lazio a +9 e Dybala a secco dal 18 gennaio]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/20-153427051/roma_il_nodo_big_match/</link>
+            <guid isPermaLink="false">sn:cds:153427051</guid>
+            <category><![CDATA[Roma]]></category>
+            <category><![CDATA[oggi]]></category>
+            <category><![CDATA[Gasperini]]></category>
+            <pubDate>Sun, 20 Dec 2026 08:28:39 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/20/083551662-f4673455-f6e1-4ae5-9401-f5fa85c8db60.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/20/083551662-f4673455-f6e1-4ae5-9401-f5fa85c8db60.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/20/083551662-f4673455-f6e1-4ae5-9401-f5fa85c8db60.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Spalletti ingabbia i giallorossi con la marcatura a uomo: terzo ko di fila, Lazio a +9 e Dybala a secco dal 18 gennaio]]></dcterms:alternative>
+            <dc:creator><![CDATA[Guido D'Ubaldo]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Dove vedere Atalanta-Napoli in tv? Dazn o Sky, orario]]></title>
+            <description><![CDATA[Sarri contro il suo passato: a Bergamo i nerazzurri lanciati in campionato e in Europa, gli azzurri di Allegri in ritiro e senza vittorie in Serie A da un mese. Tutte le info]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/20-153426858/dove_vedere_atalanta-napoli_in_tv_dazn_o_sky_orario/</link>
+            <guid isPermaLink="false">sn:cds:153426858</guid>
+            <category><![CDATA[Serie A]]></category>
+            <category><![CDATA[atalanta]]></category>
+            <category><![CDATA[napoli]]></category>
+            <pubDate>Sun, 20 Dec 2026 08:22:13 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/20/081510608-d8fec682-09fe-4804-bec2-e7e1c831b035.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/20/081510608-d8fec682-09fe-4804-bec2-e7e1c831b035.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/20/081510608-d8fec682-09fe-4804-bec2-e7e1c831b035.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Sarri contro il suo passato: a Bergamo i nerazzurri lanciati in campionato e in Europa, gli azzurri di Allegri in ritiro e senza vittorie in Serie A da un mese. Tutte le info]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Dove vedere Fiorentina-Bologna in tv? Dazn o Sky, orario]]></title>
+            <description><![CDATA[Scopri tutto ci&ograve; che c&#39;&egrave; da sapere sulla sfida allo stadio Franchi, valida per la sedicesima giornata di Serie A: le formazioni ufficiali di Vanoli e Palladino]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/20-153426490/dove_vedere_fiorentina-bologna_in_tv_dazn_o_sky_orario/</link>
+            <guid isPermaLink="false">sn:cds:153426490</guid>
+            <category><![CDATA[Serie A]]></category>
+            <category><![CDATA[Fiorentina]]></category>
+            <category><![CDATA[Bologna]]></category>
+            <pubDate>Sun, 20 Dec 2026 08:18:06 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/20/081445737-cdfb9dae-1b1c-4da9-ad6c-0c124df4ff68.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/20/081445737-cdfb9dae-1b1c-4da9-ad6c-0c124df4ff68.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/20/081445737-cdfb9dae-1b1c-4da9-ad6c-0c124df4ff68.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Scopri tutto ci&ograve; che c&#39;&egrave; da sapere sulla sfida allo stadio Franchi, valida per la sedicesima giornata di Serie A: le formazioni ufficiali di Vanoli e Palladino]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[La sfida al passato di Provedel: Chivu lo conferma contro la Lazio]]></title>
             <description><![CDATA[Dopo la prestazione di Lecce arriva il sorpasso su Martinez: in Supercoppa toccher&agrave; a lui contro i biancocelesti]]></description>
@@ -316,256 +572,6 @@
             <dcterms:alternative><![CDATA[<p>Il bosniaco ha ammirato la magnificenza dello stadio: Massara lo voleva nella Capitale</p>
 ]]></dcterms:alternative>
             <dc:creator><![CDATA[Jacopo Aliprandi]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Milan e Como si fermano sull&#39;1-1: Nico Paz risponde a Pulisic. Ansia per le condizioni di Gila]]></title>
-            <description><![CDATA[Un punto a testa per Amorim e Fabregas, con i rossoneri in forte apprensione per il difensore uscito in barella al 26&#39; del primo tempo]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/19-153411239/milan_e_como_si_fermano_sull_1-1_nico_paz_risponde_a_pulisic_ansia_per_le_condizioni_di_gila/</link>
-            <guid isPermaLink="false">sn:cds:153411239</guid>
-            <category><![CDATA[Milan]]></category>
-            <category><![CDATA[Como]]></category>
-            <category><![CDATA[Amorim]]></category>
-            <category><![CDATA[Fabregas]]></category>
-            <pubDate>Sat, 19 Dec 2026 19:20:29 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/19/191521811-a9ff338d-31bb-4782-80c0-16856c295f94.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/19/191521811-a9ff338d-31bb-4782-80c0-16856c295f94.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>AC Milan via Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/19/191521811-a9ff338d-31bb-4782-80c0-16856c295f94.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Un punto a testa per Amorim e Fabregas, con i rossoneri in forte apprensione per il difensore uscito in barella al 26&#39; del primo tempo]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[La Roma crolla contro la Juve: Kolo Muani, Woltemade e Conceicao salvano Spalletti&nbsp;]]></title>
-            <description><![CDATA[Il big match nella Capitale, per il posticipo del sabato della 16&ordf; giornata di campionato, va ai bianconeri che salgono cos&igrave; al sesto posto. I giallorossi si fermano a -9 dalla Lazio capolista]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/19-153405545/roma-juve_diretta_serie_a_segui_il_big_match_all_olimpico_tra_spalletti_e_gasperini_live/</link>
-            <guid isPermaLink="false">sn:cds:153405545</guid>
-            <category><![CDATA[Roma]]></category>
-            <category><![CDATA[juve]]></category>
-            <category><![CDATA[Serie A]]></category>
-            <pubDate>Sat, 19 Dec 2026 18:30:00 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/19/203833499-6665d45c-ecda-42e7-93bd-d37cd2193c71.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/19/203833499-6665d45c-ecda-42e7-93bd-d37cd2193c71.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>AS Roma via Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/19/203833499-6665d45c-ecda-42e7-93bd-d37cd2193c71.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il big match nella Capitale, per il posticipo del sabato della 16&ordf; giornata di campionato, va ai bianconeri che salgono cos&igrave; al sesto posto. I giallorossi si fermano a -9 dalla Lazio capolista]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Napoli, i convocati di Allegri per l&#39;Atalanti: assenti Rrahmani, De Bruyne e Lucca]]></title>
-            <description><![CDATA[Venti i giocatori a disposizione per la trasferta di Bergamo]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/19-153407974/napoli_i_convocati_di_allegri_per_l_atalanti_assenti_rrahmani_de_bruyne_e_lucca/</link>
-            <guid isPermaLink="false">sn:cds:153407974</guid>
-            <category><![CDATA[napoli]]></category>
-            <category><![CDATA[atalanta]]></category>
-            <category><![CDATA[Serie A]]></category>
-            <pubDate>Sat, 19 Dec 2026 17:06:56 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/19/165148450-3b3e91a8-9783-4dee-bac1-f62874e9b769.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/19/165148450-3b3e91a8-9783-4dee-bac1-f62874e9b769.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>FOTO GIANLUCA MOSCA</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/19/165148450-3b3e91a8-9783-4dee-bac1-f62874e9b769.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Venti i giocatori a disposizione per la trasferta di Bergamo]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Il Sassuolo travolge il Parma in rimonta: D&#39;Aversa fa festa 4-1, Gilardino ko]]></title>
-            <description><![CDATA[Secondo successo consecutivo per i neroverdi, che tornano a vincere davanti ai propri tifosi dopo oltre tre mesi: Esposito, Thorstvedt, l&#39;autogol di Valeri e Dominguez firmano la vittoria]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/sassuolo/2026/12/19-153405645/il_sassuolo_travolge_il_parma_in_rimonta_d_aversa_fa_festa_4-1_gilardino_ko/</link>
-            <guid isPermaLink="false">sn:cds:153405645</guid>
-            <category><![CDATA[Sassuolo]]></category>
-            <category><![CDATA[parma]]></category>
-            <category><![CDATA[Serie A]]></category>
-            <pubDate>Sat, 19 Dec 2026 15:58:39 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/19/155835276-718ea355-7d5c-4904-ba5d-380d9edc4629.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/19/155835276-718ea355-7d5c-4904-ba5d-380d9edc4629.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>LAPRESSE</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/19/155835276-718ea355-7d5c-4904-ba5d-380d9edc4629.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Secondo successo consecutivo per i neroverdi, che tornano a vincere davanti ai propri tifosi dopo oltre tre mesi: Esposito, Thorstvedt, l&#39;autogol di Valeri e Dominguez firmano la vittoria]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[<p>Di Francesco e il Lecce si salutano: arrivano le dimissioni. Pronto Liverani</p>
-]]></title>
-            <description><![CDATA[La sconfitta con i nerazzurri ha segnato la fine del rapporto tra il tecnico e il club giallorosso: l&#39;ex Ternana, gi&agrave; in Salento tra il 2017 e 2020, in pole per sostituirlo]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lecce/2026/12/19-153401434/di_francesco_e_il_lecce_si_salutano_arrivano_le_dimissioni_pronto_liverani/</link>
-            <guid isPermaLink="false">sn:cds:153401434</guid>
-            <category><![CDATA[Di Francesco]]></category>
-            <category><![CDATA[Lecce]]></category>
-            <pubDate>Sat, 19 Dec 2026 12:02:11 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/19/112313467-47e72cf0-e89e-4149-9a4f-fb12e43c1c81.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/19/112313467-47e72cf0-e89e-4149-9a4f-fb12e43c1c81.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/19/112313467-47e72cf0-e89e-4149-9a4f-fb12e43c1c81.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[La sconfitta con i nerazzurri ha segnato la fine del rapporto tra il tecnico e il club giallorosso: l&#39;ex Ternana, gi&agrave; in Salento tra il 2017 e 2020, in pole per sostituirlo]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Hermoso, sospiro di sollievo per la Roma di Gasperini: il difensore convocato per la partita con la Juve]]></title>
-            <description><![CDATA[Lo spagnolo recupera in tempo e torna a disposizione per la prossima sfida di campionato. Torna anche Rensch dopo un mese e mezzo]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/19-153401334/hermoso_sospiro_di_sollievo_per_la_roma_di_gasperini_il_difensore_convocato_per_la_partita_con_la_juve/</link>
-            <guid isPermaLink="false">sn:cds:153401334</guid>
-            <category><![CDATA[Roma]]></category>
-            <category><![CDATA[Hermoso]]></category>
-            <pubDate>Sat, 19 Dec 2026 11:32:56 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/19/113306683-79769e19-a329-411b-93ed-fdceb6cc2c67.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/19/113306683-79769e19-a329-411b-93ed-fdceb6cc2c67.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>BARTOLETTI</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/19/113306683-79769e19-a329-411b-93ed-fdceb6cc2c67.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Lo spagnolo recupera in tempo e torna a disposizione per la prossima sfida di campionato. Torna anche Rensch dopo un mese e mezzo]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[La Lazio festeggia Jacopo Landi: &quot;Il nostro campione del Mondo&quot;]]></title>
-            <description><![CDATA[Il gioiellino della Nazionale Under 17, abbracciato da Gattuso e portato in trionfo dai suoi compagni di squadra]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/19-153401132/la_lazio_festeggia_jacopo_landi_il_nosro_campione_del_mondo/</link>
-            <guid isPermaLink="false">sn:cds:153401132</guid>
-            <category><![CDATA[Lazio]]></category>
-            <category><![CDATA[Landi]]></category>
-            <pubDate>Sat, 19 Dec 2026 11:10:11 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/19/110816932-cc632795-6e0b-4a20-8c70-105e5d12efcc.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/19/110816932-cc632795-6e0b-4a20-8c70-105e5d12efcc.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/19/110816932-cc632795-6e0b-4a20-8c70-105e5d12efcc.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il gioiellino della Nazionale Under 17, abbracciato da Gattuso e portato in trionfo dai suoi compagni di squadra]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Chivu esplode durante Lecce-Inter: tutti i motivi di quello sfogo rabbioso a bordocampo]]></title>
-            <description><![CDATA[Nervosismo alle stelle per l&#39;allenatore nerazzurro nei minuti finali della partita allo stadio &#39;Via del Mare&#39;: cosa &egrave; successo]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/inter/2026/12/19-153400519/chivu_esplode_durante_lecce-inter_tutti_i_motivi_di_quello_sfogo_rabbioso_a_bordocampo/</link>
-            <guid isPermaLink="false">sn:cds:153400519</guid>
-            <category><![CDATA[Chivu]]></category>
-            <category><![CDATA[Sfogo]]></category>
-            <category><![CDATA[lecce-inter]]></category>
-            <pubDate>Sat, 19 Dec 2026 10:30:06 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/19/101946915-f42766c3-5ac0-4148-8b1f-e696f0d66aa9.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/19/101946915-f42766c3-5ac0-4148-8b1f-e696f0d66aa9.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/19/101946915-f42766c3-5ac0-4148-8b1f-e696f0d66aa9.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Nervosismo alle stelle per l&#39;allenatore nerazzurro nei minuti finali della partita allo stadio &#39;Via del Mare&#39;: cosa &egrave; successo]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Juve ancora senza Yildiz: il turco non convocato per la sfida con la Roma]]></title>
-            <description><![CDATA[Il numero 10 non sar&agrave; presente all&#39;Olimpico dopo la sindrome influenzale accusata nei giorni scorsi]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/12/19-153400192/juve_ancora_senza_yildiz_il_turco_non_convocato_per_la_sfida_con_la_roma/</link>
-            <guid isPermaLink="false">sn:cds:153400192</guid>
-            <category><![CDATA[juve]]></category>
-            <category><![CDATA[Serie A]]></category>
-            <category><![CDATA[Yildiz]]></category>
-            <pubDate>Sat, 19 Dec 2026 09:46:33 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/19/094626503-5850eaca-48d8-4804-ab16-77ded2dbb4f6.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/19/094626503-5850eaca-48d8-4804-ab16-77ded2dbb4f6.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Juventus FC via Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/19/094626503-5850eaca-48d8-4804-ab16-77ded2dbb4f6.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il numero 10 non sar&agrave; presente all&#39;Olimpico dopo la sindrome influenzale accusata nei giorni scorsi]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Fiorentina, Njie non &egrave; grave: col Bologna vuole un posto da titolare]]></title>
-            <description><![CDATA[L&#39;esterno &egrave; sempre decisivo: dopo l&#39;affaticamento rimediato in Coppa Italia, Vanoli spera di averlo per il derby dell&#39;Appennino]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/fiorentina/2026/12/19-153399873/fiorentina_njie_non_grave_col_bologna_vuole_un_posto_da_titolare/</link>
-            <guid isPermaLink="false">sn:cds:153399873</guid>
-            <category><![CDATA[Serie A]]></category>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[Fiorentina]]></category>
-            <category><![CDATA[njie]]></category>
-            <pubDate>Sat, 19 Dec 2026 09:14:42 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/19/090800245-2b094507-0cb5-4e9d-b516-044c79df1850.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/19/090800245-2b094507-0cb5-4e9d-b516-044c79df1850.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>FOTO MOSCA</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/19/090800245-2b094507-0cb5-4e9d-b516-044c79df1850.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[L&#39;esterno &egrave; sempre decisivo: dopo l&#39;affaticamento rimediato in Coppa Italia, Vanoli spera di averlo per il derby dell&#39;Appennino]]></dcterms:alternative>
-            <dc:creator><![CDATA[Francesco Gensini]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Atalanta, Sarri insegue il decimo colpo e lo sgarbo da ex]]></title>
-            <description><![CDATA[Contro il Napoli la Dea si presenta con 26 gol nelle ultime nove partite e con Scamacca di nuovo in forma. Hien e Carnesecchi restano out, Raspadori in dubbio]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/atalanta/2026/12/19-153399089/atalanta_sarri_insegue_il_decimo_colpo_e_lo_sgarbo_da_ex/</link>
-            <guid isPermaLink="false">sn:cds:153399089</guid>
-            <category><![CDATA[atalanta]]></category>
-            <category><![CDATA[Sarri]]></category>
-            <pubDate>Sat, 19 Dec 2026 08:52:34 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/19/085219115-33e08698-9f96-4362-8c81-5d45b8349b0b.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/19/085219115-33e08698-9f96-4362-8c81-5d45b8349b0b.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/19/085219115-33e08698-9f96-4362-8c81-5d45b8349b0b.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Contro il Napoli la Dea si presenta con 26 gol nelle ultime nove partite e con Scamacca di nuovo in forma. Hien e Carnesecchi restano out, Raspadori in dubbio]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Milan-Como, sfida Champions al Meazza: Amorim con Cisse e Ramos]]></title>
-            <description><![CDATA[Cardinale stasera chiede una vittoria contro Fabregas: considera il Como l&rsquo;avversaria pi&ugrave; pericolosa per l&rsquo;Europa dei grandi]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/19-153399086/milan-como_sfida_champions_al_meazza_amorim_con_cisse_e_ramos/</link>
-            <guid isPermaLink="false">sn:cds:153399086</guid>
-            <category><![CDATA[Milan]]></category>
-            <category><![CDATA[Serie A]]></category>
-            <pubDate>Sat, 19 Dec 2026 08:44:33 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/19/084428807-aac677a9-0033-4ac5-989d-fab5c55a6c19.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/19/084428807-aac677a9-0033-4ac5-989d-fab5c55a6c19.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>LAPRESSE</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/19/084428807-aac677a9-0033-4ac5-989d-fab5c55a6c19.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Cardinale stasera chiede una vittoria contro Fabregas: considera il Como l&rsquo;avversaria pi&ugrave; pericolosa per l&rsquo;Europa dei grandi]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[La crescita di Woltemade convince la Juve]]></title>
-            <description><![CDATA[Il tedesco &egrave; sempre pi&ugrave; titolare e ha chiuso il mercato per un nuovo centravanti]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/12/19-153399088/la_crescita_di_woltemade_convince_la_juve/</link>
-            <guid isPermaLink="false">sn:cds:153399088</guid>
-            <category><![CDATA[juve]]></category>
-            <category><![CDATA[woltemade]]></category>
-            <category><![CDATA[oggi]]></category>
-            <pubDate>Sat, 19 Dec 2026 08:43:34 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/19/083819841-269e74d9-def6-4e2c-b42e-f26870d19192.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/19/083819841-269e74d9-def6-4e2c-b42e-f26870d19192.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Juventus FC via Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/19/083819841-269e74d9-def6-4e2c-b42e-f26870d19192.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il tedesco &egrave; sempre pi&ugrave; titolare e ha chiuso il mercato per un nuovo centravanti]]></dcterms:alternative>
-            <dc:creator><![CDATA[Filippo Bonsignore]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Dove vedere Sassuolo-Parma in tv? Dazn o Sky, orario]]></title>
-            <description><![CDATA[Scopri tutto ci&ograve; che c&#39;&egrave; da sapere sulla sfida del Mapei Stadium: le scelte ufficiali di D&#39;Aversa e Gilardino]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/19-153399083/dove_vedere_sassuolo-parma_in_tv_dazn_o_sky_orario/</link>
-            <guid isPermaLink="false">sn:cds:153399083</guid>
-            <category><![CDATA[Serie A]]></category>
-            <category><![CDATA[Sassuolo]]></category>
-            <category><![CDATA[parma]]></category>
-            <pubDate>Sat, 19 Dec 2026 08:36:30 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/19/083626170-40a7d76b-e49b-4fcf-8ec1-a680e7535af0.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/19/083626170-40a7d76b-e49b-4fcf-8ec1-a680e7535af0.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/19/083626170-40a7d76b-e49b-4fcf-8ec1-a680e7535af0.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Scopri tutto ci&ograve; che c&#39;&egrave; da sapere sulla sfida del Mapei Stadium: le scelte ufficiali di D&#39;Aversa e Gilardino]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
     </channel>
 </rss>

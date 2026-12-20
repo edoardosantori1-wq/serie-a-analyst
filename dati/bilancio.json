@@ -1,36 +1,36 @@
 {
- "aggiornato": "2026-12-19T22:57:18+00:00",
+ "aggiornato": "2026-12-20T01:49:54+00:00",
  "totale": {
-  "giocate": 91,
-  "vinte": 41,
-  "perse": 49,
-  "aperte": 28,
-  "hit": 0.4556,
-  "unita": 13.44,
-  "roi": 0.1477
+  "giocate": 94,
+  "vinte": 43,
+  "perse": 50,
+  "aperte": 25,
+  "hit": 0.4624,
+  "unita": 13.67,
+  "roi": 0.1455
  },
  "categorie": [
   {
    "cat": "pronostico",
    "nome": "Pronostici partita",
-   "giocate": 44,
-   "vinte": 23,
+   "giocate": 45,
+   "vinte": 24,
    "perse": 20,
-   "aperte": 6,
-   "hit": 0.5349,
-   "unita": -7.1,
-   "roi": -0.1614
+   "aperte": 5,
+   "hit": 0.5455,
+   "unita": -6.68,
+   "roi": -0.1484
   },
   {
    "cat": "tripla_semplice",
    "nome": "Triple semplici",
-   "giocate": 8,
-   "vinte": 2,
+   "giocate": 9,
+   "vinte": 3,
    "perse": 6,
-   "aperte": 2,
-   "hit": 0.25,
-   "unita": -4.1,
-   "roi": -0.5126
+   "aperte": 1,
+   "hit": 0.3333,
+   "unita": -3.29,
+   "roi": -0.3651
   },
   {
    "cat": "tripla_media",
@@ -57,13 +57,13 @@
   {
    "cat": "marcatore",
    "nome": "Marcatori",
-   "giocate": 6,
+   "giocate": 7,
    "vinte": 5,
-   "perse": 1,
-   "aperte": 14,
-   "hit": 0.8333,
-   "unita": 4.42,
-   "roi": 0.7367
+   "perse": 2,
+   "aperte": 13,
+   "hit": 0.7143,
+   "unita": 3.42,
+   "roi": 0.4886
   },
   {
    "cat": "singola",
@@ -146,13 +146,13 @@
  "giornate": [
   {
    "giornata": 16,
-   "giocate": 8,
-   "vinte": 4,
-   "perse": 4,
-   "aperte": 16,
-   "hit": 0.5,
-   "unita": -0.98,
-   "roi": -0.1225
+   "giocate": 11,
+   "vinte": 6,
+   "perse": 5,
+   "aperte": 13,
+   "hit": 0.5455,
+   "unita": -0.75,
+   "roi": -0.0677
   },
   {
    "giornata": 15,
@@ -416,10 +416,10 @@
    "mercato": "U3.5",
    "quota": 1.42,
    "p": 0.6757,
-   "esito": null,
-   "profitto": null,
+   "esito": 1,
+   "profitto": 0.42,
    "inizio": "2026-12-19T19:45:00+00:00",
-   "risultato": null
+   "risultato": "0-3"
   },
   {
    "cat": "marcatore",
@@ -428,10 +428,10 @@
    "mercato": "SCORER:Donyell Malen",
    "quota": 1.61,
    "p": 0.4816,
-   "esito": null,
-   "profitto": null,
+   "esito": 0,
+   "profitto": -1.0,
    "inizio": "2026-12-19T19:45:00+00:00",
-   "risultato": null
+   "risultato": "0-3"
   },
   {
    "cat": "tripla_semplice",
@@ -440,27 +440,27 @@
    "mercato": "Sassuolo-Parma: O1.5 · Milan-Como: O1.5 · Roma-Juventus: O1.5",
    "quota": 1.82,
    "p": null,
-   "esito": null,
-   "profitto": null,
+   "esito": 1,
+   "profitto": 0.815,
    "inizio": "2026-12-19T19:45:00+00:00",
    "dettaglio": [
     {
      "partita": "Sassuolo-Parma",
      "mercato": "O1.5",
      "esito": 1,
-     "risultato": null
+     "risultato": "4-1"
     },
     {
      "partita": "Milan-Como",
      "mercato": "O1.5",
      "esito": 1,
-     "risultato": null
+     "risultato": "1-1"
     },
     {
      "partita": "Roma-Juventus",
      "mercato": "O1.5",
-     "esito": null,
-     "risultato": null
+     "esito": 1,
+     "risultato": "0-3"
     }
    ]
   },
@@ -479,19 +479,19 @@
      "partita": "Sassuolo-Parma",
      "mercato": "X2",
      "esito": 0,
-     "risultato": null
+     "risultato": "4-1"
     },
     {
      "partita": "Milan-Como",
      "mercato": "DNB1",
      "esito": 2,
-     "risultato": null
+     "risultato": "1-1"
     },
     {
      "partita": "Roma-Juventus",
      "mercato": "U3.5",
-     "esito": null,
-     "risultato": null
+     "esito": 1,
+     "risultato": "0-3"
     }
    ]
   },
@@ -510,19 +510,19 @@
      "partita": "Sassuolo-Parma",
      "mercato": "C:X2 + Over 1.5",
      "esito": 0,
-     "risultato": null
+     "risultato": "4-1"
     },
     {
      "partita": "Milan-Como",
      "mercato": "C:1 + Over 1.5",
      "esito": 0,
-     "risultato": null
+     "risultato": "1-1"
     },
     {
      "partita": "Roma-Juventus",
      "mercato": "C:1X + Under 3.5",
-     "esito": null,
-     "risultato": null
+     "esito": 0,
+     "risultato": "0-3"
     }
    ]
   },
@@ -536,7 +536,7 @@
    "esito": 1,
    "profitto": 0.45,
    "inizio": "2026-12-19T17:00:00+00:00",
-   "risultato": null
+   "risultato": "1-1"
   },
   {
    "cat": "pronostico",
@@ -548,7 +548,7 @@
    "esito": 1,
    "profitto": 0.35,
    "inizio": "2026-12-19T14:00:00+00:00",
-   "risultato": null
+   "risultato": "4-1"
   },
   {
    "cat": "pronostico",

@@ -5,7 +5,134 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Mon, 21 Dec 2026 14:50:05 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 21 Dec 2026 22:23:11 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Lotito sulla Supercoppa: &quot;Gli obiettivi non si annunciano, si raggiungono. Gattuso? Grande condottiero&quot;]]></title>
+            <description><![CDATA[Le parole del presidente biancoceleste alla vigilia della finalissima di San Siro contro l&#39;Inter: i dettagli]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/21-153469454/lotito_sulla_supercoppa_gli_obiettivi_non_si_annunciano_si_raggiungono_gattuso_grande_condottiero/</link>
+            <guid isPermaLink="false">sn:cds:153469454</guid>
+            <category><![CDATA[Lazio]]></category>
+            <category><![CDATA[Lotito]]></category>
+            <category><![CDATA[supercoppa italiana 2026]]></category>
+            <pubDate>Mon, 21 Dec 2026 20:01:09 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/21/193846413-b08e684c-f1e1-4999-9176-c99479e84b87.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/21/193846413-b08e684c-f1e1-4999-9176-c99479e84b87.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>Getty Images</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/21/193846413-b08e684c-f1e1-4999-9176-c99479e84b87.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Le parole del presidente biancoceleste alla vigilia della finalissima di San Siro contro l&#39;Inter: i dettagli]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Zaccagni scherza su Gattuso: &quot;In allenamento d&agrave; il 200%, si &egrave; pure rotto una costola...&quot;]]></title>
+            <description><![CDATA[Le dichiarazioni del capitano della Lazio alla vigilia della sfida con l&#39;Inter di Chivu, che mette in palio la Supercoppa Italiana&nbsp;a San Siro]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/21-153464583/zaccagni_ci_crede_nessuno_si_tira_indietro_l_inter_ecco_come_ci_siamo_preparati/</link>
+            <guid isPermaLink="false">sn:cds:153464583</guid>
+            <category><![CDATA[zaccagni]]></category>
+            <category><![CDATA[Inter-Lazio]]></category>
+            <category><![CDATA[Supercoppa Italiana]]></category>
+            <pubDate>Mon, 21 Dec 2026 17:34:01 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/21/172333500-067e8123-90d8-40c6-9a72-b0d6069bb042.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/21/172333500-067e8123-90d8-40c6-9a72-b0d6069bb042.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/21/172333500-067e8123-90d8-40c6-9a72-b0d6069bb042.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Le dichiarazioni del capitano della Lazio alla vigilia della sfida con l&#39;Inter di Chivu, che mette in palio la Supercoppa Italiana&nbsp;a San Siro]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Gattuso innamorato della sua Lazio: &quot;I rapporti umani stanno facendo la differenza. Qualche musata l&#39;ho presa...&quot;]]></title>
+            <description><![CDATA[Le parole dell&#39;allenatore dei biancocelesti alla vigilia della finale di Supercoppa Italiana: ecco cosa ha detto]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/21-153464025/gattuso_innamorato_della_sua_lazio_i_rapporti_umani_stanno_facendo_la_differenza_qualche_musata_l_ho_presa_/</link>
+            <guid isPermaLink="false">sn:cds:153464025</guid>
+            <category><![CDATA[Gattuso]]></category>
+            <category><![CDATA[Lazio]]></category>
+            <category><![CDATA[Supercoppa Italiana]]></category>
+            <pubDate>Mon, 21 Dec 2026 17:26:21 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/21/175556240-5214b962-f0cc-4ac5-ac2e-de1527e310f5.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/21/175556240-5214b962-f0cc-4ac5-ac2e-de1527e310f5.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/21/175556240-5214b962-f0cc-4ac5-ac2e-de1527e310f5.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Le parole dell&#39;allenatore dei biancocelesti alla vigilia della finale di Supercoppa Italiana: ecco cosa ha detto]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[<p>Lautaro prima della Supercoppa: &quot;In questo periodo bisogna dare qualcosa in pi&ugrave;&quot;. Poi elogia Pio Esposito</p>
+]]></title>
+            <description><![CDATA[Il capitano nerazzurro alla vigilia della sfida con la Lazio: &quot;Vogliamo portare a casa il trofeo&quot;]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/inter/2026/12/21-153465370/lautaro_prima_della_supercoppa_in_questo_periodo_bisogna_dare_qualcosa_in_pi_poi_elogia_pio_esposito_lautaro_prima_de/</link>
+            <guid isPermaLink="false">sn:cds:153465370</guid>
+            <pubDate>Mon, 21 Dec 2026 17:21:25 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/21/171841767-f34cd70c-753f-4cf3-9dc4-471d258685b3.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/21/171841767-f34cd70c-753f-4cf3-9dc4-471d258685b3.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/21/171841767-f34cd70c-753f-4cf3-9dc4-471d258685b3.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Il capitano nerazzurro alla vigilia della sfida con la Lazio: &quot;Vogliamo portare a casa il trofeo&quot;]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[<p>&quot;Rafa Marin, uno di noi&quot;: il sostegno dell&rsquo;agenzia, i&nbsp;like e i messaggi di sostegno dei tifosi del Napoli</p>
+]]></title>
+            <description><![CDATA[Il post pubblicato a poche ore dal tweet del presidente De Laurentiis ha attirato l&#39;attenzione di tantissimi sostenitori partenopei e non solo]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/21-153464016/rafa_marin_uno_di_noi_il_sostegno_dellagenzia_i_like_e_i_messaggi_di_sostegno_dei_tifosi_del_napoli/</link>
+            <guid isPermaLink="false">sn:cds:153464016</guid>
+            <category><![CDATA[napoli]]></category>
+            <category><![CDATA[Rafa Marin]]></category>
+            <category><![CDATA[De Laurentiis]]></category>
+            <pubDate>Mon, 21 Dec 2026 17:08:00 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/21/163119233-ef616766-8cc3-4988-8dd4-2494658cf140.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/21/163119233-ef616766-8cc3-4988-8dd4-2494658cf140.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/21/163119233-ef616766-8cc3-4988-8dd4-2494658cf140.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Il post pubblicato a poche ore dal tweet del presidente De Laurentiis ha attirato l&#39;attenzione di tantissimi sostenitori partenopei e non solo]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Chivu sfida la Lazio: &quot;Nessuna favorita, sar&agrave; una grande partita. Provedel? Se volete...&quot;]]></title>
+            <description><![CDATA[Il tecnico nerazzurro ha parlato alla vigilia della finale di Supercoppa in programma a San Siro: cos&#39;ha detto]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/inter/2026/12/21-153462332/chivu_sfida_la_lazio_nessuna_favorita_sar_una_grande_partita_provedel_se_volete_/</link>
+            <guid isPermaLink="false">sn:cds:153462332</guid>
+            <category><![CDATA[Chivu]]></category>
+            <category><![CDATA[Inter]]></category>
+            <category><![CDATA[Lazio]]></category>
+            <category><![CDATA[Supercoppa]]></category>
+            <pubDate>Mon, 21 Dec 2026 16:53:44 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/21/165335373-d9c780ee-9609-43e1-bcbf-3e0f7c9ceb14.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/21/165335373-d9c780ee-9609-43e1-bcbf-3e0f7c9ceb14.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/21/165335373-d9c780ee-9609-43e1-bcbf-3e0f7c9ceb14.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Il tecnico nerazzurro ha parlato alla vigilia della finale di Supercoppa in programma a San Siro: cos&#39;ha detto]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Wizz Air, il regalo di Natale per i tifosi della Roma: in palio un&#39;esperienza esclusiva all&#39;Olimpico]]></title>
+            <description><![CDATA[In occasione delle festivit&agrave; natalizie la compagnia aerea mette in palio tre pacchetti per due persone per la sfida contro il Milan del 9 gennaio, con la possibilit&agrave; di accedere alle aree pi&ugrave; esclusive dello stadio e assistere al riscaldamento pre-partita]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/21-153464584/wizz_air_il_regalo_di_natale_per_i_tifosi_della_roma_in_palio_un_esperienza_esclusiva_all_olimpico/</link>
+            <guid isPermaLink="false">sn:cds:153464584</guid>
+            <category><![CDATA[Roma]]></category>
+            <category><![CDATA[Wizz Air]]></category>
+            <category><![CDATA[olimpico]]></category>
+            <category><![CDATA[Natale]]></category>
+            <pubDate>Mon, 21 Dec 2026 16:52:05 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/21/164622530-5d17cae5-fd57-4bef-8637-74820ed818b4.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/21/164622530-5d17cae5-fd57-4bef-8637-74820ed818b4.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/21/164622530-5d17cae5-fd57-4bef-8637-74820ed818b4.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[In occasione delle festivit&agrave; natalizie la compagnia aerea mette in palio tre pacchetti per due persone per la sfida contro il Milan del 9 gennaio, con la possibilit&agrave; di accedere alle aree pi&ugrave; esclusive dello stadio e assistere al riscaldamento pre-partita]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[La Lazio risponde sul blocco del mercato: &quot;Nessuna comunicazione ancora ricevuta&quot;]]></title>
             <description><![CDATA[Il club biancoceleste ha pubblicato una nota sul proprio sito, rassicurando i tifosi in vista della sessione invernale riservata ai trasferimenti: i dettagli]]></description>
@@ -429,136 +556,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Leggi il commento del direttore del Corriere dello Sport-Stadio]]></dcterms:alternative>
             <dc:creator><![CDATA[Ivan Zazzaroni]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Sarri esalta l&#39;Atalanta: &quot;Non era semplice rimontare due volte&quot;. Poi esalta Krstovic...]]></title>
-            <description><![CDATA[Il tecnico nerazzurro festeggia il gol del suo centravanti: &quot;E&#39; un diavolo, e aiuta anche in difesa&quot;]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/atalanta/2026/12/20-153452502/sarri_esalta_l_atalanta_non_era_semplice_rimontare_due_volte_poi_esalta_krstovic_/</link>
-            <guid isPermaLink="false">sn:cds:153452502</guid>
-            <pubDate>Sun, 20 Dec 2026 22:27:29 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/20/214158875-86fde1c4-9200-495f-8d3e-4ebd304c69ea.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/20/214158875-86fde1c4-9200-495f-8d3e-4ebd304c69ea.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/20/214158875-86fde1c4-9200-495f-8d3e-4ebd304c69ea.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il tecnico nerazzurro festeggia il gol del suo centravanti: &quot;E&#39; un diavolo, e aiuta anche in difesa&quot;]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[De Laurentiis conferma Allegri in diretta tv: cosa &egrave; successo durante l&#39;intervista con Diletta Leotta]]></title>
-            <description><![CDATA[Il post-partita di Atalanta-Napoli vede a sorpresa la telefonata con il presidente azzurro: &quot;A gennaio arriver&agrave; qualcuno, leveremo chi non funziona. Il tweet? Si legge da solo...&quot;]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/20-153451455/de_laurentiis_conferma_allegri_in_diretta_tv_cosa_successo_durante_l_intervista_con_diletta_leotta/</link>
-            <guid isPermaLink="false">sn:cds:153451455</guid>
-            <category><![CDATA[atalanta]]></category>
-            <category><![CDATA[napoli]]></category>
-            <category><![CDATA[Allegri]]></category>
-            <pubDate>Sun, 20 Dec 2026 22:14:34 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/20/222834148-5bbdf8c9-5da1-494c-91bc-b1ab03243b48.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/20/222834148-5bbdf8c9-5da1-494c-91bc-b1ab03243b48.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/20/222834148-5bbdf8c9-5da1-494c-91bc-b1ab03243b48.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il post-partita di Atalanta-Napoli vede a sorpresa la telefonata con il presidente azzurro: &quot;A gennaio arriver&agrave; qualcuno, leveremo chi non funziona. Il tweet? Si legge da solo...&quot;]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[De Laurentiis contro Marin e Lang: &quot;Ci hanno penalizzato, imparino a portare la maglia del Napoli&quot;]]></title>
-            <description><![CDATA[Il presidente durissimo contro due suoi giocatori dopo la sfida contro l&#39;Atalanta: &quot;Abbiamo giocato in 9 contro 13&quot;]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/20-153453069/de_laurentiis_contro_marin_e_lang_ci_hanno_penalizzato_imparino_a_portare_la_maglia_del_napoli/</link>
-            <guid isPermaLink="false">sn:cds:153453069</guid>
-            <category><![CDATA[Serie A]]></category>
-            <category><![CDATA[De Laurentiis]]></category>
-            <pubDate>Sun, 20 Dec 2026 22:06:38 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/20/223730413-86652d71-be50-4abb-ac50-b5ffcdbffddc.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/20/223730413-86652d71-be50-4abb-ac50-b5ffcdbffddc.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/20/223730413-86652d71-be50-4abb-ac50-b5ffcdbffddc.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il presidente durissimo contro due suoi giocatori dopo la sfida contro l&#39;Atalanta: &quot;Abbiamo giocato in 9 contro 13&quot;]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[De Rossi dopo il ko del Genoa con l&#39;Udinese: &quot;Potevamo e dovevamo fare di meglio&quot;]]></title>
-            <description><![CDATA[Il commento dell&#39;allenatore in seguito alla sconfitta del &quot;Ferraris&quot;: &quot;<em>C&#39;&egrave; da lavorare, ma anche da riposarsi&quot;</em>]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/genoa/2026/12/20-153447760/de_rossi_dopo_il_ko_del_genoa_con_l_udinese_potevamo_e_dovevamo_fare_di_meglio/</link>
-            <guid isPermaLink="false">sn:cds:153447760</guid>
-            <category><![CDATA[De Rossi]]></category>
-            <category><![CDATA[Genoa]]></category>
-            <pubDate>Sun, 20 Dec 2026 19:52:29 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/20/195118863-23720baa-388f-4541-a91f-d14aa2b80ab4.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/20/195118863-23720baa-388f-4541-a91f-d14aa2b80ab4.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>LAPRESSE</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/20/195118863-23720baa-388f-4541-a91f-d14aa2b80ab4.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il commento dell&#39;allenatore in seguito alla sconfitta del &quot;Ferraris&quot;: &quot;<em>C&#39;&egrave; da lavorare, ma anche da riposarsi&quot;</em>]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[<p>Manna risponde su Allegri e Ranieri. Poi sulle assenze di Rrahmani e De Bruyne: &quot;Chi non &egrave; al 100% votato alla causa...&quot;</p>
-
-<p>&nbsp;</p>
-]]></title>
-            <description><![CDATA[Il direttore sportivo del Napoli fa il punto su mercato e futuro a pochi minuti dall&#39;inizio della sfida con l&#39;Atalanta]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/20-153448348/manna_risponde_su_allegri_ranieri_e_su_rrahmani_e_de_bruyne_chi_non_al_100_votato_alla_causa_/</link>
-            <guid isPermaLink="false">sn:cds:153448348</guid>
-            <category><![CDATA[manna]]></category>
-            <category><![CDATA[napoli]]></category>
-            <category><![CDATA[Allegri]]></category>
-            <pubDate>Sun, 20 Dec 2026 19:38:31 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/20/193731330-8583e6f5-735f-4438-b46a-7e3079740d5f.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/20/193731330-8583e6f5-735f-4438-b46a-7e3079740d5f.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/20/193731330-8583e6f5-735f-4438-b46a-7e3079740d5f.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il direttore sportivo del Napoli fa il punto su mercato e futuro a pochi minuti dall&#39;inizio della sfida con l&#39;Atalanta]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[<p>Zarraga e Gueye lanciano l&#39;Udinese: De Rossi chiude il 2026 con un ko casalingo</p>
-
-<p>&nbsp;</p>
-]]></title>
-            <description><![CDATA[I friulani si impongono 2-0 e agganciano la Fiorentina in classifica. Decisivi i cambi di Zanetti]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/20-153445451/zarraga_e_gueye_lanciano_l_udinese_de_rossi_chiude_il_2026_con_un_ko_casalingo/</link>
-            <guid isPermaLink="false">sn:cds:153445451</guid>
-            <category><![CDATA[Genoa-Udinese]]></category>
-            <category><![CDATA[De Rossi]]></category>
-            <category><![CDATA[Zanetti]]></category>
-            <category><![CDATA[Serie A]]></category>
-            <pubDate>Sun, 20 Dec 2026 18:58:28 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/20/185708572-ab1e4a51-7375-4328-bbbb-26240a6cf906.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/20/185708572-ab1e4a51-7375-4328-bbbb-26240a6cf906.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>LAPRESSE</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/20/185708572-ab1e4a51-7375-4328-bbbb-26240a6cf906.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[I friulani si impongono 2-0 e agganciano la Fiorentina in classifica. Decisivi i cambi di Zanetti]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Napoli avanti due volte con Hojlund e McTominay, l&#39;Atalanta risponde con Kessie e Krstovic: &egrave; pari tra Allegri e Sarri<br />
-&nbsp;]]></title>
-            <description><![CDATA[Il 2026 della Serie A si chiude con il pareggio della New Balance Arena. La squadra campana resta al decimo posto in classifica]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/20-153447101/atalanta-napoli_diretta_serie_a_segui_la_sfida_tra_sarri_e_allegri_il_risultato_live/</link>
-            <guid isPermaLink="false">sn:cds:153447101</guid>
-            <category><![CDATA[liveblog]]></category>
-            <category><![CDATA[atalanta]]></category>
-            <category><![CDATA[napoli]]></category>
-            <category><![CDATA[Serie A]]></category>
-            <pubDate>Sun, 20 Dec 2026 18:28:46 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/20/214120349-eff96301-43b2-4e93-8405-812d74ce7514.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/20/214120349-eff96301-43b2-4e93-8405-812d74ce7514.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>ANSA</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/20/214120349-eff96301-43b2-4e93-8405-812d74ce7514.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il 2026 della Serie A si chiude con il pareggio della New Balance Arena. La squadra campana resta al decimo posto in classifica]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
     </channel>
 </rss>

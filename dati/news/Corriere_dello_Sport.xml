@@ -5,7 +5,25 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 23 Dec 2026 00:22:26 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 23 Dec 2026 06:58:11 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[La magia di Gattuso che non &egrave; solo un bravo Cristo tutto casa e lavoro]]></title>
+            <description><![CDATA[Leggi il commento sul trionfo dei biancocelesti a San Siro in Supercoppa italiana]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/23-153493166/la_magia_di_gattuso_che_non_solo_un_bravo_cristo_tutto_casa_e_lavoro/</link>
+            <guid isPermaLink="false">sn:cds:153493166</guid>
+            <category><![CDATA[Gattuso]]></category>
+            <category><![CDATA[Lazio]]></category>
+            <category><![CDATA[oggi]]></category>
+            <pubDate>Wed, 23 Dec 2026 06:47:02 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/23/062404759-5a996217-c941-46cd-9041-995b2c05e2a4.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/23/062404759-5a996217-c941-46cd-9041-995b2c05e2a4.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/23/062404759-5a996217-c941-46cd-9041-995b2c05e2a4.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Leggi il commento sul trionfo dei biancocelesti a San Siro in Supercoppa italiana]]></dcterms:alternative>
+            <dc:creator><![CDATA[Cristiano Gatti]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Quella battuta sui salmoni e sugli squali: il retroscena di Lotito svelato dopo Inter-Lazio]]></title>
             <description><![CDATA[Il presidente dei biancocelesti incontenibile dopo il successo sull&#39;Inter a San Siro: il retroscena svelato in diretta tv]]></description>
@@ -538,24 +556,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Finale in gara secca: a San Siro prima e la seconda campionato, in attesa dell&rsquo;incrocio del 6 gennaio all&rsquo;Olimpico. D&rsquo;ora in avanti i biancocelesti non potranno pi&ugrave; nascondersi &nbsp;]]></dcterms:alternative>
             <dc:creator><![CDATA[Fabrizio Patania]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Lotito sulla Supercoppa: &quot;Gli obiettivi non si annunciano, si raggiungono. Gattuso? Grande condottiero&quot;]]></title>
-            <description><![CDATA[Le parole del presidente biancoceleste alla vigilia della finalissima di San Siro contro l&#39;Inter: i dettagli]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/21-153469454/lotito_sulla_supercoppa_gli_obiettivi_non_si_annunciano_si_raggiungono_gattuso_grande_condottiero/</link>
-            <guid isPermaLink="false">sn:cds:153469454</guid>
-            <category><![CDATA[Lazio]]></category>
-            <category><![CDATA[Lotito]]></category>
-            <category><![CDATA[supercoppa italiana 2026]]></category>
-            <pubDate>Mon, 21 Dec 2026 20:01:09 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/21/193846413-b08e684c-f1e1-4999-9176-c99479e84b87.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/21/193846413-b08e684c-f1e1-4999-9176-c99479e84b87.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/21/193846413-b08e684c-f1e1-4999-9176-c99479e84b87.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Le parole del presidente biancoceleste alla vigilia della finalissima di San Siro contro l&#39;Inter: i dettagli]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
     </channel>
 </rss>

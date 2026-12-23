@@ -5,7 +5,63 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 23 Dec 2026 15:40:20 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 23 Dec 2026 21:15:10 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Roma, il lavoro dell&rsquo;EFC porta al contributo Fifa di 650mila euro]]></title>
+            <description><![CDATA[La societ&agrave; giallorossa &egrave; una delle cinque societ&agrave; di Serie A ad avere avuto accesso al fondo di solidariet&agrave; concesso dalla FIFA]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/23-153499814/roma_il_lavoro_dellefc_porta_al_contributo_fifa_di_650mila_euro/</link>
+            <guid isPermaLink="false">sn:cds:153499814</guid>
+            <category><![CDATA[Roma]]></category>
+            <category><![CDATA[efc]]></category>
+            <pubDate>Wed, 23 Dec 2026 18:32:09 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/28/095601204-4750be4a-3538-4f73-8b92-6a9fd4af22d2.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/28/095601204-4750be4a-3538-4f73-8b92-6a9fd4af22d2.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>Getty Images</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/28/095601204-4750be4a-3538-4f73-8b92-6a9fd4af22d2.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[La societ&agrave; giallorossa &egrave; una delle cinque societ&agrave; di Serie A ad avere avuto accesso al fondo di solidariet&agrave; concesso dalla FIFA]]></dcterms:alternative>
+            <dc:creator><![CDATA[Jacopo Aliprandi]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Diogo Leite, lacrime di gioia dopo il primo trofeo con la Lazio, conquistato da protagonista]]></title>
+            <description><![CDATA[A fine partita il difensore portoghese, tra i migliori in campo, si &egrave; sciolto in un pianto liberatorio sotto il settore dei tifosi biancocelesti: prestazione e numeri top]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/23-153498865/diogo_leite_lacrime_di_gioia_dopo_il_primo_trofeo_con_la_lazio_conquistato_da_protagonista/</link>
+            <guid isPermaLink="false">sn:cds:153498865</guid>
+            <category><![CDATA[Supercoppa]]></category>
+            <category><![CDATA[supercoppa italiana 2026]]></category>
+            <category><![CDATA[Inter-Lazio]]></category>
+            <category><![CDATA[Lazio]]></category>
+            <category><![CDATA[DIOGO LEITE]]></category>
+            <category><![CDATA[Gattuso]]></category>
+            <pubDate>Wed, 23 Dec 2026 16:32:18 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/23/161649899-124bc153-1d96-4001-926e-4017285211dd.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/23/161649899-124bc153-1d96-4001-926e-4017285211dd.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/23/161649899-124bc153-1d96-4001-926e-4017285211dd.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[A fine partita il difensore portoghese, tra i migliori in campo, si &egrave; sciolto in un pianto liberatorio sotto il settore dei tifosi biancocelesti: prestazione e numeri top]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Lotito netto sui tifosi: &ldquo;Non devo convincere nessuno a tornare allo stadio, parlano i risultati&rdquo;]]></title>
+            <description><![CDATA[Le parole del presidente della Lazio dopo la vittoria della Supercoppa: &quot;Mica obbligo le persone. Gli obiettivi non si annunciano, si raggiungono&quot;]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/23-153498977/lotito_netto_sui_tifosi_non_devo_convincere_nessuno_a_tornare_allo_stadio_parlano_i_risultati/</link>
+            <guid isPermaLink="false">sn:cds:153498977</guid>
+            <category><![CDATA[Lazio]]></category>
+            <category><![CDATA[Lotito]]></category>
+            <category><![CDATA[Serie A]]></category>
+            <pubDate>Wed, 23 Dec 2026 16:32:00 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/23/163157309-52a13611-cdb1-41c3-8cd5-14149ede3bb5.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/23/163157309-52a13611-cdb1-41c3-8cd5-14149ede3bb5.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/23/163157309-52a13611-cdb1-41c3-8cd5-14149ede3bb5.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Le parole del presidente della Lazio dopo la vittoria della Supercoppa: &quot;Mica obbligo le persone. Gli obiettivi non si annunciano, si raggiungono&quot;]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Super Lazio, in edicola un giornale da non perdere]]></title>
             <description><![CDATA[Per chi sta tornando da Milano, o per chi semplicemente vuole un ricordo, c&#39;&egrave; ancora la possibilit&agrave; di acquistare una copia da collezione]]></description>
@@ -498,60 +554,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Leggi il commento sul momento negativo della squadra di Vanoli e sulle dichiarazioni di Paratici nel dopo gara del Franchi]]></dcterms:alternative>
             <dc:creator><![CDATA[Alberto Polverosi]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[La Fiorentina con la stessa classifica dopo 130 milioni spesi: non &egrave; squadra]]></title>
-            <description><![CDATA[Troppe similitudini col 2025: a quattro mesi dal via i viola hanno appena tre punti in pi&ugrave; e i nuovi acquisti hanno reso meno del previsto]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/fiorentina/2026/12/22-153473782/la_fiorentina_con_la_stessa_classifica_dopo_130_milioni_spesi_non_squadra/</link>
-            <guid isPermaLink="false">sn:cds:153473782</guid>
-            <category><![CDATA[Fiorentina]]></category>
-            <category><![CDATA[Serie A]]></category>
-            <pubDate>Tue, 22 Dec 2026 08:20:11 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/22/082007640-dc20f68d-04ad-483c-8b9e-43ac2254d8c0.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/22/082007640-dc20f68d-04ad-483c-8b9e-43ac2254d8c0.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/22/082007640-dc20f68d-04ad-483c-8b9e-43ac2254d8c0.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Troppe similitudini col 2025: a quattro mesi dal via i viola hanno appena tre punti in pi&ugrave; e i nuovi acquisti hanno reso meno del previsto]]></dcterms:alternative>
-            <dc:creator><![CDATA[Francesco Gensini]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Rifondazione tecnica per il Napoli: De Laurentiis ora dovr&agrave; investire]]></title>
-            <description><![CDATA[Il presidente ha confermato Allegri e ora dovr&agrave; rigenerare la squadra e ristabilire la serenit&agrave; dopo quindici giorni di fuoco]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/22-153471813/rifondazione_tecnica_per_il_napoli_de_laurentiis_ora_dovr_investire/</link>
-            <guid isPermaLink="false">sn:cds:153471813</guid>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[napoli]]></category>
-            <pubDate>Tue, 22 Dec 2026 08:02:02 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/22/070722185-1b4990f4-4fb3-4024-b9f5-fb90a2e8e1f7.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/22/070722185-1b4990f4-4fb3-4024-b9f5-fb90a2e8e1f7.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>FOTO GIANLUCA MOSCA</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/22/070722185-1b4990f4-4fb3-4024-b9f5-fb90a2e8e1f7.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il presidente ha confermato Allegri e ora dovr&agrave; rigenerare la squadra e ristabilire la serenit&agrave; dopo quindici giorni di fuoco]]></dcterms:alternative>
-            <dc:creator><![CDATA[Fabio Mandarini]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Manna si muove per il mercato del Napoli: tre colpi e il rinnovo di McTominay]]></title>
-            <description><![CDATA[<p>Subito Andr&eacute; e Seba Esposito, pi&ugrave; il rientro di Rao. Piace Cacciamani, mentre Varela resta un obiettivo per l&rsquo;estate. Ma la questione del prolungamento&nbsp;dello scozzese &egrave; prioritaria</p>
-]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/22-153472693/manna_si_muove_per_il_mercato_del_napoli_tre_colpi_e_il_rinnovo_di_mctominay/</link>
-            <guid isPermaLink="false">sn:cds:153472693</guid>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[napoli]]></category>
-            <category><![CDATA[McTominay]]></category>
-            <pubDate>Tue, 22 Dec 2026 08:01:30 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/22/071325469-7ddcc52e-d4a5-4d8d-9f39-b884495f3c46.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/22/071325469-7ddcc52e-d4a5-4d8d-9f39-b884495f3c46.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>LAPRESSE</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/22/071325469-7ddcc52e-d4a5-4d8d-9f39-b884495f3c46.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[<p>Subito Andr&eacute; e Seba Esposito, pi&ugrave; il rientro di Rao. Piace Cacciamani, mentre Varela resta un obiettivo per l&rsquo;estate. Ma la questione del prolungamento&nbsp;dello scozzese &egrave; prioritaria</p>
-]]></dcterms:alternative>
-            <dc:creator><![CDATA[Fabio Mandarini]]></dc:creator>
         </item>
     </channel>
 </rss>

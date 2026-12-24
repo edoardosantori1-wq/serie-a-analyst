@@ -5,7 +5,25 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 23 Dec 2026 21:15:10 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 24 Dec 2026 02:23:10 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Mastantuono insoddisfatto, &egrave; tensione con la Fiorentina: futuro incerto]]></title>
+            <description><![CDATA[Il fantasista di propriet&agrave; del Real Madrid, partito dalla panchina nell&#39;ultimo match contro il Bologna, &egrave; insoddisfatto per il minutaggio accumulato in maglia viola]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/fiorentina/2026/12/23-153500982/mastantuono_insoddisfatto_tensione_con_la_fiorentina_futuro_incerto/</link>
+            <guid isPermaLink="false">sn:cds:153500982</guid>
+            <category><![CDATA[Mastantuono]]></category>
+            <category><![CDATA[Fiorentina]]></category>
+            <category><![CDATA[Real Madrid]]></category>
+            <pubDate>Wed, 23 Dec 2026 22:11:00 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/23/220430645-022a55a4-7d1e-45d4-95fb-b3ac8d1b20e2.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/23/220430645-022a55a4-7d1e-45d4-95fb-b3ac8d1b20e2.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>Getty Images</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/23/220430645-022a55a4-7d1e-45d4-95fb-b3ac8d1b20e2.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Il fantasista di propriet&agrave; del Real Madrid, partito dalla panchina nell&#39;ultimo match contro il Bologna, &egrave; insoddisfatto per il minutaggio accumulato in maglia viola]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Roma, il lavoro dell&rsquo;EFC porta al contributo Fifa di 650mila euro]]></title>
             <description><![CDATA[La societ&agrave; giallorossa &egrave; una delle cinque societ&agrave; di Serie A ad avere avuto accesso al fondo di solidariet&agrave; concesso dalla FIFA]]></description>
@@ -535,25 +553,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Leggi il commento su prossimo scontro diretto dello Stirpe, espugnato alla prima giornata dai bianconeri che puntano ora a recuperare terreno in zona Europa]]></dcterms:alternative>
             <dc:creator><![CDATA[Roberto Beccantini]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Fiorentina, al bar dello sport]]></title>
-            <description><![CDATA[Leggi il commento sul momento negativo della squadra di Vanoli e sulle dichiarazioni di Paratici nel dopo gara del Franchi]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/fiorentina/2026/12/22-153473784/fiorentina_al_bar_dello_sport/</link>
-            <guid isPermaLink="false">sn:cds:153473784</guid>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[Fiorentina]]></category>
-            <category><![CDATA[Paratici]]></category>
-            <category><![CDATA[vanoli]]></category>
-            <pubDate>Tue, 22 Dec 2026 08:23:39 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/22/082050633-93b5059c-c228-4788-89fc-4bd2198e006c.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/22/082050633-93b5059c-c228-4788-89fc-4bd2198e006c.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>LAPRESSE</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/22/082050633-93b5059c-c228-4788-89fc-4bd2198e006c.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Leggi il commento sul momento negativo della squadra di Vanoli e sulle dichiarazioni di Paratici nel dopo gara del Franchi]]></dcterms:alternative>
-            <dc:creator><![CDATA[Alberto Polverosi]]></dc:creator>
         </item>
     </channel>
 </rss>

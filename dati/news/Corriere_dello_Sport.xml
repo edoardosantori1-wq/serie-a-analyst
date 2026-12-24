@@ -5,7 +5,122 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Thu, 24 Dec 2026 02:23:10 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 24 Dec 2026 10:03:17 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Gattuso, un uomo che stravince]]></title>
+            <description><![CDATA[Leggi il commento sull&#39;allenatore della Lazio e sulle reazioni nel mondo Milan dopo la vittoria della Supercoppa a San Siro contro l&#39;Inter]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/24-153503884/gattuso_un_uomo_che_stravince/</link>
+            <guid isPermaLink="false">sn:cds:153503884</guid>
+            <category><![CDATA[oggi]]></category>
+            <category><![CDATA[Gattuso]]></category>
+            <category><![CDATA[Lazio]]></category>
+            <category><![CDATA[Milan]]></category>
+            <pubDate>Thu, 24 Dec 2026 08:44:04 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/24/084251589-be6b5759-c8a8-4f29-8647-dcb153db2324.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/084251589-be6b5759-c8a8-4f29-8647-dcb153db2324.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/084251589-be6b5759-c8a8-4f29-8647-dcb153db2324.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Leggi il commento sull&#39;allenatore della Lazio e sulle reazioni nel mondo Milan dopo la vittoria della Supercoppa a San Siro contro l&#39;Inter]]></dcterms:alternative>
+            <dc:creator><![CDATA[Franco Ordine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Raimondo, partita aperta: il Bologna vuole riportarlo a casa e chiede garanzie]]></title>
+            <description><![CDATA[L&rsquo;arrivo di Abraham a Frosinone cambia gli scenari: il club al lavoro per anticipare il suo rientro. A giugno torner&agrave; sicuramente per fine prestito ma non basta]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/bologna/2026/12/24-153503670/raimondo_partita_aperta_il_bologna_vuole_riportarlo_a_casa_e_chiede_garanzie/</link>
+            <guid isPermaLink="false">sn:cds:153503670</guid>
+            <category><![CDATA[oggi]]></category>
+            <category><![CDATA[Raimondo]]></category>
+            <category><![CDATA[Bologna]]></category>
+            <category><![CDATA[Frosinone]]></category>
+            <pubDate>Thu, 24 Dec 2026 08:21:06 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/24/082100551-8f267286-7f4a-403e-80fa-67429ff9372f.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/082100551-8f267286-7f4a-403e-80fa-67429ff9372f.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>Getty Images</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/082100551-8f267286-7f4a-403e-80fa-67429ff9372f.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[L&rsquo;arrivo di Abraham a Frosinone cambia gli scenari: il club al lavoro per anticipare il suo rientro. A giugno torner&agrave; sicuramente per fine prestito ma non basta]]></dcterms:alternative>
+            <dc:creator><![CDATA[Claudio Beneforti]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[L&#39;analisi della finale di Supercoppa: quei 9 metri concessi a Isaksen]]></title>
+            <description><![CDATA[Le scelte di Gattuso e il ruolo del danese per non cadere nella &quot;tonnara&quot; dell&#39;Inter di Chivu, che ha corso 6,8 chilometri in meno rispetto alla Lazio: i dettagli]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/24-153502920/l_analisi_della_finale_di_supercoppa_quei_9_metri_concessi_a_isaksen/</link>
+            <guid isPermaLink="false">sn:cds:153502920</guid>
+            <category><![CDATA[Lazio]]></category>
+            <category><![CDATA[Inter]]></category>
+            <category><![CDATA[Supercoppa]]></category>
+            <category><![CDATA[Isaksen]]></category>
+            <category><![CDATA[oggi]]></category>
+            <pubDate>Thu, 24 Dec 2026 07:29:17 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/24/072807520-f2601f93-947d-4d59-94c1-a242b9658177.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/072807520-f2601f93-947d-4d59-94c1-a242b9658177.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/072807520-f2601f93-947d-4d59-94c1-a242b9658177.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Le scelte di Gattuso e il ruolo del danese per non cadere nella &quot;tonnara&quot; dell&#39;Inter di Chivu, che ha corso 6,8 chilometri in meno rispetto alla Lazio: i dettagli]]></dcterms:alternative>
+            <dc:creator><![CDATA[Fabrizio Patania]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Con il ritorno di Yildiz ora Spalletti ha un top tris in attacco]]></title>
+            <description><![CDATA[Il tecnico aspetta il 2027 per puntare su un&rsquo;abbondanza mai goduta prima. Con il rientro del turco, Woltemade e Kolo, si preparano grandi prospettive]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/12/24-153502705/con_il_ritorno_di_yildiz_ora_spalletti_ha_un_top_tris_in_attacco/</link>
+            <guid isPermaLink="false">sn:cds:153502705</guid>
+            <category><![CDATA[oggi]]></category>
+            <category><![CDATA[juve]]></category>
+            <category><![CDATA[Yildiz]]></category>
+            <category><![CDATA[Spalletti]]></category>
+            <pubDate>Thu, 24 Dec 2026 07:03:57 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/24/065155924-d213bd20-614d-44b9-91ae-93cc2a000d4c.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/065155924-d213bd20-614d-44b9-91ae-93cc2a000d4c.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/065155924-d213bd20-614d-44b9-91ae-93cc2a000d4c.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Il tecnico aspetta il 2027 per puntare su un&rsquo;abbondanza mai goduta prima. Con il rientro del turco, Woltemade e Kolo, si preparano grandi prospettive]]></dcterms:alternative>
+            <dc:creator><![CDATA[Filippo Bonsignore]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Mastantuono adesso &egrave; diventato un caso: cosa pu&ograve; succedere a gennaio con la Fiorentina]]></title>
+            <description><![CDATA[Un altro temporale&nbsp;sui viola. Contattato il Real: a gennaio vertice per decidere cosa fare. Due panchine di fila e il ruolo: l&rsquo;argentino si lamenta]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/fiorentina/2026/12/24-153502202/mastantuono_adesso_diventato_un_caso_cosa_pu_succedere_a_gennaio_con_la_fiorentina/</link>
+            <guid isPermaLink="false">sn:cds:153502202</guid>
+            <category><![CDATA[oggi]]></category>
+            <category><![CDATA[Fiorentina]]></category>
+            <category><![CDATA[Mastantuono]]></category>
+            <pubDate>Thu, 24 Dec 2026 06:42:27 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/24/063510459-953bccf9-c5ea-49b2-a264-84879cac94cb.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/063510459-953bccf9-c5ea-49b2-a264-84879cac94cb.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/063510459-953bccf9-c5ea-49b2-a264-84879cac94cb.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Un altro temporale&nbsp;sui viola. Contattato il Real: a gennaio vertice per decidere cosa fare. Due panchine di fila e il ruolo: l&rsquo;argentino si lamenta]]></dcterms:alternative>
+            <dc:creator><![CDATA[Alessandro Di Nardo]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Hermoso ci mette la firma: il rinnovo con la Roma entro la fine dell&rsquo;anno]]></title>
+            <description><![CDATA[&Egrave; uno dei senatori dello spogliatoio e idolo dei tifosi: &egrave; pronto alla riscossa in campo gi&agrave; a Frosinone. Il club al lavoro anche per prolungare Ndicka, Soul&eacute; e Malen &nbsp;]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/24-153502107/hermoso_ci_mette_la_firma_il_rinnovo_con_la_roma_entro_la_fine_dellanno/</link>
+            <guid isPermaLink="false">sn:cds:153502107</guid>
+            <category><![CDATA[oggi]]></category>
+            <category><![CDATA[Roma]]></category>
+            <category><![CDATA[Hermoso]]></category>
+            <category><![CDATA[malen]]></category>
+            <category><![CDATA[rinnovi]]></category>
+            <pubDate>Thu, 24 Dec 2026 06:40:14 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/13/210254121-a9d71d75-69ca-4bc2-aa80-1ef8af8c1876.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/210254121-a9d71d75-69ca-4bc2-aa80-1ef8af8c1876.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>AS Roma via Getty Images</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/210254121-a9d71d75-69ca-4bc2-aa80-1ef8af8c1876.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[&Egrave; uno dei senatori dello spogliatoio e idolo dei tifosi: &egrave; pronto alla riscossa in campo gi&agrave; a Frosinone. Il club al lavoro anche per prolungare Ndicka, Soul&eacute; e Malen &nbsp;]]></dcterms:alternative>
+            <dc:creator><![CDATA[Jacopo Aliprandi]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Mastantuono insoddisfatto, &egrave; tensione con la Fiorentina: futuro incerto]]></title>
             <description><![CDATA[Il fantasista di propriet&agrave; del Real Madrid, partito dalla panchina nell&#39;ultimo match contro il Bologna, &egrave; insoddisfatto per il minutaggio accumulato in maglia viola]]></description>
@@ -443,116 +558,6 @@
             <dcterms:alternative><![CDATA[<p>L&#39;ex calciatore aveva 90 anni. Idolo dei tifosi rossobl&ugrave;, fu tra i protagonisti della storica scalata dalla Serie C alla Serie A negli anni Sessanta</p>
 ]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Serie A, cambiano date e orari di Fiorentina-Sassuolo e Genoa-Parma: il motivo]]></title>
-            <description><![CDATA[Ufficiale la decisione della Lega Calcio dopo la richiesta della questura di Genova in vista del weekend della 21esima giornata]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/22-153477148/serie_a_cambiano_date_e_orari_di_fiorentina-sassuolo_e_genoa-parma_il_motivo/</link>
-            <guid isPermaLink="false">sn:cds:153477148</guid>
-            <category><![CDATA[Serie A]]></category>
-            <category><![CDATA[Fiorentina-Sassuolo]]></category>
-            <category><![CDATA[Genoa-Parma]]></category>
-            <pubDate>Tue, 22 Dec 2026 11:42:42 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/22/113702841-619ca391-8555-4acb-b716-f8f9111ef017.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/22/113702841-619ca391-8555-4acb-b716-f8f9111ef017.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/22/113702841-619ca391-8555-4acb-b716-f8f9111ef017.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Ufficiale la decisione della Lega Calcio dopo la richiesta della questura di Genova in vista del weekend della 21esima giornata]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Berardi salta l&#39;Inter, Fiorentina senza Oulai per la Lazio: le decisioni del Giudice Sportivo]]></title>
-            <description><![CDATA[Un turno di stop anche a Juan Jesus, multato di 1.500 euro: sette club sanzionati, Lecce il pi&ugrave; colpito]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/22-153477017/berardi_salta_l_inter_fiorentina_senza_oulai_per_la_lazio_le_decisioni_del_giudice_sportivo/</link>
-            <guid isPermaLink="false">sn:cds:153477017</guid>
-            <category><![CDATA[Serie A]]></category>
-            <category><![CDATA[Berardi]]></category>
-            <category><![CDATA[Oulai]]></category>
-            <pubDate>Tue, 22 Dec 2026 11:33:57 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/22/113019171-5448e435-5716-475c-9683-680c63d86b59.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/22/113019171-5448e435-5716-475c-9683-680c63d86b59.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>BARTOLETTI</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/22/113019171-5448e435-5716-475c-9683-680c63d86b59.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Un turno di stop anche a Juan Jesus, multato di 1.500 euro: sette club sanzionati, Lecce il pi&ugrave; colpito]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Wesley brucia le tappe del recupero: &egrave; il regalo di Natale per la Roma e Gasperini]]></title>
-            <description><![CDATA[L&#39;esterno brasiliano vuole anticipare il rientro in campo e potrebbe essere a disposizione del tecnico gi&agrave; a Frosinone: i dettagli]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/22-153476126/wesley_brucia_le_tappe_del_recupero_il_regalo_di_natale_per_la_roma_e_gasperini/</link>
-            <guid isPermaLink="false">sn:cds:153476126</guid>
-            <category><![CDATA[Roma]]></category>
-            <category><![CDATA[Wesley]]></category>
-            <category><![CDATA[Gasperini]]></category>
-            <category><![CDATA[Frosinone]]></category>
-            <pubDate>Tue, 22 Dec 2026 10:35:16 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/22/103151019-944c0676-68be-4216-afc1-ff16ee672671.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/22/103151019-944c0676-68be-4216-afc1-ff16ee672671.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>AS Roma via Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/22/103151019-944c0676-68be-4216-afc1-ff16ee672671.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[L&#39;esterno brasiliano vuole anticipare il rientro in campo e potrebbe essere a disposizione del tecnico gi&agrave; a Frosinone: i dettagli]]></dcterms:alternative>
-            <dc:creator><![CDATA[Lorenzo Scalia]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Perch&eacute; la Supercoppa Italiana si gioca a San Siro e non a Riyadh?&nbsp;]]></title>
-            <description><![CDATA[Ecco i motivi che hanno spinto la Lega Serie A a scegliere il &quot;Meazza&quot; come stadio per la finale tra l&#39;Inter di Chivu e la Lazio di Gattuso]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/22-153475554/perch_la_supercoppa_italiana_si_gioca_a_san_siro_e_non_a_riyadh_/</link>
-            <guid isPermaLink="false">sn:cds:153475554</guid>
-            <category><![CDATA[Inter-Lazio]]></category>
-            <category><![CDATA[Supercoppa Italiana]]></category>
-            <category><![CDATA[San Siro]]></category>
-            <pubDate>Tue, 22 Dec 2026 10:06:18 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/22/094219504-45716c42-0414-4e2f-b33b-b2b0d428c16b.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/22/094219504-45716c42-0414-4e2f-b33b-b2b0d428c16b.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/22/094219504-45716c42-0414-4e2f-b33b-b2b0d428c16b.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Ecco i motivi che hanno spinto la Lega Serie A a scegliere il &quot;Meazza&quot; come stadio per la finale tra l&#39;Inter di Chivu e la Lazio di Gattuso]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[L&#39;ipocrisia&nbsp;dei leoni da tastiera che accusano&nbsp;Caqueret dopo il grave infortunio di Gila]]></title>
-            <description><![CDATA[Leggi il commento alle critiche subite dal giocatore del Como dopo il ko dello spagnolo]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/como/2026/12/22-153475563/l_ipocrisia_dei_leoni_da_tastiera_che_accusano_caqueret_dopo_il_grave_infortunio_di_gila/</link>
-            <guid isPermaLink="false">sn:cds:153475563</guid>
-            <category><![CDATA[oggi caqueret]]></category>
-            <pubDate>Tue, 22 Dec 2026 09:56:39 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/22/095612307-29f43aa7-8e42-4182-9fd7-71e1ccd99110.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/22/095612307-29f43aa7-8e42-4182-9fd7-71e1ccd99110.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>LAPRESSE</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/22/095612307-29f43aa7-8e42-4182-9fd7-71e1ccd99110.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Leggi il commento alle critiche subite dal giocatore del Como dopo il ko dello spagnolo]]></dcterms:alternative>
-            <dc:creator><![CDATA[ Luca Serafini ]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Frosinone-Roma &egrave; il treno della Juve]]></title>
-            <description><![CDATA[Leggi il commento su prossimo scontro diretto dello Stirpe, espugnato alla prima giornata dai bianconeri che puntano ora a recuperare terreno in zona Europa]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/22-153475447/frosinone-roma_il_treno_della_juve/</link>
-            <guid isPermaLink="false">sn:cds:153475447</guid>
-            <category><![CDATA[juve]]></category>
-            <category><![CDATA[Roma]]></category>
-            <category><![CDATA[Frosinone]]></category>
-            <category><![CDATA[Spalletti]]></category>
-            <category><![CDATA[alvini]]></category>
-            <category><![CDATA[Serie A]]></category>
-            <pubDate>Tue, 22 Dec 2026 09:45:53 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/22/094404314-5d59fe8d-7ae7-430b-bd38-2d0da900f4bc.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/22/094404314-5d59fe8d-7ae7-430b-bd38-2d0da900f4bc.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/22/094404314-5d59fe8d-7ae7-430b-bd38-2d0da900f4bc.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Leggi il commento su prossimo scontro diretto dello Stirpe, espugnato alla prima giornata dai bianconeri che puntano ora a recuperare terreno in zona Europa]]></dcterms:alternative>
-            <dc:creator><![CDATA[Roberto Beccantini]]></dc:creator>
         </item>
     </channel>
 </rss>

@@ -5,7 +5,82 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Thu, 24 Dec 2026 10:03:17 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 24 Dec 2026 17:31:41 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Il bellissimo Natale di Gattuso: dopo la Supercoppa, feste in famiglia a Marbella. E quella costola rotta...]]></title>
+            <description><![CDATA[L&#39;anno, iniziato malissimo con l&#39;eliminazione dal Mondiale, si &egrave; chiuso nel migliore dei modi con il trionfo di San Siro. Cronaca di un allenatore che ha stregato tutti e che il Guardian ha incoronato]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/24-153508536/il_bellissimo_natale_di_gattuso_dopo_la_supercoppa_il_natale_in_famiglia_a_marbella_e_quella_costola_rotta_/</link>
+            <guid isPermaLink="false">sn:cds:153508536</guid>
+            <category><![CDATA[Lazio]]></category>
+            <category><![CDATA[Gattuso]]></category>
+            <pubDate>Thu, 24 Dec 2026 16:07:46 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/24/153343761-14c04733-4325-4dfe-a965-f33424d3e476.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/153343761-14c04733-4325-4dfe-a965-f33424d3e476.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/153343761-14c04733-4325-4dfe-a965-f33424d3e476.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[L&#39;anno, iniziato malissimo con l&#39;eliminazione dal Mondiale, si &egrave; chiuso nel migliore dei modi con il trionfo di San Siro. Cronaca di un allenatore che ha stregato tutti e che il Guardian ha incoronato]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[De Laurentiis chiama ancora da Los Angeles e dice tutto sul Natale, il mercato del Napoli e Allegri. Poi la battuta sui colori sbiaditi della Lazio]]></title>
+            <description><![CDATA[Il presidente &egrave; intervenuto per fare gli auguri ai tifosi e rassicurarli: &quot;Abbiamo fatto degli errori, ma state tranquilli. Nei prossimi anni faremo delle belle cose&quot;]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/24-153507448/de_laurentiis_chiama_ancora_da_los_angeles_e_dice_tutto_sul_natale_il_mercato_del_napoli_e_allegri_poi_la_battuta_sui_colo/</link>
+            <guid isPermaLink="false">sn:cds:153507448</guid>
+            <category><![CDATA[napoli]]></category>
+            <category><![CDATA[De Laurentiis]]></category>
+            <pubDate>Thu, 24 Dec 2026 13:24:28 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/10/30/105215308-15e98f5a-a33f-4e45-8057-1ff5977f014c.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/10/30/105215308-15e98f5a-a33f-4e45-8057-1ff5977f014c.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/10/30/105215308-15e98f5a-a33f-4e45-8057-1ff5977f014c.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Il presidente &egrave; intervenuto per fare gli auguri ai tifosi e rassicurarli: &quot;Abbiamo fatto degli errori, ma state tranquilli. Nei prossimi anni faremo delle belle cose&quot;]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Malen e Kon&eacute; a Dubai tra calcio e tennis, Balerdi premiato dal sindaco in Argentina, Dybala che scherza sul suo funerale: perch&eacute; la Roma si &egrave; fermata una settimana]]></title>
+            <description><![CDATA[Gasperini ha scelto di regalare sette giorni ai giocatori per far smaltire le tossine fisiche e mentali degli ultimi mesi. Non tutti, per&ograve;, sono partiti]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/24-153507050/malen_e_kon_a_dubai_tra_calcio_e_tennis_balerdi_premiato_dal_sindaco_in_argentina_dybala_che_scherza_sul_suo_funerale_per/</link>
+            <guid isPermaLink="false">sn:cds:153507050</guid>
+            <category><![CDATA[Roma]]></category>
+            <category><![CDATA[Dybala]]></category>
+            <category><![CDATA[malen]]></category>
+            <category><![CDATA[Gasperini]]></category>
+            <pubDate>Thu, 24 Dec 2026 13:07:33 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/24/130625152-4f5d1e70-4375-4756-a043-858cfb0fdca6.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/130625152-4f5d1e70-4375-4756-a043-858cfb0fdca6.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/130625152-4f5d1e70-4375-4756-a043-858cfb0fdca6.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Gasperini ha scelto di regalare sette giorni ai giocatori per far smaltire le tossine fisiche e mentali degli ultimi mesi. Non tutti, per&ograve;, sono partiti]]></dcterms:alternative>
+            <dc:creator><![CDATA[Chiara Zucchelli]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[<p>&quot;Regalo Maalox ai romanisti&quot;, in Consiglio Regionale tiene banco la Supecoppa vinta dalla Lazio</p>
+]]></title>
+            <description><![CDATA[Il vicepresidente del Consiglio regionale celebra il successo della squadra di Gattuso tra sfott&ograve; ai colleghi di fede giallorossa e particolari regali di Natale]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/24-153505725/regalo_maalox_ai_romanisti_in_consiglio_regionale_tiene_banco_la_supecoppa_vinta_dalla_lazio/</link>
+            <guid isPermaLink="false">sn:cds:153505725</guid>
+            <category><![CDATA[derby]]></category>
+            <category><![CDATA[Lazio]]></category>
+            <category><![CDATA[Roma]]></category>
+            <category><![CDATA[cangemi]]></category>
+            <category><![CDATA[consiglio regionale del lazio]]></category>
+            <category><![CDATA[maalox]]></category>
+            <pubDate>Thu, 24 Dec 2026 10:29:21 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/24/102901781-4af890f5-668f-46dc-be24-eb45bd7667eb.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/102901781-4af890f5-668f-46dc-be24-eb45bd7667eb.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/102901781-4af890f5-668f-46dc-be24-eb45bd7667eb.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Il vicepresidente del Consiglio regionale celebra il successo della squadra di Gattuso tra sfott&ograve; ai colleghi di fede giallorossa e particolari regali di Natale]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Gattuso, un uomo che stravince]]></title>
             <description><![CDATA[Leggi il commento sull&#39;allenatore della Lazio e sulle reazioni nel mondo Milan dopo la vittoria della Supercoppa a San Siro contro l&#39;Inter]]></description>
@@ -482,81 +557,6 @@
             <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/22/164106260-eaafa564-fcff-4174-a6cc-ba76cbda6961.jpg">
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Le dichiarazioni della Joya, tornato in Argentina per le vacanze di Natale, sul proprio futuro]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[De Zerbi alla disperata ricerca di un attaccante: pronti 35 milioni per Varela]]></title>
-            <description><![CDATA[Il Tottenham non avrebbe problemi a colmare le richieste economiche del Monza]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/monza/2026/12/22-153480098/de_zerbi_alla_disperata_ricerca_di_un_attaccante_pronti_35_milioni_per_varela/</link>
-            <guid isPermaLink="false">sn:cds:153480098</guid>
-            <category><![CDATA[Tottenham]]></category>
-            <category><![CDATA[de zerbi]]></category>
-            <category><![CDATA[Varela]]></category>
-            <category><![CDATA[Premier]]></category>
-            <pubDate>Tue, 22 Dec 2026 16:29:07 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/22/151745929-58f0e79c-dcca-490c-81d8-90ade4e9f94c.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/22/151745929-58f0e79c-dcca-490c-81d8-90ade4e9f94c.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>LAPRESSE</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/22/151745929-58f0e79c-dcca-490c-81d8-90ade4e9f94c.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il Tottenham non avrebbe problemi a colmare le richieste economiche del Monza]]></dcterms:alternative>
-            <dc:creator><![CDATA[Michele Marchetti]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Il Monza adotta il &quot;cane salvezza&quot; di Frattesi: il post social con Varela protagonista]]></title>
-            <description><![CDATA[Dopo il &ldquo;cambio di obiettivo&rdquo; della Lazio, il tormentone social passa in casa brianzola: Pessina lo rilancia con una foto del bomber]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/monza/2026/12/22-153479901/il_monza_adotta_il_cane_salvezza_di_frattesi_il_post_social_con_varela_protagonista/</link>
-            <guid isPermaLink="false">sn:cds:153479901</guid>
-            <category><![CDATA[Monza]]></category>
-            <category><![CDATA[cane]]></category>
-            <category><![CDATA[Lazio]]></category>
-            <category><![CDATA[frattesi]]></category>
-            <pubDate>Tue, 22 Dec 2026 15:27:12 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/22/151632851-61a7c279-d42d-4cd4-972e-0d470155c9e8.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/22/151632851-61a7c279-d42d-4cd4-972e-0d470155c9e8.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/22/151632851-61a7c279-d42d-4cd4-972e-0d470155c9e8.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Dopo il &ldquo;cambio di obiettivo&rdquo; della Lazio, il tormentone social passa in casa brianzola: Pessina lo rilancia con una foto del bomber]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Supercoppa Italiana, il montepremi: quanto possono incassare Inter e Lazio]]></title>
-            <description><![CDATA[La competizione torna a disputarsi in Italia e gli incassi per le societ&agrave; ne risentono: il confronto con l&#39;edizione 2025]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/22-153478437/supercoppa_italiana_il_montepremi_quanto_possono_incassare_inter_e_lazio/</link>
-            <guid isPermaLink="false">sn:cds:153478437</guid>
-            <category><![CDATA[Supercoppa Italiana]]></category>
-            <category><![CDATA[Lazio]]></category>
-            <category><![CDATA[Inter]]></category>
-            <pubDate>Tue, 22 Dec 2026 13:13:47 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/22/130652940-2e465447-7647-45e8-8a42-9c3f642dad52.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/22/130652940-2e465447-7647-45e8-8a42-9c3f642dad52.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>LAPRESSE</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/22/130652940-2e465447-7647-45e8-8a42-9c3f642dad52.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[La competizione torna a disputarsi in Italia e gli incassi per le societ&agrave; ne risentono: il confronto con l&#39;edizione 2025]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Cagliari in lutto, &egrave; morto Tonino Congiu: fu l&#39;ultimo numero 11 prima di Gigi Riva]]></title>
-            <description><![CDATA[<p>L&#39;ex calciatore aveva 90 anni. Idolo dei tifosi rossobl&ugrave;, fu tra i protagonisti della storica scalata dalla Serie C alla Serie A negli anni Sessanta</p>
-]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/cagliari/2026/12/22-153477957/cagliari_in_lutto_morto_tonino_congiu_fu_l_ultimo_numero_11_prima_di_gigi_riva/</link>
-            <guid isPermaLink="false">sn:cds:153477957</guid>
-            <category><![CDATA[Cagliari]]></category>
-            <category><![CDATA[Congiu]]></category>
-            <pubDate>Tue, 22 Dec 2026 12:30:38 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/22/122227097-6632e14f-3b12-468a-96ce-d1f5f93ad90d.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/22/122227097-6632e14f-3b12-468a-96ce-d1f5f93ad90d.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Cagliari Calcio</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/22/122227097-6632e14f-3b12-468a-96ce-d1f5f93ad90d.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[<p>L&#39;ex calciatore aveva 90 anni. Idolo dei tifosi rossobl&ugrave;, fu tra i protagonisti della storica scalata dalla Serie C alla Serie A negli anni Sessanta</p>
-]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
     </channel>

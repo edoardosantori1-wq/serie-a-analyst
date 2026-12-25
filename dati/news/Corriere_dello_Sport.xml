@@ -5,7 +5,24 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 25 Dec 2026 17:34:04 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 25 Dec 2026 22:36:06 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Bonucci resta in Nazionale: la decisione dopo l&#39;idea Lecce]]></title>
+            <description><![CDATA[L&#39;ex difensore della Juve era tra i nomi in lista per la successione a Di Francesco, ma dopo i colloqui delle ultime ore ha deciso di continuare a lavorare al fianco di Mancini]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lecce/2026/12/25-153515181/bonucci_resta_in_nazionale_la_decisione_dopo_l_idea_lecce/</link>
+            <guid isPermaLink="false">sn:cds:153515181</guid>
+            <category><![CDATA[Bonucci]]></category>
+            <category><![CDATA[Lecce]]></category>
+            <pubDate>Fri, 25 Dec 2026 18:14:26 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/25/180627003-ece58700-b8ca-4fca-9f9a-34b14a660301.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/25/180627003-ece58700-b8ca-4fca-9f9a-34b14a660301.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/25/180627003-ece58700-b8ca-4fca-9f9a-34b14a660301.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[L&#39;ex difensore della Juve era tra i nomi in lista per la successione a Di Francesco, ma dopo i colloqui delle ultime ore ha deciso di continuare a lavorare al fianco di Mancini]]></dcterms:alternative>
+            <dc:creator><![CDATA[Daniele Liberati]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Marotta: &quot;Inter, piccola involuzione: non possiamo subire cos&igrave; tanti gol&quot;]]></title>
             <description><![CDATA[Il presidente nerazzurro: &quot;In difesa sono usciti tre giocatori come Acerbi, De Vrij e Darmian: &egrave; evidente che un contraccolpo ci poteva essere&quot;]]></description>
@@ -75,24 +92,6 @@
             <dc:creator><![CDATA[Filippo Bonsignore]]></dc:creator>
         </item>
         <item>
-            <title><![CDATA[Il Milan aspetta la mossa del Lecce per Tiago Gabriel. Ma ci sono alternative&hellip;]]></title>
-            <description><![CDATA[La volont&agrave; del giocatore sar&agrave; la chiave. In attesa del Lecce il club sonda anche Singo e Maxi Araju]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/milan/2026/12/25-153506619/il_milan_aspetta_la_mossa_del_lecce_per_tiago_gabriel_ma_ci_sono_alternative/</link>
-            <guid isPermaLink="false">sn:cds:153506619</guid>
-            <category><![CDATA[Tiago Gabriel]]></category>
-            <category><![CDATA[Lecce]]></category>
-            <category><![CDATA[Milan]]></category>
-            <pubDate>Fri, 25 Dec 2026 09:00:00 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/24/110953150-aeb1dea4-3d76-4909-b462-98c57d3dfba9.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/110953150-aeb1dea4-3d76-4909-b462-98c57d3dfba9.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>LAPRESSE</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/110953150-aeb1dea4-3d76-4909-b462-98c57d3dfba9.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[La volont&agrave; del giocatore sar&agrave; la chiave. In attesa del Lecce il club sonda anche Singo e Maxi Araju]]></dcterms:alternative>
-            <dc:creator><![CDATA[Antonio Vitiello]]></dc:creator>
-        </item>
-        <item>
             <title><![CDATA[&Egrave; una Lazio senza limiti: ecco perch&eacute; pu&ograve; reggere fino a maggio]]></title>
             <description><![CDATA[I biancocelesti di Gattuso corrono pi&ugrave; di tutti in Serie A e prepareranno 19 partite in 5 mesi, ma dopo Capodanno c&#39;&egrave; da superare un difficile trittico: tutti i dettagli]]></description>
             <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/25-153506618/una_lazio_senza_limiti_ecco_perch_pu_reggere_fino_a_maggio/</link>
@@ -110,6 +109,24 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[I biancocelesti di Gattuso corrono pi&ugrave; di tutti in Serie A e prepareranno 19 partite in 5 mesi, ma dopo Capodanno c&#39;&egrave; da superare un difficile trittico: tutti i dettagli]]></dcterms:alternative>
             <dc:creator><![CDATA[Fabrizio Patania]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Il Milan aspetta la mossa del Lecce per Tiago Gabriel. Ma ci sono alternative&hellip;]]></title>
+            <description><![CDATA[La volont&agrave; del giocatore sar&agrave; la chiave. In attesa del Lecce il club sonda anche Singo e Maxi Araju]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/milan/2026/12/25-153506619/il_milan_aspetta_la_mossa_del_lecce_per_tiago_gabriel_ma_ci_sono_alternative/</link>
+            <guid isPermaLink="false">sn:cds:153506619</guid>
+            <category><![CDATA[Tiago Gabriel]]></category>
+            <category><![CDATA[Lecce]]></category>
+            <category><![CDATA[Milan]]></category>
+            <pubDate>Fri, 25 Dec 2026 09:00:00 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/24/110953150-aeb1dea4-3d76-4909-b462-98c57d3dfba9.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/110953150-aeb1dea4-3d76-4909-b462-98c57d3dfba9.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/110953150-aeb1dea4-3d76-4909-b462-98c57d3dfba9.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[La volont&agrave; del giocatore sar&agrave; la chiave. In attesa del Lecce il club sonda anche Singo e Maxi Araju]]></dcterms:alternative>
+            <dc:creator><![CDATA[Antonio Vitiello]]></dc:creator>
         </item>
         <item>
             <title><![CDATA[Hojlund e l&rsquo;anno che verr&agrave;: al Napoli serve il suo finalizzatore. E gli ultimi segnali&hellip;]]></title>
@@ -534,24 +551,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Leggi il commento sul trionfo dei biancocelesti a San Siro in Supercoppa italiana]]></dcterms:alternative>
             <dc:creator><![CDATA[Cristiano Gatti]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Quella battuta sui salmoni e sugli squali: il retroscena di Lotito svelato dopo Inter-Lazio]]></title>
-            <description><![CDATA[Il presidente dei biancocelesti incontenibile dopo il successo sull&#39;Inter a San Siro: il retroscena svelato in diretta tv]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/22-153492850/lotito_show_dopo_il_trionfo_della_lazio_in_supercoppa_isaksen_e_provstgaard_da_salmoni_a_squali/</link>
-            <guid isPermaLink="false">sn:cds:153492850</guid>
-            <category><![CDATA[Lotito]]></category>
-            <category><![CDATA[Lazio]]></category>
-            <category><![CDATA[Supercoppa]]></category>
-            <pubDate>Tue, 22 Dec 2026 23:24:58 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/22/233014618-0a5ba6b0-c7e3-41e3-bb71-0b1748b7db5f.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/22/233014618-0a5ba6b0-c7e3-41e3-bb71-0b1748b7db5f.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/22/233014618-0a5ba6b0-c7e3-41e3-bb71-0b1748b7db5f.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il presidente dei biancocelesti incontenibile dopo il successo sull&#39;Inter a San Siro: il retroscena svelato in diretta tv]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
     </channel>
 </rss>

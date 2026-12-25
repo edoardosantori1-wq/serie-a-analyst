@@ -5,7 +5,80 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 25 Dec 2026 02:59:08 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 25 Dec 2026 10:10:01 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Il Milan aspetta la mossa del Lecce per Tiago Gabriel. Ma ci sono alternative&hellip;]]></title>
+            <description><![CDATA[La volont&agrave; del giocatore sar&agrave; la chiave. In attesa del Lecce il club sonda anche Singo e Maxi Araju]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/milan/2026/12/25-153506619/il_milan_aspetta_la_mossa_del_lecce_per_tiago_gabriel_ma_ci_sono_alternative/</link>
+            <guid isPermaLink="false">sn:cds:153506619</guid>
+            <category><![CDATA[Tiago Gabriel]]></category>
+            <category><![CDATA[Lecce]]></category>
+            <category><![CDATA[Milan]]></category>
+            <pubDate>Fri, 25 Dec 2026 09:00:00 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/24/110953150-aeb1dea4-3d76-4909-b462-98c57d3dfba9.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/110953150-aeb1dea4-3d76-4909-b462-98c57d3dfba9.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/110953150-aeb1dea4-3d76-4909-b462-98c57d3dfba9.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[La volont&agrave; del giocatore sar&agrave; la chiave. In attesa del Lecce il club sonda anche Singo e Maxi Araju]]></dcterms:alternative>
+            <dc:creator><![CDATA[Antonio Vitiello]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[&Egrave; una Lazio senza limiti: ecco perch&eacute; pu&ograve; reggere fino a maggio]]></title>
+            <description><![CDATA[I biancocelesti di Gattuso corrono pi&ugrave; di tutti in Serie A e prepareranno 19 partite in 5 mesi, ma dopo Capodanno c&#39;&egrave; da superare un difficile trittico: tutti i dettagli]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/25-153506618/una_lazio_senza_limiti_ecco_perch_pu_reggere_fino_a_maggio/</link>
+            <guid isPermaLink="false">sn:cds:153506618</guid>
+            <category><![CDATA[Lazio]]></category>
+            <category><![CDATA[Gattuso]]></category>
+            <category><![CDATA[Supercoppa]]></category>
+            <category><![CDATA[Serie A]]></category>
+            <pubDate>Fri, 25 Dec 2026 09:00:00 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/24/113613217-5f758484-1594-4026-b537-84d356c73267.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/113613217-5f758484-1594-4026-b537-84d356c73267.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/113613217-5f758484-1594-4026-b537-84d356c73267.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[I biancocelesti di Gattuso corrono pi&ugrave; di tutti in Serie A e prepareranno 19 partite in 5 mesi, ma dopo Capodanno c&#39;&egrave; da superare un difficile trittico: tutti i dettagli]]></dcterms:alternative>
+            <dc:creator><![CDATA[Fabrizio Patania]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Fattore Vicario per la Juve: 8 clean sheet e ora il riscatto]]></title>
+            <description><![CDATA[L&#39;ex Tottenham si &egrave; preso la porta bianconera con qualit&agrave;, carisima e personalit&agrave; ed &egrave; di fatto diventato un leader, in campo e nello spogliatoio]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/12/25-153507336/fattore_vicario_per_la_juve_8_clean_sheet_e_ora_il_riscatto/</link>
+            <guid isPermaLink="false">sn:cds:153507336</guid>
+            <category><![CDATA[vicario]]></category>
+            <category><![CDATA[juve]]></category>
+            <category><![CDATA[oggi]]></category>
+            <pubDate>Fri, 25 Dec 2026 09:00:00 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/24/125927482-9c070ae8-98ac-414f-b9a2-869d4895bcdc.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/125927482-9c070ae8-98ac-414f-b9a2-869d4895bcdc.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>Juventus FC via Getty Images</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/125927482-9c070ae8-98ac-414f-b9a2-869d4895bcdc.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[L&#39;ex Tottenham si &egrave; preso la porta bianconera con qualit&agrave;, carisima e personalit&agrave; ed &egrave; di fatto diventato un leader, in campo e nello spogliatoio]]></dcterms:alternative>
+            <dc:creator><![CDATA[Filippo Bonsignore]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Hojlund e l&rsquo;anno che verr&agrave;: al Napoli serve il suo finalizzatore. E gli ultimi segnali&hellip;]]></title>
+            <description><![CDATA[L&#39;attaccante danese sta migliorando in fase realizzativa: un segnale confortante per Allegri]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/25-153507437/hojlund_e_lanno_che_verr_al_napoli_serve_il_suo_finalizzatore_e_gli_ultimi_segnali/</link>
+            <guid isPermaLink="false">sn:cds:153507437</guid>
+            <category><![CDATA[Hojlund]]></category>
+            <category><![CDATA[napoli]]></category>
+            <category><![CDATA[Allegri]]></category>
+            <pubDate>Fri, 25 Dec 2026 07:00:00 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/24/131748226-46a9f90d-2436-489e-aeef-3641cc029067.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/131748226-46a9f90d-2436-489e-aeef-3641cc029067.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/131748226-46a9f90d-2436-489e-aeef-3641cc029067.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[L&#39;attaccante danese sta migliorando in fase realizzativa: un segnale confortante per Allegri]]></dcterms:alternative>
+            <dc:creator><![CDATA[Davide Palliggiano]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Il bellissimo Natale di Gattuso: dopo la Supercoppa, feste in famiglia a Marbella. E quella costola rotta...]]></title>
             <description><![CDATA[L&#39;anno, iniziato malissimo con l&#39;eliminazione dal Mondiale, si &egrave; chiuso nel migliore dei modi con il trionfo di San Siro. Cronaca di un allenatore che ha stregato tutti e che il Guardian ha incoronato]]></description>
@@ -481,82 +554,6 @@
             <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/22/222505131-7b3ba9cd-9d29-405b-85be-e4e0543029c1.jpeg">
             </media:thumbnail>
             <dcterms:alternative><![CDATA[L&#39;ausilio tecnologico indossato dal presidente della Lazio, in campo per festeggiare la vittoria della Supercoppa, non &egrave; passato inosservato]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Gattuso emozionato e insaziabile dopo il trionfo in Supercoppa: &quot;Ora godiamocela, ma poi...&quot;]]></title>
-            <description><![CDATA[Il tecnico biancoceleste commenta a caldo la finale di Supercoppa, vinta dai biancocelesti grazie ad una doppietta di Isaksen]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/22-153483930/gattuso_esulta_e_guarda_gi_avanti_godiamocela_ma_c_ancora_tanto_da_fare/</link>
-            <guid isPermaLink="false">sn:cds:153483930</guid>
-            <category><![CDATA[supercoppa italiana 2026]]></category>
-            <category><![CDATA[Supercoppa]]></category>
-            <category><![CDATA[Inter]]></category>
-            <category><![CDATA[Lazio]]></category>
-            <category><![CDATA[Gattuso]]></category>
-            <pubDate>Tue, 22 Dec 2026 22:21:08 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/22/223537182-b906d200-6320-4aa0-a398-8b9a21e442c6.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/22/223537182-b906d200-6320-4aa0-a398-8b9a21e442c6.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/22/223537182-b906d200-6320-4aa0-a398-8b9a21e442c6.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il tecnico biancoceleste commenta a caldo la finale di Supercoppa, vinta dai biancocelesti grazie ad una doppietta di Isaksen]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[I tifosi della Fiorentina sono stufi, il durissimo comunicato della Fiesole contro club e squadra: &quot;Non meritiamo tutto questo&quot;]]></title>
-            <description><![CDATA[I supporters viola attaccano la gestione di Commisso per questa nuova stagione di sofferenza: contestazione in citt&agrave; a Capodanno]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/fiorentina/2026/12/22-153487121/i_tifosi_della_fiorentina_sono_stufi_il_durissimo_comunicato_della_fiesole_contro_club_e_squadra_non_meritiamo_tutto_questo/</link>
-            <guid isPermaLink="false">sn:cds:153487121</guid>
-            <category><![CDATA[Fiorentina]]></category>
-            <category><![CDATA[Fiesole]]></category>
-            <category><![CDATA[tifosi]]></category>
-            <category><![CDATA[Commisso]]></category>
-            <pubDate>Tue, 22 Dec 2026 21:25:27 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/22/211110464-9605d232-0a91-4cdd-8cd1-0944c443a6d1.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/22/211110464-9605d232-0a91-4cdd-8cd1-0944c443a6d1.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>LAPRESSE</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/22/211110464-9605d232-0a91-4cdd-8cd1-0944c443a6d1.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[I supporters viola attaccano la gestione di Commisso per questa nuova stagione di sofferenza: contestazione in citt&agrave; a Capodanno]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[L&#39;obiettivo di Carnevali: &quot;Mi auguro una Juve migliore nel 2027&quot;]]></title>
-            <description><![CDATA[L&#39;auspicio dell&#39;ad bianconero, intercettato fuori&nbsp;dagli uffici della Lega Serie A, &egrave; quello di migliorare il cammino fatto quest&#39;anno]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/12/22-153481438/l_obiettivo_di_carnevali_mi_auguro_una_juve_migliore_nel_2027/</link>
-            <guid isPermaLink="false">sn:cds:153481438</guid>
-            <category><![CDATA[Carnevali]]></category>
-            <category><![CDATA[Juventus]]></category>
-            <pubDate>Tue, 22 Dec 2026 17:02:43 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/22/165853058-6bcd9a2a-f4dc-4bbb-b29c-5b321b91f0a3.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/22/165853058-6bcd9a2a-f4dc-4bbb-b29c-5b321b91f0a3.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>LAPRESSE</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/22/165853058-6bcd9a2a-f4dc-4bbb-b29c-5b321b91f0a3.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[L&#39;auspicio dell&#39;ad bianconero, intercettato fuori&nbsp;dagli uffici della Lega Serie A, &egrave; quello di migliorare il cammino fatto quest&#39;anno]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[<p>La promessa di Dybala: &quot;A Roma sono felice. Io al Boca? &Egrave; solo gossip, con Paredes parliamo di altro&quot;</p>
-]]></title>
-            <description><![CDATA[Le dichiarazioni della Joya, tornato in Argentina per le vacanze di Natale, sul proprio futuro]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/22-153481903/la_promessa_di_dybala_a_roma_sono_felice_io_al_boca_solo_gossip_con_paredes_parliamo_di_altro/</link>
-            <guid isPermaLink="false">sn:cds:153481903</guid>
-            <category><![CDATA[Dybala]]></category>
-            <category><![CDATA[Roma]]></category>
-            <category><![CDATA[Boca Juniors]]></category>
-            <category><![CDATA[Paredes]]></category>
-            <pubDate>Tue, 22 Dec 2026 16:41:21 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/22/164106260-eaafa564-fcff-4174-a6cc-ba76cbda6961.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/22/164106260-eaafa564-fcff-4174-a6cc-ba76cbda6961.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/22/164106260-eaafa564-fcff-4174-a6cc-ba76cbda6961.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Le dichiarazioni della Joya, tornato in Argentina per le vacanze di Natale, sul proprio futuro]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
     </channel>

@@ -5,7 +5,75 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 25 Dec 2026 10:10:01 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 25 Dec 2026 17:34:04 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Marotta: &quot;Inter, piccola involuzione: non possiamo subire cos&igrave; tanti gol&quot;]]></title>
+            <description><![CDATA[Il presidente nerazzurro: &quot;In difesa sono usciti tre giocatori come Acerbi, De Vrij e Darmian: &egrave; evidente che un contraccolpo ci poteva essere&quot;]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/inter/2026/12/25-153514818/marotta_inter_piccola_involuzione_non_possiamo_subire_cos_tanti_gol/</link>
+            <guid isPermaLink="false">sn:cds:153514818</guid>
+            <category><![CDATA[Marotta]]></category>
+            <category><![CDATA[Inter]]></category>
+            <pubDate>Fri, 25 Dec 2026 17:24:34 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/25/171737727-97bb6dc3-eed5-431f-a067-ddcf3f75d1f5.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/25/171737727-97bb6dc3-eed5-431f-a067-ddcf3f75d1f5.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/25/171737727-97bb6dc3-eed5-431f-a067-ddcf3f75d1f5.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Il presidente nerazzurro: &quot;In difesa sono usciti tre giocatori come Acerbi, De Vrij e Darmian: &egrave; evidente che un contraccolpo ci poteva essere&quot;]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Chivu non trova la vera Inter: sempre gli stessi errori e la squadra non riesce a compensare]]></title>
+            <description><![CDATA[I difetti sono gli stessi dall&rsquo;inizio della stagione: la sosta provvidenziale per ricompattare il gruppo, prima che sia troppo tardi]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/inter/2026/12/25-153506729/chivu_non_trova_la_vera_inter_sempre_gli_stessi_errori_e_la_squadra_non_riesce_a_compensare/</link>
+            <guid isPermaLink="false">sn:cds:153506729</guid>
+            <pubDate>Fri, 25 Dec 2026 17:00:00 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/24/111739304-016c89d3-1983-4b1a-b2c0-913aa1af2ad9.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/111739304-016c89d3-1983-4b1a-b2c0-913aa1af2ad9.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/111739304-016c89d3-1983-4b1a-b2c0-913aa1af2ad9.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[I difetti sono gli stessi dall&rsquo;inizio della stagione: la sosta provvidenziale per ricompattare il gruppo, prima che sia troppo tardi]]></dcterms:alternative>
+            <dc:creator><![CDATA[Pietro Guadagno]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[La strategia del Bologna sul mercato: in pole Delorge. Tahirovic per il centrocampo]]></title>
+            <description><![CDATA[La priorit&agrave; del club &egrave; mettere a disposizione di Palladino un&#39;alternativa pronta a Ferguson e Pobega]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/bologna/2026/12/25-153506933/la_strategia_del_bologna_sul_mercato_in_pole_delorge_tahirovic_per_il_centrocampo/</link>
+            <guid isPermaLink="false">sn:cds:153506933</guid>
+            <category><![CDATA[Bologna]]></category>
+            <category><![CDATA[Delorge]]></category>
+            <category><![CDATA[Tahirovic]]></category>
+            <pubDate>Fri, 25 Dec 2026 16:00:00 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/24/121438019-4b03a01d-ed7b-4c8f-8de1-6d7b0a3110ac.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/121438019-4b03a01d-ed7b-4c8f-8de1-6d7b0a3110ac.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>EPA</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/121438019-4b03a01d-ed7b-4c8f-8de1-6d7b0a3110ac.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[La priorit&agrave; del club &egrave; mettere a disposizione di Palladino un&#39;alternativa pronta a Ferguson e Pobega]]></dcterms:alternative>
+            <dc:creator><![CDATA[Dario Cervellati]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Fattore Vicario per la Juve: 8 clean sheet e ora il riscatto]]></title>
+            <description><![CDATA[L&#39;ex Tottenham si &egrave; preso la porta bianconera con qualit&agrave;, carisima e personalit&agrave; ed &egrave; di fatto diventato un leader, in campo e nello spogliatoio]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/12/25-153507336/fattore_vicario_per_la_juve_8_clean_sheet_e_ora_il_riscatto/</link>
+            <guid isPermaLink="false">sn:cds:153507336</guid>
+            <category><![CDATA[vicario]]></category>
+            <category><![CDATA[juve]]></category>
+            <category><![CDATA[oggi]]></category>
+            <pubDate>Fri, 25 Dec 2026 09:00:00 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/24/125927482-9c070ae8-98ac-414f-b9a2-869d4895bcdc.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/125927482-9c070ae8-98ac-414f-b9a2-869d4895bcdc.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>Juventus FC via Getty Images</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/125927482-9c070ae8-98ac-414f-b9a2-869d4895bcdc.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[L&#39;ex Tottenham si &egrave; preso la porta bianconera con qualit&agrave;, carisima e personalit&agrave; ed &egrave; di fatto diventato un leader, in campo e nello spogliatoio]]></dcterms:alternative>
+            <dc:creator><![CDATA[Filippo Bonsignore]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Il Milan aspetta la mossa del Lecce per Tiago Gabriel. Ma ci sono alternative&hellip;]]></title>
             <description><![CDATA[La volont&agrave; del giocatore sar&agrave; la chiave. In attesa del Lecce il club sonda anche Singo e Maxi Araju]]></description>
@@ -42,24 +110,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[I biancocelesti di Gattuso corrono pi&ugrave; di tutti in Serie A e prepareranno 19 partite in 5 mesi, ma dopo Capodanno c&#39;&egrave; da superare un difficile trittico: tutti i dettagli]]></dcterms:alternative>
             <dc:creator><![CDATA[Fabrizio Patania]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Fattore Vicario per la Juve: 8 clean sheet e ora il riscatto]]></title>
-            <description><![CDATA[L&#39;ex Tottenham si &egrave; preso la porta bianconera con qualit&agrave;, carisima e personalit&agrave; ed &egrave; di fatto diventato un leader, in campo e nello spogliatoio]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/12/25-153507336/fattore_vicario_per_la_juve_8_clean_sheet_e_ora_il_riscatto/</link>
-            <guid isPermaLink="false">sn:cds:153507336</guid>
-            <category><![CDATA[vicario]]></category>
-            <category><![CDATA[juve]]></category>
-            <category><![CDATA[oggi]]></category>
-            <pubDate>Fri, 25 Dec 2026 09:00:00 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/24/125927482-9c070ae8-98ac-414f-b9a2-869d4895bcdc.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/125927482-9c070ae8-98ac-414f-b9a2-869d4895bcdc.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Juventus FC via Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/125927482-9c070ae8-98ac-414f-b9a2-869d4895bcdc.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[L&#39;ex Tottenham si &egrave; preso la porta bianconera con qualit&agrave;, carisima e personalit&agrave; ed &egrave; di fatto diventato un leader, in campo e nello spogliatoio]]></dcterms:alternative>
-            <dc:creator><![CDATA[Filippo Bonsignore]]></dc:creator>
         </item>
         <item>
             <title><![CDATA[Hojlund e l&rsquo;anno che verr&agrave;: al Napoli serve il suo finalizzatore. E gli ultimi segnali&hellip;]]></title>
@@ -501,59 +551,6 @@
             <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/22/233014618-0a5ba6b0-c7e3-41e3-bb71-0b1748b7db5f.jpg">
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Il presidente dei biancocelesti incontenibile dopo il successo sull&#39;Inter a San Siro: il retroscena svelato in diretta tv]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Chivu &egrave; sconsolato dopo la sconfitta con la Lazio: &quot;Campo disastroso, non cambia nulla in chiave scudetto&quot;]]></title>
-            <description><![CDATA[L&#39;analisi postpartita del tecnico dell&#39;Inter a margine del ko in Supercoppa a San Siro contro i biancocelesti di Gattuso]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/inter/2026/12/22-153484585/chivu_sconsolato_dopo_la_sconfitta_con_la_lazio_campo_disastroso_non_cambia_nulla_in_chiave_scudetto/</link>
-            <guid isPermaLink="false">sn:cds:153484585</guid>
-            <category><![CDATA[Chivu]]></category>
-            <category><![CDATA[Supercoppa]]></category>
-            <category><![CDATA[Inter-Lazio]]></category>
-            <pubDate>Tue, 22 Dec 2026 23:12:55 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/22/230126244-0f248f47-0a31-465f-af6f-5a3f17408ca8.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/22/230126244-0f248f47-0a31-465f-af6f-5a3f17408ca8.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/22/230126244-0f248f47-0a31-465f-af6f-5a3f17408ca8.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[L&#39;analisi postpartita del tecnico dell&#39;Inter a margine del ko in Supercoppa a San Siro contro i biancocelesti di Gattuso]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[&quot;Cristo &egrave; il Re&quot;, prima l&#39;inchino poi le braccia al cielo: cosa vuol dire l&#39;esultanza di Isaksen]]></title>
-            <description><![CDATA[L&#39;attaccante danese &egrave; stato il grande protagonista del trionfo della Lazio in Supercoppa contro l&#39;Inter]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/22-153490974/cristo_il_re_prima_l_inchino_poi_le_braccia_al_cielo_cosa_vuol_dire_l_esultanza_di_isaksen/</link>
-            <guid isPermaLink="false">sn:cds:153490974</guid>
-            <category><![CDATA[Isaksen]]></category>
-            <category><![CDATA[Lazio]]></category>
-            <pubDate>Tue, 22 Dec 2026 22:54:26 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/22/224112435-5d2e0e27-f9e5-4e43-95e4-ba5d2e17d12c.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/22/224112435-5d2e0e27-f9e5-4e43-95e4-ba5d2e17d12c.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/22/224112435-5d2e0e27-f9e5-4e43-95e4-ba5d2e17d12c.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[L&#39;attaccante danese &egrave; stato il grande protagonista del trionfo della Lazio in Supercoppa contro l&#39;Inter]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Perch&eacute; Lotito &egrave; sceso in campo con la RefCam? La spiegazione della telecamera sul volto arriva dai social]]></title>
-            <description><![CDATA[L&#39;ausilio tecnologico indossato dal presidente della Lazio, in campo per festeggiare la vittoria della Supercoppa, non &egrave; passato inosservato]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/22-153490482/perch_lotito_sceso_in_campo_con_la_refcam_la_spiegazione_della_telecamera_sul_volto_arriva_dai_social/</link>
-            <guid isPermaLink="false">sn:cds:153490482</guid>
-            <category><![CDATA[Lotito]]></category>
-            <category><![CDATA[Lazio]]></category>
-            <category><![CDATA[Supercoppa]]></category>
-            <pubDate>Tue, 22 Dec 2026 22:35:53 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/22/222505131-7b3ba9cd-9d29-405b-85be-e4e0543029c1.jpeg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/22/222505131-7b3ba9cd-9d29-405b-85be-e4e0543029c1.jpeg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/22/222505131-7b3ba9cd-9d29-405b-85be-e4e0543029c1.jpeg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[L&#39;ausilio tecnologico indossato dal presidente della Lazio, in campo per festeggiare la vittoria della Supercoppa, non &egrave; passato inosservato]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
     </channel>

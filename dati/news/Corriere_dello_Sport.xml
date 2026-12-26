@@ -5,10 +5,50 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 26 Dec 2026 16:14:19 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 26 Dec 2026 20:47:50 GMT</lastBuildDate>
         <item>
-            <title><![CDATA[Calabro &egrave; il nuovo allenatore del Lecce: tutti i dettagli del contratto]]></title>
-            <description><![CDATA[Il tecnico salentino, esonerato dal Padova a fine novembre, &egrave; il prescelto per prendere il posto di Di Francesco]]></description>
+            <title><![CDATA[Chi &egrave; Calabro, il nuovo allenatore del Lecce: dalla fede in padre Pio a quella tesi su Antonio Conte]]></title>
+            <description><![CDATA[Il 50enne tecnico salentino, un mese dopo l&#39;esonero di Padova, &egrave; pronto a debuttare su una panchina di Serie A: tutti i dettagli]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lecce/2026/12/26-153526673/chi_calabro_il_nuovo_allenatore_del_lecce_dalla_fede_in_padre_pio_a_quella_tesi_su_antonio_conte/</link>
+            <guid isPermaLink="false">sn:cds:153526673</guid>
+            <category><![CDATA[Lecce]]></category>
+            <category><![CDATA[Calabrò]]></category>
+            <category><![CDATA[Serie A]]></category>
+            <category><![CDATA[trinchera]]></category>
+            <category><![CDATA[Conte]]></category>
+            <category><![CDATA[Padre Pio]]></category>
+            <pubDate>Sat, 26 Dec 2026 19:24:56 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/26/192318604-56856e99-d174-4bda-b27d-00df8a551aea.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/26/192318604-56856e99-d174-4bda-b27d-00df8a551aea.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/26/192318604-56856e99-d174-4bda-b27d-00df8a551aea.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Il 50enne tecnico salentino, un mese dopo l&#39;esonero di Padova, &egrave; pronto a debuttare su una panchina di Serie A: tutti i dettagli]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[<p>Dybala saluta il 2026: &quot;Roma, avrei voluto dare di pi&ugrave;&quot;. Poi l&#39;augurio per l&#39;anno nuovo</p>
+]]></title>
+            <description><![CDATA[La Joya traccia il bilancio dell&#39;anno sui social: la qualificazione in Champions tra le gioie pi&ugrave; grandi, ma resta il rammarico per il rendimento personale: cosa ha scritto]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/26-153525379/dybala_saluta_il_2026_roma_avrei_voluto_dare_di_pi_poi_l_augurio_per_l_anno_nuovo/</link>
+            <guid isPermaLink="false">sn:cds:153525379</guid>
+            <category><![CDATA[Roma]]></category>
+            <category><![CDATA[Dybala]]></category>
+            <pubDate>Sat, 26 Dec 2026 17:54:37 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/26/174643737-78c71b27-d855-46a6-8942-9f7951cc2830.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/26/174643737-78c71b27-d855-46a6-8942-9f7951cc2830.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/26/174643737-78c71b27-d855-46a6-8942-9f7951cc2830.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[La Joya traccia il bilancio dell&#39;anno sui social: la qualificazione in Champions tra le gioie pi&ugrave; grandi, ma resta il rammarico per il rendimento personale: cosa ha scritto]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[<p>Calabro nuovo allenatore del Lecce: &egrave; ufficiale. Tutti i dettagli del contratto</p>
+]]></title>
+            <description><![CDATA[Il tecnico salentino, esonerato dal Padova a fine novembre, prende il posto di Di Francesco: il comunicato]]></description>
             <link>https://www.corrieredellosport.it/news/calcio/serie-a/lecce/2026/12/26-153521928/calabro_il_nuovo_allenatore_del_lecce_tutti_i_dettagli_del_contratto/</link>
             <guid isPermaLink="false">sn:cds:153521928</guid>
             <category><![CDATA[Calabrò]]></category>
@@ -21,7 +61,7 @@
             </media:content>
             <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/26/132058865-6884d363-c087-444f-ad0d-28524853af2e.jpg">
             </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il tecnico salentino, esonerato dal Padova a fine novembre, &egrave; il prescelto per prendere il posto di Di Francesco]]></dcterms:alternative>
+            <dcterms:alternative><![CDATA[Il tecnico salentino, esonerato dal Padova a fine novembre, prende il posto di Di Francesco: il comunicato]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
         <item>
@@ -256,24 +296,6 @@
             <dc:creator><![CDATA[Dario Cervellati]]></dc:creator>
         </item>
         <item>
-            <title><![CDATA[Fattore Vicario per la Juve: 8 clean sheet e ora il riscatto]]></title>
-            <description><![CDATA[L&#39;ex Tottenham si &egrave; preso la porta bianconera con qualit&agrave;, carisima e personalit&agrave; ed &egrave; di fatto diventato un leader, in campo e nello spogliatoio]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/12/25-153507336/fattore_vicario_per_la_juve_8_clean_sheet_e_ora_il_riscatto/</link>
-            <guid isPermaLink="false">sn:cds:153507336</guid>
-            <category><![CDATA[vicario]]></category>
-            <category><![CDATA[juve]]></category>
-            <category><![CDATA[oggi]]></category>
-            <pubDate>Fri, 25 Dec 2026 09:00:00 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/24/125927482-9c070ae8-98ac-414f-b9a2-869d4895bcdc.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/125927482-9c070ae8-98ac-414f-b9a2-869d4895bcdc.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Juventus FC via Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/125927482-9c070ae8-98ac-414f-b9a2-869d4895bcdc.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[L&#39;ex Tottenham si &egrave; preso la porta bianconera con qualit&agrave;, carisima e personalit&agrave; ed &egrave; di fatto diventato un leader, in campo e nello spogliatoio]]></dcterms:alternative>
-            <dc:creator><![CDATA[Filippo Bonsignore]]></dc:creator>
-        </item>
-        <item>
             <title><![CDATA[Il Milan aspetta la mossa del Lecce per Tiago Gabriel. Ma ci sono alternative&hellip;]]></title>
             <description><![CDATA[La volont&agrave; del giocatore sar&agrave; la chiave. In attesa del Lecce il club sonda anche Singo e Maxi Araju]]></description>
             <link>https://www.corrieredellosport.it/news/calcio/serie-a/milan/2026/12/25-153506619/il_milan_aspetta_la_mossa_del_lecce_per_tiago_gabriel_ma_ci_sono_alternative/</link>
@@ -309,6 +331,24 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[I biancocelesti di Gattuso corrono pi&ugrave; di tutti in Serie A e prepareranno 19 partite in 5 mesi, ma dopo Capodanno c&#39;&egrave; da superare un difficile trittico: tutti i dettagli]]></dcterms:alternative>
             <dc:creator><![CDATA[Fabrizio Patania]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Fattore Vicario per la Juve: 8 clean sheet e ora il riscatto]]></title>
+            <description><![CDATA[L&#39;ex Tottenham si &egrave; preso la porta bianconera con qualit&agrave;, carisima e personalit&agrave; ed &egrave; di fatto diventato un leader, in campo e nello spogliatoio]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/12/25-153507336/fattore_vicario_per_la_juve_8_clean_sheet_e_ora_il_riscatto/</link>
+            <guid isPermaLink="false">sn:cds:153507336</guid>
+            <category><![CDATA[vicario]]></category>
+            <category><![CDATA[juve]]></category>
+            <category><![CDATA[oggi]]></category>
+            <pubDate>Fri, 25 Dec 2026 09:00:00 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/24/125927482-9c070ae8-98ac-414f-b9a2-869d4895bcdc.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/125927482-9c070ae8-98ac-414f-b9a2-869d4895bcdc.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>Juventus FC via Getty Images</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/125927482-9c070ae8-98ac-414f-b9a2-869d4895bcdc.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[L&#39;ex Tottenham si &egrave; preso la porta bianconera con qualit&agrave;, carisima e personalit&agrave; ed &egrave; di fatto diventato un leader, in campo e nello spogliatoio]]></dcterms:alternative>
+            <dc:creator><![CDATA[Filippo Bonsignore]]></dc:creator>
         </item>
         <item>
             <title><![CDATA[Hojlund e l&rsquo;anno che verr&agrave;: al Napoli serve il suo finalizzatore. E gli ultimi segnali&hellip;]]></title>
@@ -516,41 +556,6 @@
             <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/210254121-a9d71d75-69ca-4bc2-aa80-1ef8af8c1876.jpg">
             </media:thumbnail>
             <dcterms:alternative><![CDATA[&Egrave; uno dei senatori dello spogliatoio e idolo dei tifosi: &egrave; pronto alla riscossa in campo gi&agrave; a Frosinone. Il club al lavoro anche per prolungare Ndicka, Soul&eacute; e Malen &nbsp;]]></dcterms:alternative>
-            <dc:creator><![CDATA[Jacopo Aliprandi]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Mastantuono insoddisfatto, &egrave; tensione con la Fiorentina: futuro incerto]]></title>
-            <description><![CDATA[Il fantasista di propriet&agrave; del Real Madrid, partito dalla panchina nell&#39;ultimo match contro il Bologna, &egrave; insoddisfatto per il minutaggio accumulato in maglia viola]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/fiorentina/2026/12/23-153500982/mastantuono_insoddisfatto_tensione_con_la_fiorentina_futuro_incerto/</link>
-            <guid isPermaLink="false">sn:cds:153500982</guid>
-            <category><![CDATA[Mastantuono]]></category>
-            <category><![CDATA[Fiorentina]]></category>
-            <category><![CDATA[Real Madrid]]></category>
-            <pubDate>Wed, 23 Dec 2026 22:11:00 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/23/220430645-022a55a4-7d1e-45d4-95fb-b3ac8d1b20e2.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/23/220430645-022a55a4-7d1e-45d4-95fb-b3ac8d1b20e2.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/23/220430645-022a55a4-7d1e-45d4-95fb-b3ac8d1b20e2.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il fantasista di propriet&agrave; del Real Madrid, partito dalla panchina nell&#39;ultimo match contro il Bologna, &egrave; insoddisfatto per il minutaggio accumulato in maglia viola]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Roma, il lavoro dell&rsquo;EFC porta al contributo Fifa di 650mila euro]]></title>
-            <description><![CDATA[La societ&agrave; giallorossa &egrave; una delle cinque societ&agrave; di Serie A ad avere avuto accesso al fondo di solidariet&agrave; concesso dalla FIFA]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/23-153499814/roma_il_lavoro_dellefc_porta_al_contributo_fifa_di_650mila_euro/</link>
-            <guid isPermaLink="false">sn:cds:153499814</guid>
-            <category><![CDATA[Roma]]></category>
-            <category><![CDATA[efc]]></category>
-            <pubDate>Wed, 23 Dec 2026 18:32:09 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/11/28/095601204-4750be4a-3538-4f73-8b92-6a9fd4af22d2.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/11/28/095601204-4750be4a-3538-4f73-8b92-6a9fd4af22d2.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/11/28/095601204-4750be4a-3538-4f73-8b92-6a9fd4af22d2.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[La societ&agrave; giallorossa &egrave; una delle cinque societ&agrave; di Serie A ad avere avuto accesso al fondo di solidariet&agrave; concesso dalla FIFA]]></dcterms:alternative>
             <dc:creator><![CDATA[Jacopo Aliprandi]]></dc:creator>
         </item>
     </channel>

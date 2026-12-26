@@ -5,7 +5,42 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 26 Dec 2026 09:44:16 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 26 Dec 2026 16:14:19 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Calabro &egrave; il nuovo allenatore del Lecce: tutti i dettagli del contratto]]></title>
+            <description><![CDATA[Il tecnico salentino, esonerato dal Padova a fine novembre, &egrave; il prescelto per prendere il posto di Di Francesco]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lecce/2026/12/26-153521928/calabro_il_nuovo_allenatore_del_lecce_tutti_i_dettagli_del_contratto/</link>
+            <guid isPermaLink="false">sn:cds:153521928</guid>
+            <category><![CDATA[Calabrò]]></category>
+            <category><![CDATA[Lecce]]></category>
+            <category><![CDATA[Serie A]]></category>
+            <pubDate>Sat, 26 Dec 2026 13:21:39 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/26/132058865-6884d363-c087-444f-ad0d-28524853af2e.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/26/132058865-6884d363-c087-444f-ad0d-28524853af2e.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/26/132058865-6884d363-c087-444f-ad0d-28524853af2e.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Il tecnico salentino, esonerato dal Padova a fine novembre, &egrave; il prescelto per prendere il posto di Di Francesco]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Dove vogliono vivere De Bruyne e la moglie dopo Napoli: il Limburgo tra natura, borghi e tanta privacy]]></title>
+            <description><![CDATA[Il belga &egrave; pronto a lasciare l&#39;Italia per tornare a casa. E non &egrave; solo una questione di calcio]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/26-153518732/dove_vogliono_vivere_de_bruyne_e_la_moglie_dopo_napoli_il_limburgo_tra_natura_borghi_e_tanta_privacy/</link>
+            <guid isPermaLink="false">sn:cds:153518732</guid>
+            <category><![CDATA[DeBruyne]]></category>
+            <category><![CDATA[napoli]]></category>
+            <pubDate>Sat, 26 Dec 2026 09:44:30 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/26/093819154-3717b464-13a5-4e72-b634-10043fa38a55.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/26/093819154-3717b464-13a5-4e72-b634-10043fa38a55.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/26/093819154-3717b464-13a5-4e72-b634-10043fa38a55.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Il belga &egrave; pronto a lasciare l&#39;Italia per tornare a casa. E non &egrave; solo una questione di calcio]]></dcterms:alternative>
+            <dc:creator><![CDATA[Chiara Zucchelli]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Marotta e la frecciata a Scaroni dopo le elezioni Figc: &quot;Avevamo un accordo, poi...&quot;]]></title>
             <description><![CDATA[Le dichiarazioni rilasciate dal numero uno dell&#39;Inter alla fine dell&#39;anno solare, tra bilanci e prospettive: tra i nodi da sciogliere anche il rinnovo di Calhanoglu]]></description>
@@ -78,45 +113,6 @@
             <dc:creator><![CDATA[Lorenzo Scalia]]></dc:creator>
         </item>
         <item>
-            <title><![CDATA[Leite, Belahyane e Floriani: da sottovalutati a protagonisti, i nuovi eroi della Lazio]]></title>
-            <description><![CDATA[La squadra contestata in estate ha cambiato volto con Gattuso: difesa da 10 milioni, Provstgaard titolare fisso e tanti riscatti]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/26-153507655/leite_belahyane_e_floriani_da_sottovalutati_a_protagonisti_i_nuovi_eroi_della_lazio/</link>
-            <guid isPermaLink="false">sn:cds:153507655</guid>
-            <category><![CDATA[Lazio]]></category>
-            <category><![CDATA[Leite]]></category>
-            <category><![CDATA[Belahyane]]></category>
-            <category><![CDATA[floriani]]></category>
-            <category><![CDATA[Gattuso]]></category>
-            <pubDate>Sat, 26 Dec 2026 07:00:00 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/24/143857588-080ed7ff-f3b3-437b-bc59-0890ea37f80a.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/143857588-080ed7ff-f3b3-437b-bc59-0890ea37f80a.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/143857588-080ed7ff-f3b3-437b-bc59-0890ea37f80a.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[La squadra contestata in estate ha cambiato volto con Gattuso: difesa da 10 milioni, Provstgaard titolare fisso e tanti riscatti]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Cardinale, la rivoluzione del Milan in sette mesi]]></title>
-            <description><![CDATA[Dopo la Champions sfumata via Furlani, Tare, Moncada e Allegri: Amorim in panchina, Calvelli amministratore delegato e Kr&ouml;sche a capo dell&#39;area sportiva]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/milan/2026/12/26-153507760/cardinale_la_rivoluzione_del_milan_in_sette_mesi/</link>
-            <guid isPermaLink="false">sn:cds:153507760</guid>
-            <category><![CDATA[Milan]]></category>
-            <category><![CDATA[cardinale]]></category>
-            <category><![CDATA[Serie A]]></category>
-            <category><![CDATA[oggi]]></category>
-            <pubDate>Sat, 26 Dec 2026 07:00:00 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/24/153642024-8349cda6-dedb-4ad4-ab2a-11e95c0466ee.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/153642024-8349cda6-dedb-4ad4-ab2a-11e95c0466ee.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>AC Milan via Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/153642024-8349cda6-dedb-4ad4-ab2a-11e95c0466ee.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Dopo la Champions sfumata via Furlani, Tare, Moncada e Allegri: Amorim in panchina, Calvelli amministratore delegato e Kr&ouml;sche a capo dell&#39;area sportiva]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
             <title><![CDATA[Pellegrini c&rsquo;&egrave;: ora la rincorsa al Centenario&nbsp;]]></title>
             <description><![CDATA[Il centrocampista ha finalmente recuperato dalla lesione e vuole giocare. Gli obiettivi: campo e rinnovo &nbsp;&nbsp;]]></description>
             <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/26-153507436/pellegrini_c_ora_la_rincorsa_al_centenario/</link>
@@ -151,6 +147,45 @@
             <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/145416535-1836c663-ef3a-48e7-bfd7-5534a9aa5035.jpg">
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Guaio muscolare alla coscia sinistra per l&#39;esterno nerazzurro in Supercoppa, controlli alla ripresa degli allenamenti. Carlos Augusto punta il Sassuolo, cautela con Calhanoglu]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Cardinale, la rivoluzione del Milan in sette mesi]]></title>
+            <description><![CDATA[Dopo la Champions sfumata via Furlani, Tare, Moncada e Allegri: Amorim in panchina, Calvelli amministratore delegato e Kr&ouml;sche a capo dell&#39;area sportiva]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/milan/2026/12/26-153507760/cardinale_la_rivoluzione_del_milan_in_sette_mesi/</link>
+            <guid isPermaLink="false">sn:cds:153507760</guid>
+            <category><![CDATA[Milan]]></category>
+            <category><![CDATA[cardinale]]></category>
+            <category><![CDATA[Serie A]]></category>
+            <category><![CDATA[oggi]]></category>
+            <pubDate>Sat, 26 Dec 2026 07:00:00 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/24/153642024-8349cda6-dedb-4ad4-ab2a-11e95c0466ee.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/153642024-8349cda6-dedb-4ad4-ab2a-11e95c0466ee.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>AC Milan via Getty Images</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/153642024-8349cda6-dedb-4ad4-ab2a-11e95c0466ee.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Dopo la Champions sfumata via Furlani, Tare, Moncada e Allegri: Amorim in panchina, Calvelli amministratore delegato e Kr&ouml;sche a capo dell&#39;area sportiva]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Leite, Belahyane e Floriani: da sottovalutati a protagonisti, i nuovi eroi della Lazio]]></title>
+            <description><![CDATA[La squadra contestata in estate ha cambiato volto con Gattuso: difesa da 10 milioni, Provstgaard titolare fisso e tanti riscatti]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/26-153507655/leite_belahyane_e_floriani_da_sottovalutati_a_protagonisti_i_nuovi_eroi_della_lazio/</link>
+            <guid isPermaLink="false">sn:cds:153507655</guid>
+            <category><![CDATA[Lazio]]></category>
+            <category><![CDATA[Leite]]></category>
+            <category><![CDATA[Belahyane]]></category>
+            <category><![CDATA[floriani]]></category>
+            <category><![CDATA[Gattuso]]></category>
+            <pubDate>Sat, 26 Dec 2026 07:00:00 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/24/143857588-080ed7ff-f3b3-437b-bc59-0890ea37f80a.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/143857588-080ed7ff-f3b3-437b-bc59-0890ea37f80a.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/143857588-080ed7ff-f3b3-437b-bc59-0890ea37f80a.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[La squadra contestata in estate ha cambiato volto con Gattuso: difesa da 10 milioni, Provstgaard titolare fisso e tanti riscatti]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
         <item>
@@ -517,45 +552,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[La societ&agrave; giallorossa &egrave; una delle cinque societ&agrave; di Serie A ad avere avuto accesso al fondo di solidariet&agrave; concesso dalla FIFA]]></dcterms:alternative>
             <dc:creator><![CDATA[Jacopo Aliprandi]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Diogo Leite, lacrime di gioia dopo il primo trofeo con la Lazio, conquistato da protagonista]]></title>
-            <description><![CDATA[A fine partita il difensore portoghese, tra i migliori in campo, si &egrave; sciolto in un pianto liberatorio sotto il settore dei tifosi biancocelesti: prestazione e numeri top]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/23-153498865/diogo_leite_lacrime_di_gioia_dopo_il_primo_trofeo_con_la_lazio_conquistato_da_protagonista/</link>
-            <guid isPermaLink="false">sn:cds:153498865</guid>
-            <category><![CDATA[Supercoppa]]></category>
-            <category><![CDATA[supercoppa italiana 2026]]></category>
-            <category><![CDATA[Inter-Lazio]]></category>
-            <category><![CDATA[Lazio]]></category>
-            <category><![CDATA[DIOGO LEITE]]></category>
-            <category><![CDATA[Gattuso]]></category>
-            <pubDate>Wed, 23 Dec 2026 16:32:18 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/23/161649899-124bc153-1d96-4001-926e-4017285211dd.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/23/161649899-124bc153-1d96-4001-926e-4017285211dd.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>LAPRESSE</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/23/161649899-124bc153-1d96-4001-926e-4017285211dd.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[A fine partita il difensore portoghese, tra i migliori in campo, si &egrave; sciolto in un pianto liberatorio sotto il settore dei tifosi biancocelesti: prestazione e numeri top]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Lotito netto sui tifosi: &ldquo;Non devo convincere nessuno a tornare allo stadio, parlano i risultati&rdquo;]]></title>
-            <description><![CDATA[Le parole del presidente della Lazio dopo la vittoria della Supercoppa: &quot;Mica obbligo le persone. Gli obiettivi non si annunciano, si raggiungono&quot;]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/23-153498977/lotito_netto_sui_tifosi_non_devo_convincere_nessuno_a_tornare_allo_stadio_parlano_i_risultati/</link>
-            <guid isPermaLink="false">sn:cds:153498977</guid>
-            <category><![CDATA[Lazio]]></category>
-            <category><![CDATA[Lotito]]></category>
-            <category><![CDATA[Serie A]]></category>
-            <pubDate>Wed, 23 Dec 2026 16:32:00 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/23/163157309-52a13611-cdb1-41c3-8cd5-14149ede3bb5.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/23/163157309-52a13611-cdb1-41c3-8cd5-14149ede3bb5.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/23/163157309-52a13611-cdb1-41c3-8cd5-14149ede3bb5.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Le parole del presidente della Lazio dopo la vittoria della Supercoppa: &quot;Mica obbligo le persone. Gli obiettivi non si annunciano, si raggiungono&quot;]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
     </channel>
 </rss>

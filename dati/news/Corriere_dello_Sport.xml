@@ -5,7 +5,98 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 27 Dec 2026 07:03:09 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 27 Dec 2026 14:19:12 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Mancini sicuro: &quot;Estevao perfetto per Gasperini&quot;. Poi analizza il momento della Roma&nbsp;]]></title>
+            <description><![CDATA[Il grande ex brasiliano: &quot;Gasperini e Dybala faranno uscire la squadra &nbsp;dalla crisi, ma non mi &egrave; piaciuto l&rsquo;atteggiamento nel derby&quot;]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/27-153532601/mancini_sicuro_estevao_perfetto_per_gasperini_poi_analizza_il_momento_della_roma/</link>
+            <guid isPermaLink="false">sn:cds:153532601</guid>
+            <category><![CDATA[Mancini]]></category>
+            <category><![CDATA[Roma]]></category>
+            <pubDate>Sun, 27 Dec 2026 09:15:10 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/27/085323011-00264968-9bfc-413c-b7cd-78420d98eb61.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/27/085323011-00264968-9bfc-413c-b7cd-78420d98eb61.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>ANSA</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/27/085323011-00264968-9bfc-413c-b7cd-78420d98eb61.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Il grande ex brasiliano: &quot;Gasperini e Dybala faranno uscire la squadra &nbsp;dalla crisi, ma non mi &egrave; piaciuto l&rsquo;atteggiamento nel derby&quot;]]></dcterms:alternative>
+            <dc:creator><![CDATA[Jacopo Aliprandi ]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[La prima crisi di identit&agrave; dell&rsquo;Inter]]></title>
+            <description><![CDATA[La squadra di Chivu sembra smarrita. Manca quella marcia in pi&ugrave;]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/inter/2026/12/27-153531947/la_prima_crisi_di_identit_dellinter/</link>
+            <guid isPermaLink="false">sn:cds:153531947</guid>
+            <category><![CDATA[Inter]]></category>
+            <category><![CDATA[oggi]]></category>
+            <category><![CDATA[Serie A]]></category>
+            <pubDate>Sun, 27 Dec 2026 08:32:54 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/27/083128436-373b9368-d458-4c9a-8a90-0db5775e1489.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/27/083128436-373b9368-d458-4c9a-8a90-0db5775e1489.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/27/083128436-373b9368-d458-4c9a-8a90-0db5775e1489.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[La squadra di Chivu sembra smarrita. Manca quella marcia in pi&ugrave;]]></dcterms:alternative>
+            <dc:creator><![CDATA[Massimiliano Gallo]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Paletti Uefa per la Juve: Zhegrova apre la lista degli esuberi]]></title>
+            <description><![CDATA[Conto economico e lista Europa League.&nbsp;Il club bianconero ha due buoni motivi per cedere: il punto]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/12/27-153531750/paletti_uefa_per_la_juve_zhegrova_apre_la_lista_degli_esuberi/</link>
+            <guid isPermaLink="false">sn:cds:153531750</guid>
+            <category><![CDATA[oggi]]></category>
+            <category><![CDATA[juve]]></category>
+            <category><![CDATA[Zhegrova]]></category>
+            <pubDate>Sun, 27 Dec 2026 08:28:33 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/27/082822801-5146233a-955c-4b1e-ba70-3fa5f12b1f0b.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/27/082822801-5146233a-955c-4b1e-ba70-3fa5f12b1f0b.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>Juventus FC via Getty Images</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/27/082822801-5146233a-955c-4b1e-ba70-3fa5f12b1f0b.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Conto economico e lista Europa League.&nbsp;Il club bianconero ha due buoni motivi per cedere: il punto]]></dcterms:alternative>
+            <dc:creator><![CDATA[Fabrizio Patania]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Elezioni Figc: Marotta irritato con Scaroni&nbsp;]]></title>
+            <description><![CDATA[Proseguono le scintille dopo le elezioni: la polemica si sposta sull&#39;asse Inter-Milan&nbsp;]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/27-153531566/elezioni_figc_marotta_irritato_con_scaroni/</link>
+            <guid isPermaLink="false">sn:cds:153531566</guid>
+            <category><![CDATA[Marotta]]></category>
+            <category><![CDATA[Scaroni]]></category>
+            <category><![CDATA[Milan]]></category>
+            <category><![CDATA[Inter]]></category>
+            <category><![CDATA[figc]]></category>
+            <pubDate>Sun, 27 Dec 2026 08:27:05 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/27/082150283-0d173755-b260-4dd3-b990-51ec387bb771.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/27/082150283-0d173755-b260-4dd3-b990-51ec387bb771.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LaPresse</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/27/082150283-0d173755-b260-4dd3-b990-51ec387bb771.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Proseguono le scintille dopo le elezioni: la polemica si sposta sull&#39;asse Inter-Milan&nbsp;]]></dcterms:alternative>
+            <dc:creator><![CDATA[Giorgio Coluccia ]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Troppi gol subiti: Chivu sta studiando la soluzione]]></title>
+            <description><![CDATA[Dalla ripresa con il Sassuolo otto partite in 28 giorni: Akanji, Bastoni e Carlos il trio per ripartire]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/inter/2026/12/27-153531558/troppi_gol_subiti_chivu_sta_studiando_la_soluzione/</link>
+            <guid isPermaLink="false">sn:cds:153531558</guid>
+            <category><![CDATA[oggi]]></category>
+            <category><![CDATA[Inter]]></category>
+            <category><![CDATA[Chivu]]></category>
+            <pubDate>Sun, 27 Dec 2026 08:17:54 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/27/081429926-9e87e7e5-527a-4a3b-a269-db87467a6677.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/27/081429926-9e87e7e5-527a-4a3b-a269-db87467a6677.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/27/081429926-9e87e7e5-527a-4a3b-a269-db87467a6677.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Dalla ripresa con il Sassuolo otto partite in 28 giorni: Akanji, Bastoni e Carlos il trio per ripartire]]></dcterms:alternative>
+            <dc:creator><![CDATA[Giorgio Coluccia]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Chi &egrave; Calabro, il nuovo allenatore del Lecce: dalla fede in padre Pio a quella tesi su Antonio Conte]]></title>
             <description><![CDATA[Il 50enne tecnico salentino, un mese dopo l&#39;esonero di Padova, &egrave; pronto a debuttare su una panchina di Serie A: tutti i dettagli]]></description>
@@ -153,6 +244,43 @@
             <dc:creator><![CDATA[Lorenzo Scalia]]></dc:creator>
         </item>
         <item>
+            <title><![CDATA[Pellegrini c&rsquo;&egrave;: ora la rincorsa al Centenario&nbsp;]]></title>
+            <description><![CDATA[Il centrocampista ha finalmente recuperato dalla lesione e vuole giocare. Gli obiettivi: campo e rinnovo &nbsp;&nbsp;]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/26-153507436/pellegrini_c_ora_la_rincorsa_al_centenario/</link>
+            <guid isPermaLink="false">sn:cds:153507436</guid>
+            <category><![CDATA[oggi]]></category>
+            <category><![CDATA[Pellegrini]]></category>
+            <category><![CDATA[Roma]]></category>
+            <pubDate>Sat, 26 Dec 2026 07:00:00 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/10/03/060626174-f51b25ab-1a71-430a-baca-96c2abc59550.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/10/03/060626174-f51b25ab-1a71-430a-baca-96c2abc59550.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>AS Roma via Getty Images</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/10/03/060626174-f51b25ab-1a71-430a-baca-96c2abc59550.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Il centrocampista ha finalmente recuperato dalla lesione e vuole giocare. Gli obiettivi: campo e rinnovo &nbsp;&nbsp;]]></dcterms:alternative>
+            <dc:creator><![CDATA[Jacopo Aliprandi ]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Ansia Dimarco: il 28 il verdetto. L&rsquo;Inter ha i big da gestire]]></title>
+            <description><![CDATA[Guaio muscolare alla coscia sinistra per l&#39;esterno nerazzurro in Supercoppa, controlli alla ripresa degli allenamenti. Carlos Augusto punta il Sassuolo, cautela con Calhanoglu]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/inter/2026/12/26-153507950/ansia_dimarco_il_28_il_verdetto_linter_ha_i_big_da_gestire/</link>
+            <guid isPermaLink="false">sn:cds:153507950</guid>
+            <category><![CDATA[Inter]]></category>
+            <category><![CDATA[Dimarco]]></category>
+            <category><![CDATA[Carlos Augusto]]></category>
+            <category><![CDATA[Chivu]]></category>
+            <pubDate>Sat, 26 Dec 2026 07:00:00 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/24/145416535-1836c663-ef3a-48e7-bfd7-5534a9aa5035.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/145416535-1836c663-ef3a-48e7-bfd7-5534a9aa5035.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>APS</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/145416535-1836c663-ef3a-48e7-bfd7-5534a9aa5035.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Guaio muscolare alla coscia sinistra per l&#39;esterno nerazzurro in Supercoppa, controlli alla ripresa degli allenamenti. Carlos Augusto punta il Sassuolo, cautela con Calhanoglu]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
             <title><![CDATA[Leite, Belahyane e Floriani: da sottovalutati a protagonisti, i nuovi eroi della Lazio]]></title>
             <description><![CDATA[La squadra contestata in estate ha cambiato volto con Gattuso: difesa da 10 milioni, Provstgaard titolare fisso e tanti riscatti]]></description>
             <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/26-153507655/leite_belahyane_e_floriani_da_sottovalutati_a_protagonisti_i_nuovi_eroi_della_lazio/</link>
@@ -189,43 +317,6 @@
             <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/153642024-8349cda6-dedb-4ad4-ab2a-11e95c0466ee.jpg">
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Dopo la Champions sfumata via Furlani, Tare, Moncada e Allegri: Amorim in panchina, Calvelli amministratore delegato e Kr&ouml;sche a capo dell&#39;area sportiva]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Pellegrini c&rsquo;&egrave;: ora la rincorsa al Centenario&nbsp;]]></title>
-            <description><![CDATA[Il centrocampista ha finalmente recuperato dalla lesione e vuole giocare. Gli obiettivi: campo e rinnovo &nbsp;&nbsp;]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/26-153507436/pellegrini_c_ora_la_rincorsa_al_centenario/</link>
-            <guid isPermaLink="false">sn:cds:153507436</guid>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[Pellegrini]]></category>
-            <category><![CDATA[Roma]]></category>
-            <pubDate>Sat, 26 Dec 2026 07:00:00 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/10/03/060626174-f51b25ab-1a71-430a-baca-96c2abc59550.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/10/03/060626174-f51b25ab-1a71-430a-baca-96c2abc59550.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>AS Roma via Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/10/03/060626174-f51b25ab-1a71-430a-baca-96c2abc59550.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il centrocampista ha finalmente recuperato dalla lesione e vuole giocare. Gli obiettivi: campo e rinnovo &nbsp;&nbsp;]]></dcterms:alternative>
-            <dc:creator><![CDATA[Jacopo Aliprandi ]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Ansia Dimarco: il 28 il verdetto. L&rsquo;Inter ha i big da gestire]]></title>
-            <description><![CDATA[Guaio muscolare alla coscia sinistra per l&#39;esterno nerazzurro in Supercoppa, controlli alla ripresa degli allenamenti. Carlos Augusto punta il Sassuolo, cautela con Calhanoglu]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/inter/2026/12/26-153507950/ansia_dimarco_il_28_il_verdetto_linter_ha_i_big_da_gestire/</link>
-            <guid isPermaLink="false">sn:cds:153507950</guid>
-            <category><![CDATA[Inter]]></category>
-            <category><![CDATA[Dimarco]]></category>
-            <category><![CDATA[Carlos Augusto]]></category>
-            <category><![CDATA[Chivu]]></category>
-            <pubDate>Sat, 26 Dec 2026 07:00:00 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/24/145416535-1836c663-ef3a-48e7-bfd7-5534a9aa5035.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/145416535-1836c663-ef3a-48e7-bfd7-5534a9aa5035.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>APS</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/145416535-1836c663-ef3a-48e7-bfd7-5534a9aa5035.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Guaio muscolare alla coscia sinistra per l&#39;esterno nerazzurro in Supercoppa, controlli alla ripresa degli allenamenti. Carlos Augusto punta il Sassuolo, cautela con Calhanoglu]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
         <item>
@@ -315,24 +406,6 @@
             <dc:creator><![CDATA[Fabrizio Patania]]></dc:creator>
         </item>
         <item>
-            <title><![CDATA[Il Milan aspetta la mossa del Lecce per Tiago Gabriel. Ma ci sono alternative&hellip;]]></title>
-            <description><![CDATA[La volont&agrave; del giocatore sar&agrave; la chiave. In attesa del Lecce il club sonda anche Singo e Maxi Araju]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/milan/2026/12/25-153506619/il_milan_aspetta_la_mossa_del_lecce_per_tiago_gabriel_ma_ci_sono_alternative/</link>
-            <guid isPermaLink="false">sn:cds:153506619</guid>
-            <category><![CDATA[Tiago Gabriel]]></category>
-            <category><![CDATA[Lecce]]></category>
-            <category><![CDATA[Milan]]></category>
-            <pubDate>Fri, 25 Dec 2026 09:00:00 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/24/110953150-aeb1dea4-3d76-4909-b462-98c57d3dfba9.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/110953150-aeb1dea4-3d76-4909-b462-98c57d3dfba9.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>LAPRESSE</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/110953150-aeb1dea4-3d76-4909-b462-98c57d3dfba9.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[La volont&agrave; del giocatore sar&agrave; la chiave. In attesa del Lecce il club sonda anche Singo e Maxi Araju]]></dcterms:alternative>
-            <dc:creator><![CDATA[Antonio Vitiello]]></dc:creator>
-        </item>
-        <item>
             <title><![CDATA[Fattore Vicario per la Juve: 8 clean sheet e ora il riscatto]]></title>
             <description><![CDATA[L&#39;ex Tottenham si &egrave; preso la porta bianconera con qualit&agrave;, carisima e personalit&agrave; ed &egrave; di fatto diventato un leader, in campo e nello spogliatoio]]></description>
             <link>https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/12/25-153507336/fattore_vicario_per_la_juve_8_clean_sheet_e_ora_il_riscatto/</link>
@@ -349,6 +422,24 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[L&#39;ex Tottenham si &egrave; preso la porta bianconera con qualit&agrave;, carisima e personalit&agrave; ed &egrave; di fatto diventato un leader, in campo e nello spogliatoio]]></dcterms:alternative>
             <dc:creator><![CDATA[Filippo Bonsignore]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Il Milan aspetta la mossa del Lecce per Tiago Gabriel. Ma ci sono alternative&hellip;]]></title>
+            <description><![CDATA[La volont&agrave; del giocatore sar&agrave; la chiave. In attesa del Lecce il club sonda anche Singo e Maxi Araju]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/milan/2026/12/25-153506619/il_milan_aspetta_la_mossa_del_lecce_per_tiago_gabriel_ma_ci_sono_alternative/</link>
+            <guid isPermaLink="false">sn:cds:153506619</guid>
+            <category><![CDATA[Tiago Gabriel]]></category>
+            <category><![CDATA[Lecce]]></category>
+            <category><![CDATA[Milan]]></category>
+            <pubDate>Fri, 25 Dec 2026 09:00:00 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/24/110953150-aeb1dea4-3d76-4909-b462-98c57d3dfba9.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/110953150-aeb1dea4-3d76-4909-b462-98c57d3dfba9.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/110953150-aeb1dea4-3d76-4909-b462-98c57d3dfba9.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[La volont&agrave; del giocatore sar&agrave; la chiave. In attesa del Lecce il club sonda anche Singo e Maxi Araju]]></dcterms:alternative>
+            <dc:creator><![CDATA[Antonio Vitiello]]></dc:creator>
         </item>
         <item>
             <title><![CDATA[Hojlund e l&rsquo;anno che verr&agrave;: al Napoli serve il suo finalizzatore. E gli ultimi segnali&hellip;]]></title>
@@ -461,102 +552,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Leggi il commento sull&#39;allenatore della Lazio e sulle reazioni nel mondo Milan dopo la vittoria della Supercoppa a San Siro contro l&#39;Inter]]></dcterms:alternative>
             <dc:creator><![CDATA[Franco Ordine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Raimondo, partita aperta: il Bologna vuole riportarlo a casa e chiede garanzie]]></title>
-            <description><![CDATA[L&rsquo;arrivo di Abraham a Frosinone cambia gli scenari: il club al lavoro per anticipare il suo rientro. A giugno torner&agrave; sicuramente per fine prestito ma non basta]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/bologna/2026/12/24-153503670/raimondo_partita_aperta_il_bologna_vuole_riportarlo_a_casa_e_chiede_garanzie/</link>
-            <guid isPermaLink="false">sn:cds:153503670</guid>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[Raimondo]]></category>
-            <category><![CDATA[Bologna]]></category>
-            <category><![CDATA[Frosinone]]></category>
-            <pubDate>Thu, 24 Dec 2026 08:21:06 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/24/082100551-8f267286-7f4a-403e-80fa-67429ff9372f.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/082100551-8f267286-7f4a-403e-80fa-67429ff9372f.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/082100551-8f267286-7f4a-403e-80fa-67429ff9372f.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[L&rsquo;arrivo di Abraham a Frosinone cambia gli scenari: il club al lavoro per anticipare il suo rientro. A giugno torner&agrave; sicuramente per fine prestito ma non basta]]></dcterms:alternative>
-            <dc:creator><![CDATA[Claudio Beneforti]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[L&#39;analisi della finale di Supercoppa: quei 9 metri concessi a Isaksen]]></title>
-            <description><![CDATA[Le scelte di Gattuso e il ruolo del danese per non cadere nella &quot;tonnara&quot; dell&#39;Inter di Chivu, che ha corso 6,8 chilometri in meno rispetto alla Lazio: i dettagli]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/24-153502920/l_analisi_della_finale_di_supercoppa_quei_9_metri_concessi_a_isaksen/</link>
-            <guid isPermaLink="false">sn:cds:153502920</guid>
-            <category><![CDATA[Lazio]]></category>
-            <category><![CDATA[Inter]]></category>
-            <category><![CDATA[Supercoppa]]></category>
-            <category><![CDATA[Isaksen]]></category>
-            <category><![CDATA[oggi]]></category>
-            <pubDate>Thu, 24 Dec 2026 07:29:17 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/24/072807520-f2601f93-947d-4d59-94c1-a242b9658177.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/072807520-f2601f93-947d-4d59-94c1-a242b9658177.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>LAPRESSE</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/072807520-f2601f93-947d-4d59-94c1-a242b9658177.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Le scelte di Gattuso e il ruolo del danese per non cadere nella &quot;tonnara&quot; dell&#39;Inter di Chivu, che ha corso 6,8 chilometri in meno rispetto alla Lazio: i dettagli]]></dcterms:alternative>
-            <dc:creator><![CDATA[Fabrizio Patania]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Con il ritorno di Yildiz ora Spalletti ha un top tris in attacco]]></title>
-            <description><![CDATA[Il tecnico aspetta il 2027 per puntare su un&rsquo;abbondanza mai goduta prima. Con il rientro del turco, Woltemade e Kolo, si preparano grandi prospettive]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/12/24-153502705/con_il_ritorno_di_yildiz_ora_spalletti_ha_un_top_tris_in_attacco/</link>
-            <guid isPermaLink="false">sn:cds:153502705</guid>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[juve]]></category>
-            <category><![CDATA[Yildiz]]></category>
-            <category><![CDATA[Spalletti]]></category>
-            <pubDate>Thu, 24 Dec 2026 07:03:57 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/24/065155924-d213bd20-614d-44b9-91ae-93cc2a000d4c.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/065155924-d213bd20-614d-44b9-91ae-93cc2a000d4c.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/065155924-d213bd20-614d-44b9-91ae-93cc2a000d4c.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il tecnico aspetta il 2027 per puntare su un&rsquo;abbondanza mai goduta prima. Con il rientro del turco, Woltemade e Kolo, si preparano grandi prospettive]]></dcterms:alternative>
-            <dc:creator><![CDATA[Filippo Bonsignore]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Mastantuono adesso &egrave; diventato un caso: cosa pu&ograve; succedere a gennaio con la Fiorentina]]></title>
-            <description><![CDATA[Un altro temporale&nbsp;sui viola. Contattato il Real: a gennaio vertice per decidere cosa fare. Due panchine di fila e il ruolo: l&rsquo;argentino si lamenta]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/fiorentina/2026/12/24-153502202/mastantuono_adesso_diventato_un_caso_cosa_pu_succedere_a_gennaio_con_la_fiorentina/</link>
-            <guid isPermaLink="false">sn:cds:153502202</guid>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[Fiorentina]]></category>
-            <category><![CDATA[Mastantuono]]></category>
-            <pubDate>Thu, 24 Dec 2026 06:42:27 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/24/063510459-953bccf9-c5ea-49b2-a264-84879cac94cb.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/063510459-953bccf9-c5ea-49b2-a264-84879cac94cb.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/063510459-953bccf9-c5ea-49b2-a264-84879cac94cb.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Un altro temporale&nbsp;sui viola. Contattato il Real: a gennaio vertice per decidere cosa fare. Due panchine di fila e il ruolo: l&rsquo;argentino si lamenta]]></dcterms:alternative>
-            <dc:creator><![CDATA[Alessandro Di Nardo]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Hermoso ci mette la firma: il rinnovo con la Roma entro la fine dell&rsquo;anno]]></title>
-            <description><![CDATA[&Egrave; uno dei senatori dello spogliatoio e idolo dei tifosi: &egrave; pronto alla riscossa in campo gi&agrave; a Frosinone. Il club al lavoro anche per prolungare Ndicka, Soul&eacute; e Malen &nbsp;]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/24-153502107/hermoso_ci_mette_la_firma_il_rinnovo_con_la_roma_entro_la_fine_dellanno/</link>
-            <guid isPermaLink="false">sn:cds:153502107</guid>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[Roma]]></category>
-            <category><![CDATA[Hermoso]]></category>
-            <category><![CDATA[malen]]></category>
-            <category><![CDATA[rinnovi]]></category>
-            <pubDate>Thu, 24 Dec 2026 06:40:14 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/13/210254121-a9d71d75-69ca-4bc2-aa80-1ef8af8c1876.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/210254121-a9d71d75-69ca-4bc2-aa80-1ef8af8c1876.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>AS Roma via Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/13/210254121-a9d71d75-69ca-4bc2-aa80-1ef8af8c1876.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[&Egrave; uno dei senatori dello spogliatoio e idolo dei tifosi: &egrave; pronto alla riscossa in campo gi&agrave; a Frosinone. Il club al lavoro anche per prolungare Ndicka, Soul&eacute; e Malen &nbsp;]]></dcterms:alternative>
-            <dc:creator><![CDATA[Jacopo Aliprandi]]></dc:creator>
         </item>
     </channel>
 </rss>

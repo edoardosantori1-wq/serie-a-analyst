@@ -5,7 +5,64 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 27 Dec 2026 14:19:12 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 27 Dec 2026 19:31:51 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Tare promuove la Lazio: &quot;Mi ricorda quella del 2020. Gattuso &egrave; eccezionale&quot;]]></title>
+            <description><![CDATA[Il diesse albanese vede similitudini tra i biancocelesti di oggi e quelli che, prima dello stop a causa del Covid, erano in lotta per il titolo]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/27-153546331/tare_promuove_la_lazio_mi_ricorda_quella_del_2020_gattuso_eccezionale/</link>
+            <guid isPermaLink="false">sn:cds:153546331</guid>
+            <category><![CDATA[Lazio]]></category>
+            <category><![CDATA[Tare]]></category>
+            <pubDate>Sun, 27 Dec 2026 18:51:05 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/27/184740981-b03a3882-63e9-487b-a5d7-386cc17fcdbb.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/27/184740981-b03a3882-63e9-487b-a5d7-386cc17fcdbb.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/27/184740981-b03a3882-63e9-487b-a5d7-386cc17fcdbb.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Il diesse albanese vede similitudini tra i biancocelesti di oggi e quelli che, prima dello stop a causa del Covid, erano in lotta per il titolo]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[<p>De Bruyne e il Psv si avvicinano: assenza (concordata) agli allenamenti del Napoli. Dall&#39;Olanda: &quot;Due i motivi dell&#39;addio&quot;</p>
+]]></title>
+            <description><![CDATA[Con il permesso del club, il belga non si &egrave; allenato con la squadra di Allegri: la situazione]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/27-153542854/de_bruyne_e_il_psv_si_avvicinano_assenza_concordata_agli_allenamenti_del_napoli/</link>
+            <guid isPermaLink="false">sn:cds:153542854</guid>
+            <category><![CDATA[De Bruyne]]></category>
+            <category><![CDATA[napoli]]></category>
+            <category><![CDATA[PSV]]></category>
+            <pubDate>Sun, 27 Dec 2026 17:37:24 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/16/132458965-8f67e656-2f53-4cc2-848e-91e2b4082698.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/16/132458965-8f67e656-2f53-4cc2-848e-91e2b4082698.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>FOTO GIANLUCA MOSCA</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/16/132458965-8f67e656-2f53-4cc2-848e-91e2b4082698.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Con il permesso del club, il belga non si &egrave; allenato con la squadra di Allegri: la situazione]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[La Roma si ritrova a Trigoria: prova del peso, pranzo e allenamento. Wesley ok, Mancini e Molina a parte]]></title>
+            <description><![CDATA[Gasperini riaccoglie i giallorossi dopo sette giorni di stop e prepara la sfida del 2 gennaio contro il Frosinone: Pellegrini parzialmente in gruppo]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/27-153539689/la_roma_si_ritrova_a_trigoria_prova_del_peso_pranzo_e_allenamento_wesley_ok_mancini_e_molina_a_parte/</link>
+            <guid isPermaLink="false">sn:cds:153539689</guid>
+            <category><![CDATA[Roma]]></category>
+            <category><![CDATA[Gasperini]]></category>
+            <category><![CDATA[molina]]></category>
+            <category><![CDATA[Mancini]]></category>
+            <category><![CDATA[Pellegrini]]></category>
+            <category><![CDATA[Wesley]]></category>
+            <pubDate>Sun, 27 Dec 2026 14:58:44 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/27/145350692-166bd9a6-62c8-4a96-bb7e-830e6ba52ae6.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/27/145350692-166bd9a6-62c8-4a96-bb7e-830e6ba52ae6.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>AS Roma via Getty Images</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/27/145350692-166bd9a6-62c8-4a96-bb7e-830e6ba52ae6.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Gasperini riaccoglie i giallorossi dopo sette giorni di stop e prepara la sfida del 2 gennaio contro il Frosinone: Pellegrini parzialmente in gruppo]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Mancini sicuro: &quot;Estevao perfetto per Gasperini&quot;. Poi analizza il momento della Roma&nbsp;]]></title>
             <description><![CDATA[Il grande ex brasiliano: &quot;Gasperini e Dybala faranno uscire la squadra &nbsp;dalla crisi, ma non mi &egrave; piaciuto l&rsquo;atteggiamento nel derby&quot;]]></description>
@@ -244,6 +301,45 @@
             <dc:creator><![CDATA[Lorenzo Scalia]]></dc:creator>
         </item>
         <item>
+            <title><![CDATA[Cardinale, la rivoluzione del Milan in sette mesi]]></title>
+            <description><![CDATA[Dopo la Champions sfumata via Furlani, Tare, Moncada e Allegri: Amorim in panchina, Calvelli amministratore delegato e Kr&ouml;sche a capo dell&#39;area sportiva]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/milan/2026/12/26-153507760/cardinale_la_rivoluzione_del_milan_in_sette_mesi/</link>
+            <guid isPermaLink="false">sn:cds:153507760</guid>
+            <category><![CDATA[Milan]]></category>
+            <category><![CDATA[cardinale]]></category>
+            <category><![CDATA[Serie A]]></category>
+            <category><![CDATA[oggi]]></category>
+            <pubDate>Sat, 26 Dec 2026 07:00:00 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/24/153642024-8349cda6-dedb-4ad4-ab2a-11e95c0466ee.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/153642024-8349cda6-dedb-4ad4-ab2a-11e95c0466ee.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>AC Milan via Getty Images</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/153642024-8349cda6-dedb-4ad4-ab2a-11e95c0466ee.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Dopo la Champions sfumata via Furlani, Tare, Moncada e Allegri: Amorim in panchina, Calvelli amministratore delegato e Kr&ouml;sche a capo dell&#39;area sportiva]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Leite, Belahyane e Floriani: da sottovalutati a protagonisti, i nuovi eroi della Lazio]]></title>
+            <description><![CDATA[La squadra contestata in estate ha cambiato volto con Gattuso: difesa da 10 milioni, Provstgaard titolare fisso e tanti riscatti]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/26-153507655/leite_belahyane_e_floriani_da_sottovalutati_a_protagonisti_i_nuovi_eroi_della_lazio/</link>
+            <guid isPermaLink="false">sn:cds:153507655</guid>
+            <category><![CDATA[Lazio]]></category>
+            <category><![CDATA[Leite]]></category>
+            <category><![CDATA[Belahyane]]></category>
+            <category><![CDATA[floriani]]></category>
+            <category><![CDATA[Gattuso]]></category>
+            <pubDate>Sat, 26 Dec 2026 07:00:00 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/24/143857588-080ed7ff-f3b3-437b-bc59-0890ea37f80a.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/143857588-080ed7ff-f3b3-437b-bc59-0890ea37f80a.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/143857588-080ed7ff-f3b3-437b-bc59-0890ea37f80a.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[La squadra contestata in estate ha cambiato volto con Gattuso: difesa da 10 milioni, Provstgaard titolare fisso e tanti riscatti]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
             <title><![CDATA[Pellegrini c&rsquo;&egrave;: ora la rincorsa al Centenario&nbsp;]]></title>
             <description><![CDATA[Il centrocampista ha finalmente recuperato dalla lesione e vuole giocare. Gli obiettivi: campo e rinnovo &nbsp;&nbsp;]]></description>
             <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/26-153507436/pellegrini_c_ora_la_rincorsa_al_centenario/</link>
@@ -278,45 +374,6 @@
             <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/145416535-1836c663-ef3a-48e7-bfd7-5534a9aa5035.jpg">
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Guaio muscolare alla coscia sinistra per l&#39;esterno nerazzurro in Supercoppa, controlli alla ripresa degli allenamenti. Carlos Augusto punta il Sassuolo, cautela con Calhanoglu]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Leite, Belahyane e Floriani: da sottovalutati a protagonisti, i nuovi eroi della Lazio]]></title>
-            <description><![CDATA[La squadra contestata in estate ha cambiato volto con Gattuso: difesa da 10 milioni, Provstgaard titolare fisso e tanti riscatti]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/26-153507655/leite_belahyane_e_floriani_da_sottovalutati_a_protagonisti_i_nuovi_eroi_della_lazio/</link>
-            <guid isPermaLink="false">sn:cds:153507655</guid>
-            <category><![CDATA[Lazio]]></category>
-            <category><![CDATA[Leite]]></category>
-            <category><![CDATA[Belahyane]]></category>
-            <category><![CDATA[floriani]]></category>
-            <category><![CDATA[Gattuso]]></category>
-            <pubDate>Sat, 26 Dec 2026 07:00:00 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/24/143857588-080ed7ff-f3b3-437b-bc59-0890ea37f80a.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/143857588-080ed7ff-f3b3-437b-bc59-0890ea37f80a.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/143857588-080ed7ff-f3b3-437b-bc59-0890ea37f80a.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[La squadra contestata in estate ha cambiato volto con Gattuso: difesa da 10 milioni, Provstgaard titolare fisso e tanti riscatti]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Cardinale, la rivoluzione del Milan in sette mesi]]></title>
-            <description><![CDATA[Dopo la Champions sfumata via Furlani, Tare, Moncada e Allegri: Amorim in panchina, Calvelli amministratore delegato e Kr&ouml;sche a capo dell&#39;area sportiva]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/milan/2026/12/26-153507760/cardinale_la_rivoluzione_del_milan_in_sette_mesi/</link>
-            <guid isPermaLink="false">sn:cds:153507760</guid>
-            <category><![CDATA[Milan]]></category>
-            <category><![CDATA[cardinale]]></category>
-            <category><![CDATA[Serie A]]></category>
-            <category><![CDATA[oggi]]></category>
-            <pubDate>Sat, 26 Dec 2026 07:00:00 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/24/153642024-8349cda6-dedb-4ad4-ab2a-11e95c0466ee.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/153642024-8349cda6-dedb-4ad4-ab2a-11e95c0466ee.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>AC Milan via Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/153642024-8349cda6-dedb-4ad4-ab2a-11e95c0466ee.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Dopo la Champions sfumata via Furlani, Tare, Moncada e Allegri: Amorim in panchina, Calvelli amministratore delegato e Kr&ouml;sche a capo dell&#39;area sportiva]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
         <item>
@@ -406,24 +463,6 @@
             <dc:creator><![CDATA[Fabrizio Patania]]></dc:creator>
         </item>
         <item>
-            <title><![CDATA[Fattore Vicario per la Juve: 8 clean sheet e ora il riscatto]]></title>
-            <description><![CDATA[L&#39;ex Tottenham si &egrave; preso la porta bianconera con qualit&agrave;, carisima e personalit&agrave; ed &egrave; di fatto diventato un leader, in campo e nello spogliatoio]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/12/25-153507336/fattore_vicario_per_la_juve_8_clean_sheet_e_ora_il_riscatto/</link>
-            <guid isPermaLink="false">sn:cds:153507336</guid>
-            <category><![CDATA[vicario]]></category>
-            <category><![CDATA[juve]]></category>
-            <category><![CDATA[oggi]]></category>
-            <pubDate>Fri, 25 Dec 2026 09:00:00 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/24/125927482-9c070ae8-98ac-414f-b9a2-869d4895bcdc.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/125927482-9c070ae8-98ac-414f-b9a2-869d4895bcdc.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Juventus FC via Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/125927482-9c070ae8-98ac-414f-b9a2-869d4895bcdc.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[L&#39;ex Tottenham si &egrave; preso la porta bianconera con qualit&agrave;, carisima e personalit&agrave; ed &egrave; di fatto diventato un leader, in campo e nello spogliatoio]]></dcterms:alternative>
-            <dc:creator><![CDATA[Filippo Bonsignore]]></dc:creator>
-        </item>
-        <item>
             <title><![CDATA[Il Milan aspetta la mossa del Lecce per Tiago Gabriel. Ma ci sono alternative&hellip;]]></title>
             <description><![CDATA[La volont&agrave; del giocatore sar&agrave; la chiave. In attesa del Lecce il club sonda anche Singo e Maxi Araju]]></description>
             <link>https://www.corrieredellosport.it/news/calcio/serie-a/milan/2026/12/25-153506619/il_milan_aspetta_la_mossa_del_lecce_per_tiago_gabriel_ma_ci_sono_alternative/</link>
@@ -440,6 +479,24 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[La volont&agrave; del giocatore sar&agrave; la chiave. In attesa del Lecce il club sonda anche Singo e Maxi Araju]]></dcterms:alternative>
             <dc:creator><![CDATA[Antonio Vitiello]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Fattore Vicario per la Juve: 8 clean sheet e ora il riscatto]]></title>
+            <description><![CDATA[L&#39;ex Tottenham si &egrave; preso la porta bianconera con qualit&agrave;, carisima e personalit&agrave; ed &egrave; di fatto diventato un leader, in campo e nello spogliatoio]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/12/25-153507336/fattore_vicario_per_la_juve_8_clean_sheet_e_ora_il_riscatto/</link>
+            <guid isPermaLink="false">sn:cds:153507336</guid>
+            <category><![CDATA[vicario]]></category>
+            <category><![CDATA[juve]]></category>
+            <category><![CDATA[oggi]]></category>
+            <pubDate>Fri, 25 Dec 2026 09:00:00 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/24/125927482-9c070ae8-98ac-414f-b9a2-869d4895bcdc.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/125927482-9c070ae8-98ac-414f-b9a2-869d4895bcdc.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>Juventus FC via Getty Images</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/125927482-9c070ae8-98ac-414f-b9a2-869d4895bcdc.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[L&#39;ex Tottenham si &egrave; preso la porta bianconera con qualit&agrave;, carisima e personalit&agrave; ed &egrave; di fatto diventato un leader, in campo e nello spogliatoio]]></dcterms:alternative>
+            <dc:creator><![CDATA[Filippo Bonsignore]]></dc:creator>
         </item>
         <item>
             <title><![CDATA[Hojlund e l&rsquo;anno che verr&agrave;: al Napoli serve il suo finalizzatore. E gli ultimi segnali&hellip;]]></title>
@@ -492,66 +549,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Il presidente &egrave; intervenuto per fare gli auguri ai tifosi e rassicurarli: &quot;Abbiamo fatto degli errori, ma state tranquilli. Nei prossimi anni faremo delle belle cose&quot;]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Malen e Kon&eacute; a Dubai tra calcio e tennis, Balerdi premiato dal sindaco in Argentina, Dybala che scherza sul suo funerale: perch&eacute; la Roma si &egrave; fermata una settimana]]></title>
-            <description><![CDATA[Gasperini ha scelto di regalare sette giorni ai giocatori per far smaltire le tossine fisiche e mentali degli ultimi mesi. Non tutti, per&ograve;, sono partiti]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/24-153507050/malen_e_kon_a_dubai_tra_calcio_e_tennis_balerdi_premiato_dal_sindaco_in_argentina_dybala_che_scherza_sul_suo_funerale_per/</link>
-            <guid isPermaLink="false">sn:cds:153507050</guid>
-            <category><![CDATA[Roma]]></category>
-            <category><![CDATA[Dybala]]></category>
-            <category><![CDATA[malen]]></category>
-            <category><![CDATA[Gasperini]]></category>
-            <pubDate>Thu, 24 Dec 2026 13:07:33 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/24/130625152-4f5d1e70-4375-4756-a043-858cfb0fdca6.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/130625152-4f5d1e70-4375-4756-a043-858cfb0fdca6.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/130625152-4f5d1e70-4375-4756-a043-858cfb0fdca6.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Gasperini ha scelto di regalare sette giorni ai giocatori per far smaltire le tossine fisiche e mentali degli ultimi mesi. Non tutti, per&ograve;, sono partiti]]></dcterms:alternative>
-            <dc:creator><![CDATA[Chiara Zucchelli]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[<p>&quot;Regalo Maalox ai romanisti&quot;, in Consiglio Regionale tiene banco la Supecoppa vinta dalla Lazio</p>
-]]></title>
-            <description><![CDATA[Il vicepresidente del Consiglio regionale celebra il successo della squadra di Gattuso tra sfott&ograve; ai colleghi di fede giallorossa e particolari regali di Natale]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/24-153505725/regalo_maalox_ai_romanisti_in_consiglio_regionale_tiene_banco_la_supecoppa_vinta_dalla_lazio/</link>
-            <guid isPermaLink="false">sn:cds:153505725</guid>
-            <category><![CDATA[derby]]></category>
-            <category><![CDATA[Lazio]]></category>
-            <category><![CDATA[Roma]]></category>
-            <category><![CDATA[cangemi]]></category>
-            <category><![CDATA[consiglio regionale del lazio]]></category>
-            <category><![CDATA[maalox]]></category>
-            <pubDate>Thu, 24 Dec 2026 10:29:21 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/24/102901781-4af890f5-668f-46dc-be24-eb45bd7667eb.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/102901781-4af890f5-668f-46dc-be24-eb45bd7667eb.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/102901781-4af890f5-668f-46dc-be24-eb45bd7667eb.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il vicepresidente del Consiglio regionale celebra il successo della squadra di Gattuso tra sfott&ograve; ai colleghi di fede giallorossa e particolari regali di Natale]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Gattuso, un uomo che stravince]]></title>
-            <description><![CDATA[Leggi il commento sull&#39;allenatore della Lazio e sulle reazioni nel mondo Milan dopo la vittoria della Supercoppa a San Siro contro l&#39;Inter]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/24-153503884/gattuso_un_uomo_che_stravince/</link>
-            <guid isPermaLink="false">sn:cds:153503884</guid>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[Gattuso]]></category>
-            <category><![CDATA[Lazio]]></category>
-            <category><![CDATA[Milan]]></category>
-            <pubDate>Thu, 24 Dec 2026 08:44:04 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/24/084251589-be6b5759-c8a8-4f29-8647-dcb153db2324.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/084251589-be6b5759-c8a8-4f29-8647-dcb153db2324.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>LAPRESSE</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/084251589-be6b5759-c8a8-4f29-8647-dcb153db2324.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Leggi il commento sull&#39;allenatore della Lazio e sulle reazioni nel mondo Milan dopo la vittoria della Supercoppa a San Siro contro l&#39;Inter]]></dcterms:alternative>
-            <dc:creator><![CDATA[Franco Ordine]]></dc:creator>
         </item>
     </channel>
 </rss>

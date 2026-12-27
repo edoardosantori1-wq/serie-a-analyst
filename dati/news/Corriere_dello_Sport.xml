@@ -5,7 +5,7 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 27 Dec 2026 00:35:11 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 27 Dec 2026 07:03:09 GMT</lastBuildDate>
         <item>
             <title><![CDATA[Chi &egrave; Calabro, il nuovo allenatore del Lecce: dalla fede in padre Pio a quella tesi su Antonio Conte]]></title>
             <description><![CDATA[Il 50enne tecnico salentino, un mese dopo l&#39;esonero di Padova, &egrave; pronto a debuttare su una panchina di Serie A: tutti i dettagli]]></description>
@@ -153,25 +153,6 @@
             <dc:creator><![CDATA[Lorenzo Scalia]]></dc:creator>
         </item>
         <item>
-            <title><![CDATA[Cardinale, la rivoluzione del Milan in sette mesi]]></title>
-            <description><![CDATA[Dopo la Champions sfumata via Furlani, Tare, Moncada e Allegri: Amorim in panchina, Calvelli amministratore delegato e Kr&ouml;sche a capo dell&#39;area sportiva]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/milan/2026/12/26-153507760/cardinale_la_rivoluzione_del_milan_in_sette_mesi/</link>
-            <guid isPermaLink="false">sn:cds:153507760</guid>
-            <category><![CDATA[Milan]]></category>
-            <category><![CDATA[cardinale]]></category>
-            <category><![CDATA[Serie A]]></category>
-            <category><![CDATA[oggi]]></category>
-            <pubDate>Sat, 26 Dec 2026 07:00:00 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/24/153642024-8349cda6-dedb-4ad4-ab2a-11e95c0466ee.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/153642024-8349cda6-dedb-4ad4-ab2a-11e95c0466ee.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>AC Milan via Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/153642024-8349cda6-dedb-4ad4-ab2a-11e95c0466ee.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Dopo la Champions sfumata via Furlani, Tare, Moncada e Allegri: Amorim in panchina, Calvelli amministratore delegato e Kr&ouml;sche a capo dell&#39;area sportiva]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
             <title><![CDATA[Leite, Belahyane e Floriani: da sottovalutati a protagonisti, i nuovi eroi della Lazio]]></title>
             <description><![CDATA[La squadra contestata in estate ha cambiato volto con Gattuso: difesa da 10 milioni, Provstgaard titolare fisso e tanti riscatti]]></description>
             <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/26-153507655/leite_belahyane_e_floriani_da_sottovalutati_a_protagonisti_i_nuovi_eroi_della_lazio/</link>
@@ -189,6 +170,25 @@
             <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/143857588-080ed7ff-f3b3-437b-bc59-0890ea37f80a.jpg">
             </media:thumbnail>
             <dcterms:alternative><![CDATA[La squadra contestata in estate ha cambiato volto con Gattuso: difesa da 10 milioni, Provstgaard titolare fisso e tanti riscatti]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Cardinale, la rivoluzione del Milan in sette mesi]]></title>
+            <description><![CDATA[Dopo la Champions sfumata via Furlani, Tare, Moncada e Allegri: Amorim in panchina, Calvelli amministratore delegato e Kr&ouml;sche a capo dell&#39;area sportiva]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/milan/2026/12/26-153507760/cardinale_la_rivoluzione_del_milan_in_sette_mesi/</link>
+            <guid isPermaLink="false">sn:cds:153507760</guid>
+            <category><![CDATA[Milan]]></category>
+            <category><![CDATA[cardinale]]></category>
+            <category><![CDATA[Serie A]]></category>
+            <category><![CDATA[oggi]]></category>
+            <pubDate>Sat, 26 Dec 2026 07:00:00 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/24/153642024-8349cda6-dedb-4ad4-ab2a-11e95c0466ee.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/153642024-8349cda6-dedb-4ad4-ab2a-11e95c0466ee.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>AC Milan via Getty Images</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/153642024-8349cda6-dedb-4ad4-ab2a-11e95c0466ee.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Dopo la Champions sfumata via Furlani, Tare, Moncada e Allegri: Amorim in panchina, Calvelli amministratore delegato e Kr&ouml;sche a capo dell&#39;area sportiva]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
         <item>
@@ -296,24 +296,6 @@
             <dc:creator><![CDATA[Dario Cervellati]]></dc:creator>
         </item>
         <item>
-            <title><![CDATA[Fattore Vicario per la Juve: 8 clean sheet e ora il riscatto]]></title>
-            <description><![CDATA[L&#39;ex Tottenham si &egrave; preso la porta bianconera con qualit&agrave;, carisima e personalit&agrave; ed &egrave; di fatto diventato un leader, in campo e nello spogliatoio]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/12/25-153507336/fattore_vicario_per_la_juve_8_clean_sheet_e_ora_il_riscatto/</link>
-            <guid isPermaLink="false">sn:cds:153507336</guid>
-            <category><![CDATA[vicario]]></category>
-            <category><![CDATA[juve]]></category>
-            <category><![CDATA[oggi]]></category>
-            <pubDate>Fri, 25 Dec 2026 09:00:00 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/24/125927482-9c070ae8-98ac-414f-b9a2-869d4895bcdc.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/125927482-9c070ae8-98ac-414f-b9a2-869d4895bcdc.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Juventus FC via Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/125927482-9c070ae8-98ac-414f-b9a2-869d4895bcdc.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[L&#39;ex Tottenham si &egrave; preso la porta bianconera con qualit&agrave;, carisima e personalit&agrave; ed &egrave; di fatto diventato un leader, in campo e nello spogliatoio]]></dcterms:alternative>
-            <dc:creator><![CDATA[Filippo Bonsignore]]></dc:creator>
-        </item>
-        <item>
             <title><![CDATA[&Egrave; una Lazio senza limiti: ecco perch&eacute; pu&ograve; reggere fino a maggio]]></title>
             <description><![CDATA[I biancocelesti di Gattuso corrono pi&ugrave; di tutti in Serie A e prepareranno 19 partite in 5 mesi, ma dopo Capodanno c&#39;&egrave; da superare un difficile trittico: tutti i dettagli]]></description>
             <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/25-153506618/una_lazio_senza_limiti_ecco_perch_pu_reggere_fino_a_maggio/</link>
@@ -349,6 +331,24 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[La volont&agrave; del giocatore sar&agrave; la chiave. In attesa del Lecce il club sonda anche Singo e Maxi Araju]]></dcterms:alternative>
             <dc:creator><![CDATA[Antonio Vitiello]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Fattore Vicario per la Juve: 8 clean sheet e ora il riscatto]]></title>
+            <description><![CDATA[L&#39;ex Tottenham si &egrave; preso la porta bianconera con qualit&agrave;, carisima e personalit&agrave; ed &egrave; di fatto diventato un leader, in campo e nello spogliatoio]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/12/25-153507336/fattore_vicario_per_la_juve_8_clean_sheet_e_ora_il_riscatto/</link>
+            <guid isPermaLink="false">sn:cds:153507336</guid>
+            <category><![CDATA[vicario]]></category>
+            <category><![CDATA[juve]]></category>
+            <category><![CDATA[oggi]]></category>
+            <pubDate>Fri, 25 Dec 2026 09:00:00 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/24/125927482-9c070ae8-98ac-414f-b9a2-869d4895bcdc.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/125927482-9c070ae8-98ac-414f-b9a2-869d4895bcdc.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>Juventus FC via Getty Images</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/125927482-9c070ae8-98ac-414f-b9a2-869d4895bcdc.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[L&#39;ex Tottenham si &egrave; preso la porta bianconera con qualit&agrave;, carisima e personalit&agrave; ed &egrave; di fatto diventato un leader, in campo e nello spogliatoio]]></dcterms:alternative>
+            <dc:creator><![CDATA[Filippo Bonsignore]]></dc:creator>
         </item>
         <item>
             <title><![CDATA[Hojlund e l&rsquo;anno che verr&agrave;: al Napoli serve il suo finalizzatore. E gli ultimi segnali&hellip;]]></title>

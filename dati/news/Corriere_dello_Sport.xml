@@ -5,7 +5,61 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Tue, 29 Dec 2026 00:54:04 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 29 Dec 2026 08:07:17 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Dybala e Pellegrini sono gi&agrave; in scadenza: l&rsquo;anno del Centenario della Roma nel 2027 per tornare finalmente al top]]></title>
+            <description><![CDATA[I due veterani hanno tagliato il loro ingaggio per restare in giallorosso, ma il loro contratto finir&agrave; a giugno: tutti i dettagli]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/29-153567324/dybala_e_pellegrini_sono_gi_in_scadenza_lanno_del_centenario_della_roma_nel_2027_per_tornare_finalmente_al_top/</link>
+            <guid isPermaLink="false">sn:cds:153567324</guid>
+            <category><![CDATA[Pellegrini]]></category>
+            <category><![CDATA[Dybala]]></category>
+            <category><![CDATA[oggi]]></category>
+            <pubDate>Tue, 29 Dec 2026 07:41:36 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/29/072255521-95aead07-4fac-4240-88b4-3cd29f3dd7b4.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/29/072255521-95aead07-4fac-4240-88b4-3cd29f3dd7b4.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>AS Roma via Getty Images</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/29/072255521-95aead07-4fac-4240-88b4-3cd29f3dd7b4.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[I due veterani hanno tagliato il loro ingaggio per restare in giallorosso, ma il loro contratto finir&agrave; a giugno: tutti i dettagli]]></dcterms:alternative>
+            <dc:creator><![CDATA[Giorgio Marota]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[La Lazio che vince non si tocca, la societ&agrave; cambia linea: i giocatori incedibili e quelli pronti a partire]]></title>
+            <description><![CDATA[Tutti i big incedibili. Si valutano eventuali occasioni: se partono i calciatori in scadenza 2027 saranno rimpiazzati. Baby mezzala se esce Cataldi, Cancellieri resta &nbsp;]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/29-153567131/la_lazio_che_vince_non_si_tocca_la_societ_cambia_linea_i_giocatori_incedibili_e_quelli_pronti_a_partire/</link>
+            <guid isPermaLink="false">sn:cds:153567131</guid>
+            <category><![CDATA[oggi]]></category>
+            <category><![CDATA[Lazio]]></category>
+            <category><![CDATA[Mercato]]></category>
+            <pubDate>Tue, 29 Dec 2026 07:26:43 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/29/070058612-2cf63d35-b2e0-4d1a-89ba-763e9d12ab13.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/29/070058612-2cf63d35-b2e0-4d1a-89ba-763e9d12ab13.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/29/070058612-2cf63d35-b2e0-4d1a-89ba-763e9d12ab13.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Tutti i big incedibili. Si valutano eventuali occasioni: se partono i calciatori in scadenza 2027 saranno rimpiazzati. Baby mezzala se esce Cataldi, Cancellieri resta &nbsp;]]></dcterms:alternative>
+            <dc:creator><![CDATA[Daniele Rindone]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[La Juve &egrave; ottimista per il rientro di Khephren Thuram: quando potr&agrave; tornare a disposizione di Spalletti]]></title>
+            <description><![CDATA[Il centrocampista francese, operato a inizio settembre al ginocchio destro, &egrave; quasi pronto. Il tecnico conta di reinserirlo nel gruppo tra il 10 e 15 gennaio]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/12/29-153565980/la_juve_ottimista_per_il_rientro_di_khephren_thuram_quando_potr_tornare_a_disposizione_di_spalletti/</link>
+            <guid isPermaLink="false">sn:cds:153565980</guid>
+            <category><![CDATA[oggi]]></category>
+            <category><![CDATA[juve]]></category>
+            <category><![CDATA[Thuram]]></category>
+            <pubDate>Tue, 29 Dec 2026 06:42:14 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/29/061229201-8be22e0e-f328-4b1d-b04a-fe814b7c4fcf.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/29/061229201-8be22e0e-f328-4b1d-b04a-fe814b7c4fcf.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/29/061229201-8be22e0e-f328-4b1d-b04a-fe814b7c4fcf.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Il centrocampista francese, operato a inizio settembre al ginocchio destro, &egrave; quasi pronto. Il tecnico conta di reinserirlo nel gruppo tra il 10 e 15 gennaio]]></dcterms:alternative>
+            <dc:creator><![CDATA[Fabrizio Patania]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Premi &quot;Manlio Scopigno&quot; e &quot;Felice Pulici&quot;: consegnati a Trigoria i riconoscimenti a Donyell Malen e Mile Svilar]]></title>
             <description><![CDATA[L&#39;attaccante e il portiere giallorossi scelti come migliori del campionato nei rispettivi ruoli: targhe dal vivo dopo il collegamento video con il CONI del 19 ottobre]]></description>
@@ -462,43 +516,6 @@
             <dc:creator><![CDATA[Lorenzo Scalia]]></dc:creator>
         </item>
         <item>
-            <title><![CDATA[Pellegrini c&rsquo;&egrave;: ora la rincorsa al Centenario&nbsp;]]></title>
-            <description><![CDATA[Il centrocampista ha finalmente recuperato dalla lesione e vuole giocare. Gli obiettivi: campo e rinnovo &nbsp;&nbsp;]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/26-153507436/pellegrini_c_ora_la_rincorsa_al_centenario/</link>
-            <guid isPermaLink="false">sn:cds:153507436</guid>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[Pellegrini]]></category>
-            <category><![CDATA[Roma]]></category>
-            <pubDate>Sat, 26 Dec 2026 07:00:00 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/10/03/060626174-f51b25ab-1a71-430a-baca-96c2abc59550.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/10/03/060626174-f51b25ab-1a71-430a-baca-96c2abc59550.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>AS Roma via Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/10/03/060626174-f51b25ab-1a71-430a-baca-96c2abc59550.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il centrocampista ha finalmente recuperato dalla lesione e vuole giocare. Gli obiettivi: campo e rinnovo &nbsp;&nbsp;]]></dcterms:alternative>
-            <dc:creator><![CDATA[Jacopo Aliprandi ]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Ansia Dimarco: il 28 il verdetto. L&rsquo;Inter ha i big da gestire]]></title>
-            <description><![CDATA[Guaio muscolare alla coscia sinistra per l&#39;esterno nerazzurro in Supercoppa, controlli alla ripresa degli allenamenti. Carlos Augusto punta il Sassuolo, cautela con Calhanoglu]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/inter/2026/12/26-153507950/ansia_dimarco_il_28_il_verdetto_linter_ha_i_big_da_gestire/</link>
-            <guid isPermaLink="false">sn:cds:153507950</guid>
-            <category><![CDATA[Inter]]></category>
-            <category><![CDATA[Dimarco]]></category>
-            <category><![CDATA[Carlos Augusto]]></category>
-            <category><![CDATA[Chivu]]></category>
-            <pubDate>Sat, 26 Dec 2026 07:00:00 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/24/145416535-1836c663-ef3a-48e7-bfd7-5534a9aa5035.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/145416535-1836c663-ef3a-48e7-bfd7-5534a9aa5035.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>APS</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/145416535-1836c663-ef3a-48e7-bfd7-5534a9aa5035.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Guaio muscolare alla coscia sinistra per l&#39;esterno nerazzurro in Supercoppa, controlli alla ripresa degli allenamenti. Carlos Augusto punta il Sassuolo, cautela con Calhanoglu]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
             <title><![CDATA[Leite, Belahyane e Floriani: da sottovalutati a protagonisti, i nuovi eroi della Lazio]]></title>
             <description><![CDATA[La squadra contestata in estate ha cambiato volto con Gattuso: difesa da 10 milioni, Provstgaard titolare fisso e tanti riscatti]]></description>
             <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/26-153507655/leite_belahyane_e_floriani_da_sottovalutati_a_protagonisti_i_nuovi_eroi_della_lazio/</link>
@@ -536,23 +553,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Dopo la Champions sfumata via Furlani, Tare, Moncada e Allegri: Amorim in panchina, Calvelli amministratore delegato e Kr&ouml;sche a capo dell&#39;area sportiva]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Bonucci resta in Nazionale: la decisione dopo l&#39;idea Lecce]]></title>
-            <description><![CDATA[L&#39;ex difensore della Juve era tra i nomi in lista per la successione a Di Francesco, ma dopo i colloqui delle ultime ore ha deciso di continuare a lavorare al fianco di Mancini]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lecce/2026/12/25-153515181/bonucci_resta_in_nazionale_la_decisione_dopo_l_idea_lecce/</link>
-            <guid isPermaLink="false">sn:cds:153515181</guid>
-            <category><![CDATA[Bonucci]]></category>
-            <category><![CDATA[Lecce]]></category>
-            <pubDate>Fri, 25 Dec 2026 18:14:26 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/25/180627003-ece58700-b8ca-4fca-9f9a-34b14a660301.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/25/180627003-ece58700-b8ca-4fca-9f9a-34b14a660301.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>LAPRESSE</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/25/180627003-ece58700-b8ca-4fca-9f9a-34b14a660301.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[L&#39;ex difensore della Juve era tra i nomi in lista per la successione a Di Francesco, ma dopo i colloqui delle ultime ore ha deciso di continuare a lavorare al fianco di Mancini]]></dcterms:alternative>
-            <dc:creator><![CDATA[Daniele Liberati]]></dc:creator>
         </item>
     </channel>
 </rss>

@@ -1,9 +1,7 @@
 {
- "aggiornato": "2026-12-20T19:15:37+00:00",
+ "aggiornato": "2026-12-29T08:11:38+00:00",
  "bookmaker": [
   "Eurobet",
-  "Sisal",
-  "Snai",
   "Goldbet",
   "Lottomatica",
   "bet365"
@@ -11,5 +9,5 @@
  "ev_min": 0.03,
  "kelly": 0.25,
  "giocate": [],
- "scartate_senza_conferma": 0
+ "scartate_senza_conferma": 9
 }

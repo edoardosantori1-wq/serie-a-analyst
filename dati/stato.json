@@ -1,6 +1,6 @@
 {
  "versione": 2,
- "modulo_giornata": 16,
+ "modulo_giornata": 17,
  "striker_crediti": {
   "mese": "2026-12",
   "usati": 391
@@ -137,9 +137,9 @@
   "558481": 1,
   "558488": 1
  },
- "modulo_tentativo": "2026-12-14T20:25:16.159908+00:00",
+ "modulo_tentativo": "2026-12-29T08:11:28.168161+00:00",
  "oddspapi_richieste": {
   "mese": "2026-12",
-  "usate": 145
+  "usate": 147
  }
 }

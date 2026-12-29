@@ -5,7 +5,7 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Mon, 28 Dec 2026 16:22:47 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 29 Dec 2026 00:54:04 GMT</lastBuildDate>
         <item>
             <title><![CDATA[Premi &quot;Manlio Scopigno&quot; e &quot;Felice Pulici&quot;: consegnati a Trigoria i riconoscimenti a Donyell Malen e Mile Svilar]]></title>
             <description><![CDATA[L&#39;attaccante e il portiere giallorossi scelti come migliori del campionato nei rispettivi ruoli: targhe dal vivo dopo il collegamento video con il CONI del 19 ottobre]]></description>
@@ -462,45 +462,6 @@
             <dc:creator><![CDATA[Lorenzo Scalia]]></dc:creator>
         </item>
         <item>
-            <title><![CDATA[Cardinale, la rivoluzione del Milan in sette mesi]]></title>
-            <description><![CDATA[Dopo la Champions sfumata via Furlani, Tare, Moncada e Allegri: Amorim in panchina, Calvelli amministratore delegato e Kr&ouml;sche a capo dell&#39;area sportiva]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/milan/2026/12/26-153507760/cardinale_la_rivoluzione_del_milan_in_sette_mesi/</link>
-            <guid isPermaLink="false">sn:cds:153507760</guid>
-            <category><![CDATA[Milan]]></category>
-            <category><![CDATA[cardinale]]></category>
-            <category><![CDATA[Serie A]]></category>
-            <category><![CDATA[oggi]]></category>
-            <pubDate>Sat, 26 Dec 2026 07:00:00 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/24/153642024-8349cda6-dedb-4ad4-ab2a-11e95c0466ee.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/153642024-8349cda6-dedb-4ad4-ab2a-11e95c0466ee.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>AC Milan via Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/153642024-8349cda6-dedb-4ad4-ab2a-11e95c0466ee.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Dopo la Champions sfumata via Furlani, Tare, Moncada e Allegri: Amorim in panchina, Calvelli amministratore delegato e Kr&ouml;sche a capo dell&#39;area sportiva]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Leite, Belahyane e Floriani: da sottovalutati a protagonisti, i nuovi eroi della Lazio]]></title>
-            <description><![CDATA[La squadra contestata in estate ha cambiato volto con Gattuso: difesa da 10 milioni, Provstgaard titolare fisso e tanti riscatti]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/26-153507655/leite_belahyane_e_floriani_da_sottovalutati_a_protagonisti_i_nuovi_eroi_della_lazio/</link>
-            <guid isPermaLink="false">sn:cds:153507655</guid>
-            <category><![CDATA[Lazio]]></category>
-            <category><![CDATA[Leite]]></category>
-            <category><![CDATA[Belahyane]]></category>
-            <category><![CDATA[floriani]]></category>
-            <category><![CDATA[Gattuso]]></category>
-            <pubDate>Sat, 26 Dec 2026 07:00:00 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/24/143857588-080ed7ff-f3b3-437b-bc59-0890ea37f80a.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/143857588-080ed7ff-f3b3-437b-bc59-0890ea37f80a.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/143857588-080ed7ff-f3b3-437b-bc59-0890ea37f80a.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[La squadra contestata in estate ha cambiato volto con Gattuso: difesa da 10 milioni, Provstgaard titolare fisso e tanti riscatti]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
             <title><![CDATA[Pellegrini c&rsquo;&egrave;: ora la rincorsa al Centenario&nbsp;]]></title>
             <description><![CDATA[Il centrocampista ha finalmente recuperato dalla lesione e vuole giocare. Gli obiettivi: campo e rinnovo &nbsp;&nbsp;]]></description>
             <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/26-153507436/pellegrini_c_ora_la_rincorsa_al_centenario/</link>
@@ -535,6 +496,45 @@
             <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/145416535-1836c663-ef3a-48e7-bfd7-5534a9aa5035.jpg">
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Guaio muscolare alla coscia sinistra per l&#39;esterno nerazzurro in Supercoppa, controlli alla ripresa degli allenamenti. Carlos Augusto punta il Sassuolo, cautela con Calhanoglu]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Leite, Belahyane e Floriani: da sottovalutati a protagonisti, i nuovi eroi della Lazio]]></title>
+            <description><![CDATA[La squadra contestata in estate ha cambiato volto con Gattuso: difesa da 10 milioni, Provstgaard titolare fisso e tanti riscatti]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/26-153507655/leite_belahyane_e_floriani_da_sottovalutati_a_protagonisti_i_nuovi_eroi_della_lazio/</link>
+            <guid isPermaLink="false">sn:cds:153507655</guid>
+            <category><![CDATA[Lazio]]></category>
+            <category><![CDATA[Leite]]></category>
+            <category><![CDATA[Belahyane]]></category>
+            <category><![CDATA[floriani]]></category>
+            <category><![CDATA[Gattuso]]></category>
+            <pubDate>Sat, 26 Dec 2026 07:00:00 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/24/143857588-080ed7ff-f3b3-437b-bc59-0890ea37f80a.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/143857588-080ed7ff-f3b3-437b-bc59-0890ea37f80a.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/143857588-080ed7ff-f3b3-437b-bc59-0890ea37f80a.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[La squadra contestata in estate ha cambiato volto con Gattuso: difesa da 10 milioni, Provstgaard titolare fisso e tanti riscatti]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Cardinale, la rivoluzione del Milan in sette mesi]]></title>
+            <description><![CDATA[Dopo la Champions sfumata via Furlani, Tare, Moncada e Allegri: Amorim in panchina, Calvelli amministratore delegato e Kr&ouml;sche a capo dell&#39;area sportiva]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/milan/2026/12/26-153507760/cardinale_la_rivoluzione_del_milan_in_sette_mesi/</link>
+            <guid isPermaLink="false">sn:cds:153507760</guid>
+            <category><![CDATA[Milan]]></category>
+            <category><![CDATA[cardinale]]></category>
+            <category><![CDATA[Serie A]]></category>
+            <category><![CDATA[oggi]]></category>
+            <pubDate>Sat, 26 Dec 2026 07:00:00 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/24/153642024-8349cda6-dedb-4ad4-ab2a-11e95c0466ee.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/153642024-8349cda6-dedb-4ad4-ab2a-11e95c0466ee.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>AC Milan via Getty Images</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/24/153642024-8349cda6-dedb-4ad4-ab2a-11e95c0466ee.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Dopo la Champions sfumata via Furlani, Tare, Moncada e Allegri: Amorim in panchina, Calvelli amministratore delegato e Kr&ouml;sche a capo dell&#39;area sportiva]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
         <item>

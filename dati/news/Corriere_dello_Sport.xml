@@ -5,7 +5,42 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 30 Dec 2026 20:44:07 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 31 Dec 2026 01:30:02 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Il super regalo di lusso di Zaccagni per la Lazio e il suo numero di maglia: la consegna speciale direttamente a casa]]></title>
+            <description><![CDATA[Un vistoso gioiello con il 10 al collo del capitano biancoceleste: un video svela un dettaglio che ai tifosi non sfugge]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/30-153601949/il_super_regalo_di_lusso_di_zaccagni_per_la_lazio_e_il_suo_numero_di_maglia_la_consegna_speciale_direttamente_a_casa/</link>
+            <guid isPermaLink="false">sn:cds:153601949</guid>
+            <category><![CDATA[zaccagni]]></category>
+            <category><![CDATA[Lazio]]></category>
+            <pubDate>Wed, 30 Dec 2026 22:28:36 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/30/222442625-e23952a6-6162-4302-a555-83a0bf4ad1b7.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/30/222442625-e23952a6-6162-4302-a555-83a0bf4ad1b7.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/30/222442625-e23952a6-6162-4302-a555-83a0bf4ad1b7.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Un vistoso gioiello con il 10 al collo del capitano biancoceleste: un video svela un dettaglio che ai tifosi non sfugge]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[Tifoso della Roma si laurea e nella tesi ringrazia... Raspadori: il motivo &egrave; esilarante]]></title>
+            <description><![CDATA[Dietro la dedica di Lorenzo, neo ingegnere da 110 e lode, c&rsquo;&egrave; un clamoroso bivio di mercato della sessione invernale del 2026]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/30-153598681/tifoso_della_roma_si_laurea_e_nella_tesi_ringrazia_raspadori_il_motivo_esilarante/</link>
+            <guid isPermaLink="false">sn:cds:153598681</guid>
+            <category><![CDATA[Roma]]></category>
+            <category><![CDATA[raspadori]]></category>
+            <category><![CDATA[malen]]></category>
+            <pubDate>Wed, 30 Dec 2026 21:02:43 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/30/205435715-18b10685-d7c1-4d1e-a906-333e2812e9d1.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/30/205435715-18b10685-d7c1-4d1e-a906-333e2812e9d1.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/30/205435715-18b10685-d7c1-4d1e-a906-333e2812e9d1.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Dietro la dedica di Lorenzo, neo ingegnere da 110 e lode, c&rsquo;&egrave; un clamoroso bivio di mercato della sessione invernale del 2026]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Ufficiale il rinnovo del contratto di Hermoso che potrebbe durare fino al 2029: tutto sulla scelta della Roma]]></title>
             <description><![CDATA[Il centrale spagnolo prolunga fino al 2028 ma c&#39;&egrave; anche un&#39;opzione: i dettagli]]></description>
@@ -511,41 +546,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[L&#39;attaccante non &egrave; riuscito a lasciare il segno durante la sua esperienza in Inghilterra. Su di lui ci sono quattro squadre]]></dcterms:alternative>
             <dc:creator><![CDATA[Jacopo Aliprandi]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Modric, voglia di Milan: spunta l&#39;ipotesi del rinnovo per un altro anno. E si accende la pista che porta a Kovacic]]></title>
-            <description><![CDATA[La societ&agrave; rossonera aspetta le volont&agrave; del genio di Zara e intanto continua a seguire la pista che porta all&#39;ex Inter, in scadenza con il City]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/milan/2026/12/28-153554278/modric_voglia_di_milan_spunta_l_ipotesi_del_rinnovo_per_un_altro_anno_e_si_accende_la_pista_che_porta_a_kovacic/</link>
-            <guid isPermaLink="false">sn:cds:153554278</guid>
-            <category><![CDATA[Modric]]></category>
-            <category><![CDATA[Kovacic]]></category>
-            <category><![CDATA[Milan]]></category>
-            <pubDate>Mon, 28 Dec 2026 08:27:05 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/28/082301900-8f510ed3-52da-4d8a-9470-b90f08e2131a.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/28/082301900-8f510ed3-52da-4d8a-9470-b90f08e2131a.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/28/082301900-8f510ed3-52da-4d8a-9470-b90f08e2131a.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[La societ&agrave; rossonera aspetta le volont&agrave; del genio di Zara e intanto continua a seguire la pista che porta all&#39;ex Inter, in scadenza con il City]]></dcterms:alternative>
-            <dc:creator><![CDATA[Antonello Gioia ]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Tare promuove la Lazio: &quot;Mi ricorda quella del 2020. Gattuso &egrave; eccezionale&quot;]]></title>
-            <description><![CDATA[Il diesse albanese vede similitudini tra i biancocelesti di oggi e quelli che, prima dello stop a causa del Covid, erano in lotta per il titolo]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/27-153546331/tare_promuove_la_lazio_mi_ricorda_quella_del_2020_gattuso_eccezionale/</link>
-            <guid isPermaLink="false">sn:cds:153546331</guid>
-            <category><![CDATA[Lazio]]></category>
-            <category><![CDATA[Tare]]></category>
-            <pubDate>Sun, 27 Dec 2026 18:51:05 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/27/184740981-b03a3882-63e9-487b-a5d7-386cc17fcdbb.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/27/184740981-b03a3882-63e9-487b-a5d7-386cc17fcdbb.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit></media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/27/184740981-b03a3882-63e9-487b-a5d7-386cc17fcdbb.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il diesse albanese vede similitudini tra i biancocelesti di oggi e quelli che, prima dello stop a causa del Covid, erano in lotta per il titolo]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
     </channel>
 </rss>

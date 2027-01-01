@@ -5,10 +5,44 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 01 Jan 2027 15:36:06 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 01 Jan 2027 22:10:27 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Tutti i retroscena della dedica di laurea a Raspadori che ha fatto il giro d&rsquo;Italia: &ldquo;Grazie a lui abbiamo Malen, che regalo ci ha fatto&hellip;&rdquo;]]></title>
+            <description><![CDATA[L&#39;intervista al laureando che ha fatto una scelta diventata subito virale: &quot;Abito all&#39;Infernetto ma l&#39;olandese non l&#39;ho mai incontrato&quot;]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/roma/2027/01/01-153618308/tutti_i_retroscena_della_dedica_di_laurea_a_raspadori_che_ha_fatto_il_giro_ditalia_grazie_a_lui_abbiamo_malen_che_regalo_c/</link>
+            <guid isPermaLink="false">sn:cds:153618308</guid>
+            <pubDate>Fri, 01 Jan 2027 20:27:55 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2027/01/01/202606257-b494030d-5f52-486c-9d04-de256c75ac89.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2027/01/01/202606257-b494030d-5f52-486c-9d04-de256c75ac89.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2027/01/01/202606257-b494030d-5f52-486c-9d04-de256c75ac89.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[L&#39;intervista al laureando che ha fatto una scelta diventata subito virale: &quot;Abito all&#39;Infernetto ma l&#39;olandese non l&#39;ho mai incontrato&quot;]]></dcterms:alternative>
+            <dc:creator><![CDATA[Chiara Zucchelli]]></dc:creator>
+        </item>
+        <item>
+            <title><![CDATA[I convocati di Gattuso per Fiorentina-Lazio: c&#39;&egrave; Cancellieri, sono tre gli assenti]]></title>
+            <description><![CDATA[Sono ventisei i giocatori a disposizione del tecnico dei biancocelesti per la sfida valida per la diciassettesima giornata di Serie A]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2027/01/01-153618307/i_convocati_di_gattuso_per_fiorentina-lazio_c_cancellieri_sono_tre_gli_assenti/</link>
+            <guid isPermaLink="false">sn:cds:153618307</guid>
+            <category><![CDATA[Convocati Lazio]]></category>
+            <category><![CDATA[Lazio]]></category>
+            <category><![CDATA[Fiorentina-Lazio]]></category>
+            <category><![CDATA[Serie A]]></category>
+            <pubDate>Fri, 01 Jan 2027 20:08:11 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2027/01/01/200551441-b775a6a9-8ee0-4568-a61d-e8ac32ec4df1.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2027/01/01/200551441-b775a6a9-8ee0-4568-a61d-e8ac32ec4df1.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit>LAPRESSE</media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2027/01/01/200551441-b775a6a9-8ee0-4568-a61d-e8ac32ec4df1.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[Sono ventisei i giocatori a disposizione del tecnico dei biancocelesti per la sfida valida per la diciassettesima giornata di Serie A]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[La rabbia di Gattuso spiegata dall&#39;abbraccio alla stazione: il primo gennaio della Lazio tra cori, bandiere e parole non dette]]></title>
-            <description><![CDATA[Il raccondo di una giornata particolare tra Formello e Termini. E c&#39;era pure il mistero Renato Zero...]]></description>
+            <description><![CDATA[Il racconto di una giornata particolare tra Formello e Termini. E c&#39;era pure il mistero Renato Zero...]]></description>
             <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2027/01/01-153615271/la_rabbia_di_gattuso_spiegata_dall_abbraccio_alla_stazione_il_primo_gennaio_della_lazio_tra_cori_bandiere_e_parole_non_det/</link>
             <guid isPermaLink="false">sn:cds:153615271</guid>
             <category><![CDATA[Lazio]]></category>
@@ -22,7 +56,7 @@
             </media:content>
             <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2027/01/01/152901681-89b50702-ffe6-4e08-8b9e-952d5afaf04e.jpg">
             </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il raccondo di una giornata particolare tra Formello e Termini. E c&#39;era pure il mistero Renato Zero...]]></dcterms:alternative>
+            <dcterms:alternative><![CDATA[Il racconto di una giornata particolare tra Formello e Termini. E c&#39;era pure il mistero Renato Zero...]]></dcterms:alternative>
             <dc:creator><![CDATA[Chiara Zucchelli]]></dc:creator>
         </item>
         <item>
@@ -43,21 +77,21 @@
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
         <item>
-            <title><![CDATA[Dopo il letame, le carote e la dura contestazione dei tifosi, al Viola Park arriva il presidente Commisso che incontra Vanoli e i giocatori]]></title>
-            <description><![CDATA[Il numero uno viola ha assistito all&#39;allenamento della squadra alla vigilia della partita contro la Lazio al Franchi&nbsp;]]></description>
+            <title><![CDATA[Al Viola Park arriva Commisso ma la contestazione dei tifosi della Fiorentina esplode tra manichini di clown: &quot;Fate ridere&quot;]]></title>
+            <description><![CDATA[Il presidente della Viola ha parlato personalmente con Vanoli e i giocatori, sempre pi&ugrave; nel mirino dei supporter: lo striscione &egrave; inequivocabile]]></description>
             <link>https://www.corrieredellosport.it/news/calcio/serie-a/fiorentina/2027/01/01-153614468/dopo_il_letame_le_carote_e_la_dura_contestazione_dei_tifosi_al_viola_park_arriva_il_presidente_commisso_che_incontra_vanol/</link>
             <guid isPermaLink="false">sn:cds:153614468</guid>
             <category><![CDATA[Fiorentina]]></category>
             <category><![CDATA[Commisso]]></category>
             <category><![CDATA[Fiorentina-Lazio]]></category>
             <pubDate>Fri, 01 Jan 2027 13:51:34 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2027/01/01/135130254-76d1c654-61f5-4b46-bd4d-94f73cc58727.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2027/01/01/135130254-76d1c654-61f5-4b46-bd4d-94f73cc58727.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>LAPRESSE</media:credit>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2027/01/01/193918619-f3442062-d08c-412b-8511-80a47719dcbd.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2027/01/01/193918619-f3442062-d08c-412b-8511-80a47719dcbd.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
             </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2027/01/01/135130254-76d1c654-61f5-4b46-bd4d-94f73cc58727.jpg">
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2027/01/01/193918619-f3442062-d08c-412b-8511-80a47719dcbd.jpg">
             </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il numero uno viola ha assistito all&#39;allenamento della squadra alla vigilia della partita contro la Lazio al Franchi&nbsp;]]></dcterms:alternative>
+            <dcterms:alternative><![CDATA[Il presidente della Viola ha parlato personalmente con Vanoli e i giocatori, sempre pi&ugrave; nel mirino dei supporter: lo striscione &egrave; inequivocabile]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
         <item>
@@ -510,43 +544,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[L&#39;attaccante greco: &quot;Sono molto contento di lavorare con persone cos&igrave; brave, ci concentriamo ogni giorno su diversi aspetti tattici e tecnici&quot;]]></dcterms:alternative>
             <dc:creator><![CDATA[La Redazine]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Fagioli e la chance Lazio: la Fiorentina conta di ritrovare la guida del suo centrocampo]]></title>
-            <description><![CDATA[Un avvio incerto e l&#39;ipotesi di una cessione: per Nicol&ograve; arriva un&rsquo;opportunit&agrave;, ha la fiducia di Vanoli]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/fiorentina/2026/12/30-153584007/fagioli_e_la_chance_lazio_la_fiorentina_conta_di_ritrovare_la_guida_del_suo_centrocampo/</link>
-            <guid isPermaLink="false">sn:cds:153584007</guid>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[fagioli]]></category>
-            <category><![CDATA[Fiorentina]]></category>
-            <pubDate>Wed, 30 Dec 2026 09:22:20 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/30/091459110-d627008c-d38e-4cb8-ad07-7ba938e9499d.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/30/091459110-d627008c-d38e-4cb8-ad07-7ba938e9499d.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/30/091459110-d627008c-d38e-4cb8-ad07-7ba938e9499d.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Un avvio incerto e l&#39;ipotesi di una cessione: per Nicol&ograve; arriva un&rsquo;opportunit&agrave;, ha la fiducia di Vanoli]]></dcterms:alternative>
-            <dc:creator><![CDATA[Francesco Gensini]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Lotito carica la Lazio, le parole sullo Scudetto: &quot;Se nelle prossime tre partite&hellip;&quot;]]></title>
-            <description><![CDATA[Il presidente ieri a Formello ha dato la spinta ai ragazzi di Gattuso: restare lass&ugrave; in alto &egrave; possibile]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/30-153579724/lotito_carica_la_sua_lazio_le_parole_sullo_scudetto_se_nelle_prossime_tre_partite/</link>
-            <guid isPermaLink="false">sn:cds:153579724</guid>
-            <category><![CDATA[Lotito]]></category>
-            <category><![CDATA[Lazio]]></category>
-            <category><![CDATA[oggi]]></category>
-            <category><![CDATA[Scudetto]]></category>
-            <pubDate>Wed, 30 Dec 2026 06:41:53 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/30/063334326-8296571f-9578-4020-8f44-d2084335f353.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/30/063334326-8296571f-9578-4020-8f44-d2084335f353.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/30/063334326-8296571f-9578-4020-8f44-d2084335f353.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[Il presidente ieri a Formello ha dato la spinta ai ragazzi di Gattuso: restare lass&ugrave; in alto &egrave; possibile]]></dcterms:alternative>
-            <dc:creator><![CDATA[Carlo Roscito]]></dc:creator>
         </item>
     </channel>
 </rss>

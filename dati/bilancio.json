@@ -1,10 +1,10 @@
 {
- "aggiornato": "2027-01-01T06:37:36+00:00",
+ "aggiornato": "2027-01-01T15:47:54+00:00",
  "totale": {
   "giocate": 107,
   "vinte": 48,
   "perse": 58,
-  "aperte": 12,
+  "aperte": 40,
   "hit": 0.4528,
   "unita": 13.06,
   "roi": 0.1221
@@ -16,7 +16,7 @@
    "giocate": 50,
    "vinte": 26,
    "perse": 23,
-   "aperte": 0,
+   "aperte": 10,
    "hit": 0.5306,
    "unita": -7.93,
    "roi": -0.1586
@@ -27,7 +27,7 @@
    "giocate": 10,
    "vinte": 3,
    "perse": 7,
-   "aperte": 0,
+   "aperte": 2,
    "hit": 0.3,
    "unita": -4.29,
    "roi": -0.4286
@@ -38,7 +38,7 @@
    "giocate": 10,
    "vinte": 2,
    "perse": 8,
-   "aperte": 0,
+   "aperte": 2,
    "hit": 0.2,
    "unita": 0.08,
    "roi": 0.008
@@ -49,7 +49,7 @@
    "giocate": 8,
    "vinte": 2,
    "perse": 6,
-   "aperte": 0,
+   "aperte": 2,
    "hit": 0.25,
    "unita": 17.39,
    "roi": 2.1738
@@ -60,7 +60,7 @@
    "giocate": 8,
    "vinte": 6,
    "perse": 2,
-   "aperte": 12,
+   "aperte": 16,
    "hit": 0.75,
    "unita": 4.71,
    "roi": 0.5887
@@ -71,7 +71,7 @@
    "giocate": 19,
    "vinte": 7,
    "perse": 12,
-   "aperte": 0,
+   "aperte": 5,
    "hit": 0.3684,
    "unita": 0.45,
    "roi": 0.0237
@@ -82,7 +82,7 @@
    "giocate": 2,
    "vinte": 2,
    "perse": 0,
-   "aperte": 0,
+   "aperte": 3,
    "hit": 1.0,
    "unita": 2.65,
    "roi": 1.325
@@ -145,6 +145,16 @@
  ],
  "giornate": [
   {
+   "giornata": 17,
+   "giocate": 0,
+   "vinte": 0,
+   "perse": 0,
+   "aperte": 28,
+   "hit": null,
+   "unita": 0,
+   "roi": null
+  },
+  {
    "giornata": 16,
    "giocate": 24,
    "vinte": 11,
@@ -196,6 +206,456 @@
   }
  ],
  "giocate": [
+  {
+   "cat": "value",
+   "giornata": 17,
+   "desc": "Bologna-Juventus",
+   "mercato": "1",
+   "quota": 4.4,
+   "p": 0.2374,
+   "esito": null,
+   "profitto": null,
+   "inizio": "2027-01-03T19:45:00Z",
+   "risultato": null
+  },
+  {
+   "cat": "pronostico",
+   "giornata": 17,
+   "desc": "Bologna-Juventus",
+   "mercato": "GG",
+   "quota": 1.87,
+   "p": 0.5521,
+   "esito": null,
+   "profitto": null,
+   "inizio": "2027-01-03T19:45:00+00:00",
+   "risultato": null
+  },
+  {
+   "cat": "singola",
+   "giornata": 17,
+   "desc": "Bologna-Juventus",
+   "mercato": "H_O1.5",
+   "quota": 3.45,
+   "p": 0.3461,
+   "esito": null,
+   "profitto": null,
+   "inizio": "2027-01-03T19:45:00+00:00",
+   "risultato": null
+  },
+  {
+   "cat": "tripla_semplice",
+   "giornata": 17,
+   "desc": "Tripla semplice domenica",
+   "mercato": "Inter-Sassuolo: H_O1.5 · Udinese-Atalanta: O1.5 · Bologna-Juventus: O1.5",
+   "quota": 1.83,
+   "p": null,
+   "esito": null,
+   "profitto": null,
+   "inizio": "2027-01-03T19:45:00+00:00",
+   "dettaglio": [
+    {
+     "partita": "Inter-Sassuolo",
+     "mercato": "H_O1.5",
+     "esito": null,
+     "risultato": null
+    },
+    {
+     "partita": "Udinese-Atalanta",
+     "mercato": "O1.5",
+     "esito": null,
+     "risultato": null
+    },
+    {
+     "partita": "Bologna-Juventus",
+     "mercato": "O1.5",
+     "esito": null,
+     "risultato": null
+    }
+   ]
+  },
+  {
+   "cat": "tripla_aggressiva",
+   "giornata": 17,
+   "desc": "Tripla aggressiva domenica",
+   "mercato": "Udinese-Atalanta: C:2 + Over 1.5 · Como-Lecce: C:1 + Under 3.5 · Bologna-Juventus: C:1X + Over 1.5",
+   "quota": 14.01,
+   "p": null,
+   "esito": null,
+   "profitto": null,
+   "inizio": "2027-01-03T19:45:00+00:00",
+   "dettaglio": [
+    {
+     "partita": "Udinese-Atalanta",
+     "mercato": "C:2 + Over 1.5",
+     "esito": null,
+     "risultato": null
+    },
+    {
+     "partita": "Como-Lecce",
+     "mercato": "C:1 + Under 3.5",
+     "esito": null,
+     "risultato": null
+    },
+    {
+     "partita": "Bologna-Juventus",
+     "mercato": "C:1X + Over 1.5",
+     "esito": null,
+     "risultato": null
+    }
+   ]
+  },
+  {
+   "cat": "pronostico",
+   "giornata": 17,
+   "desc": "Parma-Napoli",
+   "mercato": "U3.5",
+   "quota": 1.45,
+   "p": 0.7219,
+   "esito": null,
+   "profitto": null,
+   "inizio": "2027-01-03T17:00:00+00:00",
+   "risultato": null
+  },
+  {
+   "cat": "singola",
+   "giornata": 17,
+   "desc": "Parma-Napoli",
+   "mercato": "1X",
+   "quota": 2.8,
+   "p": 0.4225,
+   "esito": null,
+   "profitto": null,
+   "inizio": "2027-01-03T17:00:00+00:00",
+   "risultato": null
+  },
+  {
+   "cat": "tripla_media",
+   "giornata": 17,
+   "desc": "Tripla media domenica",
+   "mercato": "Inter-Sassuolo: 1 · Como-Lecce: U3.5 · Parma-Napoli: 1X",
+   "quota": 5.47,
+   "p": null,
+   "esito": null,
+   "profitto": null,
+   "inizio": "2027-01-03T17:00:00+00:00",
+   "dettaglio": [
+    {
+     "partita": "Inter-Sassuolo",
+     "mercato": "1",
+     "esito": null,
+     "risultato": null
+    },
+    {
+     "partita": "Como-Lecce",
+     "mercato": "U3.5",
+     "esito": null,
+     "risultato": null
+    },
+    {
+     "partita": "Parma-Napoli",
+     "mercato": "1X",
+     "esito": null,
+     "risultato": null
+    }
+   ]
+  },
+  {
+   "cat": "pronostico",
+   "giornata": 17,
+   "desc": "Udinese-Atalanta",
+   "mercato": "A_O1.5",
+   "quota": 1.75,
+   "p": 0.5921,
+   "esito": null,
+   "profitto": null,
+   "inizio": "2027-01-03T14:00:00+00:00",
+   "risultato": null
+  },
+  {
+   "cat": "pronostico",
+   "giornata": 17,
+   "desc": "Como-Lecce",
+   "mercato": "U3.5",
+   "quota": 1.6,
+   "p": 0.6755,
+   "esito": null,
+   "profitto": null,
+   "inizio": "2027-01-03T14:00:00+00:00",
+   "risultato": null
+  },
+  {
+   "cat": "singola",
+   "giornata": 17,
+   "desc": "Como-Lecce",
+   "mercato": "U2.5",
+   "quota": 2.6,
+   "p": 0.4521,
+   "esito": null,
+   "profitto": null,
+   "inizio": "2027-01-03T14:00:00+00:00",
+   "risultato": null
+  },
+  {
+   "cat": "marcatore",
+   "giornata": 17,
+   "desc": "Udinese-Atalanta",
+   "mercato": "SCORER:Nikola Krstovic",
+   "quota": 1.85,
+   "p": 0.4902,
+   "esito": null,
+   "profitto": null,
+   "inizio": "2027-01-03T14:00:00+00:00",
+   "risultato": null
+  },
+  {
+   "cat": "pronostico",
+   "giornata": 17,
+   "desc": "Inter-Sassuolo",
+   "mercato": "O3.5",
+   "quota": 1.75,
+   "p": 0.6102,
+   "esito": null,
+   "profitto": null,
+   "inizio": "2027-01-03T11:30:00+00:00",
+   "risultato": null
+  },
+  {
+   "cat": "marcatore",
+   "giornata": 17,
+   "desc": "Inter-Sassuolo",
+   "mercato": "SCORER:Marcus Thuram",
+   "quota": 1.43,
+   "p": 0.5399,
+   "esito": null,
+   "profitto": null,
+   "inizio": "2027-01-03T11:30:00+00:00",
+   "risultato": null
+  },
+  {
+   "cat": "pronostico",
+   "giornata": 17,
+   "desc": "Monza-Milan",
+   "mercato": "2",
+   "quota": 1.83,
+   "p": 0.6097,
+   "esito": null,
+   "profitto": null,
+   "inizio": "2027-01-02T19:45:00+00:00",
+   "risultato": null
+  },
+  {
+   "cat": "singola",
+   "giornata": 17,
+   "desc": "Monza-Milan",
+   "mercato": "2",
+   "quota": 1.83,
+   "p": 0.6097,
+   "esito": null,
+   "profitto": null,
+   "inizio": "2027-01-02T19:45:00+00:00",
+   "risultato": null
+  },
+  {
+   "cat": "marcatore",
+   "giornata": 17,
+   "desc": "Monza-Milan",
+   "mercato": "SCORER:Gonçalo Ramos",
+   "quota": 2.08,
+   "p": 0.5032,
+   "esito": null,
+   "profitto": null,
+   "inizio": "2027-01-02T19:45:00+00:00",
+   "risultato": null
+  },
+  {
+   "cat": "tripla_media",
+   "giornata": 17,
+   "desc": "Tripla media sabato",
+   "mercato": "Cagliari-Genoa: O1.5 · Torino-Venezia: C:1 + Over 1.5 · Monza-Milan: O1.5",
+   "quota": 5.01,
+   "p": null,
+   "esito": null,
+   "profitto": null,
+   "inizio": "2027-01-02T19:45:00+00:00",
+   "dettaglio": [
+    {
+     "partita": "Cagliari-Genoa",
+     "mercato": "O1.5",
+     "esito": null,
+     "risultato": null
+    },
+    {
+     "partita": "Torino-Venezia",
+     "mercato": "C:1 + Over 1.5",
+     "esito": null,
+     "risultato": null
+    },
+    {
+     "partita": "Monza-Milan",
+     "mercato": "O1.5",
+     "esito": null,
+     "risultato": null
+    }
+   ]
+  },
+  {
+   "cat": "tripla_aggressiva",
+   "giornata": 17,
+   "desc": "Tripla aggressiva sabato",
+   "mercato": "Cagliari-Genoa: C:1X + Over 1.5 · Torino-Venezia: C:1 + Under 3.5 · Monza-Milan: C:2 + Over 1.5",
+   "quota": 13.71,
+   "p": null,
+   "esito": null,
+   "profitto": null,
+   "inizio": "2027-01-02T19:45:00+00:00",
+   "dettaglio": [
+    {
+     "partita": "Cagliari-Genoa",
+     "mercato": "C:1X + Over 1.5",
+     "esito": null,
+     "risultato": null
+    },
+    {
+     "partita": "Torino-Venezia",
+     "mercato": "C:1 + Under 3.5",
+     "esito": null,
+     "risultato": null
+    },
+    {
+     "partita": "Monza-Milan",
+     "mercato": "C:2 + Over 1.5",
+     "esito": null,
+     "risultato": null
+    }
+   ]
+  },
+  {
+   "cat": "tripla_semplice",
+   "giornata": 17,
+   "desc": "Tripla semplice sabato",
+   "mercato": "Torino-Venezia: H_O0.5 · Roma-Frosinone: 1X · Monza-Milan: DNB2",
+   "quota": 1.8,
+   "p": null,
+   "esito": null,
+   "profitto": null,
+   "inizio": "2027-01-02T19:45:00+00:00",
+   "dettaglio": [
+    {
+     "partita": "Torino-Venezia",
+     "mercato": "H_O0.5",
+     "esito": null,
+     "risultato": null
+    },
+    {
+     "partita": "Roma-Frosinone",
+     "mercato": "1X",
+     "esito": null,
+     "risultato": null
+    },
+    {
+     "partita": "Monza-Milan",
+     "mercato": "DNB2",
+     "esito": null,
+     "risultato": null
+    }
+   ]
+  },
+  {
+   "cat": "value",
+   "giornata": 17,
+   "desc": "Roma-Frosinone",
+   "mercato": "O3.5",
+   "quota": 1.57,
+   "p": 0.6566,
+   "esito": null,
+   "profitto": null,
+   "inizio": "2027-01-02T17:00:00Z",
+   "risultato": null
+  },
+  {
+   "cat": "pronostico",
+   "giornata": 17,
+   "desc": "Roma-Frosinone",
+   "mercato": "1",
+   "quota": 1.43,
+   "p": 0.7081,
+   "esito": null,
+   "profitto": null,
+   "inizio": "2027-01-02T17:00:00+00:00",
+   "risultato": null
+  },
+  {
+   "cat": "marcatore",
+   "giornata": 17,
+   "desc": "Roma-Frosinone",
+   "mercato": "SCORER:Donyell Malen",
+   "quota": 1.24,
+   "p": 0.6915,
+   "esito": null,
+   "profitto": null,
+   "inizio": "2027-01-02T17:00:00+00:00",
+   "risultato": null
+  },
+  {
+   "cat": "value",
+   "giornata": 17,
+   "desc": "Fiorentina-Lazio",
+   "mercato": "1",
+   "quota": 3.84,
+   "p": 0.2906,
+   "esito": null,
+   "profitto": null,
+   "inizio": "2027-01-02T14:00:00Z",
+   "risultato": null
+  },
+  {
+   "cat": "pronostico",
+   "giornata": 17,
+   "desc": "Torino-Venezia",
+   "mercato": "1",
+   "quota": 2.25,
+   "p": 0.5523,
+   "esito": null,
+   "profitto": null,
+   "inizio": "2027-01-02T14:00:00+00:00",
+   "risultato": null
+  },
+  {
+   "cat": "pronostico",
+   "giornata": 17,
+   "desc": "Fiorentina-Lazio",
+   "mercato": "DNB2",
+   "quota": 1.47,
+   "p": 0.6539,
+   "esito": null,
+   "profitto": null,
+   "inizio": "2027-01-02T14:00:00+00:00",
+   "risultato": null
+  },
+  {
+   "cat": "singola",
+   "giornata": 17,
+   "desc": "Torino-Venezia",
+   "mercato": "1",
+   "quota": 2.25,
+   "p": 0.5523,
+   "esito": null,
+   "profitto": null,
+   "inizio": "2027-01-02T14:00:00+00:00",
+   "risultato": null
+  },
+  {
+   "cat": "pronostico",
+   "giornata": 17,
+   "desc": "Cagliari-Genoa",
+   "mercato": "O1.5",
+   "quota": 1.43,
+   "p": 0.7247,
+   "esito": null,
+   "profitto": null,
+   "inizio": "2027-01-02T11:30:00+00:00",
+   "risultato": null
+  },
   {
    "cat": "pronostico",
    "giornata": 16,

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2027-01-01T15:47:51+00:00",
+ "aggiornato": "2027-01-02T11:20:19+00:00",
  "bookmaker": [
   "Eurobet",
   "Sisal",
@@ -10,85 +10,6 @@
  ],
  "ev_min": 0.03,
  "kelly": 0.25,
- "giocate": [
-  {
-   "partita": "Fiorentina-Lazio",
-   "casa": "Fiorentina",
-   "ospite": "Lazio",
-   "inizio": "2027-01-02T14:00:00Z",
-   "mercato": "1",
-   "label": "1 (casa)",
-   "book": "bet365",
-   "quota": 3.84,
-   "p": 0.2906,
-   "ev": 0.1158,
-   "kelly": 0.0102,
-   "quota_giusta": 3.44,
-   "p_modello": 0.2607,
-   "ev_modello": 0.0011,
-   "quota_modello": 3.84,
-   "altre": {
-    "bet365": 3.84,
-    "Sisal": 3.4,
-    "Snai": 3.4,
-    "Eurobet": 3.35,
-    "Goldbet": 3.3
-   },
-   "match_id": 558478,
-   "giornata": 17
-  },
-  {
-   "partita": "Roma-Frosinone",
-   "casa": "Roma",
-   "ospite": "Frosinone",
-   "inizio": "2027-01-02T17:00:00Z",
-   "mercato": "O3.5",
-   "label": "Over 3.5",
-   "book": "bet365",
-   "quota": 1.57,
-   "p": 0.6566,
-   "ev": 0.0308,
-   "kelly": 0.0135,
-   "quota_giusta": 1.52,
-   "p_modello": 0.6373,
-   "ev_modello": 0.0006,
-   "quota_modello": 1.57,
-   "altre": {
-    "bet365": 1.57,
-    "Sisal": 1.48,
-    "Snai": 1.48,
-    "Goldbet": 1.45,
-    "Lottomatica": 1.45
-   },
-   "match_id": 558471,
-   "giornata": 17
-  },
-  {
-   "partita": "Bologna-Juventus",
-   "casa": "Bologna",
-   "ospite": "Juventus",
-   "inizio": "2027-01-03T19:45:00Z",
-   "mercato": "1",
-   "label": "1 (casa)",
-   "book": "bet365",
-   "quota": 4.4,
-   "p": 0.2374,
-   "ev": 0.0445,
-   "kelly": 0.0033,
-   "quota_giusta": 4.21,
-   "p_modello": 0.3071,
-   "ev_modello": 0.3512,
-   "quota_modello": 3.26,
-   "altre": {
-    "bet365": 4.4,
-    "Goldbet": 3.9,
-    "Lottomatica": 3.9,
-    "Eurobet": 3.85,
-    "Sisal": 3.75
-   },
-   "match_id": 558477,
-   "giornata": 17
-  }
- ],
- "scartate_senza_conferma": 1
+ "giocate": [],
+ "scartate_senza_conferma": 0
 }

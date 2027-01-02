@@ -1,5 +1,5 @@
 {
- "aggiornato": "2027-01-02T03:21:02+00:00",
+ "aggiornato": "2027-01-02T11:20:24+00:00",
  "totale": {
   "giocate": 107,
   "vinte": 48,
@@ -2618,11 +2618,11 @@
   }
  ],
  "clv": {
-  "n": 93,
+  "n": 94,
   "battute": 9,
-  "pari": 52,
+  "pari": 53,
   "peggiori": 32,
-  "medio": -0.0304
+  "medio": -0.0301
  },
  "clv_giornate": {
   "12": {
@@ -2659,6 +2659,13 @@
    "pari": 1,
    "peggiori": 3,
    "medio": -0.0104
+  },
+  "17": {
+   "n": 1,
+   "battute": 0,
+   "pari": 1,
+   "peggiori": 0,
+   "medio": 0.0
   }
  }
 }

@@ -5,7 +5,27 @@
         <description><![CDATA[Feed RSS News /cds/calcio/serie-a]]></description>
         <link>https://www.corrieredellosport.it/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 01 Jan 2027 22:10:27 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 02 Jan 2027 03:13:41 GMT</lastBuildDate>
+        <item>
+            <title><![CDATA[Zwarts al Parma con la benedizione di&nbsp;Bojinov: il retroscena dettagliato sulla telefonata con Gilardino]]></title>
+            <description><![CDATA[L&#39;ex attaccante ha parlato del centravanti, in arrivo ai ducali dal CSKA Sofia, auguarandogli buona fortuna per la sua avventura in Italia]]></description>
+            <link>https://www.corrieredellosport.it/news/calcio/serie-a/parma/2027/01/01-153618977/zwarts_al_parma_con_la_benedizione_di_bojinov_il_retroscena_dettagliato_sulla_telefonata_con_gilardino/</link>
+            <guid isPermaLink="false">sn:cds:153618977</guid>
+            <category><![CDATA[bojinov]]></category>
+            <category><![CDATA[Zwarts]]></category>
+            <category><![CDATA[Gilardino]]></category>
+            <category><![CDATA[parma]]></category>
+            <category><![CDATA[Calciomercato]]></category>
+            <pubDate>Fri, 01 Jan 2027 22:11:28 GMT</pubDate>
+            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2027/01/01/220719986-e09a1516-3edd-4520-9827-d68320b99c7c.jpg" length="0" type="image/jpeg"/>
+            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2027/01/01/220719986-e09a1516-3edd-4520-9827-d68320b99c7c.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
+                <media:credit></media:credit>
+            </media:content>
+            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2027/01/01/220719986-e09a1516-3edd-4520-9827-d68320b99c7c.jpg">
+            </media:thumbnail>
+            <dcterms:alternative><![CDATA[L&#39;ex attaccante ha parlato del centravanti, in arrivo ai ducali dal CSKA Sofia, auguarandogli buona fortuna per la sua avventura in Italia]]></dcterms:alternative>
+            <dc:creator><![CDATA[La Redazine]]></dc:creator>
+        </item>
         <item>
             <title><![CDATA[Tutti i retroscena della dedica di laurea a Raspadori che ha fatto il giro d&rsquo;Italia: &ldquo;Grazie a lui abbiamo Malen, che regalo ci ha fatto&hellip;&rdquo;]]></title>
             <description><![CDATA[L&#39;intervista al laureando che ha fatto una scelta diventata subito virale: &quot;Abito all&#39;Infernetto ma l&#39;olandese non l&#39;ho mai incontrato&quot;]]></description>
@@ -525,25 +545,6 @@
             </media:thumbnail>
             <dcterms:alternative><![CDATA[Grazie alla duttilit&agrave; di Mbangula, il tecnico rossobl&ugrave; ha potuto cambiare in corsa e ribaltare la partita di Firenze: ecco il piano in vista della Juve]]></dcterms:alternative>
             <dc:creator><![CDATA[Claudio Beneforti]]></dc:creator>
-        </item>
-        <item>
-            <title><![CDATA[Douvikas: &quot;A Como mi sento a casa. Che connessione con Nico Paz&quot;. E poi elogia Fabregas&nbsp;]]></title>
-            <description><![CDATA[L&#39;attaccante greco: &quot;Sono molto contento di lavorare con persone cos&igrave; brave, ci concentriamo ogni giorno su diversi aspetti tattici e tecnici&quot;]]></description>
-            <link>https://www.corrieredellosport.it/news/calcio/serie-a/como/2026/12/30-153584288/douvikas_a_como_mi_sento_a_casa_che_connessione_con_nico_paz_e_poi_elogia_fabregas/</link>
-            <guid isPermaLink="false">sn:cds:153584288</guid>
-            <category><![CDATA[Fabregas]]></category>
-            <category><![CDATA[Como]]></category>
-            <category><![CDATA[Nico Paz]]></category>
-            <category><![CDATA[Douvikas]]></category>
-            <pubDate>Wed, 30 Dec 2026 09:30:10 GMT</pubDate>
-            <enclosure url="https://cdn.corrieredellosport.it/img/2000/1000/2026/12/30/091625751-108b595f-496c-4330-8025-0195dfd4b7ef.jpg" length="0" type="image/jpeg"/>
-            <media:content url="https://cdn.corrieredellosport.it/img/800/600/2026/12/30/091625751-108b595f-496c-4330-8025-0195dfd4b7ef.jpg" type="image/jpg" expression="full" width="600" height="400" medium="image">
-                <media:credit>Getty Images</media:credit>
-            </media:content>
-            <media:thumbnail url="https://cdn.corrieredellosport.it/img/800/600/2026/12/30/091625751-108b595f-496c-4330-8025-0195dfd4b7ef.jpg">
-            </media:thumbnail>
-            <dcterms:alternative><![CDATA[L&#39;attaccante greco: &quot;Sono molto contento di lavorare con persone cos&igrave; brave, ci concentriamo ogni giorno su diversi aspetti tattici e tecnici&quot;]]></dcterms:alternative>
-            <dc:creator><![CDATA[La Redazine]]></dc:creator>
         </item>
     </channel>
 </rss>
